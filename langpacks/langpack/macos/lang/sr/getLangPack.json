@@ -37143,6 +37143,11 @@
       "value": "Означи све као прочитано"
     },
     {
+      "_": "types.LangPackString",
+      "key": "News.Controller.MoreSimilar",
+      "value": "Више оваквих објава у одељку „За вас”."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "%1$d нове објаве",
       "key": "News.Controller.NewCount",
@@ -37191,8 +37196,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.InterestsRowItem.Acknowledged",
+      "value": "Важи! Више оваквог садржаја у одељку „За вас”"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.InterestsRowItem.Interests",
       "value": "Шта вас занима?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.PostFeedbackRowItem.ChannelHidden",
+      "value": "Нећете виђати објаве са канала %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.PostFeedbackRowItem.FewerSimilar",
+      "value": "Виђаћете мање оваквих објава"
     },
     {
       "_": "types.LangPackString",
@@ -37279,6 +37299,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.PostRowItem.ShareOutsideTelegram",
+      "value": "Подели ван Telegram-а…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.PostRowItem.ShowInChat",
       "value": "Прикажи у ћаскању"
     },
@@ -37309,6 +37334,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsActions.PostSearchTimedOut",
+      "value": "Претрага објава није одговорила. Покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsActions.ReadYourNewsFeed",
+      "value": "чита ваш одељак за новости"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsActions.SearchFallbackNote",
+      "value": " Претрага новости није доступна на овом налогу, па су ово одговарајуће објаве с корисникових канала; search_posts претражује јавне објаве."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsActions.SearchNewsFor",
+      "value": "претражи новости за „%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsActions.SearchPublicChannelPostsFor",
+      "value": "претражи објаве јавних канала за „%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsActions.ServerNewsLoadFailed",
       "value": "Новости нису учитане: Telegram није одговорио на време. Покушајте поново."
     },
@@ -37324,8 +37374,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsFeedbackActions.ChooseTopicsNote",
+      "value": "set са ids или titles бира теме које вам се препоручују у одељку „За вас”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsFeedbackActions.ClearTopicsConfirmation",
-      "value": "Агент жели да очисти ваше теме у Новостима."
+      "value": "Агент жели да очисти ваше теме у новостима."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsFeedbackActions.FeedbackUnavailable",
+      "value": "Повратне информације за новости овде нису доступне."
     },
     {
       "_": "types.LangPackString",
@@ -37334,13 +37394,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsFeedbackActions.SeeYourNewsTopics",
+      "value": "види ваше теме у новостима"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsFeedbackActions.ServerNewsUnavailable",
+      "value": "Новости са сервера Telegram-а („За вас”, претрага новости, свиђања и теме) још нису доступне на овом налогу; Telegram их нуди само неким налозима. news_feed са feed=added и даље ради: састављен је од корисникових сопствених канала. За јавне објаве користите search_posts."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsFeedbackActions.SetTopicsConfirmation",
       "value": "Агент жели да одељак новости „За вас” прати следеће: %1$@."
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsFeedbackActions.ShowYouFewerPostsLikeThisOne",
+      "value": "вам прикаже мање оваквих објава са канала „%1$@” у новостима"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsFeedbackActions.ShowYouMorePostsLikeThisOne",
+      "value": "вам прикаже више оваквих објава са канала „%1$@” у новостима"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsFeedbackActions.TopicsLoadFailed",
       "value": "Теме новости нису учитане. Покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsFeedbackActions.TopicsUnavailable",
+      "value": "Теме новости овде не могу да се мењају."
     },
     {
       "_": "types.LangPackString",
@@ -65550,5 +65635,5 @@
       "value": "Прикажи замене"
     }
   ],
-  "version": 2509739
+  "version": 2509819
 }

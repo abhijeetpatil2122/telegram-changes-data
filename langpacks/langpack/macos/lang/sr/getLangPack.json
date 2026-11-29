@@ -6917,6 +6917,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.ChangeTimedOut",
+      "value": "Истекло је време за промену подешавања архиве."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ArchiveSettingsActions.RequestedChanges",
       "value": "Агент жели да "
     },
@@ -9456,6 +9461,11 @@
       "_": "types.LangPackString",
       "key": "CallHistoryActions.ClearFailed",
       "value": "Telegram није очистио историју позива. Покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.ClearTimedOut",
+      "value": "Истекло је време за чишћење историје позива."
     },
     {
       "_": "types.LangPackString",
@@ -18439,6 +18449,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportTimedOut",
+      "value": "Истекло је време за увоз."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatImport.Actions.MutualContactsRequired",
       "value": "Можете да увозите у ћаскање с неком особом само када сте узајамни контакти."
     },
@@ -20745,7 +20760,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatSettings.Actions.TimedOut",
-      "value": "Време је истекло."
+      "value": "Истекло је време."
     },
     {
       "_": "types.LangPackString",
@@ -20900,7 +20915,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatTools.Actions.DeleteTimedOut",
-      "value": "Време за брисање је истекло."
+      "value": "Истекло је време за брисање."
     },
     {
       "_": "types.LangPackString",
@@ -20919,8 +20934,45 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatTools.Actions.NoGifOrSticker",
+      "value": "Та порука не садржи GIF нити налепницу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.NotGif",
+      "value": "Та порука није GIF."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.NotSticker",
+      "value": "Ова порука није налепница."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatTools.Actions.PinChangeFailed",
       "value": "Telegram није променио закачену поруку; потребно вам је право да качите поруке."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Можете закачити највише %1$d теме.",
+      "key": "ChatTools.Actions.PinnedTopicLimit",
+      "one_value": "Можете закачити највише %1$d тему.",
+      "other_value": "Можете закачити највише %1$d тема."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.PollGone",
+      "value": "Та анкета више не постоји."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.PollOptionGone",
+      "value": "Та опција више не постоји."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.PollResultsHidden",
+      "value": "Резултати су скривени док корисник не гласа или се анкета не затвори."
     },
     {
       "_": "types.LangPackString",
@@ -20930,17 +20982,47 @@
     {
       "_": "types.LangPackString",
       "key": "ChatTools.Actions.RemoveTimedOut",
-      "value": "Време за уклањање је истекло."
+      "value": "Истекло је време за уклањање."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.RescheduleTimedOut",
+      "value": "Истекло је време за поновно заказивање."
     },
     {
       "_": "types.LangPackString",
       "key": "ChatTools.Actions.SaveTimedOut",
-      "value": "Време за чување је истекло."
+      "value": "Истекло је време за чување."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.ScheduledMessageMissing",
+      "value": "Тамо нема заказане поруке #%1$d."
     },
     {
       "_": "types.LangPackString",
       "key": "ChatTools.Actions.SendAsChangeFailed",
       "value": "Telegram није променио идентитет; поједини идентитети захтевају Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.SendAsSelfOnly",
+      "value": "У ћаскању „%1$@” можете слати само у своје име."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.TopicMissing",
+      "value": "Тамо нема теме #%1$d; list_topics их приказује."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.TopicsUnavailable",
+      "value": "Теме нису доступне."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatToolsActions.Add",
+      "value": "дода %1$@ из „%2$@” у %3$@"
     },
     {
       "_": "types.LangPackString",
@@ -20959,6 +21041,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatToolsActions.BotTitle",
+      "value": "%1$@ бота?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatToolsActions.ChangeBusinessBot",
       "value": "Агент жели да %1$@ %2$@ у „%3$@”."
     },
@@ -20966,6 +21053,11 @@
       "_": "types.LangPackString",
       "key": "ChatToolsActions.ChangeSendAs",
       "value": "Агент жели да ваше поруке у „%1$@” стижу од %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatToolsActions.CloseAddContactReportBar",
+      "value": "затвори траку за додавање контакта и пријаву у „%1$@”"
     },
     {
       "_": "types.LangPackString",
@@ -20999,6 +21091,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatToolsActions.MarkTopicRead",
+      "value": "означи тему #%1$@ у „%2$@” као прочитану"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatToolsActions.Remove",
+      "value": "уклони %1$@ из %2$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatToolsActions.RemoveAction",
       "value": "Уклони"
     },
@@ -21029,13 +21131,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatToolsActions.SwitchAction",
+      "value": "Пребаци"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatToolsActions.Topic",
+      "value": "%1$@ тему #%2$@ у „%3$@”"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatTranslation.Actions.Apply",
       "value": "Примени"
     },
     {
       "_": "types.LangPackString",
       "key": "ChatTranslation.Actions.ChangeTimedOut",
-      "value": "Време за промену је истекло."
+      "value": "Истекло је време за промену."
     },
     {
       "_": "types.LangPackString",
@@ -26860,7 +26972,7 @@
     {
       "_": "types.LangPackString",
       "key": "FolderLinkAndStickers.Actions.AddFolderTimedOut",
-      "value": "време за додавање фасцикле истекло"
+      "value": "истекло је време за додавање фасцикле"
     },
     {
       "_": "types.LangPackString",
@@ -26890,7 +27002,7 @@
     {
       "_": "types.LangPackString",
       "key": "FolderLinkAndStickers.Actions.ChangeStickerSetTimedOut",
-      "value": "време за промену пакета налепница истекло"
+      "value": "истекло је време за промену пакета налепница"
     },
     {
       "_": "types.LangPackString",
@@ -26974,7 +27086,7 @@
     {
       "_": "types.LangPackString",
       "key": "FolderLinks.Actions.DeleteLinkTimedOut",
-      "value": "Време за брисање везе је истекло."
+      "value": "Истекло је време за брисање везе."
     },
     {
       "_": "types.LangPackString",
@@ -29183,6 +29295,11 @@
       "_": "types.LangPackString",
       "key": "Gifts.Actions.ChangeConfirmation",
       "value": "Агент жели да %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gifts.Actions.ChangeGiftTimedOut",
+      "value": "Истекло је време за промену поклона."
     },
     {
       "_": "types.LangPackString",
@@ -31862,6 +31979,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "InviteLinks.Actions.DeleteLinkTimedOut",
+      "value": "Истекло је време за брисање везе."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLinks.Actions.DeleteLinksTimedOut",
+      "value": "Истекло је време за брисање веза."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "InviteLinks.Actions.DeleteRevokedLinkConfirmation",
       "value": "Агент жели да трајно избрише опозвану позивницу %1$@ за „%2$@”."
     },
@@ -32144,6 +32271,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Lists.Actions.ClosePollTimedOut",
+      "value": "истекло је време за затварање анкете"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Lists.Actions.CloseThePollTitle",
       "value": "Затворити анкету?"
     },
@@ -32156,6 +32288,11 @@
       "_": "types.LangPackString",
       "key": "Lists.Actions.NameTagConfirmation",
       "value": "Агент жели да ознаци %1$@ да назив „%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lists.Actions.NameTagTimedOut",
+      "value": "истекло је време за именовање ознаке"
     },
     {
       "_": "types.LangPackString",
@@ -42568,6 +42705,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ProfilePhotosActions.ChangeTimedOut",
+      "value": "Истекло је време за промену слике."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfilePhotosActions.DeleteTimedOut",
+      "value": "Истекло је време за брисање слике."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ProfilePhotosActions.PhotosLoadFailed",
       "value": "Ваше слике профила нису учитане. Покушајте поново."
     },
@@ -43113,6 +43260,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "QuickReactionActions.ChangeTimedOut",
+      "value": "Истекло је време за промену брзе реакције."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "QuickReactionActions.ReactionsLoadFailed",
       "value": "Реакције нису учитане. Покушајте поново."
     },
@@ -43264,7 +43416,7 @@
     {
       "_": "types.LangPackString",
       "key": "ReactionNotificationsActions.ChangeTimedOut",
-      "value": "истекло време за промену обавештења о реакцијама"
+      "value": "истекло је време за промену обавештења о реакцијама"
     },
     {
       "_": "types.LangPackString",
@@ -43334,6 +43486,11 @@
       "_": "types.LangPackString",
       "key": "ReadingActions.SaveFailed",
       "value": "Чување датотеке није успело: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.SummaryTimedOut",
+      "value": "Истекло је време за прављење сажетка. Покушајте поново."
     },
     {
       "_": "types.LangPackString",
@@ -47775,7 +47932,7 @@
     {
       "_": "types.LangPackString",
       "key": "SoundsActions.PhotoUploadTimeout",
-      "value": "Време за отпремање слике је истекло."
+      "value": "Истекло је време за отпремање слике."
     },
     {
       "_": "types.LangPackString",
@@ -47860,12 +48017,12 @@
     {
       "_": "types.LangPackString",
       "key": "SoundsActions.Timeout",
-      "value": "Време је истекло."
+      "value": "Истекло је време."
     },
     {
       "_": "types.LangPackString",
       "key": "SoundsActions.UploadTimeout",
-      "value": "Време за отпремање је истекло."
+      "value": "Истекло је време за отпремање."
     },
     {
       "_": "types.LangPackString",
@@ -51093,7 +51250,7 @@
     {
       "_": "types.LangPackString",
       "key": "StickerSetActions.CreateTimeout",
-      "value": "Време за прављење пакета је истекло."
+      "value": "Истекло је време за прављење пакета."
     },
     {
       "_": "types.LangPackString",
@@ -51183,7 +51340,7 @@
     {
       "_": "types.LangPackString",
       "key": "StickerSetActions.UploadTimeout",
-      "value": "Време за отпремање %1$@ је истекло."
+      "value": "Истекло је време за отпремање %1$@."
     },
     {
       "_": "types.LangPackString",
@@ -51372,7 +51529,7 @@
     {
       "_": "types.LangPackString",
       "key": "Storage.Actions.ClearTimeout",
-      "value": "Време за чишћење кеша истекло."
+      "value": "Истекло је време за чишћење кеша."
     },
     {
       "_": "types.LangPackString",
@@ -53175,7 +53332,7 @@
     {
       "_": "types.LangPackString",
       "key": "StoryArchiveActions.ItTimedOut",
-      "value": "Време је истекло."
+      "value": "Истекло је време."
     },
     {
       "_": "types.LangPackString",
@@ -64343,5 +64500,5 @@
       "value": "Прикажи замене"
     }
   ],
-  "version": 2506861
+  "version": 2509052
 }

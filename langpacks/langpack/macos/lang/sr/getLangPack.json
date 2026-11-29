@@ -56035,8 +56035,32 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.CannotPost",
+      "value": "Корисник не може да објављује у „%1$@”, па тамо ништа није послато. Уместо тога прикажите резултат у овом ћаскању с помоћником (mcp__widgets__send_file за датотеке)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.EarlierInOldGroup",
+      "value": "Ова група је надограђена из старије групе и ово читање не сеже у историју те групе. Ништа не указује на то да није било ранијих порука."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.EditRefused",
       "value": "Telegram је одбио уређивање; могу се уређивати само ваше недавне поруке"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Фасцикла може да садржи највише %1$d ћаскања.",
+      "key": "TelegramAgent.Environment.FolderChatLimit",
+      "one_value": "Фасцикла може да садржи највише %1$d ћаскање.",
+      "other_value": "Фасцикла може да садржи највише %1$d ћаскања."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Корисник је већ достигао ограничење од %1$d фасцикле.",
+      "key": "TelegramAgent.Environment.FolderLimit",
+      "one_value": "Корисник је већ достигао ограничење од %1$d фасцикле.",
+      "other_value": "Корисник је већ достигао ограничење од %1$d фасцикли."
     },
     {
       "_": "types.LangPackString",
@@ -56055,6 +56079,106 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaAudio",
+      "value": "[звук%1$@]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaChecklist",
+      "value": "[листа задатака: %1$@ — %2$@]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaClosedPoll",
+      "value": "[анкета, затворена: %1$@]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaContact",
+      "value": "[контакт]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaDiceRolled",
+      "value": "[%1$@ бачено %2$d]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaDiceRolling",
+      "value": "[%1$@ се баца]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaFile",
+      "value": "[датотека%1$@]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaInvoice",
+      "value": "[фактура: %1$@]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaLink",
+      "value": "[веза: %1$@]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaLocation",
+      "value": "[локација]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaMedia",
+      "value": "[медиј]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaNamedLocation",
+      "value": "[локација: %1$@]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaPhoto",
+      "value": "[слика]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaPoll",
+      "value": "[анкета: %1$@]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaService",
+      "value": "[порука о услугама]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaSticker",
+      "value": "[налепница]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaVideo",
+      "value": "[видео]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaVideoMessage",
+      "value": "[видео-порука]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MediaVoice",
+      "value": "[гласовна порука]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MessageNotFound",
+      "value": "порука %1$d није пронађена у овом ћаскању; користите ИД из ранијег резултата"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.NewerNotLoaded",
       "value": "Telegram није на време учитао новије поруке из овог ћаскања, па списак можда стаје пре најновије. Поново прочитајте за тренутак, почев од next_after када је наведено; ако се врати исти одговор, Telegram је ван мреже или тренутно не може да их учита."
     },
@@ -56069,9 +56193,23 @@
       "value": "Ћаскања означена са older_not_loaded имају раније поруке које Telegram није учитао на време: read_messages их чита."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "„%1$@” наплаћује %2$d звездице по поруци, а ви никад не плаћате уместо корисника, па ништа није послато. Реците кориснику да може сам да је пошаље из ћаскања.",
+      "key": "TelegramAgent.Environment.PaidMessages",
+      "one_value": "„%1$@” наплаћује %2$d звездицу по поруци, а ви никад не плаћате уместо корисника, па ништа није послато. Реците кориснику да може сам да је пошаље из ћаскања.",
+      "other_value": "„%1$@” наплаћује %2$d звездица по поруци, а ви никад не плаћате уместо корисника, па ништа није послато. Реците кориснику да може сам да је пошаље из ћаскања."
+    },
+    {
       "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.PinRefused",
       "value": "Telegram је одбио; можда немате право да качите поруке у овом ћаскању"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "могу се закачити највише %1$d ћаскања; прво откачите неко",
+      "key": "TelegramAgent.Environment.PinnedChatLimit",
+      "one_value": "може се закачити највише %1$d ћаскање; прво откачите неко",
+      "other_value": "може се закачити највише %1$d ћаскања; прво откачите неко"
     },
     {
       "_": "types.LangPackString",
@@ -56082,6 +56220,11 @@
       "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.SearchNotAnswered",
       "value": "Telegram није одговорио на претрагу на време. То не значи да нема подударања: покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.TooManyChats",
+      "value": "корисник је члан превише група и канала"
     },
     {
       "_": "types.LangPackString",
@@ -65635,5 +65778,5 @@
       "value": "Прикажи замене"
     }
   ],
-  "version": 2509819
+  "version": 2509877
 }

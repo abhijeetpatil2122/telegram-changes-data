@@ -3394,6 +3394,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AgentEffortExpert",
+      "value": "Experte"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentEffortFast",
+      "value": "Schnell"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentEffortMedium",
+      "value": "Mittel"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentEffortTitle",
+      "value": "Denkaufwand"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AgentEffortUltra",
       "value": "Ultra"
     },
@@ -3404,8 +3424,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AgentModel",
+      "value": "Modell"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentModelSearch",
+      "value": "Modelle suchen"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AgentModelsAll",
       "value": "Alle Modelle"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentModelsEmpty",
+      "value": "Keine Modelle gefunden."
     },
     {
       "_": "types.LangPackString",
@@ -9816,12 +9851,12 @@
     {
       "_": "types.LangPackString",
       "key": "BotWebViewRequestCameraMicPermission",
-      "value": "Darf **%1$s** auf dein Mikrofon und Kamera zugreifen?\n\nDer Entwickler von **%1$s* möchte auf deine Kamera und dein Mikrofon zugreifen, wenn diese Web-App geöffnet ist."
+      "value": "**%1$s** den Zugriff auf deine Kamera und dein Mikrofon erlauben?\n\nDer Entwickler von **%1$s** kann auf deine Kamera und dein Mikrofon zugreifen, solange diese Web-App geöffnet ist."
     },
     {
       "_": "types.LangPackString",
       "key": "BotWebViewRequestCameraMicPermissionWithHint",
-      "value": "Darf **%1$s** auf dein Mikrofon und die Kamera zugreifen?\n\nDer Entwickler von **%1$s** möchte auf deine Kamera und dein Mikrofon zugreifen, wenn diese Web-App geöffnet ist.\n\nAktiviere Kamerazugriff unter Einstellungen > Berechtigungen > Kamera."
+      "value": "**%1$s** den Zugriff auf deine Kamera und dein Mikrofon erlauben?\n\nDer Entwickler von **%1$s** kann auf deine Kamera und dein Mikrofon zugreifen, solange diese Web-App geöffnet ist.\n\nAktiviere den Kamerazugriff unter Einstellungen > Berechtigungen > Kamera."
     },
     {
       "_": "types.LangPackString",
@@ -25088,6 +25123,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftErrorAlreadyTransferred",
+      "value": "Dieses Geschenk wurde bereits übertragen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftLocked",
       "value": "Geschenk gesperrt"
     },
@@ -25445,8 +25485,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmButton",
+      "value": "Kaufen"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainBuyConfirmText",
       "value": "**%1$s** für **%2$s** kaufen?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTextFixed",
+      "value": "**%1$s** für **%2$s** kaufen?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTitle",
+      "value": "Kauf bestätigen"
     },
     {
       "_": "types.LangPackString",
@@ -25460,8 +25515,113 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotForSale",
+      "value": "Dieses Geschenk steht auf Fragment nicht mehr zum Verkauf."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotForSaleFixed",
+      "value": "Dieses Geschenk steht nicht mehr zum Verkauf."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotMinted",
+      "value": "Nur auf der Blockchain registrierte Geschenke können auf Fragment verkauft werden."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotMintedFixed",
+      "value": "Nur auf der Blockchain registrierte Geschenke können zu einem Festpreis verkauft werden."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotOwner",
+      "value": "Dieses Geschenk befindet sich nicht in deiner Wallet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotOwnerFixed",
+      "value": "Dieser Verkauf wurde über eine andere Wallet gestartet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorOfferNotActive",
+      "value": "Dieses Angebot ist nicht mehr aktiv."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceInvalid",
+      "value": "Dieser Preis liegt außerhalb des zulässigen Bereichs."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceInvalidRange",
+      "value": "Der Preis muss zwischen %1$s und %2$s liegen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSaleActive",
+      "value": "Dieses Geschenk steht auf Fragment bereits zum Verkauf."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSaleActiveFixed",
+      "value": "Dieses Geschenk steht bereits zum Verkauf."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSaleDisabledFixed",
+      "value": "Festpreisverkäufe sind derzeit nicht verfügbar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSaleInactive",
+      "value": "Dieses Geschenk steht auf Fragment nicht zum Verkauf."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainErrorSaleInactiveFixed",
       "value": "Dieses Geschenk steht nicht zum Verkauf."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSelfPurchase",
+      "value": "Du kannst dein eigenes Geschenk bei Fragment nicht kaufen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSelfPurchaseFixed",
+      "value": "Du kannst dein eigenes Geschenk nicht kaufen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSendFailed",
+      "value": "Die Transaktion wurde nicht gesendet. Bitte versuche es erneut."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorTransactionFailed",
+      "value": "Die Transaktion konnte nicht vorbereitet werden. Bitte versuche es erneut."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorUnsupported",
+      "value": "Diese Transaktion kann mit dieser Telegram-Version nicht signiert werden. Bitte aktualisiere die App."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorWalletCreating",
+      "value": "Deine Wallet wird noch erstellt. Bitte versuche es in Kürze erneut."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorWalletUnavailable",
+      "value": "Geschenke auf Fragment werden über deine Wallet gekauft und verkauft. Richte deine Wallet ein, um fortzufahren."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorWalletUnavailableFixed",
+      "value": "Geschenke auf der Blockchain werden über deine Wallet gekauft und verkauft. Richte deine Wallet ein, um fortzufahren."
     },
     {
       "_": "types.LangPackString",
@@ -25542,6 +25702,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferErrorAlreadyActive",
       "value": "Du hast bereits ein aktives Angebot für dieses Geschenk. Um es zu ändern, musst du es zuerst zurückziehen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorTitle",
+      "value": "Angebot"
     },
     {
       "_": "types.LangPackString",
@@ -25815,8 +25980,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOnSaleFor",
+      "value": "Zum Verkauf für %s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOpenWallet",
       "value": "Mein Geld öffnen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainRowBuyer",
+      "value": "Käufer"
     },
     {
       "_": "types.LangPackString",
@@ -25825,8 +26000,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainRowContractFee",
+      "value": "Vertragsgebühr"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainRowExpiration",
       "value": "Ablauf"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainRowNetworkFee",
+      "value": "Netzwerkgebühr"
     },
     {
       "_": "types.LangPackString",
@@ -25840,8 +26025,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainRowPrice",
+      "value": "Preis"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainRowSeller",
+      "value": "Verkäufer"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainRowSellerShare",
       "value": "Anteil des Verkäufers"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainRowYouReceive",
+      "value": "Du erhältst"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellConfirmText",
+      "value": "**%1$s** für **%2$s** auf Fragment zum Verkauf einstellen?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainUnlistConfirmText",
+      "value": "Das Geschenk wird auf Fragment aus dem Verkauf genommen und bleibt in deiner Wallet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainUnlistConfirmTextFixed",
+      "value": "Das Geschenk wird aus dem Verkauf genommen und bleibt in deiner Wallet."
     },
     {
       "_": "types.LangPackString",
@@ -32609,13 +32824,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsCollapsePost",
+      "value": "Einklappen"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsEmpty",
       "value": "Noch keine Neuigkeiten"
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsExpandPost",
+      "value": "Ausklappen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsExpanded",
+      "value": "Ausgeklappt"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsForYou",
       "value": "Für dich"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInteresting",
+      "value": "Interessant"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInterestingDone",
+      "value": "Du wirst mehr Beiträge dieser Art sehen."
     },
     {
       "_": "types.LangPackString",
@@ -32631,6 +32871,21 @@
       "_": "types.LangPackString",
       "key": "NewsInterestsSaved",
       "value": "Interessen gespeichert"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsNotInterested",
+      "value": "Uninteressant"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsNotInterestedDone",
+      "value": "Du wirst weniger Beiträge dieser Art sehen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsReloadFeed",
+      "value": "Feed neu laden"
     },
     {
       "_": "types.LangPackString",
@@ -33809,6 +34064,11 @@
       "_": "types.LangPackString",
       "key": "NotificationGramTransferComment",
       "value": "%1$s hat dir %2$s: %3$s gesendet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotificationGramTransferOnramp",
+      "value": "Du hast %1$s über %2$s aufgeladen"
     },
     {
       "_": "types.LangPackString",
@@ -36091,7 +36351,7 @@
     {
       "_": "types.LangPackString",
       "key": "PassportInfo",
-      "value": "Mit Telegram Passport kannst du dich ganz einfach bei Webseiten und Diensten anmelden, die eine Identitätsprüfung erfordern.\n\nDeine Informationen, persönlichen Daten und Dokumente sind durch Ende-zu-Ende-Verschlüsselung geschützt. Niemand, einschließlich Telegram, kann ohne deine Erlaubnis darauf zugreifen.\n\nMehr dazu in unseren FAQs."
+      "value": "Mit Telegram Passport kannst du dich ganz einfach bei Webseiten und Diensten anmelden, die eine Identitätsprüfung erfordern.\n\nDeine Informationen, persönlichen Daten und Dokumente sind durch Ende-zu-Ende-Verschlüsselung geschützt. Niemand, auch nicht Telegram, kann ohne deine Zustimmung darauf zugreifen.\n\nIn unseren FAQ erfährst du mehr."
     },
     {
       "_": "types.LangPackString",
@@ -47728,7 +47988,7 @@
     {
       "_": "types.LangPackString",
       "key": "SpeechToTextPrivacyNothingLeavesText",
-      "value": "Deine Stimme und der daraus erzeugte Text werden dafür niemals an einen Server gesendet."
+      "value": "Deine Stimme und der erzeugte Text werden niemals an einen Server übertragen."
     },
     {
       "_": "types.LangPackString",
@@ -59694,12 +59954,12 @@
     {
       "_": "types.LangPackString",
       "key": "WebViewRequestCameraMicPermission",
-      "value": "**%1$s** Zugriff auf deine Kamera und dein Mikrofon erlauben?\n\n**%1$s** wird auf deine Kamera und dein Mikrofon zugreifen können, wenn diese Webseite geöffnet ist."
+      "value": "**%1$s** den Zugriff auf deine Kamera und dein Mikrofon erlauben?\n\n**%1$s** kann auf deine Kamera und dein Mikrofon zugreifen, solange diese Webseite geöffnet ist."
     },
     {
       "_": "types.LangPackString",
       "key": "WebViewRequestCameraMicPermissionWithHint",
-      "value": "**%1$s** Zugriff auf deine Kamera und dein Mikrofon erlauben? \n\n**%1$s** kann auf deine Kamera und dein Mikrofon zugreifen, wenn diese Webseite geöffnet ist.\n\nAktiviere den Kamerazugriff unter Einstellungen > Berechtigungen > Kamera."
+      "value": "**%1$s** den Zugriff auf deine Kamera und dein Mikrofon erlauben?\n\n**%1$s** kann auf deine Kamera und dein Mikrofon zugreifen, solange diese Webseite geöffnet ist.\n\nAktiviere den Kamerazugriff unter Einstellungen > Berechtigungen > Kamera."
     },
     {
       "_": "types.LangPackString",
@@ -59709,7 +59969,7 @@
     {
       "_": "types.LangPackString",
       "key": "WebViewRequestCameraPermissionWithHint",
-      "value": "**%1$s** den Zugriff auf deine Kamera erlauben?\n\n**%1$s** wird auf deine Kamera zugreifen können, wenn diese Webseite geöffnet ist.\n\nAktiviere den Kamerazugriff unter Einstellungen > Berechtigungen > Kamera."
+      "value": "**%1$s** den Zugriff auf deine Kamera erlauben?\n\n**%1$s** kann auf deine Kamera zugreifen, solange diese Webseite geöffnet ist.\n\nAktiviere den Kamerazugriff unter Einstellungen > Berechtigungen > Kamera."
     },
     {
       "_": "types.LangPackString",
@@ -59719,7 +59979,7 @@
     {
       "_": "types.LangPackString",
       "key": "WebViewRequestGeolocationPermissionWithHint",
-      "value": "**%1$s** den Zugang zu deinem Standort erlauben?\n\n**%1$s** wird auf deinen Standort zugreifen können, wenn diese Webseite geöffnet ist.\n\nÖffne Einstellungen > Berechtigungen und aktiviere **Standort**, um Standortdaten zu teilen."
+      "value": "**%1$s** den Zugriff auf deinen Standort erlauben?\n\n**%1$s** kann auf deinen Standort zugreifen, solange diese Webseite geöffnet ist.\n\nÖffne die Einstellungen > Berechtigungen und aktiviere **Standort**, um deine Standortdaten freizugeben."
     },
     {
       "_": "types.LangPackString",
@@ -59729,7 +59989,7 @@
     {
       "_": "types.LangPackString",
       "key": "WebViewRequestMicrophonePermissionWithHint",
-      "value": "**%1$s** den Zugriff auf dein Mikrofon erlauben?\n\n**%1$s** wird auf dein Mikrofon zugreifen können, wenn diese Webseite geöffnet ist.\n\nAktiviere den Mikrofonzugriff unter Einstellungen > Berechtigungen > Mikrofon."
+      "value": "**%1$s** den Zugriff auf dein Mikrofon erlauben?\n\n**%1$s** kann auf dein Mikrofon zugreifen, solange diese Webseite geöffnet ist.\n\nAktiviere den Mikrofonzugriff unter Einstellungen > Berechtigungen > Mikrofon."
     },
     {
       "_": "types.LangPackString",
@@ -60494,5 +60754,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 62430765
+  "version": 62431287
 }

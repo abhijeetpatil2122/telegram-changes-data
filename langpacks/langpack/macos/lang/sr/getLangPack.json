@@ -6172,6 +6172,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AppDelegate.LocalErasureFailed",
+      "value": "Telegram није могао да доврши брисање локалних података"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.LocalErasureFailedInfo",
+      "value": "Неке ставке у Telegram-овој фасцикли с подацима су закључане или заштићене од уписа, па се не могу уклонити нити преместити, а Telegram се неће покренути док то не буде могуће.\n\nУ Finder-у изаберите закључане ставке у фасцикли испод, одаберите File > Get Info и искључите Locked (или себи доделите дозволу Read & Write), или избришите фасциклу. Затим кликните на „Покушај поново”.\n\n%1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.Quit",
+      "value": "Изађи"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AppDelegate.ShowFolder",
       "value": "Прикажи фасциклу"
     },
@@ -6179,6 +6194,16 @@
       "_": "types.LangPackString",
       "key": "AppDelegate.TryAgain",
       "value": "Покушај поново"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.WaitingForLocalErasure",
+      "value": "Чека се да Telegram доврши брисање локалних података"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.WaitingForLocalErasureInfo",
+      "value": "Други прозор апликације Telegram још брише локалне податке. Telegram ће наставити чим се то заврши."
     },
     {
       "_": "types.LangPackString",
@@ -6219,6 +6244,26 @@
       "_": "types.LangPackString",
       "key": "AppSettings.Actions.SettingsChanges",
       "value": "Агент жели да промени:\n"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingChangeFailed",
+      "value": "Подешавање %1$@ се није променило."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingMissing",
+      "value": "Нема подешавања %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingsNotAvailable",
+      "value": "подешавања апликације нису доступна"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingsUnavailable",
+      "value": "Подешавања апликације овде нису доступна."
     },
     {
       "_": "types.LangPackString",
@@ -6922,6 +6967,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.KeepFoldersArchived",
+      "value": "задржи ћаскања из фасцикли у архиви"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.KeepUnmutedArchived",
+      "value": "задржи ћаскања са укљученим обавештењима у архиви кад стигну нове поруке"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ArchiveSettingsActions.RequestedChanges",
       "value": "Агент жели да "
     },
@@ -6934,6 +6989,16 @@
       "_": "types.LangPackString",
       "key": "ArchiveSettingsActions.StopArchivingNonContacts",
       "value": "престане са архивирањем нових ћаскања од особа ван контаката"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.UnarchiveFolders",
+      "value": "премести ћаскања у фасциклама из архиве кад стигну нове поруке"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.UnarchiveUnmuted",
+      "value": "премести ћаскања са укљученим обавештењима из архиве кад стигну нове поруке"
     },
     {
       "_": "types.LangPackString",
@@ -7912,6 +7977,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotsActions.InlineBotUnavailable",
+      "value": "%1$@ није одговорио; можда није уграђени бот."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.InlineQuery",
+      "value": "пита %1$@ за „%2$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.InlineResultGone",
+      "value": "тај резултат више не постоји; покрените inline_query поново"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.NoButtons",
+      "value": "Та порука нема дугмад."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.PasswordRequired",
+      "value": "Ово дугме захтева корисникову лозинку за потврду у два корака; замолите корисника да га притисне у Telegram-у."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotsActions.Press",
       "value": "Притисни"
     },
@@ -7927,8 +8017,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotsActions.SeeCommands",
+      "value": "види наредбе бота %1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotsActions.Send",
       "value": "Пошаљи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.SendAsYou",
+      "value": "Послати у ваше име?"
     },
     {
       "_": "types.LangPackString",
@@ -7947,8 +8047,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotsActions.StartFailed",
+      "value": "Покретање бота %1$@ није успело. Покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.StartPayload",
+      "value": " са „%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotsActions.StartTheBot",
       "value": "Покренути бота?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.UserOnlyButton",
+      "value": "„%1$@” је врста дугмета које само корисник може да притисне у Telegram-у."
     },
     {
       "_": "types.LangPackString",
@@ -64719,5 +64834,5 @@
       "value": "Прикажи замене"
     }
   ],
-  "version": 2509173
+  "version": 2509244
 }

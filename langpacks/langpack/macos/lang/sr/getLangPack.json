@@ -22199,6 +22199,51 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ColdStart.PasslockController.DiskUnavailable",
+      "value": "Telegram тренутно не може да отвори своје податке на овом Mac-у: диск је заузет, пун или недоступан. Проверите да ли има слободног простора на диску и затворите друге апликације које користе податке Telegram-а, па покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColdStart.PasslockController.EncryptionKeyDamaged",
+      "value": "Локални кључ за шифровање Telegram-а је оштећен и не може да се отвори. Покушајте поново или се одјавите да бисте поново подесили Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColdStart.PasslockController.EraseConfirmation",
+      "value": "Овим ћете се одјавити са свих налога и избрисати поруке, медије и друге локалне податке Telegram-а на овом Mac-у. Telegram ће се затим поново покренути."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColdStart.PasslockController.EraseFailed",
+      "value": "Telegram није могао да покрене брисање локалних података. Проверите да ли има слободног простора на диску, па покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColdStart.PasslockController.KeyDamaged",
+      "value": "Оштећен је кључ који штити податке Telegram-а на овом Mac-у, па овде сачувани подаци не могу да се отворе. Одјавите се да бисте поново подесили Telegram; ваша ћаскања у облаку ће се вратити након пријаве."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColdStart.PasslockController.KeyMismatch",
+      "value": "Подаци Telegram-а овде су заштићени кључем с другог Mac-а или из ранијег подешавања, па не могу да се отворе на овом Mac-у. Одјавите се да бисте поново подесили Telegram; ваша ћаскања у облаку ће се вратити након пријаве."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColdStart.PasslockController.KeyMissing",
+      "value": "Недостаје кључ који штити податке Telegram-а на овом Mac-у, па овде сачувани подаци не могу да се отворе. Ако сте прешли на овај Mac или га опоравили из резервне копије, опоравком претходног привеска кључева за пријаву вратићете кључ. У супротном, одјавите се да бисте поново подесили Telegram; ваша ћаскања у облаку ће се вратити након пријаве."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColdStart.PasslockController.KeyUnavailable",
+      "value": "Telegram тренутно не може да приступи кључу који штити његове податке на овом Mac-у. Проверите да ли сте пријављени на Mac, па покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColdStart.PasslockController.LogOutAndErase",
+      "value": "Одјави ме и избриши"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ColdStart.PasslockController.TryAgain",
       "value": "Покушај поново"
     },
@@ -22945,6 +22990,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CommunityRequests.Actions.Asked",
+      "value": " затражило"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CommunityRequests.Actions.Decline",
       "value": "Одбиј"
     },
@@ -22957,6 +23007,16 @@
       "_": "types.LangPackString",
       "key": "CommunityRequests.Actions.DeclineRequest",
       "value": "Одбити захтев?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CommunityRequests.Actions.Requested",
+      "value": "захтевано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CommunityRequests.Actions.ViewRequests",
+      "value": "види захтеве за придруживање у „%1$@”"
     },
     {
       "_": "types.LangPackString",
@@ -23054,8 +23114,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CommunityRequestsActions.AdminRequired",
+      "value": "Само администратори за „%1$@” могу да прегледају захтеве."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CommunityRequestsActions.ChangeFailed",
       "value": "Telegram није прихватио промену."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CommunityRequestsActions.ChatLimitReached",
+      "value": "„%1$@” већ има максималан број ћаскања."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CommunityRequestsActions.EmptyRequests",
+      "value": "Ниједно ћаскање не чека на придруживање."
     },
     {
       "_": "types.LangPackString",
@@ -23066,6 +23141,16 @@
       "_": "types.LangPackString",
       "key": "CommunityRequestsActions.RequestFailed",
       "value": "Telegram није одговорио. Покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CommunityRequestsActions.ReviewRequestsNote",
+      "value": "одобри или одбије помоћу ИД-а ћаскања."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CommunityRequestsActions.ReviewUnavailable",
+      "value": "Захтеви заједнице овде се не могу прегледати."
     },
     {
       "_": "types.LangPackString",
@@ -27304,8 +27389,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.Emoji",
+      "value": "емоџија"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.ReadPaymentReceipt",
+      "value": "прочита признаницу о плаћању у „%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.ReceiptNotFound",
+      "value": "Порука %1$d у %2$@ нема признаницу. Користите поруку у којој пише да је уплата извршена."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.Sticker",
+      "value": "налепница"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FeaturedAndReceipt.Actions.TrendingSetsLoadFailed",
       "value": "Популарни пакети нису учитани. Покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.ViewTrendingSets",
+      "value": "види популарне пакете %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceiptActions.InstallSetNote",
+      "value": "add_sticker_set с називом пакета га инсталира."
     },
     {
       "_": "types.LangPackString",
@@ -64873,5 +64988,5 @@
       "value": "Прикажи замене"
     }
   ],
-  "version": 2509265
+  "version": 2509354
 }

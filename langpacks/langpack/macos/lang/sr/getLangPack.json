@@ -33381,6 +33381,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.NoChatMatches",
+      "value": "Ниједно ћаскање не одговара %1$@."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.Actions.TheUserBlockedTheAgentFrom",
       "value": "Корисник је блокирао агента за %1$@."
     },
@@ -33416,8 +33421,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ALocation",
+      "value": "локација"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.Call",
       "value": "Позвати?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Call2",
+      "value": "Позови"
     },
     {
       "_": "types.LangPackString",
@@ -33428,6 +33443,13 @@
       "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.ChangeUsername",
       "value": "Променити корисничко име?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d дана",
+      "key": "LocalAgent.EngineActions.Days",
+      "one_value": "%1$d дан",
+      "other_value": "%1$d дана"
     },
     {
       "_": "types.LangPackString",
@@ -33445,14 +33467,33 @@
       "value": "„%1$@” нема тема; то није форум."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d часа",
+      "key": "LocalAgent.EngineActions.Hours",
+      "one_value": "%1$d час",
+      "other_value": "%1$d часова"
+    },
+    {
       "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.MessageDidnTLoadFromTelegramTryAgain",
       "value": "Порука %1$d се није учитала са Telegram-а. Покушајте поново."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d месеца",
+      "key": "LocalAgent.EngineActions.Months",
+      "one_value": "%1$d месец",
+      "other_value": "%1$d месеци"
+    },
+    {
       "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.NothingIsSentUntilYouTapSend",
       "value": ". Ништа се не шање док не кликнете Пошаљи."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.PhotoAbove",
+      "value": "слика изнад"
     },
     {
       "_": "types.LangPackString",
@@ -33465,9 +33506,23 @@
       "value": "квиз"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "прочита %1$d поруке у „%2$@”",
+      "key": "LocalAgent.EngineActions.ReadMessages",
+      "one_value": "прочита %1$d поруку у „%2$@”",
+      "other_value": "прочита %1$d порука у „%2$@”"
+    },
+    {
       "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.RemoveTheUsernameOf",
       "value": "Агент жели да уклони корисничко име налога %1$@."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d секунде",
+      "key": "LocalAgent.EngineActions.Seconds",
+      "one_value": "%1$d секунда",
+      "other_value": "%1$d секунди"
     },
     {
       "_": "types.LangPackString",
@@ -33506,6 +33561,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SendTo",
+      "value": "Послати примаоцу „%1$@”?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.SendTo2",
       "value": "Агент жели да пошаље %1$@ у „%2$@”%3$@"
     },
@@ -33513,6 +33573,11 @@
       "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.SetTheUsernameOfTo",
       "value": "Агент жели да подеси корисничко име налога %1$@ на @%2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ShownAbove",
+      "value": "%1$@ (%2$@), приказано изнад,"
     },
     {
       "_": "types.LangPackString",
@@ -33541,8 +33606,25 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Voice",
+      "value": "глас"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d недеље",
+      "key": "LocalAgent.EngineActions.Weeks",
+      "one_value": "%1$d недеља",
+      "other_value": "%1$d недеља"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineService.AddMemberRefused",
       "value": "Telegram је одбио; корисник можда нема право да додаје чланове"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.ChatFull",
+      "value": "ћаскање је пуно"
     },
     {
       "_": "types.LangPackString",
@@ -33566,8 +33648,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.NoMedia",
+      "value": "Та порука не садржи слику, видео, гласовну поруку нити датотеку."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.NotPoll",
+      "value": "та порука није анкета"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineService.ReactionsNotLoaded",
       "value": "Реакције нису учитане. Покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.TooManyBots",
+      "value": "ћаскање има превише ботова"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.TooManyChats",
+      "value": "корисник је члан превише група и канала"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.UnbanFirst",
+      "value": "уклоњени су из овог ћаскања; прво им укините забрану"
     },
     {
       "_": "types.LangPackString",
@@ -33585,6 +33692,32 @@
       "value": "Дневно"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Свака %1$d д",
+      "key": "LocalAgent.HarnessModels.EveryDays",
+      "one_value": "Сваки %1$d д",
+      "other_value": "Сваких %1$d д"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Свака %1$d ч",
+      "key": "LocalAgent.HarnessModels.EveryHours",
+      "one_value": "Сваки %1$d ч",
+      "other_value": "Сваких %1$d ч"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Свака %1$dм",
+      "key": "LocalAgent.HarnessModels.EveryMinutes",
+      "one_value": "Сваки %1$dм",
+      "other_value": "Сваких %1$dм"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HarnessModels.Paused",
+      "value": "Паузирано"
+    },
+    {
       "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.Chat",
       "value": "Ћаскање"
@@ -33596,6 +33729,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.Contact",
+      "value": "контакт"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.DetachPage",
       "value": "Заустави рад с овом страницом"
     },
@@ -33603,6 +33741,11 @@
       "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.DetachWindow",
       "value": "Заустави рад с овим прозором"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.Detached",
+      "value": "Одвојено од %1$@."
     },
     {
       "_": "types.LangPackString",
@@ -33656,6 +33799,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.ScriptThrew",
+      "value": "Скрипта је избацила: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.SecretChat",
       "value": "Ово тајно ћаскање"
     },
@@ -33666,6 +33814,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.WidgetStopped",
+      "value": "Виџет је престао с радом (померен је ван екрана или му је понестало процесорског времена). Позовите widgets_list и покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.Window",
       "value": "Прозор"
     },
@@ -33673,6 +33826,11 @@
       "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.You",
       "value": "Ви"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Loop.Loop",
+      "value": "Петља"
     },
     {
       "_": "types.LangPackString",
@@ -33688,6 +33846,76 @@
       "_": "types.LangPackString",
       "key": "LocalAgent.Status.Default",
       "value": "Подразумевано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.ExtraHigh",
+      "value": "Изузетно висок"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.High",
+      "value": "Висок"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.HighDescription",
+      "value": "Размишља дуже, за тешке задатке"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Low",
+      "value": "Низак"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.LowDescription",
+      "value": "Брзи одговори, кратко размишљање"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Max",
+      "value": "Максималан"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Medium",
+      "value": "Средњи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.MediumDescription",
+      "value": "Размишља пре одговора"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Minimal",
+      "value": "Најнижи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.None",
+      "value": "Ништа"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.UpdateAvailable",
+      "value": " · доступно ажурирање"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.UpdateFailed",
+      "value": " · ажурирање није успело"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.UpdateReady",
+      "value": " · ажурирање спремно за инсталацију"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Updating",
+      "value": " · ажурирање"
     },
     {
       "_": "types.LangPackString",
@@ -65778,5 +66006,5 @@
       "value": "Прикажи замене"
     }
   ],
-  "version": 2509880
+  "version": 2510009
 }

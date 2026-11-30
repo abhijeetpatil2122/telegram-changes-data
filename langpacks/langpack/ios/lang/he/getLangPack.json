@@ -4516,13 +4516,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInvite.Error.AlreadyStarted",
+      "value": "למשתמש זה כבר יש צ'אט עם הבוט."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotInvite.Error.AlreadyStartedMultiple",
       "value": "משתמשים אלה כבר מנהלים צ'אט עם הבוט."
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInvite.Error.Generic",
+      "value": "לא ניתן להזמין משתמשים. אנא נסה שוב מאוחר יותר."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotInvite.Error.NotOwner",
       "value": "רק הבעלים של הבוט יכול להזמין משתמשים אליו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Error.Privacy",
+      "value": "הגדרות הפרטיות של משתמש זה אינן מאפשרות להזמין אותו לבוטים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Error.RateLimited",
+      "value": "יותר מדי ניסיונות. אנא נסה שוב מאוחר יותר."
     },
     {
       "_": "types.LangPackString",
@@ -4533,6 +4553,14 @@
       "_": "types.LangPackString",
       "key": "BotInvite.SelectUsers.Title",
       "value": "הזמן לבוט"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotInvite.Sent",
+      "many_value": "⁨%@⁩ הזמנות נשלחו.",
+      "one_value": "ההזמנה נשלחה.",
+      "other_value": "⁨%@⁩ הזמנות נשלחו.",
+      "two_value": "⁨%@⁩ הזמנות נשלחו."
     },
     {
       "_": "types.LangPackString",
@@ -6662,6 +6690,11 @@
       "_": "types.LangPackString",
       "key": "Call.Video",
       "value": "סרטון"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Call.VideoMessageRecordingDisabledMessage",
+      "value": "נא לסיים את השיחה לפני הקלטת הודעת וידאו."
     },
     {
       "_": "types.LangPackString",
@@ -10653,6 +10686,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.AlwaysUseAI.LimitGetPremium",
+      "value": "קבל Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.AlwaysUseAI.LimitText",
+      "value": "שכתוב אוטומטי לא יכול לשכתב הודעות נוספות לעת עתה, אז זו לא נשלחה. קבל את Telegram Premium עבור מגבלות AI גבוהות יותר, או כבה את השכתוב האוטומטי כדי לשלוח הודעות תוך כדי כתיבתן."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.AlwaysUseAI.LimitTitle",
+      "value": "הגעת למגבלת הAI"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.AttachmentLimitExceeded",
       "value": "מצטערים, אין באפשרותך לבחור פריטים נוספים."
     },
@@ -10738,6 +10786,11 @@
       "_": "types.LangPackString",
       "key": "Chat.BotAd.WhatIsThis",
       "value": "מה זה?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.BotInvite.OwnedBy",
+      "value": "⁨%1$@⁩ נמצא בבעלות ⁨%2$@⁩"
     },
     {
       "_": "types.LangPackString",
@@ -11168,6 +11221,16 @@
       "_": "types.LangPackString",
       "key": "Chat.Dictation.ConvertToText",
       "value": "המר לטקסט"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Dictation.Downloading",
+      "value": "מוריד… ⁨%@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Dictation.DownloadingModels",
+      "value": "מוריד מודלים… ⁨%@⁩"
     },
     {
       "_": "types.LangPackString",
@@ -18628,6 +18691,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Conversation.BotInvite.InvitedBy",
+      "value": "⁨%@⁩ הזמין/ה אותך להשתמש בצ'אט בוט זה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Conversation.BotInvite.ReportSpamAndBlock",
+      "value": "דווח על ספאם וחסום"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Conversation.Bytes",
       "value": "⁨%d⁩ ב׳"
     },
@@ -19983,6 +20056,11 @@
       "_": "types.LangPackString",
       "key": "Conversation.LiveStreamMediaRecordingRestricted",
       "value": "לא ניתן להקליט הודעות קוליות או וידאו בשידור."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Conversation.LiveStreamVideoMessageRecordingRestricted",
+      "value": "אין באפשרותך להקליט הודעות וידאו במהלך שידור."
     },
     {
       "_": "types.LangPackString",
@@ -24332,12 +24410,12 @@
     {
       "_": "types.LangPackString",
       "key": "FolderLinkScreen.SaveAlertActionApply",
-      "value": "החל"
+      "value": "ביטול"
     },
     {
       "_": "types.LangPackString",
       "key": "FolderLinkScreen.SaveAlertActionContinue",
-      "value": "ביטול"
+      "value": "החל"
     },
     {
       "_": "types.LangPackString",
@@ -26149,6 +26227,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift.MoveToWallet.KeepOnProfile",
+      "value": "המשך להראות בפרופיל שלי"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift.MoveToWallet.Location",
       "value": "זה יופיע ב-"
     },
@@ -26252,6 +26335,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift.Onchain.Buy.SentGift",
+      "value": "המתנה נשלחה. **⁨%1$@⁩** יימסר ל**⁨%2$@⁩** בקרוב."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Onchain.Buy.SentGiftNoName",
+      "value": "המתנה נשלחה. **⁨%@⁩** יימסר לנמען בקרוב."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift.Onchain.Error.CancellationPending",
       "value": "המתנה שלך הוסרה מהמכירה, אך הרשת עדיין לא אישרה אותה. הגדר את המחיר החדש לאחר אישורה."
     },
@@ -26319,6 +26412,11 @@
       "_": "types.LangPackString",
       "key": "Gift.Onchain.OpenWallet",
       "value": "פתח את הכסף שלי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Onchain.Reprice.Sent",
+      "value": "**⁨%1$@⁩** תומחר מחדש ל**⁨%2$@⁩**."
     },
     {
       "_": "types.LangPackString",
@@ -36648,8 +36746,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Notification.BotInvite.Invited",
+      "value": "⁨%@⁩ הזמין/ה אותך לבוט זה"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Notification.BotInvite.InvitedUnknown",
       "value": "הוזמנת לבוט זה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Notification.BotInvite.UserInvited",
+      "value": "⁨%@⁩ הזמין/ה את המשתמש הזה לבוט"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Notification.BotInvite.UserInvitedUnknown",
+      "value": "משתמש זה הוזמן לבוט"
     },
     {
       "_": "types.LangPackString",
@@ -40808,6 +40921,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PUSH_MARK_FORWARDED",
+      "value": "הועבר"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PUSH_MESSAGE",
       "value": "⁨%1$@⁩|הודעה חדשה"
     },
@@ -43700,6 +43818,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PeerInfo.Gifts.OnSale",
+      "value": "למכירה"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PeerInfo.Gifts.OneOf",
       "value": "1 מתוך ⁨%@⁩"
     },
@@ -43853,6 +43976,11 @@
       "_": "types.LangPackString",
       "key": "PeerInfo.HideMembersLimitedRights",
       "value": "אינך רשאי לשנות הגדרה זו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PeerInfo.InviteToBot",
+      "value": "הזמן לבוט"
     },
     {
       "_": "types.LangPackString",
@@ -47847,6 +47975,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Profile.Music.ShowPlaylist",
+      "value": "הצג רשימת השמעה"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Profile.PersonalChannelSectionTitle",
       "value": "ערוץ"
     },
@@ -49427,6 +49560,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RichText.CaptionRemoveFormattingText",
+      "value": "כתוביות מדיה אינן יכולות להכיל לחצנים, כותרות, רשימות, טבלאות או עיצוב עשיר אחר. הכיתוב יישמר כטקסט בלעדיהם."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RichText.FormulaAdd",
       "value": "הוסף נוסחה"
     },
@@ -49684,6 +49822,11 @@
       "_": "types.LangPackString",
       "key": "RichText.RemoveFormattingTitle",
       "value": "להסיר את העיצוב?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichText.SaveWithoutFormatting",
+      "value": "שמור ללא עיצוב"
     },
     {
       "_": "types.LangPackString",
@@ -51897,6 +52040,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Share.Sending",
+      "value": "שולח"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Share.ShareAsImage",
       "value": "שתף כתמונה"
     },
@@ -52568,6 +52716,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToText.ActionDownload",
+      "value": "הורד"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.ActionPause",
+      "value": "השהה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.ActionUpdate",
+      "value": "עדכן"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.ActionVariants",
+      "value": "בחר סגנון"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToText.AutoDetect",
       "value": "זיהוי אוטומטי"
     },
@@ -52598,8 +52766,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToText.LearnMore",
+      "value": "למידע נוסף"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.LiveText",
+      "value": "טקסט חי בזמן ההקלטה"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToText.LiveTextInfo",
       "value": "מאפשר לשלוח טקסט במקום הודעה קולית. התמלול מתבצע במכשיר שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Title",
+      "value": "הכתבה"
     },
     {
       "_": "types.LangPackString",
@@ -56209,6 +56392,41 @@
       "_": "types.LangPackString",
       "key": "Story.Editor.Blur.Title",
       "value": "טשטוש"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Editor.Captions.Clear",
+      "value": "נקה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Editor.Captions.Downloading",
+      "value": "מוריד…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Editor.Captions.EditHint",
+      "value": "לחץ על מילה כדי לערוך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Editor.Captions.NoSpeech",
+      "value": "לא זוהה טקסט"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Editor.Captions.Title",
+      "value": "כתוביות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Editor.Captions.Transcribing",
+      "value": "מתמלל שמע…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Editor.Captions.UnsupportedLanguage",
+      "value": "כתוביות אינן זמינות עבור שפה זו"
     },
     {
       "_": "types.LangPackString",
@@ -64433,8 +64651,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Wallet.Transaction.CollectibleRepricedTo",
+      "value": "תמחר מחדש ל⁨%@⁩"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Wallet.Transaction.CollectibleSent",
       "value": "נשלח"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Transaction.CollectibleSold",
+      "value": "נמכר"
     },
     {
       "_": "types.LangPackString",
@@ -66632,5 +66860,5 @@
       "value": "קוד האבטחה שהזנת שגוי."
     }
   ],
-  "version": 22993683
+  "version": 23021239
 }

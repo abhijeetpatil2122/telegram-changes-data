@@ -33356,8 +33356,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcherParams.ShownToTheUserInThisChatAsADraft",
+      "value": "Приказано кориснику у овом ћаскању као нацрт с дугмадима „Пошаљи” и „Проследи”. Ништа се не шаље док сам не притисне „Пошаљи”. Не шаљите поново и не чекајте на то; довршите свој одговор."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionService.DraftCannotBeSentFromHereOpen",
+      "value": "Овај нацрт не може да се пошаље одавде. Уместо тога га отворите у ћаскању."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.ActionService.TelegramCanTCheckForDictatorUpdatesRightNow",
       "value": "Telegram тренутно не може да провери ажурирања за Dictator."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionService.TelegramIsSwitchingAccountsTryAgain",
+      "value": "Telegram пребацује налоге; покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionService.TheAIAssistantChatIsnTReady",
+      "value": "Ћаскање са ВИ помоћником није спремно."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionService.ThisConversationSTelegramAccountIsLoggedOutItMust",
+      "value": "Налог на Telegram-у за овај разговор је одјављен; мора поново бити пријављен пре него што можете да делујете."
     },
     {
       "_": "types.LangPackString",
@@ -33386,13 +33411,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.NotAllowedByTheUserSTelegramPermissions",
+      "value": "Није дозвољено корисниковим дозволама на Telegram-у: %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.ShowsSomethingOnScreenAndThisConversationSTelegramAccount",
+      "value": "%1$@ приказује нешто на екрану, а налог на Telegram-у за овај разговора није онај који је отворен у апликацији. Урадите остатак без тога или прво позовите switch_account."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.TelegramIsLockedUnlockTelegramAndMakeANew",
+      "value": "Telegram је закључан. Откључајте Telegram и поднесите нови захтев."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.Actions.TheUserBlockedTheAgentFrom",
       "value": "Корисник је блокирао агента за %1$@."
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.TheUserDeclinedThisRequest",
+      "value": "Корисник је одбио овај захтев."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.Actions.TheUserTurnedOffTelegramActionsForTheAgent",
       "value": "Корисник је искључио Telegram радње за агента."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.ThisNeedsTheUserSConfirmationAndThisRequest",
+      "value": "За ово је потребна потврда корисника, а овај захтев је тражио да се потврда не прикаже."
     },
     {
       "_": "types.LangPackString",
@@ -33463,6 +33513,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.DownloadAFileFrom",
+      "value": "преузме датотеку са „%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.HasNoTopicsItIsnTAForum",
       "value": "„%1$@” нема тема; то није форум."
     },
@@ -33479,6 +33534,23 @@
       "value": "Порука %1$d се није учитала са Telegram-а. Покушајте поново."
     },
     {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.MessageIsnTInItWasDeletedOrThisAccount",
+      "value": "Порука %1$d није у „%2$@”: избрисана је или је овај налог не може видети."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.MissingMessage",
+      "value": "Порука %1$d није у „%2$@”: избрисана је или је ИД погрешан."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Ниједна од ових порука није у „%1$@”: избрисане су или су ИД-ови погрешни.",
+      "key": "LocalAgent.EngineActions.MissingMessages",
+      "one_value": "Ова порука није у „%1$@”: избрисана је или је ИД погрешан.",
+      "other_value": "Ниједна од ових порука није у „%1$@”: избрисане су или су ИД-ови погрешни."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "%1$d месеца",
       "key": "LocalAgent.EngineActions.Months",
@@ -33487,8 +33559,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.NoLinkPrivateChatsAndBasicGroupsHaveNoMessage",
+      "value": "нема везе: приватна ћаскања и основне групе немају везе до порука"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.NothingIsSentUntilYouTapSend",
       "value": ". Ништа се не шање док не кликнете Пошаљи."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.OpenATelegramLink",
+      "value": "отвори Telegram везу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.OpenInTelegram",
+      "value": "отвори %1$@ у Telegram-у"
     },
     {
       "_": "types.LangPackString",
@@ -33514,8 +33601,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ReadMessagesAroundAMessageIn",
+      "value": "прочита поруке око једне поруке у „%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.RemoveTheUsernameOf",
       "value": "Агент жели да уклони корисничко име налога %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.RetractYourVoteIn",
+      "value": "повуче ваш глас у „%1$@”"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -33523,6 +33620,26 @@
       "key": "LocalAgent.EngineActions.Seconds",
       "one_value": "%1$d секунда",
       "other_value": "%1$d секунди"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SeeTheGroupsYouShareWith",
+      "value": "види групе које делите са %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SeeTheTopicsOf",
+      "value": "види теме у „%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SeeWhoReactedToAMessageIn",
+      "value": "види ко је реаговао на поруку у „%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SeeWhoReadAMessageIn",
+      "value": "види ко је прочитао поруку у „%1$@”"
     },
     {
       "_": "types.LangPackString",
@@ -33571,6 +33688,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SentToTelegramCurrentScreenShowsWhatOpened",
+      "value": "Послато у Telegram; current_screen приказује шта се отворило."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.SetTheUsernameOfTo",
       "value": "Агент жели да подеси корисничко име налога %1$@ на @%2$@."
     },
@@ -33586,6 +33708,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TelegramCouldnTOpenTheLink",
+      "value": "Telegram није могао да отвори везу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TelegramTookTheLinkButNothingNewAppearedOnScreen",
+      "value": "Telegram је прихватио везу, али се ништа ново није појавило на екрану у року од неколико секунди: можда је већ била отворена, можда се отворила ван Telegram-а или Telegram није могао да је пронађе. Проверите current_screen пре него што кажете да се отворила."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ThatMessageWasnTFoundIn",
+      "value": "Та порука није пронађена у „%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.TheGroupsInCommonDidnTLoadTryAgain",
       "value": "Заједничке групе нису учитане. Покушајте поново."
     },
@@ -33593,6 +33730,26 @@
       "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.TheMessagesDidnTLoadTryAgain",
       "value": "Поруке нису учитане. Покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ThoseMessagesHaveNoTextToTranslate",
+      "value": "Те поруке немају текст за превођење."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TranslateAText",
+      "value": "преведе текст"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TranslateMessagesIn",
+      "value": "преведе поруке у „%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TranslationDidnTAnswerTryAgain",
+      "value": "Превођење није одговорило. Покушајте поново."
     },
     {
       "_": "types.LangPackString",
@@ -33610,6 +33767,11 @@
       "value": "глас"
     },
     {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.VoteInAPollIn",
+      "value": "гласа у анкети у „%1$@”"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "%1$d недеље",
       "key": "LocalAgent.EngineActions.Weeks",
@@ -33618,8 +33780,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.WithThisCaption",
+      "value": " с овим описом:\n\n%1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineService.AddMemberRefused",
       "value": "Telegram је одбио; корисник можда нема право да додаје чланове"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.BotCannotJoin",
+      "value": "овај бот се не може додати у групе"
     },
     {
       "_": "types.LangPackString",
@@ -33633,8 +33805,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.FileTooLarge",
+      "value": "Датотека је већа од 40 MB."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineService.FileTooLargeToDownload",
       "value": "Величина датотеке је %1$@; агент може да преузме највише 40 MB."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.InvalidInvite",
+      "value": "Ова позивница није важећа или је истекла."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.InviteNeedsConfirmation",
+      "value": "Ова веза захтева плаћање или потврду у Telegram-у; замолите корисника да је отвори."
     },
     {
       "_": "types.LangPackString",
@@ -33648,13 +33835,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.MemberTooManyChats",
+      "value": "чланови су превише група и канала"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.MessageNotFound",
+      "value": "Та порука није пронађена."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.NoMatchingSticker",
+      "value": "ниједна налепница не одговара %1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineService.NoMedia",
       "value": "Та порука не садржи слику, видео, гласовну поруку нити датотеку."
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.NoReadReceipts",
+      "value": "нема потврда читања: оне постоје само за ваше недавне поруке у малим групама"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineService.NotPoll",
       "value": "та порука није анкета"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.PrivacyPreventsAdding",
+      "value": "њихова подешавања приватности не дозвољавају додавање; пошаљите им позивницу уместо тога"
     },
     {
       "_": "types.LangPackString",
@@ -33678,8 +33890,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.UsernameForSale",
+      "value": "@%1$@ је заузето; може се купити само на Fragment-у"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.UsernameInvalid",
+      "value": "@%1$@ није важеће корисничко име"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineService.UsernameRefused",
       "value": "Telegram је одбио корисничко име"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.UsernameTaken",
+      "value": "@%1$@ је заузето"
     },
     {
       "_": "types.LangPackString",
@@ -33716,6 +33943,11 @@
       "_": "types.LangPackString",
       "key": "LocalAgent.HarnessModels.Paused",
       "value": "Паузирано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.AssistantSettings",
+      "value": "Подешавања помоћника"
     },
     {
       "_": "types.LangPackString",
@@ -33759,6 +33991,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.GroupCallFallback",
+      "value": "групни позив"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.Install",
       "value": "Инсталирај"
     },
@@ -33771,6 +34008,26 @@
       "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.InstantView",
       "value": "Брзи преглед"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.LocationAwaitingPermission",
+      "value": "macOS тражи од корисника да дозволи Telegram-у коришћење локације; покушајте поново након што одговори"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.LocationDenied",
+      "value": "Telegram нема дозволу да користи локацију овог Mac-а; корисник то може дозволити у одељку System Settings → Privacy & Security → Location Services"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.LocationDisabled",
+      "value": "Услуге локације су искључене на овом Mac-у"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.LocationNeedsWifi",
+      "value": "на овом Mac-у мора бити укључен Wi-Fi да би одредио своју локацију"
     },
     {
       "_": "types.LangPackString",
@@ -33809,8 +34066,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.SwitchingAccounts",
+      "value": "Telegram пребацује налоге; покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.TelegramWindow",
+      "value": "Прозор Telegram-а"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.WebPage",
       "value": "Веб-страница"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.WidgetInvalidJSON",
+      "value": "Виџет је вратио нешто што није JSON."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.WidgetNotLoaded",
+      "value": "Тај виџет није учитан. Проверите chat и message_id помоћу widgets_list; open_chat враћа виџет када је његово ћаскање отворено близу њега."
     },
     {
       "_": "types.LangPackString",
@@ -66006,5 +66283,5 @@
       "value": "Прикажи замене"
     }
   ],
-  "version": 2510009
+  "version": 2510161
 }

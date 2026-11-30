@@ -5,6 +5,21 @@
   "strings": [
     {
       "_": "types.LangPackString",
+      "key": "AIAutoRewriteOffHint",
+      "value": "**Avtomatik qayta yozish OʻCHIQ**\nYoqish uchun bosib turing."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAutoRewriteOnHint",
+      "value": "**Avtomatik qayta yozish YONIQ**\nFaolsizlantirish uchun bosib turing."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAutoRewriteTurnOff",
+      "value": "Avtomatik qayta yozishni faolsizlantirish"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIEditor",
       "value": "AI muharrir"
     },
@@ -259,6 +274,11 @@
       "key": "AIEditorUsedBy",
       "one_value": "%d kishi foydalangan.",
       "other_value": "%d kishi foydalangan."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRewriteWithAI",
+      "value": "AI bilan qayta yozish"
     },
     {
       "_": "types.LangPackString",
@@ -644,6 +664,11 @@
       "_": "types.LangPackString",
       "key": "AccDescrHideAccounts",
       "value": "Hisoblarni berkitish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescrHoldToDictate",
+      "value": "Diktovka uchun bosib turing"
     },
     {
       "_": "types.LangPackString",
@@ -3119,6 +3144,46 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AdsInfoCompactButton",
+      "value": "Reklamangizni ishga tushiring"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactLaunchText",
+      "value": "Har kim reklama ishga tushira oladi – hatto minimal budjet bilan ham."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactLaunchTitle",
+      "value": "Oson ishga tushirish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPowerfulText",
+      "value": "Kanal mavzulari va ommaviy qidiruv soʻrovlari asosida mos auditoriyani qamrab oling."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPowerfulTitle",
+      "value": "Kuchli"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPrivateText",
+      "value": "Xabarlaringiz va kontaktlar roʻyxatingiz hech qachon reklama uchun ishlatilmaydi. **Maxfiylik siyosatimiz** bilan tanishing."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPrivateTitle",
+      "value": "Shaxsiy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactTitle",
+      "value": "Telegram Ads"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AffiliateLinkExpiredText",
       "value": "Bu havola ilova egasi tomonidan tugatilgan hamkorlik dasturining bir qismi edi."
     },
@@ -3389,8 +3454,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AgentEffort",
+      "value": "Daraja"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AgentEffortExpert",
       "value": "Ekspert"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentEffortFast",
+      "value": "Tez"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentEffortMedium",
+      "value": "Oʻrtacha"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentEffortTitle",
+      "value": "Fikrlash darajasi"
     },
     {
       "_": "types.LangPackString",
@@ -9841,12 +9926,12 @@
     {
       "_": "types.LangPackString",
       "key": "BotWebViewRequestCameraMicPermission",
-      "value": "**%1$s** kamera va mikrofoningizdan foydalanishiga ruxsat berasizmi?\n\n**%1$s** ishlab chiquvchisi ushbu veb ilova ochiqligida kamera va mikrofoningizdan foydalana oladi."
+      "value": "**%1$s** kamera va mikrofoningizdan foydalanishiga ruxsat berasizmi?\n\n**%1$s** ishlab chiquvchisi bu veb ilova ochiqligida kamera va mikrofoningizdan foydalana oladi."
     },
     {
       "_": "types.LangPackString",
       "key": "BotWebViewRequestCameraMicPermissionWithHint",
-      "value": "**%1$s** kamera va mikrofoningizdan foydalanishiga ruxsat berasizmi?\n\n**%1$s** ishlab chiquvchisi ushbu veb ilova ochiqligida kamera va mikrofoningizdan foydalana oladi.\n\nSozlamalar > Ruxsatlar > Kamera rukniga kameradan foydalanishga ruxsat bering."
+      "value": "**%1$s** kamera va mikrofoningizdan foydalanishiga ruxsat berasizmi?\n\n**%1$s** ishlab chiquvchisi bu veb ilova ochiqligida kamera va mikrofoningizdan foydalana oladi.\n\nSozlamalar > Ruxsatlar > Kamera ruknida kamera ruxsatini yoqing."
     },
     {
       "_": "types.LangPackString",
@@ -9881,7 +9966,7 @@
     {
       "_": "types.LangPackString",
       "key": "BotWebViewRequestMicrophonePermissionWithHint",
-      "value": "**%1$s** mikrofoningizdan foydalanishiga ruxsat berasizmi?\n\n**%1$s** dasturchisi ushbu veb ilova ochiqligida mikrofoningizdan foydalana oladi.\n\nSozlamalar > Ruxsatlar > Mikrofon ruknida mikrofon ruxsatini yoqing."
+      "value": "**%1$s** mikrofoningizdan foydalanishiga ruxsat berasizmi?\n\n**%1$s** ishlab chiquvchisi bu veb ilova ochiqligida mikrofoningizdan foydalana oladi.\n\nSozlamalar > Ruxsatlar > Mikrofon ruknida mikrofon ruxsatini yoqing."
     },
     {
       "_": "types.LangPackString",
@@ -21736,8 +21821,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FpnvConsentSimSlot",
+      "value": "SIM uyasi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FpnvConsentSimSlotValue",
       "value": "SIM %1$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FpnvConsentText",
+      "value": "Telegram aloqa operatoringiz orqali bu SIM kartaning telefon raqamini tasdiqlashi va sizni kodsiz tizimga kiritishi mumkin."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FpnvConsentTitle",
+      "value": "SIM karta orqali kirish"
     },
     {
       "_": "types.LangPackString",
@@ -22783,6 +22883,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2BalanceStars",
+      "value": "Yulduzlar"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2BrowseCollectiblesInfo",
       "value": "Hadyalarni profilingizda koʻrsating. Cheklangan nashrlarni sotish mumkin boʻlgan kolleksiya buyumlariga yaxshilang."
     },
@@ -23573,6 +23678,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2NewRibbon",
+      "value": "yangi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2NoUpgradeChannelForcedInfo",
       "value": "%s faqat cheklangan hadyalarni qabul qiladi."
     },
@@ -23870,6 +23980,18 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleCollectionsLimit",
+      "one_value": "Bir vaqtda %d tagacha kolleksiyani qidirishingiz mumkin.",
+      "other_value": "Bir vaqtda %d tagacha kolleksiyani qidirishingiz mumkin."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleCollectionsTitle",
+      "one_value": "%d ta kolleksiya",
+      "other_value": "%d ta kolleksiya"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "Gift2ResaleCount",
       "one_value": "%d ta taklif",
       "other_value": "%d ta taklif"
@@ -23894,6 +24016,17 @@
       "key": "Gift2ResaleFilterBackdrops",
       "one_value": "%d ta fon",
       "other_value": "%d ta fon"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleFilterCollection",
+      "value": "Kolleksiya"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleFilterCollections",
+      "one_value": "%d ta kolleksiya",
+      "other_value": "%d ta kolleksiya"
     },
     {
       "_": "types.LangPackString",
@@ -23929,6 +24062,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2ResaleFiltersCollectionEmpty",
+      "value": "Kolleksiyalar topilmadi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2ResaleFiltersEmptyClear",
       "value": "Filtrlarni tozalash"
     },
@@ -23961,6 +24099,11 @@
       "_": "types.LangPackString",
       "key": "Gift2ResaleNoCount",
       "value": "natijalar yoʻq"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleSearchHint",
+      "value": "Kolleksiyalar va atributlar"
     },
     {
       "_": "types.LangPackString",
@@ -25430,8 +25573,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBoughtTo",
+      "value": "%1$s %2$s uchun sotib olindi!"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainBuyConfirmButton",
       "value": "Sotib olish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmText",
+      "value": "**%1$s**ni **%2$s** evaziga sotib olasizmi?"
     },
     {
       "_": "types.LangPackString",
@@ -25575,6 +25728,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSaleInactiveFixed",
+      "value": "Bu hadya sotuvda emas."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainErrorSelfPurchase",
       "value": "Fragment'da oʻz hadyangizni sotib ola olmaysiz."
     },
@@ -25587,6 +25745,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainErrorSendFailed",
       "value": "Tranzaksiya yuborilmadi. Qayta urining."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSendUncertain",
+      "value": "Tranzaksiya baribir yuborilgan boʻlishi mumkin. Qayta urinishdan oldin hamyoningiz tarixini tekshiring."
     },
     {
       "_": "types.LangPackString",
@@ -26494,6 +26657,81 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmText",
+      "value": "Hamyoningizdan **%3$s** toʻlab, **%1$s**ni **%2$s** evaziga sotib olasizmi?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmTextTo",
+      "value": "Hamyoningizdan **%3$s** toʻlab, **%1$s**ni **%4$s**ga hadya sifatida **%2$s** evaziga sotib olasizmi?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmTitle",
+      "value": "Gram bilan toʻlash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisabled",
+      "value": "Hadyalar uchun Gram bilan toʻlash hisobingizda hali mavjud emas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisallowed",
+      "value": "%s hadya qabul qilmaydi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorGone",
+      "value": "Bu hadya endi sotuvda emas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorInProgress",
+      "value": "Bu hadya uchun toʻlov hozirgina yuborildi. Qayta toʻlashdan oldin u yakunlanishini kuting."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorMessage",
+      "value": "Bu xabarni hadya bilan yuborib boʻlmaydi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorPriceChanged",
+      "value": "Gramdagi miqdor oʻzgardi. Yangi miqdorni tekshiring."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorRecipient",
+      "value": "Bu hadyani ushbu qabul qiluvchi uchun sotib olib boʻlmaydi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotNote",
+      "value": "Toʻlovingiz %1$s sifatida hisobga olinadi va ular evaziga hadya darhol sotib olinadi. Agar uni kimdir sizdan oldin sotib olsa, yulduzlar balansingizda qoladi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPaid",
+      "value": "Toʻlov tasdiqlandi. %s hisobga olingan yulduzlar evaziga sotib olinmoqda."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPayButton",
+      "value": "%s toʻlash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotRowPay",
+      "value": "Siz toʻlaysiz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotSent",
+      "value": "Toʻlov yuborildi. Tarmoq uni tasdiqlagach, %s sotib olinadi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftStarsSubtitle",
       "value": "Yulduzlar bilan **%s** Telegramdagi kontent va xizmatlarni ocha oladi."
     },
@@ -26933,6 +27171,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramEarningsTextWallet",
+      "value": "Hadyalar va reklamalardan tushgan Gramlaringiz."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramEarningsTitle",
       "value": "Gram daromadlari"
     },
@@ -26968,6 +27211,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramEarningsWithdrawDisabled",
+      "value": "Hozirda hisobingiz uchun Gram daromadlarini yechib olish ishlamaydi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramEarningsWithdrawNoPassword",
       "value": "Gramlarni yechib olish uchun avval Maxfiylik va xavfsizlik ruknida ikki bosqichli tekshiruv parolini sozlang."
     },
@@ -26980,6 +27228,11 @@
       "_": "types.LangPackString",
       "key": "GramEarningsWithdrawOnlyTon",
       "value": "Hamyoningizga faqat Gramlarni yechib olish mumkin."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramEarningsWithdrawSent",
+      "value": "%s yuborildi"
     },
     {
       "_": "types.LangPackString",
@@ -33811,6 +34064,21 @@
       "_": "types.LangPackString",
       "key": "NotMounted",
       "value": "Xotira ulanmagan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedText",
+      "value": "Chat asosiy roʻyxatingizga koʻchirildi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedTitle",
+      "value": "Qayd etildi!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamNoCaps",
+      "value": "Spam emas"
     },
     {
       "_": "types.LangPackString",
@@ -48002,6 +48270,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamAutoMarkedHint",
+      "value": "Bu xabar avtomatik ravishda spam deb belgilandi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "SPAM"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Speaking",
       "value": "gapirmoqda"
     },
@@ -48027,6 +48305,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextAccUpdateAvailable",
+      "value": "Yangilanish mavjud"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccVariants",
+      "value": "Variantni tanlang"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextAllStyles",
       "value": "Barcha uslublar"
     },
@@ -48042,8 +48330,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextCaptionsPlateTitle",
+      "value": "Subtitrlar"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextDeleteModels",
       "value": "Barcha modellarni oʻchirish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDeleteTranscriptions",
+      "value": "Barcha mahalliy transkripsiyalarni oʻchirish"
     },
     {
       "_": "types.LangPackString",
@@ -48054,6 +48352,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextDictationHeader",
       "value": "Diktovka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDictationRowSubtitle",
+      "value": "Diktovka va subtitrlar"
     },
     {
       "_": "types.LangPackString",
@@ -48072,6 +48375,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextDownloadingModels",
+      "value": "Modellar yuklab olinmoqda… %1$d / %2$d MB"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextEnhance",
       "value": "Yaxshilash"
     },
@@ -48082,6 +48390,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextGoogleFallback",
+      "value": "Zaxira sifatida Google"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextGoogleFallbackInfo",
+      "value": "Boshqa tillar uchun ilova tizimning nutqni aniqlash funksiyasidan foydalanishi mumkin. Bunda ovozli maʼlumotlaringiz Google yoki boshqa provayderlar serverlariga yuborilishi mumkin."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerCaptionsText",
+      "value": "Chaqiruvlar, hikoyalar va videolar uchun avtomatik subtitrlar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerDictationText",
+      "value": "Ovozli xabarni ayting va uni matn sifatida yuboring."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerPrivateText",
+      "value": "Hammasi shu qurilmada qayta ishlanadi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextInformerPrivateTitle",
       "value": "100% maxfiy"
     },
@@ -48089,6 +48422,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextLangDownloaded",
       "value": "Yuklab olingan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLangDownloading",
+      "value": "Yuklab olinmoqda… %1$d%%"
     },
     {
       "_": "types.LangPackString",
@@ -48117,6 +48455,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextLiveCaptions",
+      "value": "Jonli subtitrlar"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextLiveCaptionsOff",
       "value": "Faolsizlantirildi"
     },
@@ -48127,8 +48470,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextLiveText",
+      "value": "Yozib olish paytida matnga aylantirish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveTextInfo",
+      "value": "Ovozli xabar oʻrniga matn yuborish imkonini beradi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextNoText",
       "value": "Hech qanday matn aniqlanmadi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextOnDevice",
+      "value": "Qurilmada transkripsiya qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextOnDevice2",
+      "value": "Ovozni qurilmada matnga aylantirish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextOnDeviceInfo",
+      "value": "Ovozli xabarlar maxfiy tarzda transkripsiya qilinadi – hech narsa bu qurilmadan chiqmaydi."
     },
     {
       "_": "types.LangPackString",
@@ -48137,13 +48505,83 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextPlateTitle",
+      "value": "Diktovka"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextPrivacyCompact",
       "value": "Ixcham tillar"
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyCompactText",
+      "value": "Har bir til taxminan 30 MB. Faqat keraklilarini saqlang."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyDemo",
+      "value": "Salom! Oʻn daqiqaga kechikyapman, vokzal yonidagi kafeda koʻrishamiz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyFully",
+      "value": "Toʻliq maxfiy"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextPrivacyFullyText",
       "value": "Hech narsa telefondan tashqariga chiqmaydi. Matnga aylantirish qurilmangizda bajariladi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyLanguages",
+      "value": "Ixcham tillar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyLanguagesText",
+      "value": "Har bir til guruhi atigi 30 MB. Faqat keraklilarini saqlang."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyModels",
+      "value": "Telegram modellari"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyModelsText",
+      "value": "Telegram oʻzi oʻqitgan maxsus nutqni matnga aylantirish AI modellari."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyNothingLeaves",
+      "value": "Hech narsa qurilmadan chiqmaydi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyNothingLeavesText",
+      "value": "Ovozingiz va uning matni hech qachon hech qanday serverga yuborilmaydi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyOnPhone",
+      "value": "Qurilmangizda aniqlanadi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyOnPhoneText",
+      "value": "Nutq hatto oflayn holatda ham aynan shu qurilmada matnga aylanadi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacySubtitle",
+      "value": "Ovozli xabarlar aynan shu yerda,\nqurilmangizda matnga aylanadi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyTitle",
+      "value": "Maxfiylik uchun yaratilgan"
     },
     {
       "_": "types.LangPackString",
@@ -48157,8 +48595,44 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextSettingsSubtitle",
+      "value": "Ovozli xabarlar transkripsiyasi va diktovka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTitle",
+      "value": "Nutqni matnga aylantirish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionCloud",
+      "value": "Bulutga asoslangan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionCloudPremium",
+      "value": "Bulutga asoslangan matnga aylantirishni ochish uchun **Telegram Premium**ga obuna boʻling."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionHeader",
+      "value": "Ovozli xabarlarni matnga aylantirish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionInfo",
+      "value": "Bulutga asoslangan matnga aylantirish (faqat Premium) aniqroq va koʻproq tillarni qoʻllab-quvvatlaydi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextTranscriptionOnDevice",
       "value": "Qurilmada"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "SpeechToTextTranscriptionsDeleted",
+      "one_value": "%1$d ta mahalliy transkripsiya oʻchirildi",
+      "other_value": "%1$d ta mahalliy transkripsiya oʻchirildi"
     },
     {
       "_": "types.LangPackString",
@@ -50691,6 +51165,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryCaptionsDownloading",
+      "value": "%s modeli yuklab olinmoqda…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCaptionsDownloadingSize",
+      "value": "%1$s / %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCaptionsFailed",
+      "value": "Bu video uchun subtitrlar yaratilmadi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryChannelDisableKeep",
       "value": "Hikoya eskirganidan keyin oʻchib ketadi."
     },
@@ -51783,6 +52272,11 @@
       "_": "types.LangPackString",
       "key": "StoryWidgetAudio",
       "value": "Audio"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetCaptions",
+      "value": "Subtitrlar"
     },
     {
       "_": "types.LangPackString",
@@ -56448,6 +56942,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptions",
+      "value": "Jonli subtitrlar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptionsOff",
+      "value": "Faolsizlantirilgan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptionsOn",
+      "value": "Yoqilgan"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VideoPlayerLoop",
       "value": "Takrorlash"
     },
@@ -58866,6 +59375,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletErrorUnlockFailed",
+      "value": "Hamyoningiz qulfdan chiqarilmadi. Qayta urining."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletFailed",
       "value": "Amalga oshmadi"
     },
@@ -59527,6 +60041,81 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeAll",
+      "value": "Hammasini steyk qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeAmountButton",
+      "value": "%1$s steyk qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnEmptyInfo",
+      "value": "steyk qilgan Gramlaringiz uchun. Istalgan vaqtda yechib oling."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnEmptyTitle",
+      "value": "Yiliga ~%1$s gacha"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnInfo",
+      "value": "%1$s stavkada yillik daromadingiz. Istalgan vaqtda yechib oling."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnTitle",
+      "value": "~%1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeMinimum",
+      "value": "Minimal: %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeNeedReserve",
+      "value": "Steyk qilish uchun gaz zaxirasiga yana %1$s kerak."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeTitle",
+      "value": "Gramlarni steyk qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakedAmount",
+      "value": "Steykda: %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingAprPerYear",
+      "value": "Yiliga +%1$s (%2$s)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingCardEarn",
+      "value": "Yiliga %1$s ishlab oling"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingCardWithdrawAnyTime",
+      "value": "Istalgan vaqtda yechib olish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingDeposit",
+      "value": "steyking depoziti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingDepositsClosed",
+      "value": "Havza hozircha yangi depozitlarni qabul qilmaydi. Steykdan chiqarishingiz mumkin."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingErrorBalanceLow",
       "value": "Balansda bu amal va uning komissiyasi uchun Gramlar yetarli emas."
     },
@@ -59572,8 +60161,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingFooterMore",
+      "value": "**Qolgan Gramlaringizni steyk qiling** va yiliga %1$s ishlab oling."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingHalted",
+      "value": "Havza pauzada. Gramlaringiz steykda qoladi, steyk qilish va steykdan chiqarish hozircha mavjud emas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingInTime",
+      "value": "%1$s oʻtib"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroButton",
+      "value": "Gramlarni steyk qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroEarn",
+      "value": "Ishlab olish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroEarnInfo",
+      "value": "Steyk qilingan Gramlar uchun yiliga %1$s oling. Mukofotlar har 18 soatda tushadi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingIntroWithdraw",
       "value": "Yechib olish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdrawInfo",
+      "value": "Istalgan vaqtda steykdan chiqaring. Gramlar darhol yoki eng kechi bilan raund tugaganda qaytadi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRatePerYear",
+      "value": "Yiliga %1$s"
     },
     {
       "_": "types.LangPackString",
@@ -59592,8 +60221,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingReturningIn",
+      "value": "%1$s oʻtib qaytadi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingReturningSoon",
       "value": "Tez orada qaytadi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowRate",
+      "value": "Stavka"
     },
     {
       "_": "types.LangPackString",
@@ -59607,8 +60246,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingRowStaked",
+      "value": "Steyk qilingan"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRowStatus",
       "value": "Holat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowTitle",
+      "value": "Gram steykingi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingSent",
+      "value": "%1$s steyk qilinmoqda…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingSoon",
+      "value": "tez orada"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStakeMore",
+      "value": "Yana steyk qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStaked",
+      "value": "%1$s steyk qilingan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusUnlocksIn",
+      "value": "%1$s oʻtib ochiladi"
     },
     {
       "_": "types.LangPackString",
@@ -59617,13 +60291,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingTitle",
+      "value": "Gram steykingi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocks",
+      "value": "%1$s %2$s oʻtib ochiladi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocksSoon",
+      "value": "%1$s tez orada ochiladi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnstake",
+      "value": "Steykdan chiqarish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUpdating",
+      "value": "Steykingiz yangilanmoqda…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingWaitTransfer",
       "value": "Avvalgi oʻtkazmangiz tasdiqlanishini kuting."
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawal",
+      "value": "steykingdan yechib olish"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingWithdrawalRequested",
       "value": "Yechib olish soʻraldi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingYourStake",
+      "value": "Steykingiz"
     },
     {
       "_": "types.LangPackString",
@@ -59822,13 +60531,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeAll",
+      "value": "Hammasini steykdan chiqarish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeAmountButton",
+      "value": "%1$s steykdan chiqarish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantInfo",
+      "value": "Gramlar oʻtkazmadan keyin darhol hamyoningizga qaytadi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantTitle",
+      "value": "Darhol qaytariladi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeNeedFee",
+      "value": "Steykdan chiqarish uchun balansingizda ~%1$s boʻlishi kerak."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakePartLater",
       "value": "%1$s %2$s"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakePartNow",
+      "value": "%1$s hozir"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRoundInfo",
+      "value": "%1$s %2$s, joriy raund tugagach."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRoundTitle",
+      "value": "Raund tugagach qaytariladi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTitle",
+      "value": "Gramlarni steykdan chiqarish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTwoPartsTitle",
+      "value": "2 qismda qaytariladi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingAllSent",
+      "value": "Barcha Gramlar steykdan chiqarilmoqda…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakingErrorTooSmall",
       "value": "Bu miqdor steykdan chiqarish uchun juda kichik."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingSent",
+      "value": "%1$s steykdan chiqarilmoqda…"
     },
     {
       "_": "types.LangPackString",
@@ -60998,5 +61767,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 62491934
+  "version": 62491941
 }

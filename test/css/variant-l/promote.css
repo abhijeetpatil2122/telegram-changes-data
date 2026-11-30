@@ -6591,3 +6591,13 @@ a.pr-popup-account:hover {
 .popup-button.btn-danger:active {
   color: var(--danger-color);
 }
+
+/* align this dialog's left edges: its block layout has no popup-text inset
+   for the form's -9px shift (and labels' 13px inset) to counter */
+.pr-layer-suspension.pr-layer-popup .pr-popup-edit-form {
+  margin: 0;
+}
+.pr-layer-suspension.pr-layer-popup .form-group > .form-label {
+  margin-left: 0;
+  margin-right: 0;
+}

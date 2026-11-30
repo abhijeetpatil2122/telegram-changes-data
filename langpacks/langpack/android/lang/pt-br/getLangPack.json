@@ -5,6 +5,21 @@
   "strings": [
     {
       "_": "types.LangPackString",
+      "key": "AIAutoRewriteOffHint",
+      "value": "**Autoreescrever DESATIVADO**\nToque e segure para ativar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAutoRewriteOnHint",
+      "value": "**Autoreescrever ATIVADO**\nToque e segure para desativar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAutoRewriteTurnOff",
+      "value": "Desativar Autoreescrever"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIEditor",
       "value": "Editor de IA"
     },
@@ -259,6 +274,11 @@
       "key": "AIEditorUsedBy",
       "one_value": "Usado por %d pessoa.",
       "other_value": "Usado por %d pessoas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRewriteWithAI",
+      "value": "Reescrever com IA"
     },
     {
       "_": "types.LangPackString",
@@ -644,6 +664,11 @@
       "_": "types.LangPackString",
       "key": "AccDescrHideAccounts",
       "value": "Ocultar contas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescrHoldToDictate",
+      "value": "Segure para ditar"
     },
     {
       "_": "types.LangPackString",
@@ -3136,6 +3161,26 @@
       "_": "types.LangPackString",
       "key": "AdsInfoCompactPowerfulText",
       "value": "Alcance públicos relevantes com base em tópicos de canais e termos de buscas públicas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPowerfulTitle",
+      "value": "Poderoso"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPrivateText",
+      "value": "Suas mensagens e listas de contatos nunca são usadas para anúncios. Veja nossa **Política de Privacidade**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPrivateTitle",
+      "value": "Privado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactTitle",
+      "value": "Telegram Ads"
     },
     {
       "_": "types.LangPackString",
@@ -22928,6 +22973,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2BalanceGrams",
+      "value": "Grams"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2BalanceStars",
+      "value": "Estrelas"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2BrowseCollectiblesInfo",
       "value": "Mostre presentes no seu perfil. Atualize edições limitadas para colecionáveis negociáveis."
     },
@@ -23718,6 +23773,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2NewRibbon",
+      "value": "novo"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2NoUpgradeChannelForcedInfo",
       "value": "%s só aceita presentes limitados."
     },
@@ -24015,6 +24075,18 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleCollectionsLimit",
+      "one_value": "Você pode buscar até %d coleção por vez.",
+      "other_value": "Você pode buscar até %d coleções por vez."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleCollectionsTitle",
+      "one_value": "%d Coleção",
+      "other_value": "%d Coleções"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "Gift2ResaleCount",
       "one_value": "%d anúncio",
       "other_value": "%d anúncios"
@@ -24039,6 +24111,17 @@
       "key": "Gift2ResaleFilterBackdrops",
       "one_value": "%d Fundo",
       "other_value": "%d Fundos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleFilterCollection",
+      "value": "Coleção"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleFilterCollections",
+      "one_value": "%d Coleção",
+      "other_value": "%d Coleções"
     },
     {
       "_": "types.LangPackString",
@@ -24074,6 +24157,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2ResaleFiltersCollectionEmpty",
+      "value": "Nenhuma coleção encontrada."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2ResaleFiltersEmptyClear",
       "value": "Limpar Filtros"
     },
@@ -24106,6 +24194,11 @@
       "_": "types.LangPackString",
       "key": "Gift2ResaleNoCount",
       "value": "nenhum resultado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleSearchHint",
+      "value": "Coleções e atributos"
     },
     {
       "_": "types.LangPackString",
@@ -25750,6 +25843,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSendUncertain",
+      "value": "A transação pode ter sido enviada mesmo assim. Confira o histórico da sua carteira antes de tentar novamente."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainErrorTitle",
       "value": "Fragment"
     },
@@ -26651,6 +26749,81 @@
       "_": "types.LangPackString",
       "key": "GiftSkipAnimation",
       "value": "Pular"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmText",
+      "value": "Comprar **%1$s** por **%2$s**, pagando **%3$s** da sua carteira?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmTextTo",
+      "value": "Comprar **%1$s** por **%2$s** como presente para **%4$s**, pagando **%3$s** da sua carteira?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmTitle",
+      "value": "Pagar com Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisabled",
+      "value": "O pagamento de presentes com Gram ainda não está disponível para sua conta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisallowed",
+      "value": "%s não aceita presentes."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorGone",
+      "value": "Este presente não está mais à venda."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorInProgress",
+      "value": "Um pagamento por este presente acabou de ser enviado. Aguarde a conclusão antes de pagar novamente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorMessage",
+      "value": "Esta mensagem não pode ser enviada com o presente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorPriceChanged",
+      "value": "O valor em Gram mudou. Confira o novo valor."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorRecipient",
+      "value": "Este presente não pode ser comprado para este destinatário."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotNote",
+      "value": "Seu pagamento é creditado como %1$s, que compram o presente na hora. Se alguém comprá-lo antes, as Estrelas ficam no seu saldo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPaid",
+      "value": "Pagamento confirmado. %s está sendo comprado com as Estrelas creditadas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPayButton",
+      "value": "Pagar %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotRowPay",
+      "value": "Você paga"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotSent",
+      "value": "Pagamento enviado. %s será comprado assim que a rede confirmar."
     },
     {
       "_": "types.LangPackString",
@@ -33991,6 +34164,21 @@
       "_": "types.LangPackString",
       "key": "NotMounted",
       "value": "Armazenamento não está montado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedText",
+      "value": "O chat foi movido para sua lista principal."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedTitle",
+      "value": "Anotado!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamNoCaps",
+      "value": "Não é Spam"
     },
     {
       "_": "types.LangPackString",
@@ -48182,6 +48370,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamAutoMarkedHint",
+      "value": "Esta mensagem foi marcada automaticamente como spam."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "SPAM"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Speaking",
       "value": "falando"
     },
@@ -48189,6 +48387,31 @@
       "_": "types.LangPackString",
       "key": "SpeakingWithVolume",
       "value": "%1$d%% falando"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccDownloaded",
+      "value": "%1$s baixado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccDownloading",
+      "value": "Baixando, %1$d%%"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccNotDownloaded",
+      "value": "Não baixado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccUpdateAvailable",
+      "value": "Atualização disponível"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccVariants",
+      "value": "Escolher variante"
     },
     {
       "_": "types.LangPackString",
@@ -48207,6 +48430,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextCaptionsPlateTitle",
+      "value": "Legendas"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextDeleteModels",
       "value": "Apagar todos os modelos"
     },
@@ -48219,6 +48447,16 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextDetecting",
       "value": "Detectando..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDictationHeader",
+      "value": "Ditado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDictationRowSubtitle",
+      "value": "Ditado e legendas"
     },
     {
       "_": "types.LangPackString",
@@ -48262,6 +48500,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextInformerCaptionsText",
+      "value": "Legendas automáticas para chamadas, stories e vídeos."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerDictationText",
+      "value": "Fale uma mensagem de voz e envie como texto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerPrivateText",
+      "value": "Tudo é processado neste dispositivo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerPrivateTitle",
+      "value": "100% Privado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLangDownloaded",
+      "value": "Baixado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLangDownloading",
+      "value": "Baixando… %1$d%%"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextLanguages",
       "value": "Idiomas"
     },
@@ -48269,6 +48537,16 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextLearnMore",
       "value": "**Saiba mais** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMoreLink",
+      "value": "**Saiba Mais** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMorePlain",
+      "value": "Saiba Mais"
     },
     {
       "_": "types.LangPackString",
@@ -48292,6 +48570,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextLiveText",
+      "value": "Transcrever ao gravar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveTextInfo",
+      "value": "Permite enviar texto em vez de uma mensagem de voz."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextNoText",
       "value": "Nenhum texto reconhecido"
     },
@@ -48302,8 +48590,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextOnDevice2",
+      "value": "Transcrição de voz no dispositivo"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextOnDeviceInfo",
       "value": "As mensagens de voz são transcritas de forma privada – nada sai deste dispositivo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPageTitle",
+      "value": "Transcrição"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPlateTitle",
+      "value": "Ditado"
     },
     {
       "_": "types.LangPackString",
@@ -48322,8 +48625,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyFully",
+      "value": "Totalmente Privado"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextPrivacyFullyText",
       "value": "Nenhum dado sai do celular. A transcrição é feita localmente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyLanguages",
+      "value": "Idiomas Compactos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyLanguagesText",
+      "value": "Apenas 30 MB por grupo de idiomas. Mantenha só os que você precisa."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyModels",
+      "value": "Modelos do Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyModelsText",
+      "value": "Modelos de IA de fala para texto próprios, treinados internamente pelo Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -48374,6 +48702,31 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextTitle",
       "value": "Fala para Texto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionCloud",
+      "value": "Na Nuvem"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionCloudPremium",
+      "value": "Assine o **Telegram Premium** para desbloquear a transcrição na nuvem."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionHeader",
+      "value": "Transcrição de mensagens de voz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionInfo",
+      "value": "A transcrição na nuvem (somente Premium) é mais precisa e suporta mais idiomas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionOnDevice",
+      "value": "No Dispositivo"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -50912,6 +51265,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryCaptionsDownloading",
+      "value": "Baixando Modelo %s…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCaptionsDownloadingSize",
+      "value": "%1$s / %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCaptionsFailed",
+      "value": "Não foi possível gerar legendas para este vídeo."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryChannelDisableKeep",
       "value": "O story desaparecerá depois de expirar."
     },
@@ -52004,6 +52372,11 @@
       "_": "types.LangPackString",
       "key": "StoryWidgetAudio",
       "value": "Áudio"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetCaptions",
+      "value": "Legendas"
     },
     {
       "_": "types.LangPackString",
@@ -56669,6 +57042,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptions",
+      "value": "Legendas ao Vivo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptionsOff",
+      "value": "Desativadas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptionsOn",
+      "value": "Ativadas"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VideoPlayerLoop",
       "value": "Repetir"
     },
@@ -59087,6 +59475,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletErrorUnlockFailed",
+      "value": "Não foi possível desbloquear sua carteira. Tente novamente."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletFailed",
       "value": "Falhou"
     },
@@ -59748,6 +60141,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeAll",
+      "value": "Fazer Staking de Tudo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeAmountButton",
+      "value": "Fazer Staking de %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnEmptyInfo",
+      "value": "sobre os Grams em staking. Saque quando quiser."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakeEarnEmptyTitle",
       "value": "Até ~%1$s por ano"
     },
@@ -59768,6 +60176,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeNeedReserve",
+      "value": "O staking precisa de mais %1$s para a reserva de gas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeTitle",
+      "value": "Fazer Staking de Grams"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakedAmount",
+      "value": "Em staking: %1$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingAprPerYear",
       "value": "+%1$s (%2$s) por ano"
     },
@@ -59783,8 +60206,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingDeposit",
+      "value": "depósito em staking"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingDepositsClosed",
+      "value": "O pool não está aceitando novos depósitos no momento. Você ainda pode retirar do staking."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingErrorBalanceLow",
       "value": "Grams insuficientes no saldo para a operação e a taxa."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorDepositsClosed",
+      "value": "O pool não aceita novos depósitos no momento."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorDisabled",
+      "value": "Staking não está disponível para você."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorHalted",
+      "value": "O pool está pausada. Tente mais tarde."
     },
     {
       "_": "types.LangPackString",
@@ -59793,8 +60241,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingErrorNothing",
+      "value": "Você não tem Grams em staking."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingErrorTooSmall",
       "value": "This amount is too small to stake."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorUnreachable",
+      "value": "O pool não pode ser alcançada agora. Tente novamente em um minuto."
     },
     {
       "_": "types.LangPackString",
@@ -59803,8 +60261,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingFooterMore",
+      "value": "**Faça staking dos seus Grams restantes** e ganhe %1$s por ano."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingHalted",
+      "value": "O pool está pausado. Seus Grams continuam em staking; o staking e a retirada estão indisponíveis no momento."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingInTime",
       "value": "em %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroButton",
+      "value": "Fazer Staking de Grams"
     },
     {
       "_": "types.LangPackString",
@@ -59813,13 +60286,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingIntroEarnInfo",
+      "value": "Ganhe %1$s por ano com Grams em staking. As recompensas chegam a cada 18 horas."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingIntroWithdraw",
       "value": "Saque"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdrawInfo",
+      "value": "Retire quando quiser. Os Grams voltam na hora ou, no máximo, quando a rodada terminar."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRatePerYear",
       "value": "%1$s por ano"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReasonDeposit",
+      "value": "Depósito em Staking"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReasonWithdrawal",
+      "value": "Retirada de Staking"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReasonWithdrawalRequest",
+      "value": "Solicitação de Retirada de Staking"
     },
     {
       "_": "types.LangPackString",
@@ -59848,13 +60346,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingRowStaked",
+      "value": "Em Staking"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRowStatus",
       "value": "Status"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingRowTitle",
+      "value": "Staking de Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingSent",
+      "value": "Colocando %1$s em staking…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingSoon",
       "value": "breve"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStakeMore",
+      "value": "Fazer Mais Staking"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStaked",
+      "value": "%1$s em staking"
     },
     {
       "_": "types.LangPackString",
@@ -59868,6 +60391,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingTitle",
+      "value": "Staking de Gram"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingUnlocks",
       "value": "%1$s desbloqueia em %2$s"
     },
@@ -59878,13 +60406,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingUnstake",
+      "value": "Retirar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUpdating",
+      "value": "Atualizando seu staking…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingWaitTransfer",
       "value": "Aguarde até sua transferência anterior ser confirmada."
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawal",
+      "value": "retirada do staking"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingWithdrawalRequested",
       "value": "Retirada solicitada"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingYourStake",
+      "value": "Seu Staking"
     },
     {
       "_": "types.LangPackString",
@@ -60083,6 +60631,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeAll",
+      "value": "Retirar Tudo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeAmountButton",
+      "value": "Retirar %1$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakeInstantInfo",
       "value": "Os Grams voltam para sua carteira logo após a transferência."
     },
@@ -60090,6 +60648,11 @@
       "_": "types.LangPackString",
       "key": "WalletUnstakeInstantTitle",
       "value": "Devolvido na hora"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeNeedFee",
+      "value": "Retirar do staking requer ~%1$s no seu saldo."
     },
     {
       "_": "types.LangPackString",
@@ -60113,8 +60676,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeTitle",
+      "value": "Retirar Grams"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakeTwoPartsTitle",
       "value": "Devolvido em 2 partes"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingAllSent",
+      "value": "Retirando todos os Grams do staking…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingErrorTooSmall",
+      "value": "Valor muito pequeno para retirar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingSent",
+      "value": "Retirando %1$s do staking…"
     },
     {
       "_": "types.LangPackString",
@@ -61284,5 +61867,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 62490368
+  "version": 62491751
 }

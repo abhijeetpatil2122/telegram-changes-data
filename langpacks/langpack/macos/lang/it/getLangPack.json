@@ -305,6 +305,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.SpeedDeep",
+      "value": "Approfondita"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAgent.ProfileController.SpeedFast",
       "value": "Veloce"
     },
@@ -503,6 +508,17 @@
       "other_value": "📞 **%1$@** è terminata · %2$d min. Impossibile trascriverla: %3$@"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.CallListener.EndedWithoutSpeech",
+      "one_value": "📞 **%1$@** è terminata · %2$d min. Non ho sentito alcuna voce da riassumere.",
+      "other_value": "📞 **%1$@** è terminata · %2$d min. Non ho sentito alcuna voce da riassumere."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.InterruptedWithTranscript",
+      "value": "📞 **%1$@** è stata interrotta: Telegram si è chiuso durante la chiamata. Scrivo le note da ciò che ho sentito…"
+    },
+    {
       "_": "types.LangPackString",
       "key": "AIAssistant.CallListener.InterruptedWithoutTranscript",
       "value": "📞 **%1$@** è stata interrotta: Telegram si è chiuso durante la chiamata prima che fosse trascritto qualcosa."
@@ -546,8 +562,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AnswerInterrupted",
+      "value": "La risposta è stata interrotta: la VM dell'agente si è arrestata o riavviata mentre lavorava. Invia di nuovo la richiesta."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.AskAbout",
       "value": "Chiedi su %1$@…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AskIn",
+      "value": "Chiedi in %1$@…"
     },
     {
       "_": "types.LangPackString",
@@ -602,6 +628,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CompactingLocked",
+      "value": "La conversazione è in fase di compattazione. Potrai inviare di nuovo tra un momento."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CompactionInterrupted",
+      "value": "Interrotta. Invia /compact per riprovare."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CouldNotLoadAttachment",
+      "value": "Impossibile caricare %1$@, quindi l'assistente non l'ha ricevuto. Prova ad allegarlo di nuovo."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.CouldNotPackFolder",
       "value": "Impossibile comprimere la cartella %1$@."
     },
@@ -632,6 +673,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.DictatorUnavailable",
+      "value": "Dictator non è in esecuzione. Aprilo su questo Mac e riprova."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.DoNotSend",
       "value": "Non inviare"
     },
@@ -649,6 +695,12 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.Expired",
       "value": "Scaduto"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.ChatContents.FileLimit",
+      "one_value": "Fino a %1$d file e 40 MB per messaggio.",
+      "other_value": "Fino a %1$d file e 40 MB per messaggio."
     },
     {
       "_": "types.LangPackString",
@@ -1313,6 +1365,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.DetachTranscript",
+      "value": "Smetti di usare la trascrizione di questa chiamata"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.LiveTranscript.EndedCallContext",
       "value": "[La chiamata Telegram “%1$@” dell'utente è terminata. La sua trascrizione in tempo reale:\n%2$@\n]"
     },
@@ -1323,6 +1380,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.LiveCallContext",
+      "value": "[L'utente ti ha collegato alla sua chiamata Telegram “%1$@”, che Telegram sta trascrivendo in tempo reale sul suo Mac. Le domande riguardano questa chiamata, a meno che non sia chiaro il contrario. Le righe sono etichettate con chi stava parlando; le etichette possono essere errate quando le persone si parlano sopra. Trascrizione finora:\n%2$@\n]"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.LiveTranscript.NothingSaidYet",
       "value": "(non è ancora stato detto nulla)"
     },
@@ -1330,6 +1392,12 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.LiveTranscript.NothingWasSaid",
       "value": "(non è stato detto nulla)"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.LiveTranscript.SkippedSeconds",
+      "one_value": "La trascrizione in tempo reale ha saltato %1$d s della chiamata registrato mentre Telegram era bloccato.",
+      "other_value": "La trascrizione in tempo reale ha saltato %1$d s della chiamata registrati mentre Telegram era bloccato."
     },
     {
       "_": "types.LangPackString",
@@ -2887,8 +2955,34 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.DiscussionRound",
+      "value": "Turno di discussione"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIConversation.ProfileController.Group",
       "value": "Gruppo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.Lead",
+      "value": "Coordinatore"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.LeadSummary",
+      "value": "Riepilogo del coordinatore"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.MakeLead",
+      "value": "Rendi coordinatore"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIConversation.ProfileController.MaximumMembers",
+      "one_value": "Un gruppo può avere al massimo %1$d membro.",
+      "other_value": "Un gruppo può avere al massimo %1$d membri."
     },
     {
       "_": "types.LangPackString",
@@ -2909,6 +3003,21 @@
       "_": "types.LangPackString",
       "key": "AIConversation.ProfileController.Name",
       "value": "Nome"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.NewProject",
+      "value": "Nuovo progetto…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.NewProjectTitle",
+      "value": "Nuovo progetto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.NoProject",
+      "value": "Nessun progetto"
     },
     {
       "_": "types.LangPackString",
@@ -2939,6 +3048,11 @@
       "_": "types.LangPackString",
       "key": "AIConversation.ProfileController.RemoveAgent",
       "value": "Rimuovere %1$@?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.RemoveAgentInfo",
+      "value": "%1$@ smette di osservare %2$@ e non risponderà qui. Le sue altre chat restano invariate."
     },
     {
       "_": "types.LangPackString",
@@ -57067,5 +57181,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2514786
+  "version": 2514789
 }

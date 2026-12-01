@@ -266,6 +266,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RunPlanPrefix",
+      "value": "Esegui piano: "
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.TemporaryChat",
       "value": "Chat temporanea"
     },
@@ -456,6 +461,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.Explanation",
+      "value": "L'assistente può solo leggere. Ogni modifica richiede la tua conferma, non può premere pulsanti in Telegram, gli eventi di Telegram non avviano agenti e le risposte appaiono in testo semplice: niente widget, niente immagini dal web e i link mostrano il loro sito. Disattiva la modalità isolamento in Impostazioni → Privacy e sicurezza."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Lockdown.ExplanationTitle",
       "value": "Modalità isolamento attiva"
     },
@@ -547,6 +557,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AgentAccessInfo",
+      "value": "Limita cosa può modificare ogni agente e quali cartelle può vedere. Gli agenti non vedono mai le chat fuori dalle loro cartelle, nemmeno durante la ricerca."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SafetyController.Agents",
       "value": "AGENTI"
     },
@@ -554,6 +569,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SafetyController.AllChats",
       "value": "Tutte le chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AskBeforeChangesInfo",
+      "value": "Legge liberamente, ti chiede conferma prima di inviare, modificare o eliminare qualsiasi cosa."
     },
     {
       "_": "types.LangPackString",
@@ -574,6 +594,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SafetyController.CanSee",
       "value": "PUÒ VEDERE"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.CreateFoldersInfo",
+      "value": "Crea cartelle chat in Impostazioni → Cartelle per limitare questo agente ad alcune delle tue chat."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -600,6 +625,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SafetyController.ReadOnlyInfo",
       "value": "Legge e riassume, ma non può mai inviare, modificare o eliminare."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.SelectFoldersInfo",
+      "value": "Scegli una o più cartelle per limitare questo agente al loro interno. Le chat segrete non sono mai disponibili agli agenti."
     },
     {
       "_": "types.LangPackString",
@@ -650,6 +680,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.AgentAccess",
       "value": "Accesso agenti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AgentAccessInfo",
+      "value": "Scegli cosa può modificare e vedere ogni agente. Tutto ciò che ha fatto su Telegram è elencato in Dictator, nella sua pagina Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -818,6 +853,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.UsageMemoryInfo",
+      "value": "Usa quali chat e funzioni apri e quando, mai il testo dei messaggi. Resta su questo Mac."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.VoiceMessages",
       "value": "Messaggi vocali"
     },
@@ -880,6 +920,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SetupStage.StartingAgent",
       "value": "Avvio l'agente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.CannotRun",
+      "value": "%1$@ **%2$@** non può essere eseguito: %3$@. Fai clic destro e scegli Modifica."
     },
     {
       "_": "types.LangPackString",
@@ -948,6 +993,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.ShortcutNotFound",
+      "value": "nessuna scorciatoia con id %1$@; chiama list_shortcuts"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Shortcuts.ShowShortcuts",
       "value": "Mostra scorciatoie"
     },
@@ -955,6 +1005,17 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.Shortcuts.Stop",
       "value": "Arresta"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.Shortcuts.StoppedAtStep",
+      "one_value": "%1$@ **%2$@** arrestato al passaggio %3$d: %4$@",
+      "other_value": "%1$@ **%2$@** arrestato al passaggio %3$d: %4$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.AgentUsage",
+      "value": "Il tuo assistente può fare domande a questo agente, e monitoraggi o attività pianificate possono eseguirsi come tale."
     },
     {
       "_": "types.LangPackString",
@@ -965,6 +1026,41 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Automations",
       "value": "Automazioni"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.BackgroundTasks",
+      "value": "Attività in background"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.BlankAgent",
+      "value": "Agente vuoto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.BlankAgentSummary",
+      "value": "Nome e istruzioni personalizzati."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallNotes",
+      "value": "Note delle chiamate"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallNotesInstructions",
+      "value": "Prendi note sulle chiamate Telegram dell'utente. Quando arriva la trascrizione di una chiamata, mostra le note come widget: un riassunto di una riga, i punti chiave, le decisioni prese, le azioni da fare come caselle di controllo con responsabile e date, e la trascrizione in una sezione comprimibile. Usa i nomi dei partecipanti dalla trascrizione. Sii breve e facile da scorrere, e usa la lingua della chiamata. Ricorda ogni chiamata così l'utente potrà chiedere dettagli in seguito."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallNotesSummary",
+      "value": "Ascolta le tue chiamate e scrive le note al termine."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallRecordingInfo",
+      "value": "Registra le tue chiamate e chiamate di gruppo su questo Mac, le trascrive con Whisper etichettando chi parla e invia qui la trascrizione al termine. Usalo solo se tutti i partecipanti accettano la registrazione."
     },
     {
       "_": "types.LangPackString",
@@ -988,8 +1084,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteAgent",
+      "value": "Elimina agente"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.DeleteAll",
       "value": "Elimina tutto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteAllRecents",
+      "value": "Elimina tutte le recenti"
     },
     {
       "_": "types.LangPackString",
@@ -998,13 +1104,39 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteChatInfo",
+      "value": "Eliminare \"%1$@\" e la memoria dell'agente su di essa?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteGroupInfo",
+      "value": "Eliminare \"%1$@\", la sua chat e la memoria dei membri? Gli agenti restano."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.DeleteGroupTitle",
       "value": "Elimina gruppo"
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteHook",
+      "value": "Elimina hook"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteHookInfo",
+      "value": "\"%1$@\" smetterà di essere eseguito."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.DeleteProject",
       "value": "Elimina progetto"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.SidebarController.DeleteRecentsInfo",
+      "one_value": "Eliminare %1$d chat recente e la memoria dell'agente su di essa?",
+      "other_value": "Eliminare %1$d chat recenti e la memoria dell'agente su di esse?"
     },
     {
       "_": "types.LangPackString",
@@ -1030,6 +1162,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Failed",
+      "value": "Non riuscito"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Groups",
       "value": "Gruppi"
     },
@@ -1045,6 +1182,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.MoveToProject",
+      "value": "Sposta nel progetto"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Name",
       "value": "Nome"
     },
@@ -1052,6 +1194,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.NameHeader",
       "value": "NOME"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NamePlaceholder",
+      "value": "es. Traduttore"
     },
     {
       "_": "types.LangPackString",
@@ -1110,6 +1257,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Pinned",
+      "value": "Fissato"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Profile",
       "value": "Profilo"
     },
@@ -1135,8 +1287,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.RenameChat",
+      "value": "Rinomina chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.RenameGroup",
+      "value": "Rinomina gruppo"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.ReplacesCallAgent",
       "value": " Un altro agente prende ora le note delle chiamate; questo lo sostituisce."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Researcher",
+      "value": "Ricercatore"
     },
     {
       "_": "types.LangPackString",
@@ -1155,6 +1322,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.RunningDuration",
+      "value": "In esecuzione · %1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Save",
       "value": "Salva"
     },
@@ -1162,6 +1334,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Shortcuts",
       "value": "Scorciatoie"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Stop",
+      "value": "Arresta"
     },
     {
       "_": "types.LangPackString",
@@ -1706,6 +1883,11 @@
       "_": "types.LangPackString",
       "key": "Account.Actions.And",
       "value": " e "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.ChangePrivacy",
+      "value": "Modificare la privacy?"
     },
     {
       "_": "types.LangPackString",
@@ -39409,6 +39591,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutsActions.ScriptGuide",
+      "value": "Scrivine o modificane una con save_shortcut usando questo linguaggio di script:\n"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutsController.Chat",
       "value": "CHAT"
     },
@@ -53396,6 +53583,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUI.Integration.DeclinedOfferRefund",
+      "value": "Se il venditore rifiuta la tua offerta o questa scade, **%1$@** ti saranno restituiti automaticamente.\n"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUI.Integration.EarlyWithdrawalCost",
       "value": "Il ritiro anticipato costa **%1$@**.\n\n%2$@"
     },
@@ -54471,5 +54663,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2513917
+  "version": 2513929
 }

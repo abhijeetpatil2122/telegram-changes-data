@@ -525,6 +525,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AskAbout",
+      "value": "Chiedi su %1$@…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.Assistant",
       "value": "Assistente IA"
     },
@@ -881,6 +886,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.ThinkingWordMusing",
       "value": "medito"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordNoodling",
+      "value": "esploro idee"
     },
     {
       "_": "types.LangPackString",
@@ -1362,6 +1372,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.Plan.DefaultTitle",
       "value": "Piano"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Plan.ExecutionRefusal",
+      "value": "Solo pianificazione: nulla cambia finché l'utente non preme Esegui piano. Inserisci questo passaggio nel piano invece di eseguirlo."
     },
     {
       "_": "types.LangPackString",
@@ -2841,13 +2856,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Account.Actions.ChangeNotifications",
+      "value": "Cambiare le notifiche?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Account.Actions.ChangePrivacy",
-      "value": "Modificare la privacy?"
+      "value": "Cambiare la privacy?"
     },
     {
       "_": "types.LangPackString",
       "key": "Account.Actions.ChangePrivacyAudience",
-      "value": "L'agente vuole modificare chi può %1$@ in %2$@. Le persone aggiunte come eccezioni restano invariate."
+      "value": "L'agente vuole cambiare chi può %1$@ in %2$@. Le persone aggiunte come eccezioni restano invariate."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.ChangeProfile",
+      "value": "L'agente vuole cambiare il tuo profilo:\n\n%1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.PhotoRejected",
+      "value": "Telegram ha rifiutato la foto; per un gruppo o un canale ti serve il permesso di cambiarne le info"
     },
     {
       "_": "types.LangPackString",
@@ -3191,8 +3221,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Admin.Actions.HistoryVisibilityChangeFailed",
+      "value": "Telegram non ha cambiato chi vede i messaggi precedenti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.PostSignaturesChangeFailed",
+      "value": "Telegram non ha cambiato le firme dei post."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Admin.Actions.SettingsChanges",
-      "value": "L'agente vuole modificare “%1$@”:\n"
+      "value": "L'agente vuole cambiare “%1$@”:\n"
     },
     {
       "_": "types.LangPackString",
@@ -3983,8 +4023,13 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AppSettings.Actions.ChangeSettings",
+      "value": "Cambiare le impostazioni?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AppSettings.Actions.SettingsChanges",
-      "value": "L'agente vuole modificare:\n"
+      "value": "L'agente vuole cambiare:\n"
     },
     {
       "_": "types.LangPackString",
@@ -4055,6 +4100,11 @@
       "_": "types.LangPackString",
       "key": "AppUpdate.Uptodate",
       "value": "Hai l'ultima versione di Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeAppearance",
+      "value": "cambiare l'aspetto dell'app"
     },
     {
       "_": "types.LangPackString",
@@ -24829,12 +24879,12 @@
     {
       "_": "types.LangPackString",
       "key": "GlobalPrivacy.Actions.ChangeWhichGiftsYouAcceptTitle",
-      "value": "Modificare quali regali accetti?"
+      "value": "Cambiare quali regali accetti?"
     },
     {
       "_": "types.LangPackString",
       "key": "GlobalPrivacy.Actions.ChangeWhoCanMessageYouTitle",
-      "value": "Modificare chi può scriverti?"
+      "value": "Cambiare chi può scriverti?"
     },
     {
       "_": "types.LangPackString",
@@ -24854,7 +24904,7 @@
     {
       "_": "types.LangPackString",
       "key": "GlobalPrivacy.Actions.GiftPrivacyUnavailable",
-      "value": "La privacy dei regali non può essere modificata qui."
+      "value": "La privacy dei regali non può essere cambiata qui."
     },
     {
       "_": "types.LangPackString",
@@ -24874,7 +24924,7 @@
     {
       "_": "types.LangPackString",
       "key": "GlobalPrivacy.Actions.MessagePrivacyUnavailable",
-      "value": "La privacy dei messaggi non può essere modificata qui."
+      "value": "La privacy dei messaggi non può essere cambiata qui."
     },
     {
       "_": "types.LangPackString",
@@ -35230,7 +35280,7 @@
     {
       "_": "types.LangPackString",
       "key": "PrivacyExceptions.Actions.ChangeAudienceInfo",
-      "value": "L'agente vuole modificare chi può %1$@."
+      "value": "L'agente vuole cambiare chi può %1$@."
     },
     {
       "_": "types.LangPackString",
@@ -35240,12 +35290,12 @@
     {
       "_": "types.LangPackString",
       "key": "PrivacyExceptions.Actions.ChangeExceptionsInfoChangeWhoCan",
-      "value": "L'agente vuole modificare chi può %1$@."
+      "value": "L'agente vuole cambiare chi può %1$@."
     },
     {
       "_": "types.LangPackString",
       "key": "PrivacyExceptions.Actions.ChangePrivacyExceptions",
-      "value": "Modificare le eccezioni privacy?"
+      "value": "Cambiare le eccezioni privacy?"
     },
     {
       "_": "types.LangPackString",
@@ -36752,7 +36802,7 @@
     {
       "_": "types.LangPackString",
       "key": "ReactionNotifications.Actions.ChangeReactionNotifications",
-      "value": "Modificare le notifiche delle reazioni?"
+      "value": "Cambiare le notifiche delle reazioni?"
     },
     {
       "_": "types.LangPackString",
@@ -41643,6 +41693,11 @@
       "_": "types.LangPackString",
       "key": "Star.ListScreen.GramBalance",
       "value": "Saldo Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Star.ListScreen.PasswordChangedRecently",
+      "value": "La tua password della Verifica in due passaggi è stata cambiata di recente. Riprova tra %1$@."
     },
     {
       "_": "types.LangPackString",
@@ -55839,5 +55894,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2514462
+  "version": 2514735
 }

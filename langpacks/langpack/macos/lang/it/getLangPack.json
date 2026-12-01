@@ -325,8 +325,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.DidNotFinish",
+      "value": "Non completato"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ActivityRuns.Done",
       "value": "Fatto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.Stopped",
+      "value": "Arrestato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.WorkingNow",
+      "value": "Al lavoro ora"
     },
     {
       "_": "types.LangPackString",
@@ -1201,8 +1216,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.History.Checklist",
+      "value": "Elenco di controllo"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.History.ChecklistTitle",
       "value": "**%1$@**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.ConversationCompacted",
+      "value": "Conversazione compattata"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Done",
+      "value": "Fatto"
     },
     {
       "_": "types.LangPackString",
@@ -1211,8 +1241,35 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.History.MessageFrom",
+      "value": "Messaggio da %1$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.History.MoreNames",
+      "one_value": "%1$@, %2$@ e %3$d altro",
+      "other_value": "%1$@, %2$@ e altri %3$d"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.History.Photo",
       "value": "Foto"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.History.StepsCount",
+      "one_value": " · %1$d passaggio",
+      "other_value": " · %1$d passaggi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Stopped",
+      "value": "Arrestato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.StoppedWithError",
+      "value": "Arrestato con un errore"
     },
     {
       "_": "types.LangPackString",
@@ -1238,6 +1295,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.History.Widget",
       "value": "Widget"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Working",
+      "value": "Elaboro…"
     },
     {
       "_": "types.LangPackString",
@@ -1375,9 +1437,27 @@
       "value": "Testo incollato, "
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PastedText.CharactersCount",
+      "one_value": "~%1$d carattere",
+      "other_value": "~%1$d caratteri"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PastedText.LinesCount",
+      "one_value": "%1$d riga",
+      "other_value": "%1$d righe"
+    },
+    {
       "_": "types.LangPackString",
       "key": "AIAssistant.PastedText.Pasted",
       "value": "Incollato"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PastedText.ThousandsCharactersCount",
+      "one_value": "~%1$@K caratteri",
+      "other_value": "~%1$@K caratteri"
     },
     {
       "_": "types.LangPackString",
@@ -1498,6 +1578,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ChooseModelStatus",
+      "value": "scegli un modello in Dictator"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Service.Connecting",
       "value": "Connetto"
     },
@@ -1505,6 +1590,26 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.Service.ConnectingStatus",
       "value": "connetto…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.InstallingPlugin",
+      "value": "installo un plugin"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotConnected",
+      "value": "Non connesso"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotConnectedStatus",
+      "value": "non connesso"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotRunning",
+      "value": "Dictator non è in esecuzione"
     },
     {
       "_": "types.LangPackString",
@@ -3482,8 +3587,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Affiliate.Actions.JoinConfirmation",
+      "value": "L'agente vuole che %1$@ si unisca al programma di affiliazione di %2$@ e ottenga un link di affiliazione."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Affiliate.Actions.JoinProgram",
       "value": "Unirsi al programma di affiliazione?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.JoinedProgramsNote",
+      "value": "Condividi un link per guadagnare; l'azione leave con bot o link lo interrompe."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.Leave",
+      "value": "Lascia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.LeaveConfirmation",
+      "value": "L'agente vuole che %1$@ lasci il programma di affiliazione di %2$@. Il suo link smetterà di generare guadagni."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.LeaveProgram",
+      "value": "Lasciare il programma di affiliazione?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.LinkMissing",
+      "value": "Telegram non ha restituito alcun link."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.NoProgramsNote",
+      "value": "Nessuna adesione a programmi; l'azione suggested elenca i bot che pagano per la condivisione."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.ProgramUnavailable",
+      "value": "%1$@ non ha un programma di affiliazione a cui puoi unirti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.ProgramsLoadFailed",
+      "value": "Impossibile caricare i programmi di affiliazione. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.RemovalPending",
+      "value": "Telegram non l'ha ancora rimosso; ricontrolla tra un momento."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.RequestTimedOut",
+      "value": "Telegram non ha risposto in tempo."
     },
     {
       "_": "types.LangPackString",
@@ -42127,6 +42287,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Star.ListScreen.TwoStepVerificationRequired",
+      "value": "Attiva la Verifica in due passaggi nelle Impostazioni prima di prelevare."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Star.ListScreen.WalletCreating",
       "value": "Il tuo wallet Gram è in fase di creazione. Riprova a breve."
     },
@@ -43139,6 +43304,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGift.Nft.Controller.GiftDeliveredToRecipient",
+      "value": "Regalo acquistato e consegnato nel wallet del destinatario."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGift.Nft.Controller.GiftListed",
       "value": "Regalo messo in vendita."
     },
@@ -43171,6 +43341,11 @@
       "_": "types.LangPackString",
       "key": "StarGift.Nft.Controller.RemoveListing",
       "value": "Rimuovi dalla vendita"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGift.Nft.Controller.TransactionPending",
+      "value": "La transazione è in sospeso. Controlla la vendita e il wallet prima di riprovare."
     },
     {
       "_": "types.LangPackString",
@@ -43301,6 +43476,11 @@
       "_": "types.LangPackString",
       "key": "StarGift.OnchainOffer.OfferDeclined",
       "value": "Hai rifiutato l'offerta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGift.OnchainOffer.OfferDurationHelp",
+      "value": "Scegli quanto tempo ha il proprietario per accettare la tua offerta. Alla scadenza, i tuoi Gram ti saranno automaticamente rimborsati dopo la conferma on-chain."
     },
     {
       "_": "types.LangPackString",
@@ -55347,7 +55527,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletUI.Integration.SaleActive",
-      "value": "Questo regalo ha già un annuncio attivo."
+      "value": "Questo regalo è già in vendita."
     },
     {
       "_": "types.LangPackString",
@@ -55356,8 +55536,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUI.Integration.SaleInactive",
+      "value": "Questo regalo non è più in vendita on-chain."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.SelfPurchase",
+      "value": "Non puoi acquistare un regalo dal tuo stesso wallet."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUI.Integration.SellGiftConfirmation",
       "value": "Vendere **%1$@**\nper **%2$@**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.SetUpWalletForOffer",
+      "value": "Configura il wallet Telegram per firmare questa azione dell'offerta regalo."
     },
     {
       "_": "types.LangPackString",
@@ -55412,7 +55607,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletUI.Integration.WalletUnavailable",
-      "value": "Wallet Telegram non è disponibile."
+      "value": "Il wallet Telegram non è disponibile."
     },
     {
       "_": "types.LangPackString",
@@ -56495,5 +56690,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2514772
+  "version": 2514777
 }

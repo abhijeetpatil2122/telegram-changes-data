@@ -714,6 +714,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Help",
+      "value": "**Comandi**\n/compact: riassumi questa conversazione così l'agente conserva l'essenziale con un contesto più ridotto\n/new o /reset: avvia una nuova conversazione\n/retry: esegui di nuovo l'ultima richiesta non riuscita\n/commands: comandi di stato, modello, plugin, attività, automazioni e memoria che funzionano anche quando il modello IA non è disponibile\n\n**Per tutto il resto basta chiedere.** Ad esempio:\n- \"Connetti il server MCP Playwright\" o \"Installa il plugin Fly.io\"\n- \"Ecco un file plugin, installalo\" (allega un plugin .md)\n- \"Imposta il limite giornaliero a 2000\" o \"Passa a un modello più veloce\"\n- \"Rendi Alice amministratrice di Team e attiva la modalità lenta\"\n- \"Osserva Design Team e avvisami se qualcuno menziona il rilascio\"\n- \"Crea un agente che scrive le note di rilascio\" e \"Chiedigli della chiamata di ieri\"\n\nTutto ciò che riduce la sicurezza o aumenta la spesa richiede la tua approvazione sul Mac."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.HelpCommand",
       "value": "Comandi ed esempi"
     },
@@ -816,8 +821,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RecoverRequestInfo",
+      "value": "Questa richiesta è stata salvata da una versione precedente senza informazioni sull'account. Recuperarla nell'account Telegram “%1$@” per rivederla prima dell'invio?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RecoverRequestTitle",
+      "value": "Recupera richiesta salvata"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.Remove",
       "value": "Rimuovi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RemoveAgentInfo",
+      "value": "%1$@ smette di osservare %2$@ e non risponderà qui. Le sue altre chat restano invariate."
     },
     {
       "_": "types.LangPackString",
@@ -826,8 +846,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RequestKept",
+      "value": "Ho conservato questa richiesta. Invia \"retry\" quando l'agente potrà rispondere di nuovo e la eseguirò."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.Retry",
       "value": "Riprova"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RetryCommand",
+      "value": "Esegui l'ultima richiesta non riuscita"
     },
     {
       "_": "types.LangPackString",
@@ -899,6 +929,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.TemporaryChat",
       "value": "Chat temporanea"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.TemporaryChatInfo",
+      "value": "Questa chat non è salvata e l'agente non la ricorderà. Scomparirà quando esci."
     },
     {
       "_": "types.LangPackString",
@@ -1038,8 +1073,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.UnsupportedAttachment",
+      "value": "Questo tipo di allegato non può essere inviato all'assistente."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.VoiceUnreadable",
       "value": "Impossibile leggere il messaggio vocale."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.WaitToCompact",
+      "value": "Attendi che la risposta in corso termini, poi invia di nuovo /compact."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Welcome",
+      "value": "Ciao! Sono il tuo assistente IA. Sono in esecuzione in una macchina virtuale privata su questo Mac.\n\nPosso aggiornarti sulle chat non lette, cercare nei tuoi messaggi, preparare bozze di risposta, impostare promemoria e altro ancora. Chiedo sempre conferma prima di inviare qualsiasi cosa a nome tuo.\n\nProva: **Cosa mi sono perso oggi?**"
     },
     {
       "_": "types.LangPackString",
@@ -1090,6 +1140,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.Chats.Agent",
       "value": "Agente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.ChatLimitReached",
+      "value": "Ci sono troppe chat IA. Elimina alcune chat per avviarne una nuova."
     },
     {
       "_": "types.LangPackString",
@@ -1168,8 +1223,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.AllowedChatsInfo",
+      "value": "Conteggio dei messaggi non letti, ricerca e riepiloghi. Le chat segrete non sono mai disponibili."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ConnectController.AsksBeforeActing",
       "value": "Chiede conferma prima di agire"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ChatGPTPlanInfo",
+      "value": "Usa il tuo piano ChatGPT Plus o Pro invece dei crediti API. Dopo aver continuato, si aprirà il browser su questo Mac: accedi a ChatGPT e autorizza Dictator. L'accesso resta nel Portachiavi del Mac e non arriva mai ai server di Telegram. Puoi impostare un limite di spesa in [ChatGPT → Impostazioni → Utilizzo](%1$@)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ConfirmationInfo",
+      "value": "Prepara bozze di risposta, ma non invia mai nulla senza la tua conferma."
     },
     {
       "_": "types.LangPackString",
@@ -1180,6 +1250,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.ConnectController.ConnectAIAssistant",
       "value": "Connetti Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ConnectionInfo",
+      "value": "Dictator su questo Mac vuole connettersi a Telegram. Il tuo assistente è in esecuzione in una macchina virtuale privata e avrà una propria chat in cima alla tua lista."
     },
     {
       "_": "types.LangPackString",
@@ -57181,5 +57256,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2514789
+  "version": 2514790
 }

@@ -24805,6 +24805,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.ShowsSomethingOnScreenAndThisConversationSTelegramAccount",
+      "value": "%1$@ mostra qualcosa sullo schermo, e l'account Telegram di questa conversazione non è quello aperto nell'app. Fai il resto senza di esso o chiama prima switch_account."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.Actions.TelegramIsLockedUnlockTelegramAndMakeANew",
       "value": "Telegram è bloccato. Sblocca Telegram e fai una nuova richiesta."
     },
@@ -24883,6 +24888,11 @@
       "key": "LocalAgent.EngineActions.Days",
       "one_value": "%1$d giorno",
       "other_value": "%1$d giorni"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.DidnTResolveToAChatItMayNotExist",
+      "value": "@%1$@ non corrisponde a una chat: potrebbe non esistere o Telegram sta limitando la ricerca degli username al momento. Riprova tra qualche minuto o passa la chat tramite id se è una delle chat dell'utente."
     },
     {
       "_": "types.LangPackString",
@@ -25086,6 +25096,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TelegramTookTheLinkButNothingNewAppearedOnScreen",
+      "value": "Telegram ha aperto il link, ma nulla di nuovo è apparso sullo schermo entro pochi secondi: potrebbe essere già aperto, essersi aperto fuori da Telegram o Telegram non è riuscito a trovarlo. Controlla current_screen prima di dire che si è aperto."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.ThatMessageWasnTFoundIn",
       "value": "Quel messaggio non è stato trovato in “%1$@”."
     },
@@ -25282,6 +25297,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Lockdown.FileActions.DownloadRiskyFileInfo",
+      "value": "%1$@ potrebbe contenere codice o altri contenuti non sicuri. Telegram salverà il file in una cartella temporanea."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Lockdown.FileActions.DownloadRiskyFileTitle",
       "value": "Scaricare il file a rischio?"
     },
@@ -25289,6 +25309,31 @@
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.Cancel",
       "value": "Annulla"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsManual",
+      "value": "Erano già limitati prima della modalità isolamento. Modifica chi può chiamarti, invitarti ai gruppi e scriverti in Privacy e sicurezza."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsOption",
+      "value": "Consenti chiamate, inviti ai gruppi e messaggi solo dai miei contatti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsText",
+      "value": "Solo i tuoi contatti possono chiamarti o aggiungerti ai gruppi, e le nuove chat da altri richiedono Premium. Disattivando questa opzione ripristini le impostazioni precedenti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsTitle",
+      "value": "Chiamate e messaggi dai contatti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.DisableInfo",
+      "value": "Media, link, file e l'agente IA tornano alle tue impostazioni normali. Le impostazioni privacy modificate restano invariate. I formati immagine rari tornano alla prossima apertura di Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -25309,6 +25354,11 @@
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.EnableTitle",
       "value": "Attivare la modalità isolamento?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.FilesText",
+      "value": "I file a rischio chiedono conferma prima del download e di nuovo prima dell'apertura. App e file camuffati appaiono solo nel Finder, e si aprono solo immagini JPEG, PNG, WebP, HEIC e GIF."
     },
     {
       "_": "types.LangPackString",
@@ -25342,8 +25392,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.MediaTitle",
+      "value": "I media degli sconosciuti attendono"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.WebText",
+      "value": "Niente anteprime o Apertura rapida dai link in arrivo, e i widget attendono te. Le pagine web e le mini app si aprono in un browser isolato e le pagine di pagamento sono bloccate."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.WebTitle",
       "value": "Link e siti web più sicuri"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.StickerPlaceholderView.HiddenAccessibility",
+      "value": "Sticker nascosto dalla modalità isolamento, %1$@. Tocca per mostrare"
     },
     {
       "_": "types.LangPackString",
@@ -25354,6 +25419,11 @@
       "_": "types.LangPackString",
       "key": "Lockdown.WidgetRowItem.ClickToLoadIt",
       "value": "Clicca per caricarlo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.WidgetRowItem.HiddenAccessibility",
+      "value": "Widget nascosto dalla modalità isolamento. Clicca per caricarlo"
     },
     {
       "_": "types.LangPackString",
@@ -34271,6 +34341,12 @@
       "_": "types.LangPackString",
       "key": "Reading.Actions.Export",
       "value": "Esporta"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Reading.Actions.ExportChatInfo",
+      "one_value": "L'agente vuole salvare fino a %1$d messaggio da “%2$@” in un file in %3$@.",
+      "other_value": "L'agente vuole salvare fino a %1$d messaggi da “%2$@” in un file in %3$@."
     },
     {
       "_": "types.LangPackString",
@@ -46183,7 +46259,7 @@
     {
       "_": "types.LangPackString",
       "key": "UsernamesActions.TurnOnForItWill",
-      "value": "L'agente vuole attivare @%1$@ per %2$@. Verrà mostrato con gli altri username e porterà a %3$@."
+      "value": "L'agente vuole attivare @%1$@ per %2$@. Sarà mostrato con gli altri username e porterà a %3$@."
     },
     {
       "_": "types.LangPackString",
@@ -52647,6 +52723,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Webpage.ModalController.ImportTokenInformation",
+      "value": "Una versione precedente di Telegram ha salvato un token biometrico per %1$@ senza registrare a quale account Telegram appartiene. Importalo in %2$@ solo se appartiene a questo account. Il token originale sarà conservato."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Webpage.ModalController.InviteToBot",
       "value": "Invita nel bot"
     },
@@ -53231,5 +53312,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2513264
+  "version": 2513274
 }

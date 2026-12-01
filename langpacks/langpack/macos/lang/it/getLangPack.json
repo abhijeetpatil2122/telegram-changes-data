@@ -482,6 +482,12 @@
       "value": "🎙 Impossibile ascoltare **%1$@**: %2$@"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.CallListener.EndedWithFailure",
+      "one_value": "📞 **%1$@** è terminata · %2$d min. Impossibile trascriverla: %3$@",
+      "other_value": "📞 **%1$@** è terminata · %2$d min. Impossibile trascriverla: %3$@"
+    },
+    {
       "_": "types.LangPackString",
       "key": "AIAssistant.CallListener.InterruptedWithoutTranscript",
       "value": "📞 **%1$@** è stata interrotta: Telegram si è chiuso durante la chiamata prima che fosse trascritto qualcosa."
@@ -1035,6 +1041,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.HistoryUnavailable",
+      "value": "Impossibile aprire la tua cronologia IA in modo sicuro. I dati esistenti sono stati conservati. Sblocca Telegram e riapri l'app prima di inviare nuovi messaggi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Chats.NewChat",
       "value": "Nuova chat"
     },
@@ -1230,6 +1241,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.CallEnded",
+      "value": "La chiamata è terminata, quindi la trascrizione in tempo reale si è arrestata. Chiedimi qualsiasi cosa al riguardo."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.LiveTranscript.CallWith",
       "value": "Chiamata con %1$@"
     },
@@ -1402,7 +1418,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SafetyController.AgentAccessInfo",
-      "value": "Limita cosa può modificare ogni agente e quali cartelle può vedere. Gli agenti non vedono mai le chat fuori dalle loro cartelle, nemmeno durante la ricerca."
+      "value": "Limita cosa può cambiare ogni agente e quali cartelle può vedere. Gli agenti non vedono mai le chat fuori dalle loro cartelle, nemmeno durante la ricerca."
     },
     {
       "_": "types.LangPackString",
@@ -1432,7 +1448,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SafetyController.CanChangeThings",
-      "value": "PUÒ MODIFICARE"
+      "value": "PUÒ CAMBIARE"
     },
     {
       "_": "types.LangPackString",
@@ -1528,7 +1544,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.AgentAccessInfo",
-      "value": "Scegli cosa può modificare e vedere ogni agente. Tutto ciò che ha fatto su Telegram è elencato in Dictator, nella sua pagina Telegram."
+      "value": "Scegli cosa può cambiare e vedere ogni agente. Tutto ciò che ha fatto su Telegram è elencato in Dictator, nella sua pagina Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -2861,6 +2877,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Account.Actions.ChangePhoto",
+      "value": "Cambiare la foto?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Account.Actions.ChangePrivacy",
       "value": "Cambiare la privacy?"
     },
@@ -2876,8 +2897,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Account.Actions.ContactAlerts",
+      "value": "%1$@ gli avvisi quando i contatti si uniscono"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.EditProfile",
+      "value": "Modificare il tuo profilo?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.FirstName",
+      "value": "Nome: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.Hide",
+      "value": "nascondere"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.LastName",
+      "value": "Cognome: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.NotificationChanges",
+      "value": "L'agente vuole %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.Notifications",
+      "value": "%1$@ le notifiche per %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.NotificationsLoadFailed",
+      "value": "Impossibile caricare le impostazioni di notifica. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Account.Actions.PhotoRejected",
       "value": "Telegram ha rifiutato la foto; per un gruppo o un canale ti serve il permesso di cambiarne le info"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.Previews",
+      "value": "%1$@ le anteprime dei messaggi per %2$@"
     },
     {
       "_": "types.LangPackString",
@@ -2896,13 +2962,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Account.Actions.ProfileLoadFailed",
+      "value": "Impossibile caricare il profilo. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.Save",
+      "value": "Salva"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SeeDevices",
+      "value": "vedere i dispositivi connessi al tuo account"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SeeNotifications",
+      "value": "vedere le tue impostazioni di notifica"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Account.Actions.SeePrivacy",
       "value": "vedere le tue impostazioni privacy"
     },
     {
       "_": "types.LangPackString",
+      "key": "Account.Actions.SeeStarsBalance",
+      "value": "vedere il tuo saldo stelle"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SeeStarsTransactions",
+      "value": "vedere le tue transazioni di stelle"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SessionsLoadFailed",
+      "value": "Impossibile caricare le sessioni. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SetPhoto",
+      "value": "L'agente vuole impostare %1$@ come foto di %2$@."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Account.Actions.Show",
       "value": "mostra"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.StarsBalanceLoadFailed",
+      "value": "Impossibile caricare il saldo stelle. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.StarsHistoryLoadFailed",
+      "value": "Impossibile caricare la cronologia delle stelle. Riprova."
     },
     {
       "_": "types.LangPackString",
@@ -3191,6 +3307,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccountViewController.Dictator",
+      "value": "Dictator"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccountViewController.Title",
       "value": "Impostazioni"
     },
@@ -3211,6 +3332,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Admin.Actions.AdminRightsRequired",
+      "value": "Cambio: solo amministratori di supergruppi/canali."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Admin.Actions.Change",
       "value": "Cambia"
     },
@@ -3221,13 +3347,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Admin.Actions.HistoryHidden",
+      "value": "I nuovi membri non vedono i messaggi precedenti."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Admin.Actions.HistoryVisibilityChangeFailed",
       "value": "Telegram non ha cambiato chi vede i messaggi precedenti."
     },
     {
       "_": "types.LangPackString",
+      "key": "Admin.Actions.HistoryVisible",
+      "value": "I nuovi membri vedono i messaggi precedenti."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Admin.Actions.PostSignaturesChangeFailed",
       "value": "Telegram non ha cambiato le firme dei post."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.PostsSigned",
+      "value": "I post sono firmati con il nome dell'amministratore."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.PostsUnsigned",
+      "value": "I post non sono firmati."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.RecentActionsLoadFailed",
+      "value": "Impossibile caricare le azioni recenti di “%1$@”. Solo i suoi amministratori possono vederle, e i gruppi base non ne hanno."
     },
     {
       "_": "types.LangPackString",
@@ -4023,8 +4174,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AppIcon.Actions.Change",
+      "value": "Cambia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIcon.Actions.ChangeIcon",
+      "value": "Cambiare l'icona dell'app?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIcon.Actions.IconConfirmation",
+      "value": "L'agente vuole cambiare l'icona di Telegram nel Dock in “%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettings.Actions.Change",
+      "value": "Cambia"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AppSettings.Actions.ChangeSettings",
       "value": "Cambiare le impostazioni?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettings.Actions.SeeSettings",
+      "value": "vedere le impostazioni dell'app"
     },
     {
       "_": "types.LangPackString",
@@ -4103,13 +4279,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Appearance.Actions.Change",
+      "value": "Cambia"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Appearance.Actions.ChangeAppearance",
       "value": "cambiare l'aspetto dell'app"
     },
     {
       "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeChatTheme",
+      "value": "Cambiare il tema della chat?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeEmojiStatus",
+      "value": "cambiare il tuo stato emoji"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Appearance.Actions.ChangeLanguage",
       "value": "Cambiare la lingua di Telegram?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeWallpaper",
+      "value": "Cambiare lo sfondo?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeWallpaperFor",
+      "value": "cambiare lo sfondo%1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChatThemeConfirmation",
+      "value": "L'agente vuole %1$@ in “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ClearEmojiStatus",
+      "value": "rimuovere il tuo stato emoji"
     },
     {
       "_": "types.LangPackString",
@@ -4325,6 +4536,16 @@
       "_": "types.LangPackString",
       "key": "AppearanceSettings.ColorTheme.mojave",
       "value": "Mojave scuro"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceSettings.ColorTheme.monochrome",
+      "value": "Monocromatico"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceSettings.ColorTheme.monochromeDark",
+      "value": "Monocromatico"
     },
     {
       "_": "types.LangPackString",
@@ -20812,7 +21033,7 @@
     {
       "_": "types.LangPackString",
       "key": "EditImage.CanvasController.WeatherLoadFailed",
-      "value": "Telegram non è riuscito a caricare il meteo. Riprova tra un momento."
+      "value": "Impossibile caricare il meteo. Riprova tra un momento."
     },
     {
       "_": "types.LangPackString",
@@ -44163,6 +44384,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Storage.Actions.SettingsLoadFailed",
+      "value": "Impossibile caricare le impostazioni della cache. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Storage.Actions.UsageLoadFailed",
+      "value": "Impossibile caricare l'utilizzo dell'archivio. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Storage.Clear",
       "value": "Cancella %@"
     },
@@ -52264,7 +52495,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.AuthorizedOperation.EncryptFailedInfo",
-      "value": "Non è stato possibile crittografare il commento per questo wallet. Verifica la connessione di rete e riprova."
+      "value": "Impossibile crittografare il commento per questo wallet. Verifica la connessione di rete e riprova."
     },
     {
       "_": "types.LangPackString",
@@ -53533,7 +53764,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.ReceiveController.PurchaseFailedInfo",
-      "value": "Non è stato possibile avviare l'acquisto. Riprova."
+      "value": "Impossibile avviare l'acquisto. Riprova."
     },
     {
       "_": "types.LangPackString",
@@ -54273,7 +54504,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.TransactionController.EncryptFailedInfo",
-      "value": "Non è stato possibile crittografare il commento per questo wallet. Verifica la connessione di rete e riprova."
+      "value": "Impossibile crittografare il commento per questo wallet. Verifica la connessione di rete e riprova."
     },
     {
       "_": "types.LangPackString",
@@ -54835,8 +55066,98 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUI.Integration.SaleActive",
+      "value": "Questo regalo ha già un annuncio attivo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.SaleContract",
+      "value": "Contratto di vendita"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.SellGiftConfirmation",
+      "value": "Vendere **%1$@**\nper **%2$@**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.SubmissionStatusUnknown",
+      "value": "Stato invio sconosciuto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.SubmittedToWallet",
+      "value": "Inviato al wallet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.TooManyAttempts",
+      "value": "Troppi tentativi. Riprova più tardi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.TransactionCreationFailed",
+      "value": "Impossibile preparare la transazione del wallet. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.UseGramEarnings",
+      "value": "Usare i Guadagni in Gram?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WalletBalanceUpdated",
+      "value": "Saldo del wallet aggiornato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WalletCreating",
+      "value": "Il tuo wallet è ancora in fase di creazione. Riprova quando sarà pronto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WalletMayCoverFee",
+      "value": "Il wallet potrebbe coprire il costo di rete."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WalletPayment",
+      "value": "Pagamento wallet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WalletTransfer",
+      "value": "Trasferimento wallet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WalletUnavailable",
+      "value": "Wallet Telegram non è disponibile."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WithdrawForFee",
+      "value": "Ritira per %1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUI.Integration.WithdrawOffer",
       "value": "Ritirare l'offerta?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WithdrawOfferConfirmation",
+      "value": "Ritirare la tua offerta di **%1$@** per **%2$@**?\n\nIl rimborso sarà mostrato dopo la conferma on-chain."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WithdrawalStatusUnknown",
+      "value": "Stato prelievo sconosciuto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WithdrawalSubmitted",
+      "value": "Prelievo inviato"
     },
     {
       "_": "types.LangPackString",
@@ -55894,5 +56215,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2514735
+  "version": 2514739
 }

@@ -1540,6 +1540,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiAlwaysUseLeftChatNotSent",
+      "value": "Hai lasciato la chat durante la riscrittura del messaggio, quindi non è stato inviato."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiAlwaysUseTitle",
       "value": "Usa sempre in questa chat"
     },
@@ -7753,6 +7758,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainInactive",
+      "value": "Questo regalo non è in vendita."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotForSale",
+      "value": "Questo regalo non è più in vendita."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainPrice",
+      "value": "Questo prezzo non è nell'intervallo consentito."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSaleActive",
+      "value": "Questo regalo è già in vendita."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSelfBuy",
+      "value": "Non puoi acquistare il tuo stesso regalo."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStargiftConvertTooOld",
       "value": "Questo regalo non può più essere convertito in stelle"
     },
@@ -9597,8 +9627,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageMakeMessagePublic",
+      "value": "Rendi pubblico il messaggio"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "Inserisci messaggio (opzionale)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePreviewInChat",
+      "value": "Anteprima nella chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePublicHint",
+      "value": "Il tuo nome e il messaggio saranno visibili sul profilo del destinatario. Il destinatario li vede sempre in chat."
     },
     {
       "_": "types.LangPackString",
@@ -9692,6 +9737,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBought",
+      "value": "Hai acquistato {gift}."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainBuyConfirmButton",
       "value": "Acquista"
     },
@@ -9714,6 +9764,16 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainBuySent",
       "value": "Acquisto {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotGiftable",
+      "value": "Questo regalo è ora in vendita su Fragment e non può più essere acquistato per un altro utente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "Il prezzo del regalo è cambiato. Controlla il prezzo aggiornato e conferma di nuovo."
     },
     {
       "_": "types.LangPackString",
@@ -9817,6 +9877,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "Hai già un'offerta attiva per questo regalo. Per modificarla, devi prima ritirarla."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferErrorInactive",
       "value": "Questa offerta non è più attiva."
     },
@@ -9824,6 +9889,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferErrorIntent",
       "value": "Impossibile preparare l’offerta. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "Questo regalo è in vendita. Rimuovilo prima dalla vendita per accettare l'offerta."
     },
     {
       "_": "types.LangPackString",
@@ -9844,6 +9914,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferFailed",
       "value": "L'offerta per {gift} non è stata inviata: la transazione non è riuscita."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFined",
+      "value": "Il costo di ritiro anticipato è stato di {amount}"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -10217,6 +10292,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftRibbonSold",
+      "value": "venduto"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftSavedNumber",
       "value": "#{number}"
     },
@@ -10447,6 +10527,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "Ti servono almeno {amount} nel tuo wallet per acquistare questo regalo."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletChangePriceText",
       "value": "Cambiare il prezzo di **{gift}** in **{amount}**?"
     },
@@ -10462,8 +10547,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletChangeTo",
+      "value": "Cambia in {amount}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletContractFee",
       "value": "Costo contratto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsArrived",
+      "value": "I Gram dai Guadagni in Gram sono nel tuo wallet. Puoi acquistare il regalo adesso."
     },
     {
       "_": "types.LangPackString",
@@ -10472,8 +10567,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletEarningsPending",
+      "value": "I Gram dai Guadagni in Gram stanno arrivando nel tuo wallet. Acquista il regalo quando saranno disponibili."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletEarningsProceed",
       "value": "Procedi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsText",
+      "value": "**{amount}** saranno spostati dai Guadagni in Gram al tuo saldo e usati per acquistare questo regalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsTitle",
+      "value": "Usare i Guadagni in Gram?"
     },
     {
       "_": "types.LangPackString",
@@ -10482,8 +10592,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletFixedHint",
+      "value": "L'acquirente paga questo prezzo più un costo del 2%, e l'intero prezzo va direttamente nel tuo wallet. Il regalo sarà in vendita non appena il contratto di vendita lo riceverà."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedPrice",
+      "value": "Vendi a prezzo fisso"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragment",
+      "value": "Vendi su Fragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "L'acquirente paga questo prezzo su Fragment e il ricavato va direttamente nel tuo wallet."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletListFixedText",
       "value": "Mettere **{gift}** in vendita a prezzo fisso per **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFor",
+      "value": "Metti in vendita per {amount}"
     },
     {
       "_": "types.LangPackString",
@@ -23710,5 +23845,5 @@
       "value": "Il tuo nome"
     }
   ],
-  "version": 406855
+  "version": 406859
 }

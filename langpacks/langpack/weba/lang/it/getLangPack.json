@@ -1540,13 +1540,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorGeneric",
+      "value": "Impossibile riscrivere il messaggio, quindi non è stato inviato. Premi di nuovo Invia per inviarlo così com'è."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorLimit",
+      "value": "Hai raggiunto il limite dell'IA, quindi il messaggio non è stato inviato. Premi di nuovo Invia per inviarlo così com'è."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorNoStyle",
+      "value": "Questo stile non è più disponibile, quindi il messaggio non è stato inviato e lo stile è stato disattivato."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseFooter",
+      "value": "Ogni messaggio che invierai in questa chat sarà riscritto in base a queste impostazioni."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiAlwaysUseLeftChatNotSent",
       "value": "Hai lasciato la chat durante la riscrittura del messaggio, quindi non è stato inviato."
     },
     {
       "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendAsWritten",
+      "value": "Invia come scritto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendLabel",
+      "value": "{label}, editor IA: {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStopRewriting",
+      "value": "Interrompi riscrittura"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStyledLanguage",
+      "value": "{style} {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummary",
+      "value": "→ {value}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryEmoji",
+      "value": "Emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryWithEmoji",
+      "value": "{value} + emoji"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiAlwaysUseTitle",
       "value": "Usa sempre in questa chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTurnOff",
+      "value": "Disattiva {style}"
     },
     {
       "_": "types.LangPackString",
@@ -7758,6 +7818,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainDisabled",
+      "value": "Le vendite a prezzo fisso non sono al momento disponibili."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStarGiftOnchainInactive",
       "value": "Questo regalo non è in vendita."
     },
@@ -7765,6 +7830,11 @@
       "_": "types.LangPackString",
       "key": "ErrorStarGiftOnchainNotForSale",
       "value": "Questo regalo non è più in vendita."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotOwner",
+      "value": "Questo regalo non è nel tuo wallet."
     },
     {
       "_": "types.LangPackString",
@@ -7790,6 +7860,11 @@
       "_": "types.LangPackString",
       "key": "ErrorSubscriptionAlreadyActive",
       "value": "Sei già iscritto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorTransactionCreation",
+      "value": "Impossibile preparare la transazione. Riprova."
     },
     {
       "_": "types.LangPackString",
@@ -7850,6 +7925,11 @@
       "_": "types.LangPackString",
       "key": "ErrorUsersTooMuch",
       "value": "Il numero massimo di utenti è stato superato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorWalletCreating",
+      "value": "Il tuo wallet è ancora in fase di creazione. Riprova tra un momento."
     },
     {
       "_": "types.LangPackString",
@@ -7920,6 +8000,11 @@
       "_": "types.LangPackString",
       "key": "Exposure",
       "value": "Esposizione"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Eyedropper",
+      "value": "Contagocce"
     },
     {
       "_": "types.LangPackString",
@@ -10798,8 +10883,60 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramEarningsWithdraw",
+      "value": "Preleva"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramGiftReceived",
       "value": "Ricarica Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawError",
+      "value": "Si è verificato un errore. Riprova più tardi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNoPassword",
+      "value": "Per prelevare i Gram, imposta prima una password di verifica in due passaggi nella sezione Privacy e sicurezza."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNothing",
+      "value": "Non hai ancora Gram da ritirare."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawOnlyTon",
+      "value": "Puoi prelevare solo Gram nel tuo wallet."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GramWithdrawSent",
+      "one_value": "{amount} Gram inviato",
+      "other_value": "{amount} Gram inviati"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawSentText",
+      "value": "Controlla Denaro nel menu principale."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawText",
+      "value": "I Gram saranno trasferiti nel tuo wallet con custodia autonoma ({settings} → {money})."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GramWithdrawTitle",
+      "one_value": "Preleva {amount} Gram",
+      "other_value": "Preleva {amount} Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawUnavailable",
+      "value": "Il prelievo sul tuo wallet non è ancora disponibile."
     },
     {
       "_": "types.LangPackString",
@@ -18341,6 +18478,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShareYouLocationUnable",
+      "value": "L'app non è riuscita a determinare la tua posizione attuale"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShareYouPhoneNumberTitle",
       "value": "Condividere il tuo numero di telefono?"
     },
@@ -19853,13 +19995,49 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryAlbumsAll",
+      "value": "Tutte le storie"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryAlbumsCount",
+      "one_value": "{count} album",
+      "other_value": "{count} album"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryAllowScreenshots",
       "value": "Consenti screenshot"
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryBlocklistCount",
+      "value": "Le tue storie non saranno mai visibili a {link}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmpty",
+      "value": "{link} che non vedranno mai le tue storie."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmptyLink",
+      "value": "Seleziona persone"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryBlocklistTitle",
       "value": "Nascondi le mie storie a"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBoostsRequired",
+      "value": "Questo canale ha bisogno di altri potenziamenti per pubblicare storie."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCanceledMaybePosted",
+      "value": "La storia annullata potrebbe essere stata pubblicata. Controlla le tue storie."
     },
     {
       "_": "types.LangPackString",
@@ -19908,8 +20086,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryDraftsMenu",
+      "value": "Bozze delle storie"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryEdit",
       "value": "Modifica storia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditLoadFailed",
+      "value": "Impossibile caricare la storia da modificare."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditPrivacy",
+      "value": "Modifica privacy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdited",
+      "value": "Storia aggiornata."
     },
     {
       "_": "types.LangPackString",
@@ -19923,6 +20121,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryFrameHint",
+      "value": "Trascina il file multimediale per spostarlo. Pizzica o scorri con Ctrl per ingrandire."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryHeaderEdited",
       "value": "modificata"
     },
@@ -19930,6 +20133,11 @@
       "_": "types.LangPackString",
       "key": "StoryHideFrom",
       "value": "Nascondi le mie storie a {user}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryInvalidFile",
+      "value": "Spiacenti, nessun file valido trovato."
     },
     {
       "_": "types.LangPackString",
@@ -19970,6 +20178,17 @@
       "other_value": "Conserva la storia sul profilo anche dopo la scadenza tra {count} ore. Si applicano le impostazioni privacy."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryLinkLimit",
+      "one_value": "Puoi aggiungere fino a {count} link a una storia.",
+      "other_value": "Puoi aggiungere fino a {count} link a una storia."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLinkPremium",
+      "value": "I link nelle storie sono disponibili con **Telegram Premium**."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryListArchivedEmptyStateTitle",
       "value": "Nessuna storia archiviata"
@@ -19993,6 +20212,16 @@
       "_": "types.LangPackString",
       "key": "StoryListSavedEmptyStateTitle",
       "value": "Nessuna storia pubblicata"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "Una storia in diretta è già in corso."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMaybePosted",
+      "value": "La storia potrebbe essere stata pubblicata. Controlla le tue storie."
     },
     {
       "_": "types.LangPackString",
@@ -20056,6 +20285,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryMusicLoadFailed",
+      "value": "Impossibile caricare la musica. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMusicUnsupported",
+      "value": "Il tuo browser non può aggiungere musica."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNewAlbum",
       "value": "Nuovo album"
     },
@@ -20071,8 +20310,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryNewAlbumText",
+      "value": "Scegli un nome per il tuo album e inizia ad aggiungervi le tue storie."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNewAlbumTitle",
       "value": "Crea un nuovo album"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewTitle",
+      "value": "Nuova storia"
     },
     {
       "_": "types.LangPackString",
@@ -20092,8 +20341,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryPost",
+      "value": "Pubblica storia"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryPostAs",
       "value": "Pubblica storia come"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPosted",
+      "value": "Storia pubblicata."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPreparingVideo",
+      "value": "Preparo il video..."
     },
     {
       "_": "types.LangPackString",
@@ -20178,9 +20442,30 @@
       "value": "Invia la reazione come messaggio privato"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryReactionsLimit",
+      "one_value": "Puoi aggiungere fino a {count} reazione a una storia.",
+      "other_value": "Puoi aggiungere fino a {count} reazioni a una storia."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryReactionsLimitPremium",
+      "value": "Abbonati a **Telegram Premium** per aggiungere più reazioni a una storia."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryRepliesLockedButton",
       "value": "Sblocca"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepost",
+      "value": "Ripubblica storia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepostToStory",
+      "value": "Ripubblica nella storia"
     },
     {
       "_": "types.LangPackString",
@@ -20284,6 +20569,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryUploadFailed",
+      "value": "Impossibile caricare la storia."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadFailedWithReason",
+      "value": "Impossibile caricare la storia. ({error})"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadRetry",
+      "value": "Riprova"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVideoUnsupported",
+      "value": "Il tuo browser non può elaborare il video."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "Nessuna visualizzazione trovata"
     },
@@ -20291,6 +20596,56 @@
       "_": "types.LangPackString",
       "key": "StoryViewListNotFullyRecorded",
       "value": "Nessuna informazione sulle altre visualizzazioni registrata."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVolumeUnsupported",
+      "value": "Il tuo browser non può modificare il volume del video."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWeatherFailed",
+      "value": "Impossibile caricare il meteo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetChangeReaction",
+      "value": "Cambia reazione"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetFlip",
+      "value": "Inverti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLink",
+      "value": "Link"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLinkPlaceholder",
+      "value": "Inserisci un link"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetOpaque",
+      "value": "Opaco"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetReaction",
+      "value": "Reazione"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetSemiTransparent",
+      "value": "Semitrasparente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetWeather",
+      "value": "Meteo"
     },
     {
       "_": "types.LangPackString",
@@ -22159,6 +22514,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletCollectibleOnCard",
+      "value": "Sulla carta"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletCollectibleOnSale",
       "value": "Questo collezionabile è in vendita. Rimuovilo dalla vendita per trasferirlo."
     },
@@ -22716,6 +23076,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletGiftOfferAcceptedFor",
+      "value": "Offerta accettata per {amount}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletGiftOfferCancelled",
       "value": "Offerta annullata"
     },
@@ -22728,6 +23093,11 @@
       "_": "types.LangPackString",
       "key": "WalletGiftOfferExpired",
       "value": "Offerta scaduta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferSent",
+      "value": "Offerta inviata"
     },
     {
       "_": "types.LangPackString",
@@ -22756,8 +23126,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletGiftRepriced",
+      "value": "Prezzo modificato da {from} a {to}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletGiftSold",
       "value": "Venduto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSoldFor",
+      "value": "Venduto per {amount}"
     },
     {
       "_": "types.LangPackString",
@@ -23845,5 +24225,5 @@
       "value": "Il tuo nome"
     }
   ],
-  "version": 406859
+  "version": 406921
 }

@@ -24826,6 +24826,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.DidnTResolveToAChatOrBotItMay",
+      "value": "@%1$@ non corrisponde a una chat o a un bot: potrebbe non esistere o Telegram sta limitando la ricerca degli username al momento. Non è stato aperto nulla."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.DownloadAFileFrom",
       "value": "scaricare un file da \"%1$@\""
     },
@@ -24841,6 +24846,22 @@
       "other_value": "%1$d ore"
     },
     {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.MessageDidnTLoadFromTelegramTryAgain",
+      "value": "Impossibile caricare il messaggio %1$d da Telegram. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.MessageIsnTInItWasDeletedOrThisAccount",
+      "value": "Il messaggio %1$d non è in “%2$@”: è stato eliminato o questo account non può vederlo."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LocalAgent.EngineActions.MissingMessages",
+      "one_value": "Questo messaggio non è in “%1$@”: è stato eliminato o l'id è errato.",
+      "other_value": "Nessuno di questi messaggi è in “%1$@”: sono stati eliminati o gli id sono errati."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "LocalAgent.EngineActions.Months",
       "one_value": "%1$d mese",
@@ -24854,7 +24875,7 @@
     {
       "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.NothingIsSentUntilYouTapSend",
-      "value": ". Nulla viene inviato finché non tocchi Invia."
+      "value": ". Nulla è inviato finché non tocchi Invia."
     },
     {
       "_": "types.LangPackString",
@@ -24950,6 +24971,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SendAStickerTo",
+      "value": "L'agente vuole inviare uno sticker %1$@ a “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.SendATo",
       "value": "L'agente vuole inviare %1$@ a “%2$@”:\n\n%3$@\n%4$@"
     },
@@ -24970,8 +24996,94 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SentToTelegramCurrentScreenShowsWhatOpened",
+      "value": "Inviato a Telegram; current_screen mostra cosa si è aperto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SetTheUsernameOfTo",
+      "value": "L'agente vuole impostare l'username di %1$@ su @%2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ShownAbove",
+      "value": "%1$@ (%2$@), mostrato sopra,"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.StartACallWith",
+      "value": "L'agente vuole avviare una chiamata %1$@ con %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TelegramCouldnTOpenTheLink",
+      "value": "Telegram non è riuscito ad aprire il link"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ThatMessageWasnTFoundIn",
+      "value": "Quel messaggio non è stato trovato in “%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TheGroupsInCommonDidnTLoadTryAgain",
+      "value": "Impossibile caricare i gruppi in comune. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TheMessagesDidnTLoadTryAgain",
+      "value": "Impossibile caricare i messaggi. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ThoseMessagesHaveNoTextToTranslate",
+      "value": "Questi messaggi non hanno testo da tradurre."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TranslateAText",
+      "value": "tradurre un testo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TranslateMessagesIn",
+      "value": "tradurre messaggi in “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TranslationDidnTAnswerTryAgain",
+      "value": "La traduzione non ha risposto. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.Video",
       "value": "video"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.VideoCall",
+      "value": "Videochiamare?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Voice",
+      "value": "vocale"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.VoteInAPollIn",
+      "value": "votare a un sondaggio in “%1$@”"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LocalAgent.EngineActions.Weeks",
+      "one_value": "%1$d settimana",
+      "other_value": "%1$d settimane"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.WithThisCaption",
+      "value": " con questa didascalia:\n\n%1$@"
     },
     {
       "_": "types.LangPackString",
@@ -52716,5 +52828,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2513108
+  "version": 2513116
 }

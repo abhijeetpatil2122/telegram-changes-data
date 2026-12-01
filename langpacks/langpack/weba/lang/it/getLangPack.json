@@ -212,6 +212,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInvite",
+      "value": "{user} ti ha invitato in questo bot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionBotInviteUnknown",
+      "value": "Sei stato invitato in questo bot"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionChangeCreator",
       "value": "{from} ha trasferito la proprietà del gruppo a {user}."
     },
@@ -927,6 +937,11 @@
       "_": "types.LangPackString",
       "key": "ActionSharingStillDisabled",
       "value": "La condivisione in questa chat è ancora disattivata"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionStarGiftAssignedSelf",
+      "value": "Hai iniziato a mostrare {gift} sulla tua pagina del profilo Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -3597,6 +3612,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStarted",
+      "value": "**{user}** ha già una chat con **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStartedMany",
+      "value": "Questi utenti hanno già una chat con **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotInviteButton",
       "value": "Invita"
     },
@@ -3604,6 +3629,11 @@
       "_": "types.LangPackString",
       "key": "BotInviteDone",
       "value": "**{user}** è stato invitato su **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteFailed",
+      "value": "Spiacenti, non puoi invitare questi utenti su **{bot}**."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -3640,6 +3670,16 @@
       "_": "types.LangPackString",
       "key": "BotInviteSentMany",
       "value": "Inviti inviati."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteTitle",
+      "value": "Invita su {bot}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteToBot",
+      "value": "Invita nel bot"
     },
     {
       "_": "types.LangPackString",
@@ -8044,6 +8084,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsText",
+      "value": "Le chat con nuovi messaggi appariranno qui."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContacts",
       "value": "Non contatti"
     },
@@ -10151,6 +10196,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "Metto in vendita {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "{gift} è ora in vendita per {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "La transazione per {gift} non è riuscita."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "Trasferisci a un utente"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletUnlistFragmentText",
       "value": "Il regalo sarà rimosso dalla vendita su Fragment e rimarrà nel tuo wallet."
     },
@@ -11304,9 +11369,33 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiringFinal",
+      "one_value": "Spiacenti, non puoi pubblicare più di **{count}** storia ogni **24** ore.",
+      "other_value": "Spiacenti, non puoi pubblicare più di **{count}** storie ogni **24** ore."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthly",
+      "one_value": "Puoi pubblicare **{count}** storia al mese. Abbonati a **Telegram Premium** per aumentare questo limite.",
+      "other_value": "Puoi pubblicare **{count}** storie al mese. Abbonati a **Telegram Premium** per aumentare questo limite."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthlyFinal",
+      "one_value": "Spiacenti, non puoi pubblicare più di **{count}** storia al mese.",
+      "other_value": "Spiacenti, non puoi pubblicare più di **{count}** storie al mese."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "LimitReachedStoriesWeekly",
       "one_value": "Puoi pubblicare **{count}** storia a settimana. Abbonati a **Telegram Premium** per aumentare questo limite.",
       "other_value": "Puoi pubblicare **{count}** storie a settimana. Abbonati a **Telegram Premium** per aumentare questo limite."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeeklyFinal",
+      "one_value": "Spiacenti, non puoi pubblicare più di **{count}** storia a settimana.",
+      "other_value": "Spiacenti, non puoi pubblicare più di **{count}** storie a settimana."
     },
     {
       "_": "types.LangPackString",
@@ -12956,6 +13045,11 @@
       "other_value": "{count} notifiche"
     },
     {
+      "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "Il costo per i messaggi è cambiato. Riprova."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "PaidMessageTransaction",
       "one_value": "Costo per {count} messaggio",
@@ -13126,6 +13220,21 @@
       "_": "types.LangPackString",
       "key": "PasscodePasskeyUnsupported",
       "value": "Il tuo dispositivo o browser non supporta lo sblocco tramite passkey."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthHigh",
+      "value": "Sicurezza: alta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthLow",
+      "value": "Sicurezza: bassa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthMedium",
+      "value": "Sicurezza: media"
     },
     {
       "_": "types.LangPackString",
@@ -14906,6 +15015,16 @@
       "key": "ProfileBirthdayValueAge",
       "one_value": "{date} ({age} anno)",
       "other_value": "{date} ({age} anni)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "Proprietario attuale del bot: {owner}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotInvitedBy",
+      "value": "Invitato da: {user}"
     },
     {
       "_": "types.LangPackString",
@@ -21190,6 +21309,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ViewButtonBotInvite",
+      "value": "INVITA NEL BOT"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ViewButtonChannel",
       "value": "APRI CANALE"
     },
@@ -23250,5 +23374,5 @@
       "value": "Il tuo nome"
     }
   ],
-  "version": 406826
+  "version": 406834
 }

@@ -212,6 +212,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInvite",
+      "value": "{user} vous a invité sur ce bot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionBotInviteUnknown",
+      "value": "Vous avez été invité sur ce bot"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionChangeCreator",
       "value": "{from} a transféré la propriété du groupe à {user}."
     },
@@ -930,6 +940,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionStarGiftAssignedSelf",
+      "value": "Vous avez commencé à afficher {gift} sur votre page de profil Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionStarGiftAuctionBought",
       "value": "Vous avez acheté ce cadeau aux enchères pour {cost}."
     },
@@ -1522,6 +1537,76 @@
       "_": "types.LangPackString",
       "key": "Adjust",
       "value": "Ajuster"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorGeneric",
+      "value": "Impossible de réécrire le message, il n'a donc pas été envoyé. Appuyez à nouveau sur Envoyer pour l'envoyer tel quel."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorLimit",
+      "value": "Vous avez atteint la limite IA, le message n'a donc pas été envoyé. Appuyez à nouveau sur Envoyer pour l'envoyer tel quel."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorNoStyle",
+      "value": "Ce style n'est plus disponible, le message n'a donc pas été envoyé et le style a été désactivé."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseFooter",
+      "value": "Chaque message que vous envoyez dans cet échange sera réécrit avec ces paramètres."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseLeftChatNotSent",
+      "value": "Vous avez quitté l'échange durant la réécriture du message, il n'a donc pas été envoyé."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendAsWritten",
+      "value": "Envoyer tel qu'écrit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendLabel",
+      "value": "{label}, éditeur IA : {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStopRewriting",
+      "value": "Arrêtez de réécrire"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStyledLanguage",
+      "value": "{style} {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummary",
+      "value": "→ {value}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryEmoji",
+      "value": "Emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryWithEmoji",
+      "value": "{value} + emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTitle",
+      "value": "Toujours utiliser dans cet échange"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTurnOff",
+      "value": "Désactiver {style}"
     },
     {
       "_": "types.LangPackString",
@@ -3589,6 +3674,77 @@
       "_": "types.LangPackString",
       "key": "BotInfoTitle",
       "value": "Que peut faire ce bot ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStarted",
+      "value": "**{user}** a déjà un échange avec **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStartedMany",
+      "value": "Ces utilisateurs ont déjà un échange avec **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteButton",
+      "value": "Inviter"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteDone",
+      "value": "**{user}** a été invité sur **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteFailed",
+      "value": "Désolé, vous ne pouvez pas inviter ces utilisateurs sur **{bot}**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotInviteLimit",
+      "one_value": "Vous pouvez sélectionner un maximum de {count} utilisateur.",
+      "other_value": "Vous pouvez sélectionner un maximum de {count} utilisateurs."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteNotOwner",
+      "value": "Seul le propriétaire du **{bot}** peut y inviter des utilisateurs."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneText",
+      "value": "**{user}** vous a invité sur ce bot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneTextOwner",
+      "value": "**{user}** vous a invité sur ce bot appartenant à **{owner}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportConfirm",
+      "value": "Voulez-vous vraiment signaler **{user}**, qui vous a invité sur ce bot, pour spam ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportSpam",
+      "value": "Signaler un spam"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteSentMany",
+      "value": "Invitations envoyées."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteTitle",
+      "value": "Inviter à {bot}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteToBot",
+      "value": "Inviter au bot"
     },
     {
       "_": "types.LangPackString",
@@ -7662,6 +7818,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainDisabled",
+      "value": "Les ventes à prix fixe ne sont actuellement pas disponibles."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainInactive",
+      "value": "Ce cadeau n'est pas en vente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotForSale",
+      "value": "Ce cadeau n'est plus en vente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotOwner",
+      "value": "Ce cadeau n'est pas dans votre portefeuille."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainPrice",
+      "value": "Ce prix est en dehors de la fourchette autorisée."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSaleActive",
+      "value": "Ce cadeau est déjà en vente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSelfBuy",
+      "value": "Vous ne pouvez pas acheter votre propre cadeau."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStargiftConvertTooOld",
       "value": "Ce cadeau ne peut plus être converti en étoiles"
     },
@@ -7669,6 +7860,11 @@
       "_": "types.LangPackString",
       "key": "ErrorSubscriptionAlreadyActive",
       "value": "Vous êtes déjà abonné"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorTransactionCreation",
+      "value": "Impossible de préparer la transaction. Veuillez réessayer."
     },
     {
       "_": "types.LangPackString",
@@ -7729,6 +7925,11 @@
       "_": "types.LangPackString",
       "key": "ErrorUsersTooMuch",
       "value": "Le nombre maximal d'utilisateurs a été dépassé"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorWalletCreating",
+      "value": "Votre portefeuille est toujours en cours de création. Veuillez réessayer dans un instant."
     },
     {
       "_": "types.LangPackString",
@@ -7799,6 +8000,11 @@
       "_": "types.LangPackString",
       "key": "Exposure",
       "value": "Exposition"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Eyedropper",
+      "value": "Pipette"
     },
     {
       "_": "types.LangPackString",
@@ -7988,6 +8194,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChats",
+      "value": "Aucun échange non lues"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsText",
+      "value": "Les échanges avec de nouveaux messages apparaîtront ici."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContacts",
       "value": "Non-contacts"
     },
@@ -8005,6 +8221,21 @@
       "_": "types.LangPackString",
       "key": "FilterShare",
       "value": "Partager"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowAllChats",
+      "value": "Afficher tous les échanges"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowUnread",
+      "value": "Afficher les non lus"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterUnreadChatsShown",
+      "value": "Seules les non lus sont affichés"
     },
     {
       "_": "types.LangPackString",
@@ -9471,8 +9702,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageAddHint",
+      "value": "Ajouter un message… "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageHint",
+      "value": "Votre message…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageMakeMessagePublic",
+      "value": "Rendre le message public"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "Saisir un message (optionnel)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePreviewInChat",
+      "value": "Aperçu dans l'échange"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePublicHint",
+      "value": "Votre nom et message seront visibles sur le profil du destinataire. Le destinataire les voit toujours dans l'échange."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageSendNow",
+      "value": "Envoyer maintenant"
     },
     {
       "_": "types.LangPackString",
@@ -9558,6 +9819,382 @@
       "_": "types.LangPackString",
       "key": "GiftOfferRejectTitle",
       "value": "Rejeter l'offre"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBought",
+      "value": "Vous avez acheté {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmButton",
+      "value": "Acheter"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmText",
+      "value": "Acheter **{gift}** sur Fragment pour **{amount}** ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTextFixed",
+      "value": "Acheter **{gift}** pour **{amount}** ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTitle",
+      "value": "Confirmer l'achat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "Achat de {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotGiftable",
+      "value": "Ce cadeau est en vente sur Fragment et ne peut plus être acheté pour un autre utilisateur."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "Le prix du cadeau a changé. Vérifiez le nouveau prix et confirmez à nouveau."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptPending",
+      "value": "Vous avez accepté cette offre. La vente est en cours de finalisation."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedBuyer",
+      "value": "Votre offre de {amount} pour {gift} a été acceptée"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedOwner",
+      "value": "Vous avez accepté l'offre"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAccepting",
+      "value": "Vente de {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "Saisissez le nombre de grammes que vous souhaitez offrir pour **{gift}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountLabel",
+      "value": "Grams à offrir"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferBalance",
+      "value": "Solde : {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButton",
+      "value": "Offre {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButtonEmpty",
+      "value": "Offre"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "Voulez-vous faire cette offre pour **{gift}** ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmTitle",
+      "value": "Confirmer l'offre"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDecline",
+      "value": "Refuser"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineText",
+      "value": "Refuser l'offre de **{amount}** pour **{gift}** ? Les Grams seront restitués à l'acheteur."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineTitle",
+      "value": "Refuser l'offre"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclined",
+      "value": "Offre refusée."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedBuyer",
+      "value": "Votre offre de {amount} pour {gift} a été refusée."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedOwner",
+      "value": "Vous avez refusé l'offre"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeposit",
+      "value": "Déposer des fonds"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDuration",
+      "value": "Durée de l'offre"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "Choisissez combien de temps le propriétaire à pout accepter votre offre. À son expiration, vos Grams seront automatiquement remboursés."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "Vous avez déjà une offre active pour ce cadeau. Pour la modifier, retirez-la d'abord."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorInactive",
+      "value": "Cette offre n'est plus active."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorIntent",
+      "value": "Je n'ai pas pu préparer l'offre. Veuillez réessayer."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "Ce cadeau est en vente. Retirez-le d’abord de la vente pour accepter l’offre."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredBuyer",
+      "value": "Votre offre de {amount} pour {gift} a expiré"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredOwner",
+      "value": "L'offre de {amount} pour {gift} a expiré"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiresIn",
+      "value": "L'offre expire dans {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFailed",
+      "value": "L’offre pour {gift} n’a pas été faite : la transaction a échoué."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFined",
+      "value": "Les frais de retrait anticipé s'élevaient à {amount}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GiftOnchainOfferHours",
+      "one_value": "{count} heure",
+      "other_value": "{count} heures"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncoming",
+      "value": "On vous a offert {amount} pour {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncomingFiat",
+      "value": "On vous a offert {amount} ({fiat}) pour {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferMenu",
+      "value": "Proposer d'acheter"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoFunds",
+      "value": "Fonds insuffisants."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOutgoing",
+      "value": "Vous avez offert {amount} pour {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "Si le vendeur refuse votre offre ou si celle-ci expire, vos Grams vous seront automatiquement restitués."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefunded",
+      "value": "{amount} reversés sur votre portefeuille"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferReview",
+      "value": "Consulter"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowExpires",
+      "value": "L'offre expire"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowFee",
+      "value": "Frais de plateforme"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYouPay",
+      "value": "Vous payez"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYourOffer",
+      "value": "Votre offre"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellButton",
+      "value": "Vendre"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellFailed",
+      "value": "{gift} n'a pas été vendu : la transaction a échoué"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellText",
+      "value": "Vendre **{gift}** pour **{amount}** ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellTitle",
+      "value": "Confirmer la vente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentText",
+      "value": "{amount} gardé jusqu'à {date}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentTitle",
+      "value": "Offre envoyée"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSoldOwner",
+      "value": "Vous avez vendu {gift} pour {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusCancelling",
+      "value": "L’offre est retirée…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpired",
+      "value": "L'offre a expirée."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpiring",
+      "value": "L’offre expire…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusSettled",
+      "value": "La vente est en cours de finalisation…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusWithdrawn",
+      "value": "L'offre a été retirée."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTitle",
+      "value": "Proposition d'achat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "L'offre est trop élevée. L'offre maximale pour **{gift}** est de **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "L'offre est trop basse. L'offre minimale pour **{gift}** est de **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdraw",
+      "value": "Retirer"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "L'offre de pour {gift} n'a pas été retirée : la transaction a échoué."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "Un retrait anticipé coûte environ  **{fine}**.\n\nUn montant d'environ **{amount}** vous sera remboursé."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFor",
+      "value": "Retirer pour {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "Environ **{amount}** vous sera restitué."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawTitle",
+      "value": "Retirer l'offre ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "Retrait de votre offre…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnBuyer",
+      "value": "Vous avez retiré votre offre de {amount} pour {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnOwner",
+      "value": "L'offre de {amount} pour {gift} a été retirée"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainRowYouReceive",
+      "value": "Vous recevez"
     },
     {
       "_": "types.LangPackString",
@@ -9700,6 +10337,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftResaleFilterForStars",
+      "value": "Pour des étoiles"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterForTon",
+      "value": "Pour des Grams"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterFromFragment",
+      "value": "Depuis Fragment"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftResaleStarsOnly",
       "value": "Afficher uniquement les offres en étoiles"
     },
@@ -9722,6 +10374,11 @@
       "_": "types.LangPackString",
       "key": "GiftRibbonSale",
       "value": "en vente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftRibbonSold",
+      "value": "vendu"
     },
     {
       "_": "types.LangPackString",
@@ -9955,6 +10612,181 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "Vous devez avoir au moins {amount} dans votre portefeuille pour acheter ce cadeau."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceText",
+      "value": "Changer le prix de **{gift}** en **{amount}** ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceTitle",
+      "value": "Modifier le prix"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceUnlist",
+      "value": "Pour modifier le prix, retirez d'abord le cadeau, puis remettez-le en vente au nouveau prix."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangeTo",
+      "value": "Remplacer par {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletContractFee",
+      "value": "Frais de contrat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsArrived",
+      "value": "Les Grams de vos gains Gram sont dans votre portefeuille. Vous pouvez acheter le cadeau maintenant."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsMoving",
+      "value": "Transfert de Grams de vos gains Grams vers votre portefeuille…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsPending",
+      "value": "Les Grams de vos gains Gram sont en route vers votre portefeuille. Achetez le cadeau a leur arrivé."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsProceed",
+      "value": "Continuer"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsText",
+      "value": "**{amount}** à transféré de vos gains Gram vers votre solde et utilisé pour acheter ce cadeau."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsTitle",
+      "value": "Utiliser les gains Gram ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFeeHint",
+      "value": "Vous devez avoir au moins {amount} dans votre portefeuille pour payer les frais de réseau pour cette action."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedHint",
+      "value": "L'acheteur paie ce prix plus des frais de 2 %, la totalité du prix va directement dans votre portefeuille. Le cadeau est mis en vente dès sa réception dans le contrat de vente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedPrice",
+      "value": "Vendre à prix fixe"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragment",
+      "value": "Vendre sur Fragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "L'acheteur paie ce prix sur Fragment, les bénéfices vont directement dans votre portefeuille."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFixedText",
+      "value": "Mettre **{gift}** en vente à un prix fixe pour **{amount}** ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFor",
+      "value": "Vendre pour {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFragmentText",
+      "value": "Mettre **{gift}** en vente sur Fragment pour **{amount}** ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListTitle",
+      "value": "Mettre en vente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "Mise en vente de {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListingFragment",
+      "value": "Mise en vente de {gift} sur Fragment…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletNotEnoughTitle",
+      "value": "Pas assez de Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletRepricing",
+      "value": "Modification du prix de {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "{gift} est en vente pour {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "La transaction pour {gift} a échoué."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTopUp",
+      "value": "Recharger"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferHint",
+      "value": "Vous devez avoir au moins {amount} pour transférer le cadeau."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "Transférer à l'utilisateur"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferring",
+      "value": "Transfert de {gift} à {peer}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistFragmentText",
+      "value": "Le cadeau sera retiré de la vente sur Fragment et restera dans votre portefeuille."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistText",
+      "value": "Le cadeau sera retiré de la vente et restera dans votre portefeuille."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistTitle",
+      "value": "Retirer {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlisting",
+      "value": "Retrait de {gift} de la vente…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWasNotFound",
       "value": "Cadeau introuvable"
     },
@@ -10051,8 +10883,60 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramEarningsWithdraw",
+      "value": "Retirer"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramGiftReceived",
       "value": "Recharge Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawError",
+      "value": "Une erreur s'est produite. Veuillez réessayer plus tard."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNoPassword",
+      "value": "Pour retirer des Grams, configurez d'abord un mot de passe de double authentification dans confidentialité et sécurité."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNothing",
+      "value": "Vous n'avez pas encore de Grams à retirer."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawOnlyTon",
+      "value": "Seuls les Grams peuvent être retirés sur votre portefeuille."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GramWithdrawSent",
+      "one_value": "{amount} Gram envoyé",
+      "other_value": "{amount} Gram envoyés"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawSentText",
+      "value": "Vérifiez Argent dans le menu principal."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawText",
+      "value": "Les Grams iront dans votre portefeuille auto-dépositaire ({settings} → {money})."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GramWithdrawTitle",
+      "one_value": "Retirer {amount} Gram",
+      "other_value": "Retirer {amount} Grams"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawUnavailable",
+      "value": "Retirer vers votre portefeuille n’est pas encore disponible."
     },
     {
       "_": "types.LangPackString",
@@ -11084,6 +11968,42 @@
       "_": "types.LangPackString",
       "key": "LimitReachedSharedFoldersPremium",
       "value": "Vous ne pouvez avoir que {limit} dossiers partageables. Essayez de supprimer un dossier partageable."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiring",
+      "one_value": "Vous pouvez publier **{count}** story en **24** heures. Abonnez-vous à **Telegram Premium** pour augmenter cette limite.",
+      "other_value": "Vous pouvez publier **{count}** stories en **24** heures. Abonnez-vous à **Telegram Premium** pour augmenter cette limite."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiringFinal",
+      "one_value": "Désolé, vous ne pouvez pas publier plus de **{count}** story en **24** heures.",
+      "other_value": "Désolé, vous ne pouvez pas publier plus de **{count}** stories en **24** heures."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthly",
+      "one_value": "Vous pouvez publier **{count}** story par mois. Abonnez-vous à **Telegram Premium** pour augmenter cette limite.",
+      "other_value": "Vous pouvez publier **{count}** stories par mois. Abonnez-vous à **Telegram Premium** pour augmenter cette limite."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthlyFinal",
+      "one_value": "Désolé, vous ne pouvez pas publier plus de **{count}** story par mois.",
+      "other_value": "Désolé, vous ne pouvez pas publier plus de **{count}** stories par mois."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeekly",
+      "one_value": "Vous pouvez publier **{count}** story par semaine. Abonnez-vous à **Telegram Premium** pour augmenter cette limite.",
+      "other_value": "Vous pouvez publier **{count}** stories par semaine. Abonnez-vous à **Telegram Premium** pour augmenter cette limite."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeeklyFinal",
+      "one_value": "Désolé, vous ne pouvez pas publier plus de **{count}** story par semaine.",
+      "other_value": "Désolé, vous ne pouvez pas publier plus de **{count}** stories par semaine."
     },
     {
       "_": "types.LangPackString",
@@ -12733,6 +13653,11 @@
       "other_value": "{count} notifications"
     },
     {
+      "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "Les frais des messages ont changé. Veuillez réessayer."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "PaidMessageTransaction",
       "one_value": "Frais pour {count} message",
@@ -12903,6 +13828,21 @@
       "_": "types.LangPackString",
       "key": "PasscodePasskeyUnsupported",
       "value": "Votre appareil ou navigateur ne prend pas en charge le déverrouillage par clé d'accès."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthHigh",
+      "value": "Complexité : élevé"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthLow",
+      "value": "Complexité : faible"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthMedium",
+      "value": "Complexité : moyenne"
     },
     {
       "_": "types.LangPackString",
@@ -14243,6 +15183,30 @@
       "other_value": "{count}-mois"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumFiles",
+      "one_value": "{count} fichier",
+      "other_value": "{count} fichiers"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumMusic",
+      "one_value": "{count} fichier audio",
+      "other_value": "{count} fichiers audio"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumPhotos",
+      "one_value": "{count} photo",
+      "other_value": "{count} photos"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumVideos",
+      "one_value": "{count} vidéo",
+      "other_value": "{count} vidéos"
+    },
+    {
       "_": "types.LangPackString",
       "key": "PreviewDeletePhoto",
       "value": "Supprimer la photo"
@@ -14257,6 +15221,16 @@
       "key": "PreviewForwardedMessage",
       "one_value": "Message transféré",
       "other_value": "{count} messages transférés"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructPhoto",
+      "value": "Photo autodestructrice"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructVideo",
+      "value": "Vidéo autodestructrice"
     },
     {
       "_": "types.LangPackString",
@@ -14649,6 +15623,16 @@
       "key": "ProfileBirthdayValueAge",
       "one_value": "{date} ({age} ans)",
       "other_value": "{date} ({age} ans)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "Propriétaire actuel du bot : {owner}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotInvitedBy",
+      "value": "Invité par : {user}"
     },
     {
       "_": "types.LangPackString",
@@ -17284,6 +18268,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SettingsPerformanceGlassEffect",
+      "value": "Effet verre"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SettingsPerformanceGranularTitle",
       "value": "Processus intenses en ressources"
     },
@@ -17486,6 +18475,11 @@
       "_": "types.LangPackString",
       "key": "ShareWith",
       "value": "Partager avec"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShareYouLocationUnable",
+      "value": "L'application n'a pas pu déterminer votre position actuelle"
     },
     {
       "_": "types.LangPackString",
@@ -18996,6 +19990,57 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryAdd",
+      "value": "Ajouter une story"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAlbumsAll",
+      "value": "Toutes les stories"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryAlbumsCount",
+      "one_value": "{count} Album",
+      "other_value": "{count} Albums"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAllowScreenshots",
+      "value": "Autoriser les captures d'écran"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistCount",
+      "value": "{link} ne verrons jamais vos stories."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmpty",
+      "value": "{link} qui ne verrons jamais vos histoires."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmptyLink",
+      "value": "Sélectionner des personnes"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistTitle",
+      "value": "Cacher mes stories pour"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBoostsRequired",
+      "value": "Ce canal a besoin de plus de boost pour publier des stories."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCanceledMaybePosted",
+      "value": "la story annulée a peut-être été publiée. Vérifiez vos stories."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryCloseFriendsHint",
       "value": "Vous voyez cette story car **{user}** vous a ajouté à sa liste d'amis proches."
     },
@@ -19011,8 +20056,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryDeleteDraft",
+      "value": "Supprimer le brouillon"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftFailed",
+      "value": "Impossible d'enregistrer le brouillon."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftLost",
+      "value": "Le média brouillon n'a pas pu être chargé."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftSaved",
+      "value": "Brouillon enregistré"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDrafts",
+      "value": "Brouillons"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsEmpty",
+      "value": "Pas encore de brouillon"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsMenu",
+      "value": "Brouillons de story"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdit",
+      "value": "Modifier la story"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditLoadFailed",
+      "value": "Impossible de charger la story à modifier."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditPrivacy",
+      "value": "Modifier la confidentialité"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdited",
+      "value": "Story mise à jour."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEntitiesPremium",
+      "value": "Seuls les abonnés Telegram Premium peuvent utiliser le formatage dans les légendes des stories."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryExpiredSubtitle",
       "value": "Cette story a expiré."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryFrameHint",
+      "value": "Glissez le média pour le déplacer. Pincez ou défilez avec Ctrl pour zoomer."
     },
     {
       "_": "types.LangPackString",
@@ -19026,14 +20136,57 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryInvalidFile",
+      "value": "Désolé, aucun fichier valide trouvé."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryKeep",
       "value": "Garder sur mon profil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepChannel",
+      "value": "Publier sur la page du canal"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryKeepChannelInfo",
+      "one_value": "Conserver cette story sur la page du canal même après son expiration dans {count} heure.",
+      "other_value": "Conserver cette story sur la page du canal même après son expiration dans {count} heures."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepDraft",
+      "value": "Conserver le brouillon "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepGroup",
+      "value": "Publier sur la page du groupe"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryKeepGroupInfo",
+      "one_value": "Garder cette story sur la page du groupe même après son expiration dans {count} heure.",
+      "other_value": "Garder cette story sur la page du groupe même après son expiration dans {count} heures."
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "StoryKeepInfo",
       "one_value": "Conserver cette story sur votre profil même après expiration dans {count} heure. Les paramètres de confidentialité s'appliqueront.",
       "other_value": "Conserver cette story sur votre profil même après expiration dans {count} heures. Les paramètres de confidentialité s'appliqueront."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryLinkLimit",
+      "one_value": "Vous pouvez ajouter jusqu'à {count} lien à une story.",
+      "other_value": "Vous pouvez ajouter jusqu'à {count} liens à une story."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLinkPremium",
+      "value": "Les liens dans les stories sont disponibles avec **Telegram Premium**."
     },
     {
       "_": "types.LangPackString",
@@ -19059,6 +20212,31 @@
       "_": "types.LangPackString",
       "key": "StoryListSavedEmptyStateTitle",
       "value": "Aucune story publiée"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "Une story en direct est déjà diffusée."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMaybePosted",
+      "value": "la story a peut-être été publiée. Vérifiez vos stories."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenProceed",
+      "value": "Poursuivre quand même"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenText",
+      "value": "Les paramètres de confidentialité de votre story empêcheront certains utilisateurs que vous avez tagués ({users}) de la consulter."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenTitle",
+      "value": "Restrictions de confidentialité"
     },
     {
       "_": "types.LangPackString",
@@ -19107,8 +20285,79 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryMusicLoadFailed",
+      "value": "Impossible de charger la musique. Veuillez réessayer."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMusicUnsupported",
+      "value": "Votre navigateur ne peut pas ajouter de musique."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbum",
+      "value": "Nouvel album"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumCreate",
+      "value": "Créer"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumPlaceholder",
+      "value": "Titre"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumText",
+      "value": "Choisissez un nom pour votre album et ajoutez-y vos stories."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumTitle",
+      "value": "Créer un nouvel album"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewTitle",
+      "value": "Nouvelle story"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNotFound",
       "value": "Cette story n'est plus disponible"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPeriodHint",
+      "value": "Choisissez la durée de visibilité de la story."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryPeriodPremium",
+      "one_value": "Abonnez-vous à **Telegram Premium** pour que vos stories disparaissent au bout de {count} heure.",
+      "other_value": "Abonnez-vous à **Telegram Premium** pour que vos stories disparaissent au bout de {count} heures."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPost",
+      "value": "Publier une story"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPostAs",
+      "value": "Publier la story en tant que"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPosted",
+      "value": "Story publiée."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPreparingVideo",
+      "value": "Préparation de la vidéo..."
     },
     {
       "_": "types.LangPackString",
@@ -19134,6 +20383,11 @@
       "_": "types.LangPackString",
       "key": "StoryPrivacyButtonSave",
       "value": "Enregistrer les paramètres"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPrivacyHeader",
+      "value": "Qui peut voir votre story"
     },
     {
       "_": "types.LangPackString",
@@ -19188,9 +20442,30 @@
       "value": "Envoyer la réaction en message privé"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryReactionsLimit",
+      "one_value": "Vous pouvez ajouter jusqu'à {count} réaction à une story.",
+      "other_value": "Vous pouvez ajouter jusqu'à {count} réactions à une story."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryReactionsLimitPremium",
+      "value": "Abonnez-vous à **Telegram Premium** pour ajouter plus de réactions à une story."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryRepliesLockedButton",
       "value": "Débloquer"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepost",
+      "value": "Republier la story"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepostToStory",
+      "value": "Republier en story"
     },
     {
       "_": "types.LangPackString",
@@ -19204,8 +20479,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StorySaveDraft",
+      "value": "Enregistrer brouillon "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFile",
+      "value": "Enregistrer dans un fichier"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileDone",
+      "value": "Story enregistrée dans un fichier."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileFailed",
+      "value": "Échec de l'enregistrement de la story."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StorySelectedContactsHint",
       "value": "Seuls certains utilisateurs sélectionnés par **{user}** peuvent voir cette story."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryShareFailed",
+      "value": "Impossible de charger le média à partager."
     },
     {
       "_": "types.LangPackString",
@@ -19269,6 +20569,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryUploadFailed",
+      "value": "Échec de l'envoi de la story."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadFailedWithReason",
+      "value": "Échec de l'envoi de la story. ({{error}})"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadRetry",
+      "value": "Réessayez"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVideoUnsupported",
+      "value": "Votre navigateur ne peut pas traiter la vidéo."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "Aucune vue trouvée"
     },
@@ -19276,6 +20596,56 @@
       "_": "types.LangPackString",
       "key": "StoryViewListNotFullyRecorded",
       "value": "Les informations sur les autres vues n'ont pas été enregistrées."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVolumeUnsupported",
+      "value": "Votre navigateur ne peut pas modifier le volume de la vidéo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWeatherFailed",
+      "value": "Impossible de charger la météo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetChangeReaction",
+      "value": "Changer la réaction"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetFlip",
+      "value": "Tourner"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLink",
+      "value": "Lien"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLinkPlaceholder",
+      "value": "Entrez un lien"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetOpaque",
+      "value": "Opaque"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetReaction",
+      "value": "Réaction"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetSemiTransparent",
+      "value": "Semi-transparent"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetWeather",
+      "value": "Météo"
     },
     {
       "_": "types.LangPackString",
@@ -20765,6 +22135,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ViewButtonBotInvite",
+      "value": "INVITER AU BOT"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ViewButtonChannel",
       "value": "VOIR LE CANAL"
     },
@@ -21136,6 +22511,11 @@
       "_": "types.LangPackString",
       "key": "WalletCollectibleNumber",
       "value": "Numéro de collection"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletCollectibleOnCard",
+      "value": "Sur la carte"
     },
     {
       "_": "types.LangPackString",
@@ -21683,6 +23063,81 @@
       "_": "types.LangPackString",
       "key": "WalletFeatureVerifiedTitle",
       "value": "Vérifié par la blockchain"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftBoughtFor",
+      "value": "Acheté pour {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAccepted",
+      "value": "Offre acceptée"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAcceptedFor",
+      "value": "Offre acceptée pour {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferCancelled",
+      "value": "Offre annulée"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferDeclined",
+      "value": "Offre refusée"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferExpired",
+      "value": "Offre expirée"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferSent",
+      "value": "Offre envoyée"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPriceChanged",
+      "value": "Le prix a changé"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPurchased",
+      "value": "Acheté"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSale",
+      "value": "Mis en vente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSaleFor",
+      "value": "Mis en vente pour {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRemovedFromSale",
+      "value": "Retiré de la vente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRepriced",
+      "value": "Révisé de {from} à {to}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSold",
+      "value": "Vendu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSoldFor",
+      "value": "Vendu pour ({amount}}"
     },
     {
       "_": "types.LangPackString",
@@ -22770,5 +24225,5 @@
       "value": "Votre nom"
     }
   ],
-  "version": 403857
+  "version": 407831
 }

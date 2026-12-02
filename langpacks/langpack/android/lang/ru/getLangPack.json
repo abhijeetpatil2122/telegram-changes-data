@@ -5,6 +5,21 @@
   "strings": [
     {
       "_": "types.LangPackString",
+      "key": "AIAutoRewriteOffHint",
+      "value": "**Авторедактура отключена**\nНажмите и удерживайте, чтобы включить."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAutoRewriteOnHint",
+      "value": "**Авторедактура включена**\nНажмите и удерживайте, чтобы отключить."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAutoRewriteTurnOff",
+      "value": "Отключить авторедактуру"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIEditor",
       "value": "ИИ-редактор"
     },
@@ -263,6 +278,11 @@
       "many_value": "Используют %d человек.",
       "one_value": "Использует %d человек.",
       "other_value": "Используют %d человек."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRewriteWithAI",
+      "value": "Редактировать с помощью ИИ"
     },
     {
       "_": "types.LangPackString",
@@ -648,6 +668,11 @@
       "_": "types.LangPackString",
       "key": "AccDescrHideAccounts",
       "value": "Скрыть аккаунты"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescrHoldToDictate",
+      "value": "Удерживайте для диктовки"
     },
     {
       "_": "types.LangPackString",
@@ -3184,6 +3209,46 @@
       "_": "types.LangPackString",
       "key": "AdminWillBeRemoved",
       "value": "%1$s перестанет быть администратором, если потеряет базовые права."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactButton",
+      "value": "Разместить рекламу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactLaunchText",
+      "value": "Размещать рекламу может каждый — даже при минимальном бюджете. "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactLaunchTitle",
+      "value": "Простота размещения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPowerfulText",
+      "value": "Целевая аудитория подбирается на основе тематик каналов и открытых поисковых запросов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPowerfulTitle",
+      "value": "Мощный инструмент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPrivateText",
+      "value": "Сообщения и списки контактов не используются для подбора рекламы. Подробнее в **Политике конфиденциальности**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPrivateTitle",
+      "value": "Конфиденциальность"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactTitle",
+      "value": "Реклама в Telegram"
     },
     {
       "_": "types.LangPackString",
@@ -14004,7 +14069,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatWasMovedToMainList",
-      "value": "Чат перенесен в основной список."
+      "value": "Чат перенесён в основной список."
     },
     {
       "_": "types.LangPackString",
@@ -18742,7 +18807,7 @@
     {
       "_": "types.LangPackString",
       "key": "EditProfileBioHint2",
-      "value": "«О себе»"
+      "value": "О себе"
     },
     {
       "_": "types.LangPackString",
@@ -23514,6 +23579,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2BalanceGrams",
+      "value": "GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2BalanceStars",
+      "value": "Звёзды"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2BrowseCollectiblesInfo",
       "value": "Подарки можно добавлять в профиль. Редкие подарки можно превратить в коллекционные и продать."
     },
@@ -24354,6 +24429,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2NewRibbon",
+      "value": "новый"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2NoUpgradeChannelForcedInfo",
       "value": "%s принимает только редкие подарки."
     },
@@ -24665,6 +24745,22 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "few_value": "Можно искать не более %d коллекций одновременно.",
+      "key": "Gift2ResaleCollectionsLimit",
+      "many_value": "Можно искать не более %d коллекций одновременно.",
+      "one_value": "Можно искать не более %d коллекции одновременно.",
+      "other_value": "Можно искать не более %d коллекции одновременно."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%d коллекции",
+      "key": "Gift2ResaleCollectionsTitle",
+      "many_value": "%d коллекций",
+      "one_value": "%d коллекция",
+      "other_value": "%d коллекции"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "few_value": "%d предложения",
       "key": "Gift2ResaleCount",
       "many_value": "%d предложений",
@@ -24693,6 +24789,19 @@
       "many_value": "%d фонов",
       "one_value": "%d фон",
       "other_value": "%d фона"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleFilterCollection",
+      "value": "Коллекция"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%d коллекции",
+      "key": "Gift2ResaleFilterCollections",
+      "many_value": "%d коллекций",
+      "one_value": "%d коллекция",
+      "other_value": "%d коллекции"
     },
     {
       "_": "types.LangPackString",
@@ -24732,6 +24841,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2ResaleFiltersCollectionEmpty",
+      "value": "Коллекции не найдены."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2ResaleFiltersEmptyClear",
       "value": "Сбросить фильтры"
     },
@@ -24764,6 +24878,11 @@
       "_": "types.LangPackString",
       "key": "Gift2ResaleNoCount",
       "value": "нет результатов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleSearchHint",
+      "value": "Коллекции и характеристики"
     },
     {
       "_": "types.LangPackString",
@@ -26450,6 +26569,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSendUncertain",
+      "value": "Возможно, транзакция была отправлена. Перед повторной отправкой проверьте историю кошелька."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainErrorTitle",
       "value": "Fragment"
     },
@@ -27304,6 +27428,81 @@
       "_": "types.LangPackString",
       "key": "GiftSkipAnimation",
       "value": "Пропустить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmText",
+      "value": "Купить **%1$s** за **%2$s** и заплатить за него **%3$s** из кошелька?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmTextTo",
+      "value": "Купить **%1$s** за **%2$s** в подарок **%4$s** и заплатить за него **%3$s** из кошелька?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmTitle",
+      "value": "Оплата в GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisabled",
+      "value": "Оплата подарков в GRAM пока недоступна для Вашего аккаунта."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisallowed",
+      "value": "%s не принимает подарки."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorGone",
+      "value": "Этот подарок больше не продаётся."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorInProgress",
+      "value": "Платёж за этот подарок только что отправлен. Дождитесь завершения операции, прежде чем оплачивать снова."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorMessage",
+      "value": "Это сообщение нельзя отправить вместе с подарком."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorPriceChanged",
+      "value": "Сумма в GRAM изменилась. Убедитесь, что согласны с новой суммой."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorRecipient",
+      "value": "Этот подарок нельзя купить для этого получателя."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotNote",
+      "value": "Платёж зачислен как %1$s и сразу пойдёт на оплату подарка. Если кто-то купит подарок раньше, звёзды останутся на Вашем балансе."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPaid",
+      "value": "Платёж подтверждён. Для оплаты %s будет использована зачисленная сумма в звёздах."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPayButton",
+      "value": "Заплатить %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotRowPay",
+      "value": "Вы платите"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotSent",
+      "value": "Платёж отправлен. Подарок %s будет куплен, как только сеть подтвердит транзакцию."
     },
     {
       "_": "types.LangPackString",
@@ -30064,6 +30263,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LanguageHiDeva",
+      "value": "письмо деванагари"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LanguageMrDeva",
+      "value": "письмо деванагари"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LanguageName",
       "value": "Русский"
     },
@@ -30106,6 +30315,11 @@
       "_": "types.LangPackString",
       "key": "LanguageUnsupportedError",
       "value": "Выбранный язык не найден."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LanguageUzLatinRussian",
+      "value": "Смешанный"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -34042,6 +34256,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsNewPosts",
+      "value": "Новые публикации"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsNewPostsCount",
+      "value": "Новых: %1$d"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsNotInterested",
       "value": "Неинтересно"
     },
@@ -34824,6 +35048,21 @@
       "_": "types.LangPackString",
       "key": "NotMounted",
       "value": "Нет подключения к хранилищу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedText",
+      "value": "Чат перенесён в основной список."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedTitle",
+      "value": "Принято!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamNoCaps",
+      "value": "Это не спам"
     },
     {
       "_": "types.LangPackString",
@@ -49251,6 +49490,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamAutoMarkedHint",
+      "value": "Это сообщение было автоматически помечено как спам."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "СПАМ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Speaking",
       "value": "говорит"
     },
@@ -49258,6 +49507,26 @@
       "_": "types.LangPackString",
       "key": "SpeakingWithVolume",
       "value": "говорит (%1$d%%)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccDownloaded",
+      "value": "%1$s загружено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccDownloading",
+      "value": "Загрузка, %1$d%%"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccNotDownloaded",
+      "value": "Не загружен"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccUpdateAvailable",
+      "value": "Доступно обновление"
     },
     {
       "_": "types.LangPackString",
@@ -49276,6 +49545,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextCaptionsPlateTitle",
+      "value": "Субтитры"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextDeleteModels",
       "value": "Удалить все модели"
     },
@@ -49288,6 +49562,16 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextDetecting",
       "value": "Определение языка…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDictationHeader",
+      "value": "Диктовка"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDictationRowSubtitle",
+      "value": "Диктовка и субтитры"
     },
     {
       "_": "types.LangPackString",
@@ -49331,6 +49615,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextInformerCaptionsText",
+      "value": "Автосубтитры для звонков, историй и видео."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerDictationText",
+      "value": "Голосовой ввод сообщения и отправка текстом."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerPrivateText",
+      "value": "Все данные обрабатываются на устройстве."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerPrivateTitle",
+      "value": "Полная конфиденциальность"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLangDownloaded",
+      "value": "Загружен"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLangDownloading",
+      "value": "Загрузка… %1$d%%"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextLanguages",
       "value": "Языки"
     },
@@ -49338,6 +49652,16 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextLearnMore",
       "value": "**Подробнее** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMoreLink",
+      "value": "**Подробнее** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMorePlain",
+      "value": "Подробнее"
     },
     {
       "_": "types.LangPackString",
@@ -49361,6 +49685,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextLiveText",
+      "value": "Расшифровка во время записи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveTextInfo",
+      "value": "Позволяет отправлять текст вместо голосового сообщения."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextNoText",
       "value": "Речь не распознана"
     },
@@ -49371,8 +49705,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextOnDevice2",
+      "value": "Расшифровка голоса на устройстве"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextOnDeviceInfo",
       "value": "Если включено, голосовые сообщения расшифровываются на Вашем устройстве. Это конфиденциально: данные никуда не передаются."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPageTitle",
+      "value": "Расшифровка звука"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPlateTitle",
+      "value": "Диктовка"
     },
     {
       "_": "types.LangPackString",
@@ -49388,6 +49737,36 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextPrivacyDemo",
       "value": "Привет! Опаздываю минут на десять, встретимся в кафе у вокзала"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyFully",
+      "value": "Полная конфиденциальность"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyFullyText",
+      "value": "Расшифровка выполняется прямо на устройстве — данные никуда не передаются."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyLanguages",
+      "value": "Компактные языковые пакеты"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyLanguagesText",
+      "value": "Пакет с несколькими языками занимает около 30 МБ. Ненужные можно удалить."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyModels",
+      "value": "Модели от Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyModelsText",
+      "value": "Собственные ИИ-модели распознавания речи, обученные командой Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -49438,6 +49817,31 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextTitle",
       "value": "Голосовой ввод"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionCloud",
+      "value": "В облаке"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionCloudPremium",
+      "value": "Облачная расшифровка доступна с подпиской **Telegram Premium**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionHeader",
+      "value": "Расшифровка голосовых сообщений"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionInfo",
+      "value": "Облачная расшифровка (только с Premium) точнее и поддерживает больше языков."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionOnDevice",
+      "value": "На устройстве"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -52086,6 +52490,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryCaptionsDownloading",
+      "value": "Загрузка модели (%s)…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCaptionsDownloadingSize",
+      "value": "%1$s / %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCaptionsFailed",
+      "value": "Не удалось создать субтитры для этого видео."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryChannelDisableKeep",
       "value": "История исчезнет, когда истечёт\nсрок её показа."
     },
@@ -53238,6 +53657,11 @@
       "_": "types.LangPackString",
       "key": "StoryWidgetAudio",
       "value": "Звук"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetCaptions",
+      "value": "Субтитры"
     },
     {
       "_": "types.LangPackString",
@@ -57985,6 +58409,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptions",
+      "value": "Автосубтитры"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptionsOff",
+      "value": "Отключены"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptionsOn",
+      "value": "Включены"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VideoPlayerLoop",
       "value": "Зациклить"
     },
@@ -60419,6 +60858,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletErrorUnlockFailed",
+      "value": "Не удалось разблокировать кошелёк. Попробуйте ещё раз."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletFailed",
       "value": "Ошибка"
     },
@@ -61082,6 +61526,301 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeAll",
+      "value": "Разместить всё"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeAmountButton",
+      "value": "Разместить %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnEmptyInfo",
+      "value": "от размещённых GRAM. Вывод в любое время"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnEmptyTitle",
+      "value": "До ~%1$s годовых"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnInfo",
+      "value": "Вы заработаете за год при ставке %1$s. Вывод в любое время."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnTitle",
+      "value": "~%1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeMinimum",
+      "value": "Минимум: %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeNeedReserve",
+      "value": "Для размещения требуется ещё %1$s на оплату комиссии."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeTitle",
+      "value": "Размещение GRAM в стейкинге"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakedAmount",
+      "value": "В стейкинге: %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingAprPerYear",
+      "value": "+%1$s (%2$s) в год"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingCardEarn",
+      "value": "Доходность — %1$s годовых"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingCardWithdrawAnyTime",
+      "value": "Вывод в любое время"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingDeposit",
+      "value": "пополнение стейкинга"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingDepositsClosed",
+      "value": "Приём новых средств в пул временно приостановлен. Вывод по-прежнему доступен."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorBalanceLow",
+      "value": "На балансе недостаточно GRAM для проведения операции и оплаты комиссии."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorDepositsClosed",
+      "value": "Приём новых средств в пул временно приостановлен."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorDisabled",
+      "value": "Стейкинг для Вас недоступен."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorHalted",
+      "value": "Работа пула приостановлена. Попробуйте позже."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorMismatch",
+      "value": "Сумма изменилась. Убедитесь, что согласны с новой суммой, и попробуйте ещё раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorNothing",
+      "value": "У вас нет GRAM в стейкинге."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorTooSmall",
+      "value": "Сумма слишком мала для размещения в стейкинге."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorUnreachable",
+      "value": "Сейчас пул недоступен. Подождите немного и попробуйте снова."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorWalletUnavailable",
+      "value": "Кошелёк сейчас недоступен."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingFooterMore",
+      "value": "**Разместите оставшиеся GRAM** — доход составит %1$s в год."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingHalted",
+      "value": "Работа пула приостановлена. Ваши GRAM остаются в стейкинге, но пополнение и вывод пока недоступны."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingInTime",
+      "value": "через %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroButton",
+      "value": "Разместить GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroEarn",
+      "value": "Доход"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroEarnInfo",
+      "value": "Доходность составляет %1$s годовых от GRAM в стейкинге. Вознаграждение начисляется каждые 18 часов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdraw",
+      "value": "Вывод"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdrawInfo",
+      "value": "Вывод доступен в любой момент. GRAM возвращаются сразу — или не позднее чем по окончании цикла."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRatePerYear",
+      "value": "%1$s годовых"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReasonDeposit",
+      "value": "Пополнение стейкинга"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReasonWithdrawal",
+      "value": "Вывод из стейкинга"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReasonWithdrawalRequest",
+      "value": "Запрос на вывод из стейкинга"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReturningIn",
+      "value": "Вернётся через %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReturningSoon",
+      "value": "Скоро вернётся"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowRate",
+      "value": "Ставка"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowReason",
+      "value": "Основание"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowRequested",
+      "value": "запрошен вывод"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowStaked",
+      "value": "Размещено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowStatus",
+      "value": "Статус"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowTitle",
+      "value": "Стейкинг GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingSent",
+      "value": "Размещение %1$s в стейкинге…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingSoon",
+      "value": "скоро"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStakeMore",
+      "value": "Пополнить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStaked",
+      "value": "%1$s в стейкинге"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusUnlocksIn",
+      "value": "Будет доступно через %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusUnlocksSoon",
+      "value": "Скоро будет доступно"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingTitle",
+      "value": "Стейкинг GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocks",
+      "value": "%1$s будет доступно через %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocksSoon",
+      "value": "%1$s скоро разблокируется"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnstake",
+      "value": "Вывести"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUpdating",
+      "value": "Обновление данных стейкинга…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWaitTransfer",
+      "value": "Дождитесь подтверждения предыдущего перевода."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawal",
+      "value": "вывод из стейкинга"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawalRequested",
+      "value": "Запрошен вывод"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingYourStake",
+      "value": "Средства в стейкинге"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStore",
       "value": "Хранение"
     },
@@ -61274,6 +62013,76 @@
       "_": "types.LangPackString",
       "key": "WalletUnlock",
       "value": "Разблокировать кошелёк"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeAll",
+      "value": "Вывести всё"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeAmountButton",
+      "value": "Вывести %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantInfo",
+      "value": "GRAM возвращаются в кошелёк сразу после перевода."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantTitle",
+      "value": "Возврат сразу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeNeedFee",
+      "value": "Для вывода из стейкинга на балансе должно быть ~%1$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartLater",
+      "value": "%1$s %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartNow",
+      "value": "%1$s сразу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRoundInfo",
+      "value": "%1$s %2$s после завершения текущего цикла."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRoundTitle",
+      "value": "Возврат по окончании цикла"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTitle",
+      "value": "Вывод GRAM из стейкинга"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTwoPartsTitle",
+      "value": "Возврат двумя частями"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingAllSent",
+      "value": "Вывод всех GRAM из стейкинга…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingErrorTooSmall",
+      "value": "Сумма слишком мала для вывода из стейкинга."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingSent",
+      "value": "Вывод %1$s из стейкинга…"
     },
     {
       "_": "types.LangPackString",
@@ -62457,5 +63266,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 62182189
+  "version": 62530849
 }

@@ -3622,8 +3622,44 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStarted",
+      "value": "Käyttäjällä **{user}** on jo keskustelu botin **{bot}** kanssa."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStartedMany",
+      "value": "Näillä käyttäjillä on jo keskustelu botin **{bot}** kanssa."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotInviteButton",
       "value": "Kutsu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteFailed",
+      "value": "Et voi kutsua näitä käyttäjiä käyttämään bottia **{bot}**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotInviteLimit",
+      "one_value": "Voit valita enintään {count} käyttäjän.",
+      "other_value": "Voit valita enintään {count} käyttäjää."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteNotOwner",
+      "value": "Vain botin **{bot}** omistaja voi kutsua käyttäjiä."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneText",
+      "value": "**{user}** kutsui sinut käyttämään bottia."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneTextOwner",
+      "value": "**{user}** kutsui sinut käyttämään tätä bottia, jonka omistaa **{owner}**."
     },
     {
       "_": "types.LangPackString",
@@ -7702,6 +7738,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainInactive",
+      "value": "Tätä lahjaa ei ole myytävänä."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStargiftConvertTooOld",
       "value": "Tätä lahjaa ei voi enää muuntaa tähdiksi"
     },
@@ -8055,6 +8096,11 @@
       "_": "types.LangPackString",
       "key": "FilterShowUnread",
       "value": "Vain lukemattomat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterUnreadChatsShown",
+      "value": "Vain lukemattomat näytetään"
     },
     {
       "_": "types.LangPackString",
@@ -9651,8 +9697,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedBuyer",
+      "value": "Tarjouksesi ({amount}) lahjasta {gift} hyväksyttiin"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferAcceptedOwner",
       "value": "Hyväksyit tarjouksen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "Syötä, montako gramia haluat tarjota lahjasta **{gift}**."
     },
     {
       "_": "types.LangPackString",
@@ -9676,6 +9732,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedBuyer",
+      "value": "Tarjouksesi ({amount}) lahjasta {gift} hylättiin"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferDeclinedOwner",
       "value": "Hylkäsit tarjouksen"
     },
@@ -9683,6 +9744,16 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferDuration",
       "value": "Voimassaoloaika"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "Valitse, kuinka kauan omistaja ehtii hyväksyä tarjouksen. Kun aika menee umpeen, gramisi palautetaan."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "Sinulla on jo voimassa tarjous tästä lahjasta. Peru se ensin muuttaaksesi sitä."
     },
     {
       "_": "types.LangPackString",
@@ -9696,13 +9767,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "Tämä lahja on myytävänä. Ota se pois myynnistä hyväksyäksesi tarjouksen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredBuyer",
+      "value": "Tarjouksesi ({amount}) lahjasta {gift} meni umpeen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredOwner",
+      "value": "Tarjous ({amount}) lahjasta {gift} meni umpeen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiresIn",
+      "value": "Tarjous on voimassa vielä {time}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferFined",
       "value": "Maksu ennalta perumisesta oli {amount}"
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncoming",
+      "value": "Sinulle esitettiin tarjous ({amount}) lahjasta {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncomingFiat",
+      "value": "Sinulle esitettiin tarjous ({amount}, {fiat}) lahjasta {gift}."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferMenu",
       "value": "Tarjoudu ostamaan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOutgoing",
+      "value": "Esitit tarjouksen ({amount}) lahjasta {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "Jos myyjä hylkää tarjouksesi tai se menee umpeen, gramisi palautuu sinulle automaattisesti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefunded",
+      "value": "{amount} palautettiin lompakkoosi"
     },
     {
       "_": "types.LangPackString",
@@ -9736,6 +9852,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSoldOwner",
+      "value": "Myit lahjan {gift} (hinta: {amount})"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferStatusCancelling",
       "value": "Tarjousta perutaan…"
     },
@@ -9746,8 +9867,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusSettled",
+      "value": "Myynti on vielä kesken…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusWithdrawn",
+      "value": "Tarjous on peruttu."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferTitle",
       "value": "Tarjoudu ostamaan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "Tarjouksesi on liian korkea. Lahjasta **{gift}** voi tarjota enintään: **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "Tarjouksesi on liian alhainen. Lahjasta **{gift}** pitää tarjota vähintään: **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "Noin **{fine}** veloitetaan etuajassa perumisesta.\n\nNoin **{amount}** palautetaan sinulle."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "Noin **{amount}** palautuu sinulle."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "Tarjousta perutaan…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnBuyer",
+      "value": "Peruit tarjouksesi ({amount}) lahjasta {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnOwner",
+      "value": "Tarjous ({amount}) lahjasta {gift} peruttiin"
     },
     {
       "_": "types.LangPackString",
@@ -10170,6 +10336,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "Lompakossasi pitää olla ainakin {amount} tämän lahjan ostamiseen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceText",
+      "value": "Muutetaanko lahjan **{gift}** hinnaksi **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletChangePriceTitle",
       "value": "Muuta hintaa"
     },
@@ -10185,6 +10361,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletEarningsArrived",
+      "value": "Ansaitsemasi gramit ovat nyt lompakossasi. Voit nyt ostaa lahjan."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsMoving",
+      "value": "Siirretään ansaitsemiasi grameja lompakkoosi…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsPending",
+      "value": "Ansaitsemasi gramit ovat matkalla lompakkoosi. Voit ostaa lahjan, kun ne saapuvat."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletEarningsText",
       "value": "**{amount}** siirretään ansaituista grameista saldoosi ja käytetään lahjan ostamiseen."
     },
@@ -10192,6 +10383,11 @@
       "_": "types.LangPackString",
       "key": "GiftWalletEarningsTitle",
       "value": "Käytetäänkö ansaittuja grameja?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFeeHint",
+      "value": "Lompakossasi pitää olla ainakin {amount} tämän toiminnon palvelumaksua varten."
     },
     {
       "_": "types.LangPackString",
@@ -10205,13 +10401,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "Ostaja maksaa hinnan Fragmentissa ja varat siirtyvät suoraan lompakkoosi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFixedText",
+      "value": "Asetetaanko **{gift}** myyntiin tällä vakiohinnalla: **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFragmentText",
+      "value": "Asetetaanko **{gift}** myyntiin Fragmentissa (hinta: **{amount}**)?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletListTitle",
       "value": "Aseta myyntiin"
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "Lahjaa {gift} asetetaan myyntiin..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListingFragment",
+      "value": "Lahjaa {gift} asetetaan myyntiin Fragmentissa..."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletNotEnoughTitle",
       "value": "Gramit eivät riitä"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletRepricing",
+      "value": "Muutetaan lahjan {gift} hintaa…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "{gift} on nyt myynnissä (hinta: {amount})."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "Lahjaa {gift} koskeva tapahtuma epäonnistui."
     },
     {
       "_": "types.LangPackString",
@@ -10232,6 +10468,11 @@
       "_": "types.LangPackString",
       "key": "GiftWalletUnlistTitle",
       "value": "Vedä {gift} myynnistä"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlisting",
+      "value": "Poistetaan lahjaa {gift} myynnistä…"
     },
     {
       "_": "types.LangPackString",
@@ -11384,6 +11625,42 @@
       "_": "types.LangPackString",
       "key": "LimitReachedSharedFoldersPremium",
       "value": "Voit lisätä vain {limit} jaettua kansiota. Poista jokin olemassa olevista ensin."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiring",
+      "one_value": "Voit lähettää vain **{count}** tarinan **24** tunnissa. Voit kasvattaa rajaa tilaamalla **Telegram Premiumin**.",
+      "other_value": "Voit lähettää vain **{count}** tarinaa **24** tunnissa. Voit kasvattaa rajaa tilaamalla **Telegram Premiumin**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiringFinal",
+      "one_value": "Valitettavasti voit lähettää vain **{count}** tarinan **24** tunnissa.",
+      "other_value": "Valitettavasti voit lähettää vain **{count}** tarinaa **24** tunnissa."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthly",
+      "one_value": "Voit julkaista **{count}** tarinan kuukaudessa. Voit kasvattaa rajaa tilaamalla **Telegram Premiumin**.",
+      "other_value": "Voit julkaista **{count}** tarinaa kuukaudessa. Voit kasvattaa rajaa tilaamalla **Telegram Premiumin**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthlyFinal",
+      "one_value": "Voit lähettää vain **{count}** tarinan tässä kuussa.",
+      "other_value": "Voit lähettää vain **{count}** tarinaa tässä kuussa."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeekly",
+      "one_value": "Voit lähettää vain **{count}** tarinan viikossa. Voit kasvattaa rajaa tilaamalla **Telegram Premiumin**.",
+      "other_value": "Voit lähettää vain **{count}** tarinaa viikossa. Voit kasvattaa rajaa tilaamalla **Telegram Premiumin**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeeklyFinal",
+      "one_value": "Valitettavasti voit julkaista enintään **{count}** tarinan viikossa.",
+      "other_value": "Valitettavasti voit julkaista enintään **{count}** tarinaa viikossa."
     },
     {
       "_": "types.LangPackString",
@@ -14959,6 +15236,11 @@
       "key": "ProfileBirthdayValueAge",
       "one_value": "{date} ({age}-vuotias)",
       "other_value": "{date} ({age}-vuotias)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "Botin nykyinen omistaja: {owner}"
     },
     {
       "_": "types.LangPackString",
@@ -19560,6 +19842,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryNewAlbumText",
+      "value": "Anna albumillesi nimi ja lisää tarinoitasi siihen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNewAlbumTitle",
       "value": "Luo uusi albumi"
     },
@@ -23389,5 +23676,5 @@
       "value": "Nimesi"
     }
   ],
-  "version": 407236
+  "version": 407740
 }

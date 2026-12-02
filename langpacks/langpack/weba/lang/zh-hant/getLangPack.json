@@ -210,6 +210,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInvite",
+      "value": "{user} 邀請您使用此機器人"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionBotInviteUnknown",
+      "value": "您受邀使用此機器人"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionChangeCreator",
       "value": "{from} 已將此群組的所有權轉讓給 {user}。"
     },
@@ -920,6 +930,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionStarGiftAssignedSelf",
+      "value": "您已開始在 Telegram 個人資料頁上顯示 {gift}。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionStarGiftAuctionBought",
       "value": "您在拍賣中以 {cost} 的價格購買了這份禮物。"
     },
@@ -1512,6 +1527,76 @@
       "_": "types.LangPackString",
       "key": "Adjust",
       "value": "調整"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorGeneric",
+      "value": "無法改寫訊息，因此訊息未傳送。請再次按下「傳送」以原始内容送出。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorLimit",
+      "value": "您已達到 AI 用量上限，因此訊息未傳送。請再次按下「傳送」以原始內容送出。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorNoStyle",
+      "value": "此風格已不再可用，因此訊息未傳送，且該風格已關閉。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseFooter",
+      "value": "您在此聊天室中傳送的每則訊息都將根據這些設定改寫。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseLeftChatNotSent",
+      "value": "在改寫訊息期間，您離開了聊天室，因此訊息未傳送。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendAsWritten",
+      "value": "以原始內容傳送"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendLabel",
+      "value": "{label}，AI 編輯器：{style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStopRewriting",
+      "value": "停止改寫"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStyledLanguage",
+      "value": "{style} {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummary",
+      "value": "→ {value}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryEmoji",
+      "value": "表情符號"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryWithEmoji",
+      "value": "{value} + 表情符號"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTitle",
+      "value": "在此聊天室中總是使用此設定"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTurnOff",
+      "value": "關閉 {style}"
     },
     {
       "_": "types.LangPackString",
@@ -3547,6 +3632,76 @@
       "_": "types.LangPackString",
       "key": "BotInfoTitle",
       "value": "這個機器人可以做什麼？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStarted",
+      "value": "**{user}** 已經與 **{bot}** 進行過對話。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStartedMany",
+      "value": "這些用戶已經與 **{bot}** 進行過對話。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteButton",
+      "value": "邀請"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteDone",
+      "value": "**{user}** 受邀使用 **{bot}**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteFailed",
+      "value": "抱歉，您無法邀請這些用戶使用 **{bot}**。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotInviteLimit",
+      "other_value": "您最多可以選擇 {count} 位用戶。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteNotOwner",
+      "value": "只有 **{bot}** 的擁有者者才能邀請用戶使用。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneText",
+      "value": "**{user}** 邀請您使用此機器人。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneTextOwner",
+      "value": "**{user}** 邀請您使用 **{owner}** 擁有的這個機器人。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportConfirm",
+      "value": "您確定要以垃圾訊息為由檢舉邀請您使用此機器人的 **{user}** 嗎？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportSpam",
+      "value": "檢舉垃圾訊息"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteSentMany",
+      "value": "已送出邀請。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteTitle",
+      "value": "邀請至 {bot}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteToBot",
+      "value": "邀請至機器人"
     },
     {
       "_": "types.LangPackString",
@@ -7585,6 +7740,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainDisabled",
+      "value": "目前無法進行固定價格銷售。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainInactive",
+      "value": "此禮物不出售。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotForSale",
+      "value": "此禮物已下架。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotOwner",
+      "value": "此禮物不在您的錢包中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainPrice",
+      "value": "此價格超出允許範圍。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSaleActive",
+      "value": "此禮物已經在售。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSelfBuy",
+      "value": "您無法購買自己的禮物。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStargiftConvertTooOld",
       "value": "這份禮物已無法兌換成星星"
     },
@@ -7592,6 +7782,11 @@
       "_": "types.LangPackString",
       "key": "ErrorSubscriptionAlreadyActive",
       "value": "您已經是訂閱者"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorTransactionCreation",
+      "value": "無法準備交易。請再試一次。"
     },
     {
       "_": "types.LangPackString",
@@ -7652,6 +7847,11 @@
       "_": "types.LangPackString",
       "key": "ErrorUsersTooMuch",
       "value": "用戶數已超過上限"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorWalletCreating",
+      "value": "您的錢包仍在建立中。請稍後再試。"
     },
     {
       "_": "types.LangPackString",
@@ -7722,6 +7922,11 @@
       "_": "types.LangPackString",
       "key": "Exposure",
       "value": "曝光"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Eyedropper",
+      "value": "滴管"
     },
     {
       "_": "types.LangPackString",
@@ -7910,6 +8115,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChats",
+      "value": "沒有未讀聊天"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsText",
+      "value": "有新訊息的聊天室將顯示於此處。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContacts",
       "value": "非聯絡人"
     },
@@ -7927,6 +8142,21 @@
       "_": "types.LangPackString",
       "key": "FilterShare",
       "value": "分享"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowAllChats",
+      "value": "顯示所有聊天"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowUnread",
+      "value": "顯示未讀"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterUnreadChatsShown",
+      "value": "僅顯示未讀聊天室"
     },
     {
       "_": "types.LangPackString",
@@ -9360,8 +9590,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageAddHint",
+      "value": "加入附言…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageHint",
+      "value": "您的附言…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageMakeMessagePublic",
+      "value": "設為公開附言"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "輸入訊息（選填）"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePreviewInChat",
+      "value": "在聊天室中預覽"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePublicHint",
+      "value": "您的名稱和訊息將顯示在接收者的個人資料中。接收者在聊天中始終能看到這些內容。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageSendNow",
+      "value": "立即傳送"
     },
     {
       "_": "types.LangPackString",
@@ -9447,6 +9707,381 @@
       "_": "types.LangPackString",
       "key": "GiftOfferRejectTitle",
       "value": "拒絕報價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBought",
+      "value": "您購買了{gift}。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmButton",
+      "value": "購買"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmText",
+      "value": "以 **{amount}** 在 Fragment 上購買 **{gift}**？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTextFixed",
+      "value": "以 **{amount}** 購買 **{gift}**？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTitle",
+      "value": "確認購買"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "正在購買 {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotGiftable",
+      "value": "此禮物目前正在 Fragment 上架出售，無法再為其他用戶購買。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "禮物價格已變更。請查看更新後的價格並再次確認。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptPending",
+      "value": "您已接受此報價。交易正在進行中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedBuyer",
+      "value": "您以 {amount} 購買 {gift} 的報價已被接受"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedOwner",
+      "value": "您已接受報價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAccepting",
+      "value": "正在出售 {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "請輸入您想購買 **{gift}** 的 Gram 數量。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountLabel",
+      "value": "Gram 報價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferBalance",
+      "value": "餘額：{amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButton",
+      "value": "報價 {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButtonEmpty",
+      "value": "報價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "您是否要提出 **{gift}** 的報價？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmTitle",
+      "value": "確認報價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDecline",
+      "value": "拒絕"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineText",
+      "value": "拒絕以 **{amount}** 購買 **{gift}** 的報價嗎？Gram 將退還給買家。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineTitle",
+      "value": "拒絕報價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclined",
+      "value": "報價遭到拒絕。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedBuyer",
+      "value": "您以 {amount} 購買 {gift} 的報價遭到拒絕"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedOwner",
+      "value": "您已拒絕報價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeposit",
+      "value": "存入資金"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDuration",
+      "value": "報價期限"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "請選擇物主接受您報價的期限。報價到期後，您的 Gram 將自動退還。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "您已對此禮物報價。如果要變更，請先撤回該報價。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorInactive",
+      "value": "此報價已失效。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorIntent",
+      "value": "無法準備報價。請再試一次。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "此禮物目前在售中。請先將其下架，才能接受此報價。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredBuyer",
+      "value": "您以 {amount} 購買 {gift} 的報價已過期"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredOwner",
+      "value": "以 {amount} 購買 {gift} 的報價已過期"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiresIn",
+      "value": "報價將於 {time} 後過期"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFailed",
+      "value": "{gift} 的報價未送出：交易失敗。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFined",
+      "value": "提前撤回手續費為 {amount}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GiftOnchainOfferHours",
+      "other_value": "{count} 小時"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncoming",
+      "value": "有人對您的 {gift} 報價 {amount}。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncomingFiat",
+      "value": "有人對您的 {gift} 報價 {amount}（{fiat}）。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferMenu",
+      "value": "出價購買"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoFunds",
+      "value": "資金不足。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOutgoing",
+      "value": "您為 {gift} 提出了 {amount} 的報價。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "如果賣家拒絕您的報價或報價到期，您的 Gram 將自動退還給您。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefunded",
+      "value": "{amount} 已退還至您的錢包"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferReview",
+      "value": "查看"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowExpires",
+      "value": "報價失效"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowFee",
+      "value": "平台費用"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYouPay",
+      "value": "您將支付"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYourOffer",
+      "value": "您的報價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellButton",
+      "value": "出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellFailed",
+      "value": "{gift} 未售出：交易失敗。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellText",
+      "value": "以 **{amount}** 出售 **{gift}**？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellTitle",
+      "value": "確認出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentText",
+      "value": "{amount} 將保留至 {date}。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentTitle",
+      "value": "報價已送出"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSoldOwner",
+      "value": "你以 {amount} 的價格賣出了 {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusCancelling",
+      "value": "正在撤回報價…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpired",
+      "value": "報價已失效。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpiring",
+      "value": "報價即將到期…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusSettled",
+      "value": "交易正在完成中…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusWithdrawn",
+      "value": "報價已撤回。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTitle",
+      "value": "出價購買"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "此報價太高。 **{gift}** 的最高出價是 **{amount}**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "此報價太低。 **{gift}** 的最低出價是 **{amount}**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdraw",
+      "value": "撤回"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "對 {gift} 的報價未撤回：交易失敗。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "提前撤回將產生約 **{fine}** 的費用。\n\n約 **{amount}** 將退還給您。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFor",
+      "value": "提取 {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "約 **{amount}** 將退還給您。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawTitle",
+      "value": "撤回報價？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "正在撤回您的報價…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnBuyer",
+      "value": "您撤回了以 {amount} 購買 {gift} 的報價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnOwner",
+      "value": "以 {amount} 購買 {gift} 的報價已撤回"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainRowYouReceive",
+      "value": "您將收到"
     },
     {
       "_": "types.LangPackString",
@@ -9585,6 +10220,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftResaleFilterForStars",
+      "value": "以星星計價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterForTon",
+      "value": "以 Gram 計價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterFromFragment",
+      "value": "來自 Fragment"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftResaleStarsOnly",
       "value": "僅顯示星星禮物"
     },
@@ -9607,6 +10257,11 @@
       "_": "types.LangPackString",
       "key": "GiftRibbonSale",
       "value": "在售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftRibbonSold",
+      "value": "已售出"
     },
     {
       "_": "types.LangPackString",
@@ -9840,6 +10495,181 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "您至少需要錢包裡有 {amount} 才能購買此禮物。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceText",
+      "value": "要將 **{gift}** 的價格變更為 **{amount}** 嗎？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceTitle",
+      "value": "變更價格"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceUnlist",
+      "value": "要變更價格，請先將禮物下架，然後以新價格重新上架。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangeTo",
+      "value": "變更為 {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletContractFee",
+      "value": "合約費用"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsArrived",
+      "value": "來自「Gram 收益」的 Gram 已存入您的錢包。您現在可以購買禮物了。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsMoving",
+      "value": "正在將「Gram 收益」中的 Gram 轉入您的錢包…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsPending",
+      "value": "來自「Gram 收益」的 Gram 正轉入您的錢包中。待其到帳後，即可購買禮物。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsProceed",
+      "value": "繼續"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsText",
+      "value": "**{amount}** 將從「Gram 收益」轉入您的餘額，並用於購買此禮物。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsTitle",
+      "value": "使用 Gram 收益？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFeeHint",
+      "value": "您的錢包中至少需要 {amount}，才能支付此操作的網路費用。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedHint",
+      "value": "買家需支付此價格外加 2% 的手續費，全額將直接匯入您的錢包。禮物將在銷售合約收到款項後上架。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedPrice",
+      "value": "以固定價格出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragment",
+      "value": "在 Fragment 上出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "買家將在 Fragment 上支付此價格，收益將直接匯入您的錢包。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFixedText",
+      "value": "要以固定價格 **{amount}** 上架 **{gift}** 嗎？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFor",
+      "value": "以 {amount} 上架"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFragmentText",
+      "value": "要在 Fragment 上以 **{amount}** 的價格出售 **{gift}** 嗎？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListTitle",
+      "value": "上架"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "正在上架 {gift}……"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListingFragment",
+      "value": "正在上架 {gift} 至 Fragment…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletNotEnoughTitle",
+      "value": "Gram 不足"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletRepricing",
+      "value": "正在變更 {gift} 的價格…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "{gift} 現正以 {amount} 的價格出售。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "交易 {gift} 失敗。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTopUp",
+      "value": "儲值"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferHint",
+      "value": "您至少需要 {amount} 才能轉讓禮物。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "轉讓至用戶"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferring",
+      "value": "正在轉讓 {gift} 至 {peer}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistFragmentText",
+      "value": "此禮物將從 Fragment 下架，並保留在您的錢包中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistText",
+      "value": "此禮物將下架，並保留在您的錢包中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistTitle",
+      "value": "下架 {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlisting",
+      "value": "正在下架 {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWasNotFound",
       "value": "沒有找到禮物"
     },
@@ -9930,8 +10760,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramEarningsWithdraw",
+      "value": "提取"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramGiftReceived",
       "value": "Gram 儲值"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawError",
+      "value": "發生錯誤，請稍後再試。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNoPassword",
+      "value": "想要提取 Gram，請先在「隱私和安全」中設定兩步驟驗證密碼。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNothing",
+      "value": "您目前還沒有可提取的 Gram。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawOnlyTon",
+      "value": "只能將 Gram 提取至您的錢包。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GramWithdrawSent",
+      "other_value": "已轉出 {amount} Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawSentText",
+      "value": "在主選單中查看「錢包」。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawText",
+      "value": "這些 Gram 將轉入您的自主保管錢包（{settings} → {money}）。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GramWithdrawTitle",
+      "other_value": "提取 {amount} Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawUnavailable",
+      "value": "目前尚無法提取至您的錢包。"
     },
     {
       "_": "types.LangPackString",
@@ -10947,6 +11827,36 @@
       "_": "types.LangPackString",
       "key": "LimitReachedSharedFoldersPremium",
       "value": "您最多只能有 {limit} 個可共享資料夾。請嘗試刪除一些可共享資料夾。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiring",
+      "other_value": "您可以在 **24** 小時內發布 **{count}** 則動態。訂閱 **Telegram Premium** 即可提高此上限。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiringFinal",
+      "other_value": "抱歉，您在 **24** 小時內最多可以發布 **{count}** 則動態。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthly",
+      "other_value": "您每月可以發布 **{count}** 則動態。訂閱 **Telegram Premium** 以提高此上限。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthlyFinal",
+      "other_value": "抱歉，您每月發布的動態不能超過 **{count}** 則。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeekly",
+      "other_value": "您每週可以發布 **{count}** 則動態。 訂閱 **Telegram Premium** 以提高此上限。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeeklyFinal",
+      "other_value": "抱歉，您每週最多只能發布 **{count}** 則動態。"
     },
     {
       "_": "types.LangPackString",
@@ -12569,6 +13479,11 @@
       "other_value": "{count} 則通知"
     },
     {
+      "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "訊息費用已變更。請稍後再試。"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "PaidMessageTransaction",
       "other_value": "{count} 則訊息的費用"
@@ -12737,6 +13652,21 @@
       "_": "types.LangPackString",
       "key": "PasscodePasskeyUnsupported",
       "value": "您的裝置或瀏覽器不支援通行金鑰解鎖。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthHigh",
+      "value": "強度：高"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthLow",
+      "value": "強度：低"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthMedium",
+      "value": "強度：中等"
     },
     {
       "_": "types.LangPackString",
@@ -14064,6 +14994,26 @@
       "other_value": "{count} 個月"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumFiles",
+      "other_value": "{count} 個檔案"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumMusic",
+      "other_value": "{count} 個音訊檔"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumPhotos",
+      "other_value": "{count} 張照片"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumVideos",
+      "other_value": "{count} 個影片"
+    },
+    {
       "_": "types.LangPackString",
       "key": "PreviewDeletePhoto",
       "value": "刪除照片"
@@ -14077,6 +15027,16 @@
       "_": "types.LangPackStringPluralized",
       "key": "PreviewForwardedMessage",
       "other_value": "{count} 則轉傳的訊息"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructPhoto",
+      "value": "閱後即焚照片"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructVideo",
+      "value": "閱後即焚影片"
     },
     {
       "_": "types.LangPackString",
@@ -14467,6 +15427,16 @@
       "_": "types.LangPackStringPluralized",
       "key": "ProfileBirthdayValueAge",
       "other_value": "{date}（{age} 歲）"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "目前機器人擁有者：{owner}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotInvitedBy",
+      "value": "邀請人：{user}"
     },
     {
       "_": "types.LangPackString",
@@ -17085,6 +18055,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SettingsPerformanceGlassEffect",
+      "value": "玻璃效果"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SettingsPerformanceGranularTitle",
       "value": "省電選項"
     },
@@ -17287,6 +18262,11 @@
       "_": "types.LangPackString",
       "key": "ShareWith",
       "value": "分享給"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShareYouLocationUnable",
+      "value": "App 無法判定您目前的位置"
     },
     {
       "_": "types.LangPackString",
@@ -18780,6 +19760,56 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryAdd",
+      "value": "新增動態"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAlbumsAll",
+      "value": "所有動態"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryAlbumsCount",
+      "other_value": "{count} 個相簿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAllowScreenshots",
+      "value": "允許擷取螢幕畫面"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistCount",
+      "value": "{link}永不會看到您的動態。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmpty",
+      "value": "{link}永不會看到您的動態。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmptyLink",
+      "value": "選擇用戶"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistTitle",
+      "value": "隱藏我的動態"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBoostsRequired",
+      "value": "此頻道需要更多助推才能發布動態。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCanceledMaybePosted",
+      "value": "已取消的動態可能已發布。請檢查您的動態。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryCloseFriendsHint",
       "value": "**{user}** 將您加入了密友列表，因此您能看到這則動態。"
     },
@@ -18795,8 +19825,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryDeleteDraft",
+      "value": "刪除草稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftFailed",
+      "value": "無法儲存草稿。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftLost",
+      "value": "無法載入草稿中的媒體。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftSaved",
+      "value": "草稿已保存"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDrafts",
+      "value": "草稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsEmpty",
+      "value": "還沒有草稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsMenu",
+      "value": "動態草稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdit",
+      "value": "編輯動態"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditLoadFailed",
+      "value": "無法載入要編輯的動態。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditPrivacy",
+      "value": "編輯隱私"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdited",
+      "value": "動態已更新。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEntitiesPremium",
+      "value": "只有 Telegram Premium 訂閱者才能在動態說明文字中使用格式。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryExpiredSubtitle",
       "value": "這則動態已經到期了"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryFrameHint",
+      "value": "拖動媒體即可移動。雙指捏合或按住 Ctrl 鍵捲動以調整縮放比例。"
     },
     {
       "_": "types.LangPackString",
@@ -18810,13 +19905,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryInvalidFile",
+      "value": "抱歉，找不到有效的檔案。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryKeep",
       "value": "發布到我的資料頁上"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepChannel",
+      "value": "發布到頻道資料頁"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryKeepChannelInfo",
+      "other_value": "此動態在 {count} 小時到期後仍將其保留在頻道資料頁上。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepDraft",
+      "value": "保留草稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepGroup",
+      "value": "發布到群組資料頁"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryKeepGroupInfo",
+      "other_value": "即使動態 {count} 小時後到期，仍將其保留在群組資料頁上。"
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "StoryKeepInfo",
       "other_value": "即使此動態在 {count}後過期，仍將其保留在您的資料頁上。隱私設定將套用。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryLinkLimit",
+      "other_value": "您最多可在動態中加入 {count} 個連結。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLinkPremium",
+      "value": "動態中的連結功能需訂閱 **Telegram Premium** 才能使用。"
     },
     {
       "_": "types.LangPackString",
@@ -18842,6 +19977,31 @@
       "_": "types.LangPackString",
       "key": "StoryListSavedEmptyStateTitle",
       "value": "沒有發布的動態"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "已有直播動態正在進行中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMaybePosted",
+      "value": "動態可能已發布。請檢查您的動態。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenProceed",
+      "value": "仍然繼續"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenText",
+      "value": "您動態的隱私設定將阻止您標記的部分用戶（{users}）查看該動態。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenTitle",
+      "value": "隱私限制"
     },
     {
       "_": "types.LangPackString",
@@ -18890,13 +20050,83 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryMusicLoadFailed",
+      "value": "無法載入音樂。請重試。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMusicUnsupported",
+      "value": "您的瀏覽器無法新增音樂。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbum",
+      "value": "新相簿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumCreate",
+      "value": "建立"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumPlaceholder",
+      "value": "標題"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumText",
+      "value": "為您的相簿選擇名稱並加入您的動態。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumTitle",
+      "value": "建立新相簿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewTitle",
+      "value": "新動態"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNotFound",
       "value": "無法再訪問這則動態"
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryPeriodHint",
+      "value": "選擇動態的展示時長。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryPeriodPremium",
+      "other_value": "訂閱 **Telegram Premium** 讓您的動態在 {count} 小時後消失。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPost",
+      "value": "發布動態"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPostAs",
+      "value": "以哪個身分發布動態"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPosted",
+      "value": "動態已發布。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPreparingVideo",
+      "value": "正在準備影片..."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryPrivacyAlertEditTitle",
-      "value": "編輯私隱設定"
+      "value": "編輯隱私設定"
     },
     {
       "_": "types.LangPackString",
@@ -18917,6 +20147,11 @@
       "_": "types.LangPackString",
       "key": "StoryPrivacyButtonSave",
       "value": "儲存設定"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPrivacyHeader",
+      "value": "誰可以查看您的動態"
     },
     {
       "_": "types.LangPackString",
@@ -18969,9 +20204,29 @@
       "value": "以私訊傳送反應"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryReactionsLimit",
+      "other_value": "您最多可在動態中作出 {count} 個反應。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryReactionsLimitPremium",
+      "value": "訂閱 **Telegram Premium**，即可對動態作出更多反應。"
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryRepliesLockedButton",
       "value": "解鎖"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepost",
+      "value": "轉傳動態"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepostToStory",
+      "value": "轉傳至動態"
     },
     {
       "_": "types.LangPackString",
@@ -18985,8 +20240,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StorySaveDraft",
+      "value": "儲存草稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFile",
+      "value": "儲存至檔案"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileDone",
+      "value": "動態已儲存至檔案。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileFailed",
+      "value": "動態儲存失敗。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StorySelectedContactsHint",
       "value": "只有 **{user}** 選定的部分聯絡人可以查看此動態。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryShareFailed",
+      "value": "無法載入要分享的媒體。"
     },
     {
       "_": "types.LangPackString",
@@ -19050,6 +20330,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryUploadFailed",
+      "value": "動態上傳失敗。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadFailedWithReason",
+      "value": "動態上傳失敗。（{error}）"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadRetry",
+      "value": "再試一次"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVideoUnsupported",
+      "value": "您的瀏覽器無法處理影片。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "還沒人查看"
     },
@@ -19057,6 +20357,56 @@
       "_": "types.LangPackString",
       "key": "StoryViewListNotFullyRecorded",
       "value": "未能保留訪客紀錄。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVolumeUnsupported",
+      "value": "您的瀏覽器無法調整影片音量。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWeatherFailed",
+      "value": "無法載入天氣。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetChangeReaction",
+      "value": "變更反應"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetFlip",
+      "value": "翻轉"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLink",
+      "value": "連結"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLinkPlaceholder",
+      "value": "輸入連結"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetOpaque",
+      "value": "不透明"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetReaction",
+      "value": "表情符號反應"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetSemiTransparent",
+      "value": "半透明"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetWeather",
+      "value": "天氣"
     },
     {
       "_": "types.LangPackString",
@@ -20540,6 +21890,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ViewButtonBotInvite",
+      "value": "邀請至機器人"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ViewButtonChannel",
       "value": "查看頻道"
     },
@@ -20907,6 +22262,11 @@
       "_": "types.LangPackString",
       "key": "WalletCollectibleNumber",
       "value": "典藏號碼"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletCollectibleOnCard",
+      "value": "卡片上"
     },
     {
       "_": "types.LangPackString",
@@ -21452,6 +22812,81 @@
       "_": "types.LangPackString",
       "key": "WalletFeatureVerifiedTitle",
       "value": "經區塊鏈驗證"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftBoughtFor",
+      "value": "以 {amount} 購買"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAccepted",
+      "value": "報價已接受"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAcceptedFor",
+      "value": "{amount} 的報價已被接受"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferCancelled",
+      "value": "報價已取消"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferDeclined",
+      "value": "報價遭到拒絕"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferExpired",
+      "value": "報價已失效"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferSent",
+      "value": "報價已送出"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPriceChanged",
+      "value": "價格已變更"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPurchased",
+      "value": "已購買"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSale",
+      "value": "上架"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSaleFor",
+      "value": "以 {amount} 上架"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRemovedFromSale",
+      "value": "已下架"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRepriced",
+      "value": "價格已從 {from} 調整為 {to}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSold",
+      "value": "已售出"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSoldFor",
+      "value": "以 {amount} 售出"
     },
     {
       "_": "types.LangPackString",
@@ -22534,5 +23969,5 @@
       "value": "您的姓名"
     }
   ],
-  "version": 403833
+  "version": 407682
 }

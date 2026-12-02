@@ -35125,6 +35125,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PlayerActions.StartPlaybackFirst",
+      "value": "Non c'è nulla in riproduzione nel lettore di Telegram. Avvia prima un messaggio vocale o un brano in una chat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PlayerActions.TrackLengthUnknown",
+      "value": "La durata di questa traccia non è ancora nota, quindi non è possibile spostarsi al suo interno. Riprova tra poco."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Poll.Forward.Error",
       "value": "Spiacenti, i sondaggi con voti visibili non possono essere inoltrati nei canali."
     },
@@ -42590,6 +42600,12 @@
       "value": "mostra può essere libreria, editor o nessuno"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "ShortcutsActions.PinnedLimit",
+      "one_value": "L'assistente mostra già %1$d comando rapido. Rimuovine prima uno.",
+      "other_value": "L'assistente mostra già %1$d comandi rapidi. Rimuovine prima uno."
+    },
+    {
       "_": "types.LangPackString",
       "key": "ShortcutsActions.ResultNote",
       "value": "Il risultato è nella conversazione con l'assistente di quella chat."
@@ -50006,6 +50022,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.EarlierInOldGroup",
+      "value": "Questo gruppo è stato aggiornato da un gruppo precedente e questa lettura non risale alla cronologia di quel gruppo. Non significa che non ci fossero messaggi precedenti."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.EditRefused",
       "value": "Telegram ha rifiutato la modifica; è possibile modificare solo i propri messaggi recenti"
     },
@@ -50025,6 +50046,11 @@
       "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.FoldersNotLoaded",
       "value": "Le cartelle non si sono caricate. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.HistoryNotLoaded",
+      "value": "Telegram non ha caricato in tempo i messaggi di questa chat. Non significa che la chat sia vuota: riprova."
     },
     {
       "_": "types.LangPackString",
@@ -50135,6 +50161,48 @@
       "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.NewerNotLoaded",
       "value": "Telegram non ha caricato in tempo i messaggi più recenti di questa chat, quindi la lista potrebbe fermarsi prima del più recente. Riprova a leggere tra poco, da next_after se fornito; se succede ancora, Telegram è offline o non può caricarli ora."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.OlderNotLoaded",
+      "value": "Telegram non ha caricato in tempo i messaggi più vecchi di questa chat, quindi potrebbero non esserci tutti. Riprova a leggere tra poco per il resto; se succede ancora, Telegram è offline o non può caricarli ora."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.OlderNotLoadedChats",
+      "value": "Le chat contrassegnate come older_not_loaded hanno messaggi precedenti che Telegram non ha caricato in tempo: read_messages li legge."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "TelegramAgent.Environment.PaidMessages",
+      "one_value": "“%1$@” costa %2$d stella per ogni messaggio e non paghi mai per l'utente, quindi non è stato inviato nulla. Di' all'utente che può inviarlo manualmente dalla chat.",
+      "other_value": "“%1$@” costa %2$d stelle per ogni messaggio e non paghi mai per l'utente, quindi non è stato inviato nulla. Di' all'utente che può inviarlo manualmente dalla chat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.PinRefused",
+      "value": "Telegram ha rifiutato; potresti non avere il permesso di fissare in questa chat"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "TelegramAgent.Environment.PinnedChatLimit",
+      "one_value": "è possibile fissare al massimo %1$d chat; rimuovine prima una",
+      "other_value": "è possibile fissare al massimo %1$d chat; rimuovine prima una"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.SavedMessages",
+      "value": "Messaggi salvati"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.SearchNotAnswered",
+      "value": "Telegram non ha risposto alla ricerca in tempo. Non significa che non ci siano risultati: riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.TooManyChats",
+      "value": "l'utente è in troppi gruppi e canali"
     },
     {
       "_": "types.LangPackString",
@@ -51916,8 +51984,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "UIControl.Actions.ActionInScreen",
+      "value": "%1$@ in %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControl.Actions.SeeControls",
+      "value": "vedere i controlli sullo schermo di Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.AnotherRequestIsWaitingForTheUserSAnswerOn",
+      "value": "Un'altra richiesta è in attesa della risposta dell'utente; le azioni sullo schermo attendono la sua risposta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.ChangedOnScreenBeforeItCouldBeUsedTakeA",
+      "value": "%1$@ è cambiato sullo schermo prima di poter essere usato. Esegui un nuovo ui_snapshot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.IdsLookLikeS3e12AndOnlyWorkUntilTheNext",
+      "value": "Gli ID hanno il formato s3e12 e valgono solo fino alla prossima azione ui_snapshot o ui_*. {press}, {set_value}, {scroll} e {action: name} indicano cosa accetta ciascun elemento; {blocked: ...} indica di usare invece un'azione dedicata."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.ItSPartOfTheAIAssistantItselfWhichThe",
+      "value": "Fa parte dell'assistente IA stesso, su cui l'agente non può agire."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.RefusedNothingWasPressed",
+      "value": "Rifiutato: %1$@. Non è stato premuto nulla."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.Telegram",
+      "value": "Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.TelegramIsLockedWithAPasscode",
+      "value": "Telegram è bloccato con un codice."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.TelegramIsLockedWithAPasscodeTheAgentCanT",
+      "value": "Telegram è bloccato con un codice; l'agente non può vedere lo schermo finché l'utente non lo sblocca."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.TelegramSMainWindowIsnTOpen",
+      "value": "La finestra principale di Telegram non è aperta."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "UIControlActions.TheOutlineWasCutToFitScrollAListOr",
       "value": "La struttura è stata tagliata per rientrare nei limiti; scorri una lista o chiama ui_snapshot con scope dialog o un max_nodes maggiore."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.ThisControlIsOffLimits",
+      "value": "questo controllo non è accessibile"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.WholeScreenHint",
+      "value": "Chiama ui_snapshot per l'intero schermo."
     },
     {
       "_": "types.LangPackString",
@@ -51961,6 +52094,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "UserInfo.Entries.AddAPIKey",
+      "value": "Aggiungi la tua chiave API IA"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UserInfo.Entries.ChatbotSetup",
+      "value": "Usa la chiave API di un servizio IA che hai già acquistato per configurare il tuo chatbot IA."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "UserInfo.Entries.CurrentBotOwner",
       "value": "Attuale proprietario bot:"
     },
@@ -51973,6 +52116,11 @@
       "_": "types.LangPackString",
       "key": "UserInfo.Entries.InvitedBy",
       "value": "Invitato da:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UserInfo.Entries.ProviderUpdateFailed",
+      "value": "Impossibile aggiornare il fornitore. Riprova."
     },
     {
       "_": "types.LangPackString",
@@ -55638,6 +55786,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WP.Layout.ViewBotInvitation",
+      "value": "Vedi invito del bot"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Wallet.AmountRowItem.Gram",
       "value": "GRAM"
     },
@@ -58260,8 +58413,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUI.Integration.AwaitOnchainConfirmation",
+      "value": "In attesa della conferma on-chain."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.AwaitWalletFunds",
+      "value": "Puoi continuare quando i fondi raggiungono il tuo wallet."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUI.Integration.BuyFromFragment",
       "value": "Acquista da Fragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.BuyGift",
+      "value": "Acquistare **%1$@**?\nIl regalo sarà consegnato nel tuo wallet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.BuyGiftForRecipient",
+      "value": "Acquistare **%1$@**?\nIl regalo sarà consegnato nel wallet del destinatario."
     },
     {
       "_": "types.LangPackString",
@@ -58290,6 +58463,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUI.Integration.DeclineRequested",
+      "value": "Rifiuto richiesto"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUI.Integration.DeclinedOfferRefund",
       "value": "Se il venditore rifiuta la tua offerta o questa scade, **%1$@** ti saranno restituiti automaticamente.\n"
     },
@@ -58305,8 +58483,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUI.Integration.EstimatedNetworkFee",
+      "value": "Costo di rete stimato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.GaslessAlternative",
+      "value": "Alternativa senza gas"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUI.Integration.GiftNotFound",
       "value": "Impossibile trovare questo regalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.GiftOfferIneligible",
+      "value": "Questo regalo non è più idoneo per un'offerta on-chain."
     },
     {
       "_": "types.LangPackString",
@@ -58318,6 +58511,56 @@
       "key": "WalletUI.Integration.IssuedAvailability",
       "one_value": "%1$@/%2$@ emesso",
       "other_value": "%1$@/%2$@ emessi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.ListGiftConfirmation",
+      "value": "Mettere in vendita **%1$@** per **%2$@**?\nIl ricavato della vendita va direttamente nel tuo wallet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.ListOnFragment",
+      "value": "Metti in vendita su Fragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.ListingTransactionInProgress",
+      "value": "Una transazione per questo annuncio è già in corso."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.NetworkFee",
+      "value": "Costo di rete: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.NotForSale",
+      "value": "Questo regalo non è più in vendita."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.NotMinted",
+      "value": "Solo i regali nel tuo wallet possono essere messi in vendita on-chain."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.NotOwner",
+      "value": "Questo regalo non appartiene al tuo wallet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.OfferActionExpired",
+      "value": "Questa operazione per l'offerta è scaduta. Apri di nuovo l'offerta per continuare."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.OfferActionInProgress",
+      "value": "Operazione per l'offerta in corso"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUI.Integration.OfferActionUnavailable",
+      "value": "Telegram non è riuscito a preparare questa operazione per l'offerta. L'offerta o il wallet potrebbero non essere disponibili."
     },
     {
       "_": "types.LangPackString",
@@ -58432,7 +58675,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletUI.Integration.SetUpWalletForOffer",
-      "value": "Configura il wallet Telegram per firmare questa azione dell'offerta regalo."
+      "value": "Configura il wallet Telegram per firmare questa operazione per l'offerta del regalo."
     },
     {
       "_": "types.LangPackString",
@@ -59570,5 +59813,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2515432
+  "version": 2515444
 }

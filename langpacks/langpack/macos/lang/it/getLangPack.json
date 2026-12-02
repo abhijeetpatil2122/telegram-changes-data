@@ -275,6 +275,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.RoutinesInfo",
+      "value": "Le routine si eseguono da sole. Disattivane una per metterla in pausa, fai clic destro per eliminarla."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAgent.ProfileController.Save",
       "value": "Salva"
     },
@@ -1268,8 +1273,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.KeyStorageInfo",
+      "value": "La chiave è verificata con %1$@, poi conservata da Dictator nel Portachiavi del Mac. Non arriva mai ai server di Telegram.%2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.LocalProviderInfo",
+      "value": "%1$@ esegue il modello su questo Mac, quindi nulla esce dal dispositivo e non serve alcuna chiave. Prima avvialo e scarica un modello con supporto al tool calling.%2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.MacPermissionsInfo",
+      "value": "Promemoria, note e notifiche, ciascuno con la tua autorizzazione."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ConnectController.ModelProvider",
       "value": "FORNITORE MODELLO"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ReadsChatsYouAllow",
+      "value": "Legge le chat che autorizzi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.UnderstandsVoice",
+      "value": "Comprende la voce"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.VoicePluginInfo",
+      "value": "Invia messaggi vocali una volta installato il plugin Whisper in Dictator."
     },
     {
       "_": "types.LangPackString",
@@ -1305,6 +1340,12 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.GroupController.FirstAgentInfo",
       "value": "Crea qui il primo agente. Si unirà al gruppo appena lo salvi."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.GroupController.GroupMembersLimit",
+      "one_value": "Tutti rispondono al tuo messaggio contemporaneamente. Il primo agente che scegli guida il gruppo. Fino a %1$d agente.",
+      "other_value": "Tutti rispondono al tuo messaggio contemporaneamente. Il primo agente che scegli guida il gruppo. Fino a %1$d agenti."
     },
     {
       "_": "types.LangPackString",
@@ -2974,6 +3015,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.AddAgentInfo",
+      "value": "Un agente che aggiungi risponde qui quando inizi un messaggio con il suo nome e ti avvisa quando qualcuno nella chat ti menziona o ti risponde."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIConversation.ProfileController.AddMember",
       "value": "Aggiungi membro"
     },
@@ -3000,8 +3046,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.AgentsReplyInfo",
+      "value": "Rispondono qui quando inizi un messaggio con il loro nome, come \"%1$@, …\". Fai clic destro su uno per rimuoverlo o invia \"/kick <nome>\"."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIConversation.ProfileController.Chat",
       "value": "Chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.CreateAgentInfo",
+      "value": "Crea prima un agente personalizzato: chiedilo all'assistente, ad esempio \"crea un agente per le note di rilascio\". Poi aggiungilo qui e risponderà in questa chat quando inizi un messaggio con il suo nome."
     },
     {
       "_": "types.LangPackString",
@@ -3027,6 +3083,11 @@
       "_": "types.LangPackString",
       "key": "AIConversation.ProfileController.DeleteGroupConfirm",
       "value": "Eliminare \"%1$@\" e la relativa chat? Gli agenti restano."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.DiscussionInfo",
+      "value": "Un turno di discussione permette ai membri di vedere le prime risposte degli altri e di integrarle. Il riepilogo del coordinatore unisce le risposte in un unico messaggio. Entrambi costano di più."
     },
     {
       "_": "types.LangPackString",
@@ -3063,6 +3124,11 @@
       "_": "types.LangPackString",
       "key": "AIConversation.ProfileController.Members",
       "value": "MEMBRI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.MembersInfo",
+      "value": "Tutti rispondono al tuo messaggio contemporaneamente. Il primo membro è il coordinatore. Fai clic su un membro per vederlo o modificarlo, o fai clic destro per rimuoverlo o renderlo coordinatore."
     },
     {
       "_": "types.LangPackString",
@@ -21775,6 +21841,11 @@
       "_": "types.LangPackString",
       "key": "EditImage.CanvasController.Flip",
       "value": "Capovolgi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditImage.CanvasController.LinkStickerLimit",
+      "value": "Questa storia ha raggiunto il limite di sticker link."
     },
     {
       "_": "types.LangPackString",
@@ -42878,8 +42949,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Star.ListScreen.WithdrawalDestinationInfo",
+      "value": "Preleva %1$@ nel tuo wallet Gram con custodia autonoma o tramite Fragment."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Star.ListScreen.WithdrawalOptions",
       "value": "Preleva i tuoi GRAM disponibili sul wallet Gram o tramite Fragment."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Star.ListScreen.WithdrawalPasswordDescription",
+      "value": "Inserisci la tua password della Verifica in due passaggi per inviare %1$@ al tuo wallet Gram."
     },
     {
       "_": "types.LangPackString",
@@ -57256,5 +57337,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2514790
+  "version": 2514856
 }

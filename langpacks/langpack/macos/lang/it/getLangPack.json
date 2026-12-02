@@ -2652,7 +2652,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.ResearcherInstructions",
-      "value": "Cerca sul web ciò che chiede l'utente. Confronta più fonti, indica il tuo grado di sicurezza e concludi con un breve elenco dei link usati. Apri con la risposta e lascia i dettagli sotto."
+      "value": "Cerca sul web ciò che chiede l'utente. Confronta più fonti, indica il tuo grado di sicurezza e concludi con una breve lista dei link usati. Apri con la risposta e lascia i dettagli sotto."
     },
     {
       "_": "types.LangPackString",
@@ -32348,6 +32348,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Passcode.LockController.EncryptionKeyDamaged",
+      "value": "La chiave di crittografia locale di Telegram è danneggiata e non può essere aperta. Riprova oppure esci per configurare di nuovo Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.EraseConfirmation",
+      "value": "Questo ti disconnetterà da tutti gli account ed eliminerà i messaggi, i media e altri dati locali di Telegram su questo Mac. Telegram poi si riavvierà."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.EraseFailed",
+      "value": "Telegram non è riuscito ad avviare l'eliminazione dei dati locali. Assicurati che ci sia spazio libero su disco, poi riprova."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Passcode.LockController.KeyUnavailable",
       "value": "Telegram non riesce a raggiungere la chiave che protegge i suoi dati su questo Mac in questo momento. Assicurati di aver effettuato l'accesso al tuo Mac, poi riprova."
     },
@@ -39351,18 +39366,18 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "SavedStickersActions.InvalidIndex",
-      "one_value": "L'elenco %1$@ ha %2$d elemento; l'indice %3$d non ne fa parte.",
-      "other_value": "L'elenco %1$@ ha %2$d elementi; l'indice %3$d non ne fa parte."
+      "one_value": "La lista %1$@ ha %2$d elemento; l'indice %3$d non ne fa parte.",
+      "other_value": "La lista %1$@ ha %2$d elementi; l'indice %3$d non ne fa parte."
     },
     {
       "_": "types.LangPackString",
       "key": "SavedStickersActions.ItemUnavailable",
-      "value": "Questo elemento non è più nell'elenco."
+      "value": "Questo elemento non è più nella lista."
     },
     {
       "_": "types.LangPackString",
       "key": "SavedStickersActions.ListLoadFailed",
-      "value": "L'elenco %1$@ non si è caricato. Riprova."
+      "value": "La lista %1$@ non si è caricata. Riprova."
     },
     {
       "_": "types.LangPackString",
@@ -39447,7 +39462,7 @@
     {
       "_": "types.LangPackString",
       "key": "ScreenActions.ControlsGuide",
-      "value": "ui_snapshot elenca pulsanti, interruttori, schede, campi ed elenchi di questa schermata con gli id per ui_press, ui_set_value e ui_scroll, per le schermate non coperte da un'azione dedicata."
+      "value": "ui_snapshot elenca pulsanti, interruttori, schede, campi e liste di questa schermata con gli id per ui_press, ui_set_value e ui_scroll, per le schermate non coperte da un'azione dedicata."
     },
     {
       "_": "types.LangPackString",
@@ -48462,6 +48477,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.NewerNotLoaded",
+      "value": "Telegram non ha caricato in tempo i messaggi più recenti di questa chat, quindi la lista potrebbe fermarsi prima del più recente. Riprova a leggere tra poco, da next_after se fornito; se succede ancora, Telegram è offline o non può caricarli ora."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "TermsOfService.Accept",
       "value": "Accetta e continua"
     },
@@ -50237,6 +50257,11 @@
       "_": "types.LangPackString",
       "key": "UEZ-Bs-lqG.title",
       "value": "Usa maiuscole"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.TheOutlineWasCutToFitScrollAListOr",
+      "value": "La struttura è stata tagliata per rientrare nei limiti; scorri una lista o chiama ui_snapshot con scope dialog o un max_nodes maggiore."
     },
     {
       "_": "types.LangPackString",
@@ -57804,5 +57829,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2515361
+  "version": 2515370
 }

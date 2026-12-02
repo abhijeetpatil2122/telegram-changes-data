@@ -3623,6 +3623,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.AskNeedsPrompt",
+      "value": "ask richiede un prompt"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.ChipMenu.RemovedFromAllChats",
       "value": "Rimossa dalla libreria e da tutte le chat."
     },
@@ -3655,6 +3660,11 @@
       "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.ConfirmFirst",
       "value": "Conferma prima"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ConfirmStepExample",
+      "value": "confirm: Continuare?"
     },
     {
       "_": "types.LangPackString",
@@ -3718,6 +3728,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ScriptPlaceholder",
+      "value": "ask: Riassumi {{chat}} in 5 punti"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.SendToTheChat",
       "value": "Invia alla chat"
     },
@@ -3735,6 +3750,11 @@
       "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.Steps",
       "value": "Passaggi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.StepsHelp",
+      "value": "I passaggi vengono eseguiti dall'alto al basso, uno per riga. Una riga che inizia con # è una nota.\n\n**Ottieni dati** · istantaneo, senza IA\n**run:** azione {json} · un'azione Telegram, ad es. run: unread_count\n**input:** nome | domanda · ti chiede un valore\n**set:** nome = valore · conserva un valore\n\n**Usa IA**\n**write:** prompt con {{data}} · una chiamata IA rapida su quei dati\n**ask:** prompt · l'agente completo con tutti gli strumenti, più lento\n\n**Verifica**\n**confirm:** domanda · si ferma se non accetti\n**require:** messaggio · si ferma quando l'ultimo risultato è vuoto\n\n**Mostra o invia**\n**say:** testo · una nota nella chat con l'assistente\n**send:** testo · invia in questa chat, chiede prima\n\nAggiungi -> nome dopo run, write o ask per salvare il risultato come {{name}}.\nPronti all'uso: {{chat}}, {{chat_id}}, {{result}}, {{date}}, {{time}}."
     },
     {
       "_": "types.LangPackString",
@@ -3768,8 +3788,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.InputNeedsName",
+      "value": "input richiede un nome, ad es. `input: topic | Di cosa si tratta?`"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.InvalidParameters",
+      "value": "i parametri di %1$@ devono essere un oggetto JSON, ad es. {\"limit\": 20}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.AddToAllChats",
+      "value": "Aggiungi a tutte le chat"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.LibraryController.CopySuffix",
       "value": " copia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.Delete",
+      "value": "Elimina"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.Duplicate",
+      "value": "Duplica"
     },
     {
       "_": "types.LangPackString",
@@ -3805,6 +3850,11 @@
       "_": "types.LangPackString",
       "key": "AIShortcut.LibraryController.Shortcuts",
       "value": "Scorciatoie"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.ShortcutsHelp",
+      "value": "Le scorciatoie aggiunte compaiono sopra il campo di testo di ogni chat con l'assistente e agiscono sulla chat a cui appartengono. Chiedi due volte la stessa cosa all'assistente e proporrà una scorciatoia da solo."
     },
     {
       "_": "types.LangPackString",
@@ -3845,8 +3895,74 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.RunNeedsAction",
+      "value": "run richiede il nome di un'azione, ad es. `run: unread_count`"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.Runner.AgentDidNotAnswer",
       "value": "L'agente non ha risposto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.InvalidParameters",
+      "value": "I parametri di %1$@ non sono JSON valido."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.ModelDidNotAnswer",
+      "value": "Il modello non ha risposto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.NoChat",
+      "value": "Non c'è alcuna chat a cui inviare."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.NothingToSend",
+      "value": "Non c'è nulla da inviare."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.RequiresChat",
+      "value": "Questa scorciatoia funziona nell'assistente di una chat: aprila da una chat o da un profilo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.SayNeedsText",
+      "value": "say richiede del testo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.SendNeedsText",
+      "value": "send richiede del testo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.SetNeedsValue",
+      "value": "set richiede `nome = valore`"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIShortcut.Steps",
+      "one_value": "%1$d passaggio",
+      "other_value": "%1$d passaggi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.ActionItems",
+      "value": "Azioni da fare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.Again",
+      "value": "Di nuovo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.BriefReply",
+      "value": "write: Rispondi brevemente a questa richiesta, come in una risposta in chat, usando solo i dati Telegram qui sotto: \"%1$@\". Dati: %2$@"
     },
     {
       "_": "types.LangPackString",
@@ -3897,6 +4013,11 @@
       "_": "types.LangPackString",
       "key": "AIShortcut.UnknownStep",
       "value": "passaggio sconosciuto `%1$@`; usa uno tra %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.WriteNeedsPrompt",
+      "value": "write richiede un prompt con i relativi dati, ad es. `write: Riassumi {{messages}}`"
     },
     {
       "_": "types.LangPackString",
@@ -65539,5 +65660,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2517530
+  "version": 2517534
 }

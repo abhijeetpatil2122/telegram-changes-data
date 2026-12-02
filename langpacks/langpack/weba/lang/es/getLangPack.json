@@ -940,6 +940,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionStarGiftAssignedSelf",
+      "value": "Comenzaste a mostrar {gift} en tu perfil de Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionStarGiftAuctionBought",
       "value": "Compraste este regalo en la subasta para {cost}."
     },
@@ -3671,10 +3676,35 @@
       "value": "**{user}** fue invitado a **{bot}**."
     },
     {
+      "_": "types.LangPackString",
+      "key": "BotInviteFailed",
+      "value": "No puedes invitar a estos usuarios a **{bot}**."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "BotInviteLimit",
       "one_value": "Puedes seleccionar hasta {count} usuario.",
       "other_value": "Puedes seleccionar hasta {count} usuarios."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteNotOwner",
+      "value": "Sólo el propietario de **{bot}** puede invitar usuarios a él."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneText",
+      "value": "**{user}** te invitó a este bot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneTextOwner",
+      "value": "**{user}** te invitó a este bot, propiedad de **{owner}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportConfirm",
+      "value": "¿Quieres reportar a **{user}**, quien te invitó a este bot, por spam?"
     },
     {
       "_": "types.LangPackString",
@@ -8139,6 +8169,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterUnreadChatsShown",
+      "value": "Sólo se muestran los no leídos"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Filters",
       "value": "Carpetas de chats"
     },
@@ -9727,8 +9762,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmText",
+      "value": "¿Quieres comprar **{gift}** en Fragment por **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTextFixed",
+      "value": "¿Quieres comprar **{gift}** por **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainBuyConfirmTitle",
       "value": "Confirmar compra"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "Comprando {gift}…"
     },
     {
       "_": "types.LangPackString",
@@ -9744,6 +9794,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferAccepting",
       "value": "Vendiendo {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "Pon el número de grams que quieres ofrecer por **{gift}**."
     },
     {
       "_": "types.LangPackString",
@@ -9782,6 +9837,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineText",
+      "value": "¿Rechazar la oferta de **{amount}** por **{gift}**? Los grams serán devueltos al comprador."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferDeclineTitle",
       "value": "Rechazar oferta"
     },
@@ -9807,6 +9867,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "Elige el tiempo que tiene el propietario para aceptar tu oferta. Cuando expire, se te devolverán los grams automáticamente."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferErrorInactive",
       "value": "Esta oferta ya no está activa."
     },
@@ -9819,6 +9884,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferExpiresIn",
       "value": "La oferta expira en {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFailed",
+      "value": "La oferta por {gift} no fue realizada: la transacción falló."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -9853,6 +9923,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "Si el vendedor rechaza tu oferta o esta expira, se te devolverán los grams automáticamente."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferReview",
       "value": "Revisar"
     },
@@ -9880,6 +9955,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferSellButton",
       "value": "Vender"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellFailed",
+      "value": "{gift} no fue vendido: la transacción falló."
     },
     {
       "_": "types.LangPackString",
@@ -9928,13 +10008,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "La oferta es demasiado alta. La oferta máxima por **{gift}** es **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "La oferta es demasiado baja. La oferta mínima por **{gift}** es **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdraw",
       "value": "Retirar"
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "La oferta por {gift} no fue retirada: la transacción falló."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "El retiro anticipado cuesta unos **{fine}**.\n\nSe te devolverán unos **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFor",
+      "value": "Retirar por {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "Se te devolverán unos **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdrawTitle",
       "value": "¿Retirar la oferta?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "Retirando tu oferta…"
     },
     {
       "_": "types.LangPackString",
@@ -10357,6 +10472,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceText",
+      "value": "¿Quieres cambiar el precio de **{gift}** a **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletChangePriceTitle",
       "value": "Cambiar precio"
     },
@@ -10397,8 +10517,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletListFixedText",
+      "value": "¿Quieres poner **{gift}** en venta a un precio fijo por **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletListFor",
       "value": "Poner en venta por {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFragmentText",
+      "value": "¿Quieres poner **{gift}** a la venta en Fragment por **{amount}**?"
     },
     {
       "_": "types.LangPackString",
@@ -10407,8 +10537,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "Poniendo {gift} en venta…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListingFragment",
+      "value": "Poniendo a la venta {gift} en Fragment…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletNotEnoughTitle",
       "value": "No hay suficientes grams"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletRepricing",
+      "value": "Cambiando el precio de {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "{gift} ahora está en venta por {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "La transacción por {gift} falló."
     },
     {
       "_": "types.LangPackString",
@@ -10419,6 +10574,16 @@
       "_": "types.LangPackString",
       "key": "GiftWalletTransferHint",
       "value": "Necesitas al menos {amount} para transferir el regalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "Transferir al usuario"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferring",
+      "value": "Transfiriendo {gift} a {peer}…"
     },
     {
       "_": "types.LangPackString",
@@ -10434,6 +10599,11 @@
       "_": "types.LangPackString",
       "key": "GiftWalletUnlistTitle",
       "value": "No vender {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlisting",
+      "value": "Quitando {gift} de la venta…"
     },
     {
       "_": "types.LangPackString",
@@ -13293,6 +13463,11 @@
       "other_value": "{count} notificaciones"
     },
     {
+      "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "La tarifa por mensajes cambió. Por favor, reinténtalo."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "PaidMessageTransaction",
       "one_value": "Tarifa por {count} mensaje",
@@ -13463,6 +13638,21 @@
       "_": "types.LangPackString",
       "key": "PasscodePasskeyUnsupported",
       "value": "Tu dispositivo o navegador no acepta el desbloqueo con llave de acceso."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthHigh",
+      "value": "Seguridad: alta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthLow",
+      "value": "Seguridad: baja"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthMedium",
+      "value": "Seguridad: media"
     },
     {
       "_": "types.LangPackString",
@@ -23810,5 +24000,5 @@
       "value": "Tu nombre"
     }
   ],
-  "version": 407943
+  "version": 407945
 }

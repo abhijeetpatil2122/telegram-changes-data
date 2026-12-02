@@ -3652,8 +3652,29 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStarted",
+      "value": "**{user}** ya tiene un chat con **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStartedMany",
+      "value": "Estos usuarios ya tienen un chat con **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotInviteButton",
       "value": "Invitar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteDone",
+      "value": "**{user}** fue invitado a **{bot}**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotInviteLimit",
+      "one_value": "Puedes seleccionar hasta {count} usuario.",
+      "other_value": "Puedes seleccionar hasta {count} usuarios."
     },
     {
       "_": "types.LangPackString",
@@ -11589,6 +11610,42 @@
       "value": "Sólo puedes tener {limit} carpetas compartibles. Prueba a eliminar una de tus carpetas compartibles."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiring",
+      "one_value": "Puedes publicar **{count}** historia en **24** horas. Suscríbete a **Telegram Premium** para aumentar este límite.",
+      "other_value": "Puedes publicar **{count}** historias en **24** horas. Suscríbete a **Telegram Premium** para aumentar este límite."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiringFinal",
+      "one_value": "No puedes publicar más de **{count}** historia cada **24** horas.",
+      "other_value": "No puedes publicar más de **{count}** historias cada **24** horas."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthly",
+      "one_value": "Puedes publicar **{count}** historia por mes. Suscríbete a **Telegram Premium** para aumentar este límite.",
+      "other_value": "Puedes publicar **{count}** historias por mes. Suscríbete a **Telegram Premium** para aumentar este límite."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthlyFinal",
+      "one_value": "No puedes publicar más de **{count}** historias al mes.",
+      "other_value": "No puedes publicar más de **{count}** historias al mes."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeekly",
+      "one_value": "Puedes publicar **{count}** historia a la semana. Suscríbete a **Telegram Premium** para aumentar este límite.",
+      "other_value": "Puedes publicar **{count}** historias a la semana. Suscríbete a **Telegram Premium** para aumentar este límite."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeeklyFinal",
+      "one_value": "No puedes publicar más de **{count}** historia por semana.",
+      "other_value": "No puedes publicar más de **{count}** historias por semana."
+    },
+    {
       "_": "types.LangPackString",
       "key": "LinkCopied",
       "value": "Enlace copiado al portapapeles."
@@ -15189,6 +15246,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "Propietario actual del bot: {owner}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ProfileBotInvitedBy",
       "value": "Invitado por: {user}"
     },
@@ -17235,7 +17297,7 @@
     {
       "_": "types.LangPackString",
       "key": "SendDisallowError",
-      "value": "El usuario no está aceptando regalos"
+      "value": "El usuario no acepta regalos"
     },
     {
       "_": "types.LangPackString",
@@ -23748,5 +23810,5 @@
       "value": "Tu nombre"
     }
   ],
-  "version": 407256
+  "version": 407943
 }

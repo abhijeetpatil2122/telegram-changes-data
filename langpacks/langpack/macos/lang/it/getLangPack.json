@@ -2313,7 +2313,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.Shortcuts.ShortcutNotFound",
-      "value": "nessuna scorciatoia con id %1$@; chiama list_shortcuts"
+      "value": "nessuna scorciatoia con ID %1$@; chiama list_shortcuts"
     },
     {
       "_": "types.LangPackString",
@@ -28189,7 +28189,7 @@
     {
       "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.DidnTResolveToAChatItMayNotExist",
-      "value": "@%1$@ non corrisponde a una chat: potrebbe non esistere o Telegram sta limitando la ricerca degli username al momento. Riprova tra qualche minuto o passa la chat tramite id se è una delle chat dell'utente."
+      "value": "@%1$@ non corrisponde a una chat: potrebbe non esistere o Telegram sta limitando la ricerca degli username al momento. Riprova tra qualche minuto o passa la chat tramite ID se è una delle chat dell'utente."
     },
     {
       "_": "types.LangPackString",
@@ -28225,13 +28225,13 @@
     {
       "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.MissingMessage",
-      "value": "Il messaggio %1$d non è in “%2$@”: è stato eliminato o l'id è errato."
+      "value": "Il messaggio %1$d non è in “%2$@”: è stato eliminato o l'ID è errato."
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "LocalAgent.EngineActions.MissingMessages",
-      "one_value": "Questo messaggio non è in “%1$@”: è stato eliminato o l'id è errato.",
-      "other_value": "Nessuno di questi messaggi è in “%1$@”: sono stati eliminati o gli id sono errati."
+      "one_value": "Questo messaggio non è in “%1$@”: è stato eliminato o l'ID è errato.",
+      "other_value": "Nessuno di questi messaggi è in “%1$@”: sono stati eliminati o gli ID sono errati."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -37401,6 +37401,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.AntiSpamReportFailed",
+      "value": "Telegram non l'ha accettato; passa l'ID di un messaggio eliminato dall'anti-spam, dal registro delle azioni recenti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.BirthdaysLoadFailed",
+      "value": "I compleanni non si sono caricati. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.ChatUnavailable",
+      "value": "Quella chat non è disponibile."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.EarningsLoadFailed",
+      "value": "I guadagni non si sono caricati. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ProfileExtrasActions.NoEarnings",
       "value": "%1$@ non ha ancora guadagni."
     },
@@ -38083,6 +38103,11 @@
       "_": "types.LangPackString",
       "key": "QuickReaction.Actions.ChangeTheQuickReaction",
       "value": "Cambiare la reazione rapida?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "QuickReactionActions.ChangeTimedOut",
+      "value": "La modifica della reazione rapida ha superato il tempo limite."
     },
     {
       "_": "types.LangPackString",
@@ -39532,7 +39557,7 @@
     {
       "_": "types.LangPackString",
       "key": "ScreenActions.ControlsGuide",
-      "value": "ui_snapshot elenca pulsanti, interruttori, schede, campi e liste di questa schermata con gli id per ui_press, ui_set_value e ui_scroll, per le schermate non coperte da un'azione dedicata."
+      "value": "ui_snapshot elenca pulsanti, interruttori, schede, campi e liste di questa schermata con gli ID per ui_press, ui_set_value e ui_scroll, per le schermate non coperte da un'azione dedicata."
     },
     {
       "_": "types.LangPackString",
@@ -39558,6 +39583,11 @@
       "_": "types.LangPackString",
       "key": "ScreenActions.WindowUnavailable",
       "value": "La finestra principale di Telegram non è aperta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ScreenshotActions.CaptureFailed",
+      "value": "Telegram non è riuscito a catturare la propria finestra. È aperta su questo Mac?"
     },
     {
       "_": "types.LangPackString",
@@ -42482,12 +42512,22 @@
     {
       "_": "types.LangPackString",
       "key": "ShortcutsActions.IdRequired",
-      "value": "id richiesto"
+      "value": "ID richiesto"
     },
     {
       "_": "types.LangPackString",
       "key": "ShortcutsActions.IdRequiredList",
-      "value": "id richiesto; chiama list_shortcuts"
+      "value": "ID richiesto; chiama list_shortcuts"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutsActions.InvalidScreen",
+      "value": "mostra può essere libreria, editor o nessuno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutsActions.SavedShortcutNotFound",
+      "value": "nessun comando rapido salvato con ID %1$@; chiama list_shortcuts"
     },
     {
       "_": "types.LangPackString",
@@ -42496,13 +42536,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutsActions.ScriptProblem",
+      "value": "lo script ha un problema: %1$@. Correggilo e salva di nuovo. Riferimento:\n%2$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutsActions.ScriptRequired",
       "value": "script richiesto per un nuovo comando rapido. Riferimento:\n%1$@"
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutsActions.ShortcutNotFound",
+      "value": "nessun comando rapido con ID %1$@; chiama list_shortcuts"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutsActions.StepFailed",
+      "value": "Il comando rapido si è arrestato al passaggio %1$d: %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutsActions.Timeout",
+      "value": "Il comando rapido non è terminato in tempo; continua l'esecuzione nella chat con l'assistente."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutsActions.TitleRequired",
-      "value": "title richiesto per un nuovo comando rapido"
+      "value": "titolo richiesto per un nuovo comando rapido"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutsActions.Unavailable",
+      "value": "I comandi rapidi non sono disponibili in questo Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -42793,6 +42858,126 @@
       "_": "types.LangPackString",
       "key": "SoundsActions.DeleteNotificationSoundTitle",
       "value": "Eliminare il suono di notifica?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.DeleteSoundConfirmation",
+      "value": "L'agente vuole eliminare il suono di notifica “%1$@”. Le chat che lo usano tornano al suono di default."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.MessageNotFound",
+      "value": "Nessun messaggio #%1$d lì."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.NoAudio",
+      "value": "Il messaggio #%1$d non ha audio."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.PhotoChangeFailed",
+      "value": "Telegram non ha cambiato la foto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.PhotoUploadTimeout",
+      "value": "Il caricamento della foto ha superato il tempo limite."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.Remove",
+      "value": "Rimuovi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.RemoveContactPhoto",
+      "value": "L'agente vuole rimuovere la foto che hai impostato per %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.ResponseTimeout",
+      "value": "Telegram non ha risposto in tempo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.Save",
+      "value": "Salva"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.SaveNotificationSoundTitle",
+      "value": "Salvare il suono di notifica?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.SaveSoundConfirmation",
+      "value": "L'agente vuole salvare l'audio del messaggio #%1$@ in “%2$@” come suono di notifica."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.Set",
+      "value": "Imposta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.SetContactPhoto",
+      "value": "L'agente vuole impostare %1$@ come foto di %2$@. La vedi solo tu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.SoundFileRejected",
+      "value": "Telegram non l'ha accettato; i suoni di notifica sono brevi file MP3 o OGG (pochi secondi)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.SoundNotReturned",
+      "value": "Telegram non ha restituito il suono."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.SoundRejected",
+      "value": "Telegram non l'ha accettato; i suoni di notifica sono brevi (pochi secondi) e leggeri."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.SoundsLoadFailed",
+      "value": "I tuoi suoni di notifica non si sono caricati. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.StageImageFailed",
+      "value": "impossibile preparare l'immagine"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.Suggest",
+      "value": "Suggerisci"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.SuggestContactPhoto",
+      "value": "L'agente vuole suggerire %1$@ a %2$@ come foto profilo. La vede nella vostra chat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.SuggestPhotoTitle",
+      "value": "Suggerire la foto?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.Timeout",
+      "value": "Tempo scaduto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.UploadTimeout",
+      "value": "Il caricamento ha superato il tempo limite."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.ViewSounds",
+      "value": "vedere i tuoi suoni di notifica"
     },
     {
       "_": "types.LangPackString",
@@ -45384,9 +45569,32 @@
       "value": "Questo regalo è esclusivo e disponibile solo per gli utenti **Telegram Premium**. Puoi inviarlo altre **%d** volte."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsSubscriptionsActions.Days",
+      "one_value": "%1$d giorno",
+      "other_value": "%1$d giorni"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsSubscriptionsActions.LoadFailed",
+      "value": "Gli abbonamenti in stelle non si sono caricati. Riprova."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsSubscriptionsActions.Months",
+      "one_value": "%1$d mese",
+      "other_value": "%1$d mesi"
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarsSubscriptionsActions.ReadOnlyNote",
       "value": "Sola lettura. L'annullamento o il rinnovo di un abbonamento resta a carico dell'utente nelle impostazioni stelle di Telegram."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsSubscriptionsActions.Seconds",
+      "one_value": "%1$d secondo",
+      "other_value": "%1$d secondi"
     },
     {
       "_": "types.LangPackString",
@@ -46557,6 +46765,11 @@
       "_": "types.LangPackString",
       "key": "StoriesAndStickers.Actions.ChangeSet",
       "value": "L'agente vuole %1$@ il set %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoriesAndStickers.Actions.CloseFriends",
+      "value": "i tuoi amici più stretti"
     },
     {
       "_": "types.LangPackString",
@@ -48877,7 +49090,7 @@
     {
       "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.MessageNotFound",
-      "value": "il messaggio %1$d non è stato trovato in questa chat; usa un id da un risultato precedente"
+      "value": "il messaggio %1$d non è stato trovato in questa chat; usa un ID da un risultato precedente"
     },
     {
       "_": "types.LangPackString",
@@ -58233,5 +58446,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2515390
+  "version": 2515403
 }

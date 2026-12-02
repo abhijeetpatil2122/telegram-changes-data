@@ -7323,6 +7323,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BusinessActions.TurnOff",
+      "value": "Disattiva"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BusinessActions.TurnOn",
+      "value": "Attiva"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CHAT_MESSAGE_INVOICE",
       "value": "%1$@ ha inviato una fattura per %3$@ nel gruppo %2$@"
     },
@@ -7640,8 +7650,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CallControlActions.CallEnded",
+      "value": "La chiamata è terminata."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CallControlActions.ChangeHowYouTakePartInTheVoiceChat",
       "value": "cambiare come partecipi alla chat video"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallControlActions.ChangeTheCallInProgress",
+      "value": "cambiare la chiamata in corso"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallControlActions.EndTheCallInProgress",
+      "value": "terminare la chiamata in corso"
     },
     {
       "_": "types.LangPackString",
@@ -7655,8 +7680,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CallControlActions.NoCall",
+      "value": "Non c'è alcuna chiamata in corso."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CallControlActions.NoVoiceChat",
       "value": "Non sei nella chat video."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallControlActions.SeeTheCallInProgress",
+      "value": "vedere la chiamata in corso"
     },
     {
       "_": "types.LangPackString",
@@ -7752,6 +7787,36 @@
       "_": "types.LangPackString",
       "key": "CallHeader.EndCall",
       "value": "Termina"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.ClearCallHistory",
+      "value": "Cancellare la cronologia chiamate?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.ClearFailed",
+      "value": "Telegram non ha cancellato la cronologia chiamate. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.ClearTimedOut",
+      "value": "La cancellazione della cronologia chiamate ha superato il tempo limite."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.Delete",
+      "value": "Elimina"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.DeleteForEveryone",
+      "value": "L'agente vuole eliminare tutta la tua cronologia chiamate, per te e per le persone che hai chiamato."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.DeleteForYou",
+      "value": "L'agente vuole eliminare tutta la tua cronologia chiamate per te. Le persone che hai chiamato mantengono la loro."
     },
     {
       "_": "types.LangPackString",
@@ -10274,13 +10339,139 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.AnswerFailed",
+      "value": "Telegram non ha risposto. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelMessagesActions.AtTheChosenTime",
       "value": " all'ora scelta"
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.Boost",
+      "value": "Potenzia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.BoostApplyFailed",
+      "value": "Telegram non ha applicato il potenziamento."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.BoostUnavailable",
+      "value": "Nessun potenziamento può andare a “%1$@” in questo momento: gli altri sono già lì o ancora in attesa."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.BoostsLoadFailed",
+      "value": "I potenziamenti non si sono caricati. Sono inclusi con Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.Change",
+      "value": "Cambia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.ChangeDirectMessages",
+      "value": "Cambiare i messaggi diretti?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.ChannelUnavailable",
+      "value": "Quel canale non è disponibile."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.ChatUnavailable",
+      "value": "Quella chat non è disponibile."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.Decline",
+      "value": "Rifiuta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.DeclineSuggestedPost",
+      "value": "Rifiutare il post suggerito?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.DeclineSuggestedPostConfirmation",
+      "value": "L'agente vuole rifiutare il post suggerito da %1$@%2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.DirectMessagesReadFailed",
+      "value": "Impossibile leggere l'impostazione dei messaggi diretti di “%1$@”. Solo i suoi amministratori possono."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.DisableDirectMessages",
+      "value": "L'agente vuole disattivare i messaggi diretti e i post suggeriti in “%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.EnableDirectMessages",
+      "value": "L'agente vuole consentire alle persone di scrivere direttamente a “%1$@”%2$@ e suggerire post."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelMessagesActions.ForFree",
       "value": " gratis"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "ChannelMessagesActions.ForStarsAMessage",
+      "one_value": " per %1$d stella a messaggio",
+      "other_value": " per %1$d stelle a messaggio"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.GiveBoosts",
+      "value": "Dare potenziamenti?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.MovingThemFrom",
+      "value": ", spostandoli da %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.NoBoosts",
+      "value": "Non hai potenziamenti. Sono inclusi con Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.NoDirectMessages",
+      "value": "Quel canale non ha messaggi diretti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.Publish",
+      "value": "Pubblica"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.PublishSuggestedPost",
+      "value": "Pubblicare il post suggerito?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.PublishSuggestedPostConfirmation",
+      "value": "L'agente vuole pubblicare il post suggerito da %1$@ in “%2$@”%3$@.%4$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.SettingSaveFailed",
+      "value": "Telegram non ha salvato l'impostazione."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.SuggestedPostsUnavailable",
+      "value": "Nessun post suggerito da esaminare in “%1$@”: devi essere suo amministratore e i messaggi diretti devono essere attivi (channel_direct_messages)."
     },
     {
       "_": "types.LangPackString",
@@ -16090,6 +16281,96 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatCleanupActions.AList",
+      "value": "una lista"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.AnswerTimedOut",
+      "value": "Telegram non ha risposto in tempo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.ChangeFailed",
+      "value": "Telegram non l'ha cambiato."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.ChangeTopics",
+      "value": "Cambiare i topic?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.ChangeTopicsLayout",
+      "value": "L'agente vuole mostrare i topic di “%1$@” come %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.ChatUnavailable",
+      "value": "Quella chat non è disponibile."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.DisableTopics",
+      "value": "L'agente vuole disattivare i topic in “%1$@”. Tutti i topic confluiscono in un'unica chat per tutti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.EnableTopics",
+      "value": "L'agente vuole attivare i topic in “%1$@”, mostrati come %2$@. I messaggi sono raggruppati in topic per tutti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.InactiveChatsNote",
+      "value": "Telegram mostra le chat inattive solo quando raggiungi il limite di gruppi e canali a cui puoi unirti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.ListLoadFailed",
+      "value": "La lista non si è caricata. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.OldestActivityNote",
+      "value": "Prima i meno attivi. leave_chat esce da una chat; Telegram suggerisce di uscire da questi quando raggiungi il limite di chat a cui puoi unirti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.Save",
+      "value": "Salva"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.SeeInactiveChats",
+      "value": "vedere i gruppi e i canali che non usi da molto tempo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.Tabs",
+      "value": "schede"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.TopicsUnavailable",
+      "value": "“%1$@” non può usare i topic; solo i gruppi di cui sei proprietario o che puoi modificare, con più di qualche membro, possono."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.TurnOff",
+      "value": "Disattiva"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.TurnOffTopics",
+      "value": "Disattivare i topic?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.TurnOnTopics",
+      "value": "Attivare i topic?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatEmpty.BusinessIntro.How",
       "value": "%@ ha aggiunto il messaggio sopra per tutte le chat vuote [come?]()"
     },
@@ -16340,6 +16621,46 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.ExportAction",
+      "value": "Esporta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.ExportChatTitle",
+      "value": "Esportare la chat?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.ExportHistory",
+      "value": "L'agente vuole esportare la cronologia di “%1$@” come pagina HTML %2$@ nella tua cartella Download. Telegram mostra l'avanzamento e apre il risultato nel Finder."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.ExportStartedNote",
+      "value": "L'esportazione viene eseguita in Telegram con una barra di avanzamento e si apre nel Finder al termine; per testo leggibile dall'agente, usa export_chat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.ExportUnavailable",
+      "value": "L'esportazione HTML non è disponibile qui."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.WithMedia",
+      "value": "con foto, video, messaggi vocali e file fino a %1$d MB ciascuno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.WithoutMedia",
+      "value": "senza media"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatFocusActions.NoMessagesAroundDate",
+      "value": "%1$@ non ha messaggi attorno a quella data."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatGift.Info.FromGiveAway",
       "value": "Hai vinto un premio in un giveaway organizzato da **%1$@**.\n\nIl tuo premio è un abbonamento **Telegram Premium** per **%2$@** mesi."
     },
@@ -16443,6 +16764,87 @@
       "_": "types.LangPackString",
       "key": "ChatHistory.DiceWonYou",
       "value": "Hai vinto 💎%1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.AdminRequired",
+      "value": "Devi essere un amministratore di “%1$@” per importare al suo interno."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.AnswerTimedOut",
+      "value": "Telegram non ha risposto in tempo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.Blocked",
+      "value": "Hai bloccato %1$@ o ti ha bloccato."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ChatUnavailable",
+      "value": "Quella chat non è disponibile."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportDenied",
+      "value": "Telegram non ha consentito l'importazione."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportFailed",
+      "value": "Telegram non ha importato la chat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportRateLimit",
+      "value": "Troppe importazioni di recente; riprova più tardi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportTimedOut",
+      "value": "L'importazione ha superato il tempo limite."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportUnavailable",
+      "value": "Telegram non può importare in “%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.MutualContactsRequired",
+      "value": "Puoi importare nella chat di una persona solo se siete contatti reciproci."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.StageExportFailed",
+      "value": "impossibile preparare l'esportazione"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.UnrecognizedExport",
+      "value": "Telegram non riconosce questo file come esportazione chat; esporta la chat da WhatsApp, Line o KakaoTalk come testo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImportActions.ExportedChat",
+      "value": "una chat esportata"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImportActions.ImportAction",
+      "value": "Importa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImportActions.ImportChatTitle",
+      "value": "Importare la chat?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "ChatImportActions.ImportHistory",
+      "one_value": "L'agente vuole importare %1$@ (circa %2$d riga, senza media) in “%3$@”. Tutti lì vedono i messaggi importati.",
+      "other_value": "L'agente vuole importare %1$@ (circa %2$d righe, senza media) in “%3$@”. Tutti lì vedono i messaggi importati."
     },
     {
       "_": "types.LangPackString",
@@ -17927,6 +18329,17 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatListUI.HooksInstall.DictatorCrashReport",
+      "value": "Resoconto crash di Dictator %1$@ (%2$@, harness)"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "ChatListUI.HooksInstall.DictatorQuitUnexpectedly",
+      "one_value": "Dictator si è chiuso inaspettatamente",
+      "other_value": "Dictator si è chiuso inaspettatamente %1$d volte"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatMenu.AddedBy",
       "value": "Aggiunta da %1$@\nil %2$@"
     },
@@ -18621,6 +19034,96 @@
       "_": "types.LangPackString",
       "key": "ChatService.YouChangedWallpaperBoth",
       "value": "Hai impostato un nuovo sfondo per %@ e te"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.AdminRequired",
+      "value": "Devi essere un amministratore di entrambe."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.AnswerTimedOut",
+      "value": "Telegram non ha risposto in tempo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.BoostsRequired",
+      "value": "Telegram non l'ha cambiato; servono abbastanza potenziamenti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.ChangeFailed",
+      "value": "Telegram non l'ha cambiato."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.ChatUnavailable",
+      "value": "Quella chat non è disponibile."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.CreatorRequired",
+      "value": "Solo il creatore del gruppo può convertirlo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.ForwardingConsentRequired",
+      "value": "%1$@ deve accettare prima che salvataggio e inoltro siano di nuovo consentiti; Telegram ha inviato la richiesta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.HistoryHidden",
+      "value": "Quel gruppo nasconde la cronologia ai nuovi membri; attiva prima history_for_new_members con chat_options."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.LinkFailed",
+      "value": "Telegram non li ha collegati."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.NoteSaveFailed",
+      "value": "Telegram non ha salvato la nota; le note sono per i tuoi contatti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.PersonUnavailable",
+      "value": "Questa persona non è disponibile."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.PremiumRequiredToHideAds",
+      "value": "Nascondere le inserzioni richiede Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.PublicGroupUsernameRequired",
+      "value": "Telegram non l'ha cambiato; i gruppi pubblici richiedono un username per questo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.ReactionsChangeFailed",
+      "value": "Telegram non ha cambiato le reazioni; le reazioni con emoji personalizzate richiedono potenziamenti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.SettingsLoadFailed",
+      "value": "Le impostazioni di “%1$@” non si sono caricate."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.SimilarBotsLoadFailed",
+      "value": "I bot simili non si sono caricati."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.TimedOut",
+      "value": "Tempo scaduto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.TooManyLinkedChannels",
+      "value": "Quel gruppo è già collegato a troppi canali."
     },
     {
       "_": "types.LangPackString",
@@ -63589,5 +64092,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2516559
+  "version": 2516732
 }

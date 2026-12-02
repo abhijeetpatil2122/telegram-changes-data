@@ -1540,8 +1540,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorGeneric",
+      "value": "Tekoälymuokkain ei kyennyt muokkaamaan viestiä, eikä sitä lähetetty. Napsauta Lähetä lähettääksesi viestin sellaisenaan."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorLimit",
+      "value": "Olet toistaiseksi kohdannut tekoälymuokkaimen käyttörajan. Viestiä ei lähetetty. Napsauta Lähetä uudelleen lähettääksesi viestin sellaisenaan."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorNoStyle",
+      "value": "Tätä tyyliä ei ole enää saatavilla. Se on poistettu käytöstä. Viestiä ei lähetetty."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiAlwaysUseFooter",
       "value": "Jokainen tähän keskusteluun lähettämäsi viesti mukautetaan näiden asetusten mukaisesti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseLeftChatNotSent",
+      "value": "Poistuit keskusteluista viestiä siistittäessä, joten viestiä ei lähetetty."
     },
     {
       "_": "types.LangPackString",
@@ -3705,6 +3725,11 @@
       "_": "types.LangPackString",
       "key": "BotInviteReportConfirm",
       "value": "Haluatko ilmiantaa käyttäjän **{user}**, joka kutsui sinut käyttämään tätä bottia, roskapostista?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportSpam",
+      "value": "Ilmianna roskapostista"
     },
     {
       "_": "types.LangPackString",
@@ -7793,8 +7818,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainDisabled",
+      "value": "Vakiohintamyynnit eivät onnistu tällä hetkellä."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStarGiftOnchainInactive",
       "value": "Tätä lahjaa ei ole myytävänä."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotForSale",
+      "value": "Tätä lahjaa ei ole enää myynnissä."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotOwner",
+      "value": "Tämä lahja ei ole lompakossasi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainPrice",
+      "value": "Valitsemasi hinta ei kelpaa."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSaleActive",
+      "value": "Lahja on jo myytävänä."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSelfBuy",
+      "value": "Et voi ostaa omaa lahjaasi."
     },
     {
       "_": "types.LangPackString",
@@ -7805,6 +7860,11 @@
       "_": "types.LangPackString",
       "key": "ErrorSubscriptionAlreadyActive",
       "value": "Olet jo tilaaja"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorTransactionCreation",
+      "value": "Tapahtumaa ei voitu valmistella. Yritä uudelleen."
     },
     {
       "_": "types.LangPackString",
@@ -7865,6 +7925,11 @@
       "_": "types.LangPackString",
       "key": "ErrorUsersTooMuch",
       "value": "Käyttäjien enimmäismäärä on saavutettu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorWalletCreating",
+      "value": "Lompakkoasi luodaan vielä. Yritä hetken kuluttua uudelleen."
     },
     {
       "_": "types.LangPackString",
@@ -7935,6 +8000,11 @@
       "_": "types.LangPackString",
       "key": "Exposure",
       "value": "Valotus"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Eyedropper",
+      "value": "Pipetti"
     },
     {
       "_": "types.LangPackString",
@@ -8121,6 +8191,16 @@
       "_": "types.LangPackString",
       "key": "FilterNoChatsToDisplay",
       "value": "Kansio on tyhjä"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterNoUnreadChats",
+      "value": "Ei lukemattomia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsText",
+      "value": "Täällä näkyvät keskustelut, joissa on uusi viesti."
     },
     {
       "_": "types.LangPackString",
@@ -9647,6 +9727,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessagePublicHint",
+      "value": "Nimesi ja viestisi näkyy saajan profiilissa. Saaja näkee ne aina keskustelussa."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessageSendNow",
       "value": "Lähetä nyt"
     },
@@ -9767,6 +9852,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotGiftable",
+      "value": "Tämä lahja on nyt myytävänä Fragmentissa, joten sitä ei voi ostaa toiselle käyttäjälle."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "Lahjan hinta on muuttunut. Tarkista uusi hinta ja yritä sitten uudelleen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferAcceptPending",
       "value": "Olet hyväksynyt tarjouksen. Myyntiä suoritetaan loppuun."
     },
@@ -9822,8 +9917,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDecline",
+      "value": "Hylkää"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferDeclineText",
       "value": "Hylätäänkö tarjous (**{amount}**) lahjasta **{gift}**? Gramit palautetaan ostajalle."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineTitle",
+      "value": "Hylkää tarjous"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclined",
+      "value": "Tarjous hylättiin."
     },
     {
       "_": "types.LangPackString",
@@ -9834,6 +9944,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferDeclinedOwner",
       "value": "Hylkäsit tarjouksen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeposit",
+      "value": "Talleta varoja"
     },
     {
       "_": "types.LangPackString",
@@ -9913,6 +10028,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoFunds",
+      "value": "Varat eivät riitä."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferOutgoing",
       "value": "Esitit tarjouksen ({amount}) lahjasta {gift}."
     },
@@ -9925,6 +10045,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferRefunded",
       "value": "{amount} palautettiin lompakkoosi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferReview",
+      "value": "Tarkista"
     },
     {
       "_": "types.LangPackString",
@@ -9948,6 +10073,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellButton",
+      "value": "Myy"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferSellFailed",
       "value": "Lahjaa {gift} ei myyty: tapahtuma epäonnistui."
     },
@@ -9955,6 +10085,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferSellText",
       "value": "Myydäänkö lahja **{gift}** (hinta: **{amount}**)?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellTitle",
+      "value": "Vahvista myynti"
     },
     {
       "_": "types.LangPackString",
@@ -9975,6 +10110,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferStatusCancelling",
       "value": "Tarjousta perutaan…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpired",
+      "value": "Tarjous on mennyt umpeen."
     },
     {
       "_": "types.LangPackString",
@@ -10517,6 +10657,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletEarningsProceed",
+      "value": "Jatka"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletEarningsText",
       "value": "**{amount}** siirretään ansaituista grameista saldoosi ja käytetään lahjan ostamiseen."
     },
@@ -10602,8 +10747,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletTopUp",
+      "value": "Lisää saldoa"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletTransferHint",
       "value": "Lahjan siirtämiseen vaaditaan {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "Siirrä käyttäjälle"
     },
     {
       "_": "types.LangPackString",
@@ -10728,6 +10883,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramEarningsWithdraw",
+      "value": "Nosta"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramGiftReceived",
       "value": "Gramien hankkiminen"
     },
@@ -10759,6 +10919,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramWithdrawSentText",
+      "value": "Tarkista rahanäkymä päävalikosta."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramWithdrawText",
       "value": "Gramit siirretään itse hallinnoimaasi lompakkoon ({settings} → {money})."
     },
@@ -10767,6 +10932,11 @@
       "key": "GramWithdrawTitle",
       "one_value": "Nosta {amount} gram",
       "other_value": "Nosta {amount} gramia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawUnavailable",
+      "value": "Lompakostasi ei voi vielä nostaa."
     },
     {
       "_": "types.LangPackString",
@@ -13481,6 +13651,11 @@
       "key": "PageTitleNotifications",
       "one_value": "{count} ilmoitus",
       "other_value": "{count} ilmoitusta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "Viestimaksu on muuttunut. Yritä uudelleen."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -18093,6 +18268,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SettingsPerformanceGlassEffect",
+      "value": "Lasitehoste"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SettingsPerformanceGranularTitle",
       "value": "Virtaa vaativat toiminnot"
     },
@@ -19856,6 +20036,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryCanceledMaybePosted",
+      "value": "Peruutettu tarina on ehkä jo julkaistu. Tarkista tarinasi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryCloseFriendsHint",
       "value": "Näet tämän tarinan, koska **{user}** on lisännyt sinut lähiystäväkseen"
     },
@@ -19901,8 +20086,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryDraftsMenu",
+      "value": "Tarinaluonnokset"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryEdit",
       "value": "Muokkaa tarinaa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditLoadFailed",
+      "value": "Muokattavaa tarinaa ei voitu ladata."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditPrivacy",
+      "value": "Muokkaa yksityisyysasetuksia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdited",
+      "value": "Tarinaa muutettiin."
     },
     {
       "_": "types.LangPackString",
@@ -19916,6 +20121,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryFrameHint",
+      "value": "Siirrä mediaa raahaamalla. Nipistä tai vieritä Ctrl-painikkeella muuttaaksesi kokoa."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryHeaderEdited",
       "value": "muokattu"
     },
@@ -19923,6 +20133,11 @@
       "_": "types.LangPackString",
       "key": "StoryHideFrom",
       "value": "Piilota tarinani käyttäjältä {user}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryInvalidFile",
+      "value": "Sopivia tiedostoja ei löytynyt."
     },
     {
       "_": "types.LangPackString",
@@ -19970,6 +20185,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryLinkPremium",
+      "value": "**Telegram Premium** -tilauksella voit lisätä linkkeja tarinoihisi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryListArchivedEmptyStateTitle",
       "value": "Ei arkistoituja tarinoita"
     },
@@ -19995,8 +20215,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "Suora tarinalähetys on jo meneillään."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMaybePosted",
+      "value": "Tarina on ehkä jo julkaistu. Tarkista tarinasi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryMentionHiddenProceed",
       "value": "Jatka silti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenText",
+      "value": "Tarinasi yksityisyysasetusten vuoksi jotkin mainitsemistasi käyttäjistä ({users}) eivät voi nähdä sitä."
     },
     {
       "_": "types.LangPackString",
@@ -20050,6 +20285,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryMusicLoadFailed",
+      "value": "Musiikkia ei voitu ladata. Yritä uudelleen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMusicUnsupported",
+      "value": "Selaimesi ei tue musiikin lisäämistä."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNewAlbum",
       "value": "Uusi albumi"
     },
@@ -20075,6 +20320,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryNewTitle",
+      "value": "Uusi tarina"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNotFound",
       "value": "Tätä tarinaa ei voi enää katsella"
     },
@@ -20091,8 +20341,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryPost",
+      "value": "Julkaise tarina"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryPostAs",
       "value": "Julkaise tarina nimellä"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPosted",
+      "value": "Tarina julkaistiin."
     },
     {
       "_": "types.LangPackString",
@@ -20189,8 +20449,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryReactionsLimitPremium",
+      "value": "Tilaa **Telegram Premium** lisätäksesi enemmän reaktioita tarinaasi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryRepliesLockedButton",
       "value": "Vastaa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepost",
+      "value": "Julkaise uudelleen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepostToStory",
+      "value": "Julkaise tarinassa"
     },
     {
       "_": "types.LangPackString",
@@ -20304,6 +20579,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryUploadRetry",
+      "value": "Yritä uudelleen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVideoUnsupported",
+      "value": "Selaimesi ei tue videon käsittelyä."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "Ei katselutuloksia"
     },
@@ -20311,6 +20596,16 @@
       "_": "types.LangPackString",
       "key": "StoryViewListNotFullyRecorded",
       "value": "Muita tämän tarinan katselijoita ei ole kerätty."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVolumeUnsupported",
+      "value": "Selaimesi ei tue videon äänenvoimakkuuden muuttamista."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWeatherFailed",
+      "value": "Säätä ei voitu ladata."
     },
     {
       "_": "types.LangPackString",
@@ -20326,6 +20621,11 @@
       "_": "types.LangPackString",
       "key": "StoryWidgetLink",
       "value": "Linkki"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLinkPlaceholder",
+      "value": "Syötä linkki"
     },
     {
       "_": "types.LangPackString",
@@ -23925,5 +24225,5 @@
       "value": "Nimesi"
     }
   ],
-  "version": 407836
+  "version": 407941
 }

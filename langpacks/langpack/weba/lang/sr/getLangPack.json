@@ -214,6 +214,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInvite",
+      "value": "Корисник {user} вас је позвао у овог бота"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionBotInviteUnknown",
+      "value": "Позвани сте у овог бота"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionChangeCreator",
       "value": "{from} је пренео/ла власништво над групом на {user}."
     },
@@ -3651,6 +3661,43 @@
       "_": "types.LangPackString",
       "key": "BotInfoTitle",
       "value": "Шта овај бот може?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStarted",
+      "value": "**{user}** већ има ћаскање са **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStartedMany",
+      "value": "Ови корисници већ имају ћаскање са **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteFailed",
+      "value": "Не можете да позовете ове кориснике у **{bot}**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Можете изабрати до {count} корисника.",
+      "key": "BotInviteLimit",
+      "one_value": "Можете изабрати до {count} корисника.",
+      "other_value": "Можете изабрати до {count} корисника."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteNotOwner",
+      "value": "Само власник бота **{bot}** може да позива кориснике у њега."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneText",
+      "value": "Корисник **{user}** вас је позвао у овог бота."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneTextOwner",
+      "value": "**{user}** вас је позвао/ла да користите овог бота, чији је власник **{owner}**."
     },
     {
       "_": "types.LangPackString",
@@ -11683,6 +11730,48 @@
       "value": "Можете имати само {limit} фасцикле за дељење. Избришите неку од постојећих фасцикли за дељење."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Можете објавити **{count}** приче за **24** часа. Претплатите се на **Telegram Premium** да бисте повећали ово ограничење.",
+      "key": "LimitReachedStoriesExpiring",
+      "one_value": "Можете објавити **{count}** причу за **24** часа. Претплатите се на **Telegram Premium** да бисте повећали ово ограничење.",
+      "other_value": "Можете објавити **{count}** прича за **24** часа. Претплатите се на **Telegram Premium** да бисте повећали ово ограничење."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Не можете објавити више од **{count}** приче за **24** часа.",
+      "key": "LimitReachedStoriesExpiringFinal",
+      "one_value": "Не можете објавити више од **{count}** приче за **24** часа.",
+      "other_value": "Не можете објавити више од **{count}** прича за **24** часа."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Можете објавити **{count}** приче месечно. Претплатите се на **Telegram Premium** да бисте повећали ово ограничење.",
+      "key": "LimitReachedStoriesMonthly",
+      "one_value": "Можете објавити **{count}** причу месечно. Претплатите се на **Telegram Premium** да бисте повећали ово ограничење.",
+      "other_value": "Можете објавити **{count}** прича месечно. Претплатите се на **Telegram Premium** да бисте повећали ово ограничење."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Не можете објавити више од **{count}** приче месечно.",
+      "key": "LimitReachedStoriesMonthlyFinal",
+      "one_value": "Не можете објавити више од **{count}** приче месечно.",
+      "other_value": "Не можете објавити више од **{count}** прича месечно."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Можете објавити **{count}** прича недељно. Претплатите се на **Telegram Premium** да бисте повећали ово ограничење.",
+      "key": "LimitReachedStoriesWeekly",
+      "one_value": "Можете објавити **{count}** прича недељно. Претплатите се на **Telegram Premium** да бисте повећали ово ограничење.",
+      "other_value": "Можете објавити **{count}** прича недељно. Претплатите се на **Telegram Premium** да бисте повећали ово ограничење."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Не можете објавити више од **{count}** приче недељно.",
+      "key": "LimitReachedStoriesWeeklyFinal",
+      "one_value": "Не можете објавити више од **{count}** приче недељно.",
+      "other_value": "Не можете објавити више од **{count}** прича недељно."
+    },
+    {
       "_": "types.LangPackString",
       "key": "LinkCopied",
       "value": "Веза копирана."
@@ -15301,6 +15390,11 @@
       "key": "ProfileBirthdayValueAge",
       "one_value": "{date} ({age} година)",
       "other_value": "{date} ({age} година)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "Тренутни власник бота: {owner}"
     },
     {
       "_": "types.LangPackString",
@@ -23717,5 +23811,5 @@
       "value": "Ваше име"
     }
   ],
-  "version": 408086
+  "version": 408103
 }

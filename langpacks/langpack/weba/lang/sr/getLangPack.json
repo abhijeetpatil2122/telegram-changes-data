@@ -950,6 +950,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionStarGiftAssignedSelf",
+      "value": "Почели сте да приказујете {gift} на свом Telegram профилу."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionStarGiftAuctionBought",
       "value": "Купили сте овај поклон на аукцији за {cost}."
     },
@@ -1545,8 +1550,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorGeneric",
+      "value": "Није могуће преобликовати поруку, па није послата. Поново притисните „Пошаљи” да бисте је послали без измена."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorLimit",
+      "value": "Достигли сте ВИ ограничење, па порука није послата. Поново притисните „Пошаљи” да бисте је послали без измена."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorNoStyle",
+      "value": "Овај стил више није доступан, па порука није послата, а стил је искључен."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiAlwaysUseFooter",
       "value": "Свака порука коју пошаљете у овом ћаскању биће преобликована с овим подешавањима."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseLeftChatNotSent",
+      "value": "Напустили сте ћаскање док се порука преобликовала, па није послата."
     },
     {
       "_": "types.LangPackString",
@@ -8253,6 +8278,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsText",
+      "value": "Овде ће се појавити ћаскања с новим порукама."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContacts",
       "value": "Нису контакти"
     },
@@ -9809,6 +9839,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessagePublicHint",
+      "value": "Ваше име и порука биће видљиви на профилу примаоца. Прималац их увек види у ћаскању."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessageSendNow",
       "value": "Пошаљи сада"
     },
@@ -9924,6 +9959,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "Купује се {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotGiftable",
+      "value": "Овај поклон је сада у продаји на Fragment-у и више не може да се купи за другог корисника."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "Цена поклона се променила. Проверите ажурирану цену и потврдите поново."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferAcceptPending",
       "value": "Прихватили сте ову понуду. Продаја се завршава."
     },
@@ -9981,6 +10031,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferDecline",
       "value": "Одбиј"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineText",
+      "value": "Одбити понуду од **{amount}** за **{gift}**? Грами ће бити враћени купцу."
     },
     {
       "_": "types.LangPackString",
@@ -10061,6 +10116,13 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferFined",
       "value": "Накнада за превремено повлачење износила је {amount}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} часа",
+      "key": "GiftOnchainOfferHours",
+      "one_value": "{count} час",
+      "other_value": "{count} часова"
     },
     {
       "_": "types.LangPackString",
@@ -10196,6 +10258,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferTooLow",
       "value": "Понуда је прениска. Минимална понуда за **{gift}** износи **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdraw",
+      "value": "Повуци"
     },
     {
       "_": "types.LangPackString",
@@ -10727,6 +10794,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletFixedHint",
+      "value": "Купац плаћа ову цену уз накнаду од 2%, а пун износ иде директно у ваш новчаник. Поклон ће бити у продаји чим га уговор о продаји прими."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletFixedPrice",
       "value": "Продај по фиксној цени"
     },
@@ -10799,6 +10871,16 @@
       "_": "types.LangPackString",
       "key": "GiftWalletTransferHint",
       "value": "Потребно је најмање {amount} да бисте пренели поклон."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "Пренесите кориснику"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferring",
+      "value": "Преноси се {gift} кориснику {peer}…"
     },
     {
       "_": "types.LangPackString",
@@ -13745,6 +13827,11 @@
       "other_value": "{count} обавештења"
     },
     {
+      "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "Накнада за поруке се променила. Покушајте поново."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "Накнада за {count} поруке",
       "key": "PaidMessageTransaction",
@@ -13917,6 +14004,21 @@
       "_": "types.LangPackString",
       "key": "PasscodePasskeyUnsupported",
       "value": "Ваш уређај или прегледач не подржава откључавање помоћу приступног кључа."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthHigh",
+      "value": "Јачина: висока"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthLow",
+      "value": "Јачина: ниска"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthMedium",
+      "value": "Јачина: средња"
     },
     {
       "_": "types.LangPackString",
@@ -20165,6 +20267,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryCanceledMaybePosted",
+      "value": "Отказана прича је можда објављена. Проверите своје приче."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryCloseFriendsHint",
       "value": "Видите ову причу јер вас је **{user}** додао/ла на свој списак блиских пријатеља"
     },
@@ -20220,6 +20327,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryEditLoadFailed",
+      "value": "Учитавање приче за уређивање није успело."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryEditPrivacy",
       "value": "Уреди приватност"
     },
@@ -20240,6 +20352,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryFrameHint",
+      "value": "Превуците медиј да бисте га померили. Користите покрет прстима или померање уз Ctrl за увећање."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryHeaderEdited",
       "value": "уређено"
     },
@@ -20247,6 +20364,11 @@
       "_": "types.LangPackString",
       "key": "StoryHideFrom",
       "value": "Сакриј моје приче од {user}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryInvalidFile",
+      "value": "Није пронађена ниједна важећа датотека."
     },
     {
       "_": "types.LangPackString",
@@ -20290,6 +20412,18 @@
       "other_value": "Задржите ову причу на свом профилу чак и након што истекне за {count} часова. Важиће подешавања приватности."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Можете додати највише {count} везе у причу.",
+      "key": "StoryLinkLimit",
+      "one_value": "Можете додати највише {count} везу у причу.",
+      "other_value": "Можете додати највише {count} веза у причу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLinkPremium",
+      "value": "Везе у причама су доступне уз **Telegram Premium**."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryListArchivedEmptyStateTitle",
       "value": "Нема архивираних прича"
@@ -20316,8 +20450,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "Прича уживо се већ емитује."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMaybePosted",
+      "value": "Прича је можда објављена. Проверите своје приче."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryMentionHiddenProceed",
       "value": "Ипак настави"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenText",
+      "value": "Подешавања приватности ваше приче спречиће неке кориснике које сте означили ({users}) да је виде."
     },
     {
       "_": "types.LangPackString",
@@ -20368,6 +20517,16 @@
       "_": "types.LangPackString",
       "key": "StoryMenuViewProfile",
       "value": "Отвори профил"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMusicLoadFailed",
+      "value": "Учитавање музике није успело. Покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMusicUnsupported",
+      "value": "Ваш прегледач не може да дода музику."
     },
     {
       "_": "types.LangPackString",
@@ -20521,6 +20680,18 @@
       "value": "Пошаљите реакцију као приватну поруку"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Можете додати највише {count} реакције у причу.",
+      "key": "StoryReactionsLimit",
+      "one_value": "Можете додати највише {count} реакцију у причу.",
+      "other_value": "Можете додати највише {count} реакција у причу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryReactionsLimitPremium",
+      "value": "Претплатите се на **Telegram Premium** да бисте додали више реакција у причу."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryRepliesLockedButton",
       "value": "Откључај"
@@ -20652,6 +20823,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryVideoUnsupported",
+      "value": "Ваш прегледач не може да обради видео-запис."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "Није пронађен ниједан преглед"
     },
@@ -20659,6 +20835,11 @@
       "_": "types.LangPackString",
       "key": "StoryViewListNotFullyRecorded",
       "value": "Подаци о осталим гледаоцима нису забележени."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVolumeUnsupported",
+      "value": "Ваш прегледач не може да промени јачину звука видео-записа."
     },
     {
       "_": "types.LangPackString",
@@ -24300,5 +24481,5 @@
       "value": "Ваше име"
     }
   ],
-  "version": 408538
+  "version": 408847
 }

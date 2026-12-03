@@ -1535,6 +1535,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiAlwaysUseFooter",
+      "value": "Свака порука коју пошаљете у овом ћаскању биће преобликована с овим подешавањима."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendAsWritten",
+      "value": "Пошаљи изворно"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStopRewriting",
+      "value": "Заустави преобликовање"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiAlwaysUseTitle",
       "value": "Увек користи у овом ћаскању"
     },
@@ -7744,6 +7759,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainInactive",
+      "value": "Овај поклон није на продају."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStargiftConvertTooOld",
       "value": "Овај поклон се више не може претворити у звездице"
     },
@@ -8088,6 +8108,21 @@
       "_": "types.LangPackString",
       "key": "FilterShare",
       "value": "Подели"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowAllChats",
+      "value": "Прикажи сва ћаскања"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowUnread",
+      "value": "Прикажи непрочитана"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterUnreadChatsShown",
+      "value": "Приказана су непрочитана ћаскања"
     },
     {
       "_": "types.LangPackString",
@@ -9587,8 +9622,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageMakeMessagePublic",
+      "value": "Учини поруку јавном"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "Унесите поруку (необавезно)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePreviewInChat",
+      "value": "Преглед у ћаскању"
     },
     {
       "_": "types.LangPackString",
@@ -9677,13 +9722,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTitle",
+      "value": "Потврдите куповину"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferAcceptPending",
       "value": "Прихватили сте ову понуду. Продаја се завршава."
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedBuyer",
+      "value": "Ваша понуда од {amount} за {gift} је прихваћена"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferAcceptedOwner",
       "value": "Прихватили сте понуду"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "Унесите износ у грамима који желите да понудите за **{gift}**."
     },
     {
       "_": "types.LangPackString",
@@ -9702,8 +9762,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "Желите ли да пошаљете ову понуду за **{gift}**?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferConfirmTitle",
       "value": "Потврда понуде"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedBuyer",
+      "value": "Ваша понуда од {amount} за {gift} је одбијена"
     },
     {
       "_": "types.LangPackString",
@@ -9717,6 +9787,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "Изаберите рок у ком власник може да прихвати вашу понуду. По истеку рока, грами ће вам бити аутоматски враћени."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "Већ имате активну понуду за овај поклон. Да бисте је променили, прво је повуците."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferErrorInactive",
       "value": "Ова понуда више није активна."
     },
@@ -9727,8 +9807,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "Овај поклон је у продаји. Прво га повуците из продаје да бисте прихватили понуду."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredBuyer",
+      "value": "Ваша понуда од {amount} за {gift} је истекла"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredOwner",
+      "value": "Понуда од {amount} за {gift} је истекла"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiresIn",
+      "value": "Понуда истиче за {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFined",
+      "value": "Накнада за превремено повлачење износила је {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncoming",
+      "value": "Понуђено вам је {amount} за {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncomingFiat",
+      "value": "Понуђено вам је {amount} ({fiat}) за {gift}."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferMenu",
       "value": "Понуди откуп"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOutgoing",
+      "value": "Понудили сте {amount} за {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "Ако продавац одбије вашу понуду или она истекне, ваши грами ће вам бити аутоматски враћени."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefunded",
+      "value": "Износ од {amount} је враћен у ваш новчаник"
     },
     {
       "_": "types.LangPackString",
@@ -9762,13 +9892,68 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSoldOwner",
+      "value": "Продали сте {gift} за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusCancelling",
+      "value": "Понуда се повлачи…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferStatusExpiring",
       "value": "Понуда истиче…"
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusSettled",
+      "value": "Продаја се завршава…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusWithdrawn",
+      "value": "Понуда је повучена."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferTitle",
       "value": "Понуда за откуп"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "Понуда је превисока. Максимална понуда за **{gift}** износи **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "Понуда је прениска. Минимална понуда за **{gift}** износи **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "Превремено повлачење кошта око **{fine}**.\n\nБиће вам враћено око **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "Биће вам враћено око **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "Повлачење понуде…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnBuyer",
+      "value": "Повукли сте своју понуду од {amount} за {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnOwner",
+      "value": "Понуда од {amount} за {gift} је повучена"
     },
     {
       "_": "types.LangPackString",
@@ -9917,6 +10102,16 @@
       "_": "types.LangPackString",
       "key": "GiftRarityUncommon",
       "value": "неуобичајен"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterForStars",
+      "value": "За звездице"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterForTon",
+      "value": "За граме"
     },
     {
       "_": "types.LangPackString",
@@ -10180,6 +10375,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "Потребно вам је најмање {amount} у новчанику да бисте купили овај поклон."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceText",
+      "value": "Променити цену поклона **{gift}** на **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceTitle",
+      "value": "Промени цену"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletChangePriceUnlist",
       "value": "Да бисте променили цену, прво повуците поклон из продаје, а затим га поново пустите у продају с новом ценом."
     },
@@ -10187,6 +10397,96 @@
       "_": "types.LangPackString",
       "key": "GiftWalletContractFee",
       "value": "Накнада уговора"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsArrived",
+      "value": "Грами из Зараде у грамима су у вашем новчанику. Сада можете купити поклон."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsMoving",
+      "value": "Премештање грама из Зараде у грамима у ваш новчаник…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsPending",
+      "value": "Грами из Зараде у грамима стижу у ваш новчаник. Купите поклон чим стигну."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsText",
+      "value": "Износ од **{amount}** биће премештен из Зараде у грамима на ваше стање и искоришћен за куповину овог поклона."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsTitle",
+      "value": "Користити зараду у грамима?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFeeHint",
+      "value": "Потребно вам је најмање {amount} у новчанику да бисте платили мрежну накнаду за ову радњу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedPrice",
+      "value": "Продај по фиксној цени"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragment",
+      "value": "Продај на Fragment-у"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "Купац плаћа ову цену на платформи Fragment, а приход иде директно у ваш новчаник."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFixedText",
+      "value": "Пустити **{gift}** у продају по фиксној цени за **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFragmentText",
+      "value": "Пустити **{gift}** у продају на платформи Fragment за **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "Пуштање {gift} у продају…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListingFragment",
+      "value": "Пуштање {gift} у продају на Fragment-у…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletNotEnoughTitle",
+      "value": "Нема довољно грама"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletRepricing",
+      "value": "Промена цене поклона {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "{gift} је сада у продаји за {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "Трансакција за {gift} није успела."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferHint",
+      "value": "Потребно је најмање {amount} да бисте пренели поклон."
     },
     {
       "_": "types.LangPackString",
@@ -10202,6 +10502,11 @@
       "_": "types.LangPackString",
       "key": "GiftWalletUnlistTitle",
       "value": "Повуците из продаје {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlisting",
+      "value": "Повлачење {gift} из продаје…"
     },
     {
       "_": "types.LangPackString",
@@ -10309,6 +10614,26 @@
       "_": "types.LangPackString",
       "key": "GramGiftReceived",
       "value": "Допуна грама"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawError",
+      "value": "Дошло је до грешке. Покушајте поново касније."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNoPassword",
+      "value": "Да бисте повукли граме, прво подесите лозинку за потврду у два корака у одељку Приватност и безбедност."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNothing",
+      "value": "Још немате грама за повлачење."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawOnlyTon",
+      "value": "У ваш новчаник могу се повући само грами."
     },
     {
       "_": "types.LangPackString",
@@ -14575,6 +14900,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PreviewSelfDestructPhoto",
+      "value": "Самоуништавајућа слика"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructVideo",
+      "value": "Самоуништавајући видео"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PriceChanged",
       "value": "Цена промењена"
     },
@@ -17823,6 +18158,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShareYouLocationUnable",
+      "value": "Апликација није могла да одреди вашу тренутну локацију"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShareYouPhoneNumberTitle",
       "value": "Дељење броја телефона"
     },
@@ -19357,8 +19697,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryBlocklistCount",
+      "value": "Ваше приче никад неће видети {link}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmpty",
+      "value": "{link} које никада неће видети ваше приче."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmptyLink",
+      "value": "Изаберите особе"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryBlocklistTitle",
       "value": "Сакриј моје приче од"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBoostsRequired",
+      "value": "Овом каналу је потребно више појачања за објављивање прича."
     },
     {
       "_": "types.LangPackString",
@@ -19441,6 +19801,13 @@
       "value": "Објави на профилу канала"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Задржите ову причу на профилу канала чак и након што истекне за {count} часа.",
+      "key": "StoryKeepChannelInfo",
+      "one_value": "Задржите ову причу на профилу канала чак и након што истекне за {count} час.",
+      "other_value": "Задржите ову причу на профилу канала чак и након што истекне за {count} часова."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryKeepDraft",
       "value": "Задржи нацрт"
@@ -19449,6 +19816,13 @@
       "_": "types.LangPackString",
       "key": "StoryKeepGroup",
       "value": "Објави на профилу групе"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Задржите ову причу на профилу групе чак и након што истекне за {count} часа.",
+      "key": "StoryKeepGroupInfo",
+      "one_value": "Задржите ову причу на профилу групе чак и након што истекне за {count} час.",
+      "other_value": "Задржите ову причу на профилу групе чак и након што истекне за {count} часова."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -19539,6 +19913,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryNewAlbumText",
+      "value": "Изаберите назив албума, а затим додајте своје приче."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNewAlbumTitle",
       "value": "Направите нови албум"
     },
@@ -19551,6 +19930,13 @@
       "_": "types.LangPackString",
       "key": "StoryPeriodHint",
       "value": "Изаберите колико дуго прича остаје видљива."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Претплатите се на **Telegram Premium** да бисте користили нестајање прича након {count} часа.",
+      "key": "StoryPeriodPremium",
+      "one_value": "Претплатите се на **Telegram Premium** да бисте користили нестајање прича након {count} часа.",
+      "other_value": "Претплатите се на **Telegram Premium** да бисте користили нестајање прича након {count} часова."
     },
     {
       "_": "types.LangPackString",
@@ -22192,6 +22578,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletGiftOfferAcceptedFor",
+      "value": "Понуда прихваћена за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletGiftOfferCancelled",
       "value": "Понуда отказана"
     },
@@ -23326,5 +23717,5 @@
       "value": "Ваше име"
     }
   ],
-  "version": 407202
+  "version": 408086
 }

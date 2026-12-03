@@ -65,6 +65,97 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.You",
+      "value": "את/ה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Agent",
+      "value": "סוכן"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AgentOffline",
+      "value": "סוכן לא מקוון · מחכה שהוא יחזור"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AgentRemoved",
+      "value": "⁨%1$@⁩ הוסר מ⁨%2$@⁩."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.ChatContents.Agents",
+      "many_value": "⁨%1$d⁩ סוכנים",
+      "one_value": "סוכן ⁨%1$d⁩",
+      "other_value": "⁨%1$d⁩ סוכנים",
+      "two_value": "⁨%1$d⁩ סוכנים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AnswerInterrupted",
+      "value": "התשובה נותקה: הVM של הסוכן נעצר או הופעל מחדש בזמן שהוא עבד. שלח שוב את הבקשה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AskAbout",
+      "value": "שאל על ⁨%1$@⁩…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AskIn",
+      "value": "שאל ב⁨%1$@⁩…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Assistant",
+      "value": "עוזר AI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AssistantCompacting",
+      "value": "העוזר דוחס…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AttachmentClosed",
+      "value": "⁨%1$@⁩ סגור, אז אני כבר לא מחובר אליו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AttachmentLimit",
+      "value": "קבצים מצורפים הם לכל היותר 40 MB להודעה."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.ChatContents.AuthorsThinking",
+      "many_value": "⁨%1$@⁩ חושבים",
+      "one_value": "⁨%1$@⁩ חושב",
+      "other_value": "⁨%1$@⁩ חושבים",
+      "two_value": "⁨%1$@⁩ חושבים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.BackgroundTask",
+      "value": "משימת רקע"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Checking",
+      "value": "מסמן"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Checklist",
+      "value": "רשימת משימות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CompactCommand",
+      "value": "סכם שיחה זו כדי לשמור על קונטקסט קטן יותר"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.Compacting",
       "value": "דוחס…"
     },
@@ -107,6 +198,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.CouldNotSendWithError",
       "value": "לא היה ניתן לשלוח אל ⁨%1$@⁩: ⁨%2$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.DailyLimit",
+      "value": "דיקטטור מיצה את מגבלת בקשות הAI היומית שלה. העלה אותם בדיקטטור ← מודל, או המתן עד שהוא מתאפס בחצות."
     },
     {
       "_": "types.LangPackString",
@@ -532,6 +628,472 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.ClearChat",
+      "value": "נקה צ'אט"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.ClearChatConfirmation",
+      "value": "למחוק את כל ההודעות בצ'אט הזה ואת הזיכרון של הסוכן ממנו?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.HistoryUnavailable",
+      "value": "לא ניתן היה לפתוח את היסטוריית הAI שלך בצורה מאובטחת. הנתונים הקיימים נשמרו. בטל את נעילת הטלגרם ופתח מחדש את האפליקציה לפני שליחת הודעות חדשות."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewChat",
+      "value": "צ'אט חדש"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewMessage",
+      "value": "הודעה חדשה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewTemporaryChat",
+      "value": "צ'אט זמני חדש"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.RecentChats",
+      "value": "צ'אטים אחרונים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.RecoverSavedRequest",
+      "value": "שחזר בקשה שנשמרה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.SwitchTo",
+      "value": "החלף ל⁨%1$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CompactWidget.CompactingConversation",
+      "value": "דוחס שיחה…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CompactWidget.CompactionFailed",
+      "value": "לא ניתן היה לדחוס את השיחה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CompactWidget.ConversationCompacted",
+      "value": "השיחה נדחסה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.AIAssistant",
+      "value": "דיקטטור"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.APIKey",
+      "value": "מפתח API"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.AllowedChatsInfo",
+      "value": "ספירות, חיפוש וסיכומים שלא נקראו. צ'אטים סודיים לעולם אינם זמינים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.AsksBeforeActing",
+      "value": "שואל לפני שפועל"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ChatGPTPlanInfo",
+      "value": "משתמש בתוכנית ChatGPT Plus או Pro שלך במקום קרדיטי API. לאחר שתמשיך, הדפדפן שלך יפתח בMac זה: היכנס לChatGPT ואפשר את Dictator. ההתחברות נשארת במחזיק המפתחות של הMac ולעולם לא עוברת לשרתים של טלגרם. באפשרותך להגביל את ההוצאות ב[ChatGPT ← הגדרות ← שימוש](⁨%1$@⁩)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ConfirmationInfo",
+      "value": "מנסח תשובות אך לעולם לא שולח ללא אישורך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.Connect",
+      "value": "חבר"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ConnectAIAssistant",
+      "value": "חבר את דיקטטור"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ConnectionInfo",
+      "value": "דיקטטור בMac הזה רוצה להתחבר לטלגרם. העוזר שלך פועל במכונה וירטואלית פרטית ומקבל צ'אט משלו בראש הרשימה שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.DownloadIt",
+      "value": " [הורד](⁨%1$@⁩)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.GetAKey",
+      "value": " [קבל מפתח ⁨%1$@⁩](⁨%2$@⁩)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.KeyStorageInfo",
+      "value": "המפתח מסומן באמצעות ⁨%1$@⁩, ולאחר מכן נשמר במחזיק המפתחות של הMac על ידי דיקטטור. זה אף פעם לא עובר לשרתים של טלגרם.⁨%2$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.LocalProviderInfo",
+      "value": "⁨%1$@⁩ מריץ את המודל בMac הזה, כך ששום דבר לא עוזב אותו ואין צורך במפתח. התחל אותו והורד תחילה מודל עם קריאת כלים.⁨%2$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.MacPermissionsInfo",
+      "value": "תזכורות, הערות והתראות, כל אחת ברשותך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ModelProvider",
+      "value": "ספק מודל"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ReadsChatsYouAllow",
+      "value": "קורא צ'אטים שאתה מתיר"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.UnderstandsVoice",
+      "value": "מבין קול"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.VoicePluginInfo",
+      "value": "שלח הודעות קוליות ברגע שהתוסף Whisper מותקן בדיקטטור."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.WorksWithYourMac",
+      "value": "עובד עם הMac שלך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.AgentRequired",
+      "value": "בחר לפחות סוכן אחד לקבוצה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Create",
+      "value": "צור"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.FirstAgentInfo",
+      "value": "צור את הסוכן הראשון כאן. הוא מצטרף לקבוצה ברגע שאתה שומר אותו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Lead",
+      "value": "מוביל"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.LoadingAgents",
+      "value": "טוען סוכנים…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Members",
+      "value": "חברים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Name",
+      "value": "שם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.NamePlaceholder",
+      "value": "לדוג' מארגני טיולים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.NewAgent",
+      "value": "סוכן חדש"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.NewGroup",
+      "value": "קבוצה חדשה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.CallEnded",
+      "value": "השיחה הסתיימה, אז התמליל החי הופסק. שאל אותי משהו על זה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.CallWith",
+      "value": "התקשר עם ⁨%1$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.DetachTranscript",
+      "value": "הפסק להשתמש בתמלול השיחה הזו"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.EndedCallContext",
+      "value": "[שיחת הטלגרם של המשתמש \"⁨%1$@⁩\" הסתיימה. התמלול החי שלו:\n⁨%2$@⁩\n]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.ListeningFailed",
+      "value": "🎙 לא יכולתי להאזין ל**⁨%1$@⁩**: ⁨%2$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.LiveCallContext",
+      "value": "[המשתמש צירף אותך לשיחת הטלגרם שלו \"⁨%1$@⁩\", אותה טלגרם מתמלל בשידור חי בMac שלו. השאלות הן לגבי השיחה הזו, אלא אם כן ברור שלא. שורות מסומנות עם מי שדיבר; תוויות יכולות להיות שגויות כשאנשים מדברים זה על זה. תמלול עד כה:\n⁨%2$@⁩\n]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.NothingSaidYet",
+      "value": "(עדיין לא נאמר כלום)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.NothingWasSaid",
+      "value": "(לא נאמר כלום)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.Someone",
+      "value": "מישהו"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.StopTheLiveTranscript",
+      "value": "עצור את התמלול החי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.StoppedTheLiveTranscript",
+      "value": "עצר את התמלול החי."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.TranscribeIn",
+      "value": "תמלל ב⁨%1$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.TranscribingInFromNowOn",
+      "value": "מתמלל ב⁨%1$@⁩ מעתה ואילך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.TranscriptDetached",
+      "value": "בוצע: אני כבר לא משתמש בתמליל השיחה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.UnsupportedMacOS",
+      "value": "לתמלולים חיים יש צורך ב-macOS 14.2 ואילך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.You",
+      "value": "את/ה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.ChipTitle",
+      "value": "מצב נעילה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.Explanation",
+      "value": "העוזר רק קורא. עבור כל מה שהוא רוצה לשנות הוא שואל אותך קודם, הוא לא יכול ללחוץ על כפתורים בטלגרם, אירועי טלגרם לא מתחילים ריצת סוכנים, והתשובות שלו מוצגות כטקסט פשוט: אין ווידג'טים, אין תמונות מהאינטרנט, וקישורים מציגים את האתר שלהם. כבה את מצב הנעילה בהגדרות ← פרטיות ואבטחה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.ExplanationTitle",
+      "value": "מצב נעילה מופעל"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.ImageFrom",
+      "value": "(תמונה מ⁨%1$@⁩)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.ImageWithAltFrom",
+      "value": "⁨%1$@⁩ (תמונה מ⁨%2$@⁩)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.OpenSettingsTitle",
+      "value": "פתח הגדרות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.WidgetNote",
+      "value": "ווידג'ט מוסתר במצב נעילה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.KeysAndSettings",
+      "value": "מקשים והגדרות…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.MoreModels",
+      "value": "עוד מודלים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.Other",
+      "value": "אחר"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.Provider",
+      "value": "ספק: ⁨%1$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.Recommended",
+      "value": "מומלץ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PlanWidget.Approved",
+      "value": " · אושר"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PlanWidget.NothingChangesUntilYouRunIt",
+      "value": " · שום דבר לא משתנה עד שאתה מפעיל אותו"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PlanWidget.Steps",
+      "many_value": "⁨%1$d⁩ צעדים",
+      "one_value": "צעד ⁨%1$d⁩",
+      "other_value": "⁨%1$d⁩ צעדים",
+      "two_value": "⁨%1$d⁩ צעדים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AgentAccess",
+      "value": "גישה לסוכן"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AgentAccessInfo",
+      "value": "הגבל מה כל סוכן יכול לשנות ואילו תיקיות הוא יכול לראות. סוכנים אף פעם לא רואים צ'אטים מחוץ לתיקיות שלהם, אפילו בעת חיפוש."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.Agents",
+      "value": "סוכנים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AllChats",
+      "value": "כל הצ'אטים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AskBeforeChangesInfo",
+      "value": "קורא בחופשיות, שואל אותך לפני שליחה, עריכה או מחיקה של כל דבר."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AskBeforeEveryChange",
+      "value": "שאל לפני כל שינוי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.CanAct",
+      "value": "יכול לפעול"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.CanChangeThings",
+      "value": "יכול לשנות דברים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.CanSee",
+      "value": "יכול לראות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.CreateFoldersInfo",
+      "value": "צור תיקיות צ'אט בהגדרות ← תיקיות כדי להגביל את הסוכן הזה לחלק מהצ'אטים שלך."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.SafetyController.Folders",
+      "many_value": "⁨%1$d⁩ תיקיות",
+      "one_value": "תיקיה ⁨%1$d⁩",
+      "other_value": "⁨%1$d⁩ תיקיות",
+      "two_value": "⁨%1$d⁩ תיקיות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.FollowsYourTelegramPermissions",
+      "value": "עוקב אחר הרשאות הטלגרם שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.GeneralAssistant",
+      "value": "עוזר כללי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.ReadOnly",
+      "value": "קריאה בלבד"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.ReadOnlyInfo",
+      "value": "קורא ומסכם, אך לעולם לא יכול לשלוח, לערוך או למחוק."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.SelectFoldersInfo",
+      "value": "בחר תיקייה אחת או יותר כדי לשמור את הסוכן הזה בתוכם. צ'אטים סודיים לעולם אינם זמינים לסוכנים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AIAssistant",
+      "value": "עוזר AI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AgentAccess",
+      "value": "גישה לסוכן"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AgentAccessInfo",
+      "value": "בחר מה כל סוכן יכול לשנות ולראות. כל מה שהם עשו בטלגרם מופיע בדיקטטור, בעמוד הטלגרם שלו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AssistantRunning",
+      "value": "העוזר שלך פועל במכונה וירטואלית פרטית בMac זה."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.AssistantStarting",
       "value": "העוזר שלך מתחיל."
     },
@@ -649,6 +1211,51 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.OpenDictator",
       "value": "פתח את דיקטטור"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.OpenDictatorInfo",
+      "value": "פתח את דיקטטור בMac זה כדי להשתמש בעוזר שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.PasteAPIKey",
+      "value": "הדבק את מפתח הAPI שלך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.RestartingWithChatGPT",
+      "value": "מחובר. העוזר מופעל מחדש עם תוכנית הChatGPT שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.RestartingWithKey",
+      "value": "נשמר. העוזר מופעל מחדש עם המפתח החדש."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.Safety",
+      "value": "בטיחות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.SaveAndRestartAssistant",
+      "value": "שמור והפעל מחדש את העוזר"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.SoundWhenATaskFinishes",
+      "value": "צליל כאשר משימה מסתיימת"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.Status",
+      "value": "סטטוס"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.VoiceMessages",
+      "value": "הודעות קוליות"
     },
     {
       "_": "types.LangPackString",
@@ -3655,7 +4262,7 @@
     {
       "_": "types.LangPackString",
       "key": "Bot.InvitationServiceText.InvitedYou",
-      "value": "⁨%1$@⁩ הזמין אותך לבוט זה."
+      "value": "⁨%1$@⁩ הזמין/ה אותך לבוט זה."
     },
     {
       "_": "types.LangPackString",
@@ -24313,6 +24920,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.ForEveryone",
+      "value": " לכולם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.ForYou",
+      "value": " עבורך"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "HyV-fh-RgO.title",
       "value": "תצוגה"
     },
@@ -27471,6 +28088,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MessagesActions.ForEveryone",
+      "value": " לכולם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.ForYou",
+      "value": " עבורך"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MessagesPrivacy.ChargeforMessages",
       "value": "חייב עבור הודעות"
     },
@@ -28543,6 +29170,11 @@
       "_": "types.LangPackString",
       "key": "News.Controller.Expanded",
       "value": "מורחב"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Controller.NewPosts",
+      "value": "פרסומים חדשים"
     },
     {
       "_": "types.LangPackString",
@@ -32091,6 +32723,16 @@
       "_": "types.LangPackString",
       "key": "PeerMedia.Voice",
       "value": "הקלטות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PeerMediaGiftsController.HideGiftsWithoutTONListings",
+      "value": "הסתר מתנות ללא מכירות Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PeerMediaGiftsController.HideTONListings",
+      "value": "הסתר מכירות Gram"
     },
     {
       "_": "types.LangPackString",
@@ -40222,8 +40864,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Star.ListScreen.AboveWithdrawalLimit",
+      "value": "יתרת הGram הזמינה שלך חורגת ממגבלת המשיכה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Star.ListScreen.BelowWithdrawalMinimum",
+      "value": "יתרת הGram הזמינה שלך מתחת למינימום המשיכה."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Star.ListScreen.WithdrawMinimumGrams",
       "value": "לא ניתן למשוך פחות מ10 Gram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Star.ListScreen.WithdrawalOptions",
+      "value": "משך את הGram הזמין שלך לארנק Gram או דרך Fragment."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -41939,6 +42596,19 @@
       "_": "types.LangPackString",
       "key": "StarsGift.Preview.Limited.Text",
       "value": "מתנה זו מוגבלת וזמינה רק למשתמשי **Telegram Premium**. ניתן לשלוח אותה **⁨%d⁩** פעמים נוספות."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsSubscriptionsActions.Months",
+      "many_value": "⁨%1$d⁩ חודשים",
+      "one_value": "חודש ⁨%1$d⁩",
+      "other_value": "⁨%1$d⁩ חודשים",
+      "two_value": "חודשיים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsSubscriptionsActions.ReadOnlyNote",
+      "value": "לקריאה בלבד. ביטול או חידוש מנוי נשאר עם המשתמש בהגדרות הכוכבים של טלגרם."
     },
     {
       "_": "types.LangPackString",
@@ -48947,7 +49617,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceOver.Chat.StakeAmounts",
-      "value": "סכומי הימור"
+      "value": "סכומי סטייקינג"
     },
     {
       "_": "types.LangPackString",
@@ -54242,5 +54912,5 @@
       "value": "הצג החלפות"
     }
   ],
-  "version": 2512079
+  "version": 2518197
 }

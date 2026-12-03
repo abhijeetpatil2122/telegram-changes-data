@@ -216,6 +216,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInvite",
+      "value": "⁨{user}⁩ הזמין/ה אותך לבוט זה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionBotInviteUnknown",
+      "value": "הוזמנת לבוט זה"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionChangeCreator",
       "value": "⁨{from}⁩ העביר/ה את הבעלות על הקבוצה ל⁨{user}⁩."
     },
@@ -950,6 +960,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionStarGiftAssignedSelf",
+      "value": "התחלת להציג את ⁨{gift}⁩ בדף הפרופיל שלך בטלגרם."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionStarGiftAuctionBought",
       "value": "קנית מתנה זו במכירה פומבית ב⁨{cost}⁩."
     },
@@ -1542,6 +1557,76 @@
       "_": "types.LangPackString",
       "key": "Adjust",
       "value": "התאם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorGeneric",
+      "value": "לא ניתן היה לשכתב את ההודעה, ולכן היא לא נשלחה. לחץ שוב על שלח כדי לשלוח אותה כפי שהיא."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorLimit",
+      "value": "הגעת למגבלת הai, אז ההודעה לא נשלחה. לחץ שוב על שלח כדי לשלוח אותה כפי שהיא."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorNoStyle",
+      "value": "סגנון זה אינו זמין יותר, כך שההודעה לא נשלחה והסגנון כבוי."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseFooter",
+      "value": "כל הודעה שתשלח בצ'אט הזה תיכתב מחדש עם ההגדרות האלה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseLeftChatNotSent",
+      "value": "עזבת את הצ'אט בזמן שההודעה נכתבה מחדש, אז היא לא נשלחה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendAsWritten",
+      "value": "שלח כפי שנכתב"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendLabel",
+      "value": "⁨{label}⁩, עורך AI: ⁨{style}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStopRewriting",
+      "value": "הפסק כתיבה מחדש"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStyledLanguage",
+      "value": "⁨{style}⁩ ⁨{language}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummary",
+      "value": "← ⁨{value}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryEmoji",
+      "value": "אימוג'י"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryWithEmoji",
+      "value": "⁨{value}⁩ + אימוג'י"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTitle",
+      "value": "השתמש תמיד בצ'אט זה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTurnOff",
+      "value": "כבה את ⁨{style}⁩"
     },
     {
       "_": "types.LangPackString",
@@ -3673,6 +3758,79 @@
       "_": "types.LangPackString",
       "key": "BotInfoTitle",
       "value": "מה בוט זה יכול לעשות?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStarted",
+      "value": "**⁨{user}⁩** כבר מנהל צ'אט עם **⁨{bot}⁩**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStartedMany",
+      "value": "משתמשים אלה כבר מנהלים צ'אט עם **⁨{bot}⁩**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteButton",
+      "value": "הזמן"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteDone",
+      "value": "**⁨{user}⁩** הוזמן ל**⁨{bot}⁩**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteFailed",
+      "value": "מצטערים, אינך יכול להזמין משתמשים אלה ל**⁨{bot}⁩**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotInviteLimit",
+      "many_value": "ניתן לבחור עד ל⁨{count}⁩ משתמשים.",
+      "one_value": "ניתן לבחור משתמש ⁨{count}⁩.",
+      "other_value": "ניתן לבחור עד ל⁨{count}⁩ משתמשים.",
+      "two_value": "ניתן לבחור עד ל⁨{count}⁩ משתמשים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteNotOwner",
+      "value": "רק הבעלים של **⁨{bot}⁩** יכול להזמין משתמשים אליו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneText",
+      "value": "**⁨{user}⁩** הזמין/ה אותך לבוט זה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneTextOwner",
+      "value": "**⁨{user}⁩** הזמין/ה אותך לבוט זה בבעלות **⁨{owner}⁩**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportConfirm",
+      "value": "לדווח על **⁨{user}⁩**, שהזמין/ה אותך לבוט זה, בגין ספאם?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportSpam",
+      "value": "דווח על ספאם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteSentMany",
+      "value": "ההזמנות נשלחו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteTitle",
+      "value": "הזמן ל⁨{bot}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteToBot",
+      "value": "הזמן לבוט"
     },
     {
       "_": "types.LangPackString",
@@ -7816,6 +7974,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainDisabled",
+      "value": "מכירות במחיר קבוע אינן זמינות כרגע."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainInactive",
+      "value": "מתנה זו אינה למכירה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotForSale",
+      "value": "המתנה הזו כבר לא למכירה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotOwner",
+      "value": "המתנה הזו לא נמצאת בארנק שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainPrice",
+      "value": "מחיר זה הוא מחוץ לטווח המותר."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSaleActive",
+      "value": "המתנה הזו כבר למכירה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSelfBuy",
+      "value": "אין באפשרותך לקנות מתנה משלך."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStargiftConvertTooOld",
       "value": "לא ניתן יותר להמיר מתנה זו לכוכבים"
     },
@@ -7823,6 +8016,11 @@
       "_": "types.LangPackString",
       "key": "ErrorSubscriptionAlreadyActive",
       "value": "הינך כבר מנוי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorTransactionCreation",
+      "value": "לא ניתן היה להכין את העסקה. אנא נסה שוב."
     },
     {
       "_": "types.LangPackString",
@@ -7883,6 +8081,11 @@
       "_": "types.LangPackString",
       "key": "ErrorUsersTooMuch",
       "value": "חרגת ממספר המשתמשים המקסימלי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorWalletCreating",
+      "value": "הארנק שלך עדיין ביצירה. אנא נסה שוב בעוד רגע."
     },
     {
       "_": "types.LangPackString",
@@ -7953,6 +8156,11 @@
       "_": "types.LangPackString",
       "key": "Exposure",
       "value": "חשיפה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Eyedropper",
+      "value": "טפטפת"
     },
     {
       "_": "types.LangPackString",
@@ -8144,6 +8352,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChats",
+      "value": "אין צ'אטים שלא נקראו"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsText",
+      "value": "צ'אטים עם הודעות חדשות יופיעו כאן."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContacts",
       "value": "משתמשים לא שמורים"
     },
@@ -8161,6 +8379,21 @@
       "_": "types.LangPackString",
       "key": "FilterShare",
       "value": "שתף"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowAllChats",
+      "value": "הצג את כל הצ'אטים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowUnread",
+      "value": "הצג צ'אטים שלא נקראו"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterUnreadChatsShown",
+      "value": "רק צ'אטים שלא נקראו מוצגים"
     },
     {
       "_": "types.LangPackString",
@@ -9693,8 +9926,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageAddHint",
+      "value": "הוסף הודעה…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageHint",
+      "value": "ההודעה שלך…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageMakeMessagePublic",
+      "value": "הפוך את ההודעה לפומבית"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "הכנס הודעה (רשות)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePreviewInChat",
+      "value": "תצוגה מקדימה בצ'אט"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePublicHint",
+      "value": "השם וההודעה שלך יהיו גלויים בפרופיל של הנמען. הנמען תמיד רואה אותם בצ'אט."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageSendNow",
+      "value": "שלח עכשיו"
     },
     {
       "_": "types.LangPackString",
@@ -9780,6 +10043,384 @@
       "_": "types.LangPackString",
       "key": "GiftOfferRejectTitle",
       "value": "דחה הצעה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBought",
+      "value": "קנית ⁨{gift}⁩."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmButton",
+      "value": "קנה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmText",
+      "value": "לקנות את **⁨{gift}⁩** בFragment עבור **⁨{amount}⁩**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTextFixed",
+      "value": "לקנות את **⁨{gift}⁩** עבור **⁨{amount}⁩**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTitle",
+      "value": "אשר רכישה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "קונה את ⁨{gift}⁩…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotGiftable",
+      "value": "מתנה זו מוצעת כעת במבצע בFragment ולא ניתן עוד לקנות אותה עבור משתמש אחר."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "מחיר המתנה השתנה. בדוק את המחיר המעודכן ואשר שוב."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptPending",
+      "value": "קיבלת את ההצעה הזו. המכירה מתבצעת."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedBuyer",
+      "value": "ההצעה שלך של ⁨{amount}⁩ עבור ⁨{gift}⁩ התקבלה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedOwner",
+      "value": "קיבלת את ההצעה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAccepting",
+      "value": "מוכר את ⁨{gift}⁩…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "הזן את כמות הGram שברצונך להציע עבור **⁨{gift}⁩**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountLabel",
+      "value": "Gram להציע"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferBalance",
+      "value": "יתרה: ⁨{amount}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButton",
+      "value": "הצע ⁨{amount}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButtonEmpty",
+      "value": "הצעה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "להציע הצעה זו עבור **⁨{gift}⁩**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmTitle",
+      "value": "אישור הצעה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDecline",
+      "value": "דחה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineText",
+      "value": "לדחות את ההצעה של **⁨{amount}⁩** עבור **⁨{gift}⁩**? הGram יוחזרו לקונה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineTitle",
+      "value": "דחה הצעה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclined",
+      "value": "ההצעה נדחתה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedBuyer",
+      "value": "ההצעה שלך ל⁨{amount}⁩ עבור ⁨{gift}⁩ נדחתה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedOwner",
+      "value": "דחית את ההצעה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeposit",
+      "value": "הפקדת כספים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDuration",
+      "value": "משך ההצעה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "בחר כמה זמן יש לבעלים לקבל את ההצעה שלך. כאשר תוקפו יפוג, הGram שלך יוחזרו אוטומטית."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "כבר יש לך הצעה פעילה למתנה זו. כדי לשנות אותה, בטל אותה תחילה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorInactive",
+      "value": "הצעה זו אינה פעילה יותר."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorIntent",
+      "value": "לא ניתן היה להכין את ההצעה. אנא נסה שוב."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "מתנה זו רשומה למכירה. הסר אותה מהמכירה תחילה כדי לקבל את ההצעה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredBuyer",
+      "value": "פג תוקף ההצעה שלך ל⁨{amount}⁩ עבור ⁨{gift}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredOwner",
+      "value": "פג תוקף ההצעה של ⁨{amount}⁩ עבור ⁨{gift}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiresIn",
+      "value": "ההצעה תפוג בעוד ⁨{time}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFailed",
+      "value": "ההצעה עבור ⁨{gift}⁩ לא הוגשה: העסקה נכשלה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFined",
+      "value": "עמלת המשיכה המוקדמת הייתה ⁨{amount}⁩"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GiftOnchainOfferHours",
+      "many_value": "⁨{count}⁩ שעות",
+      "one_value": "שעה ⁨{count}⁩",
+      "other_value": "⁨{count}⁩ שעות",
+      "two_value": "שעתיים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncoming",
+      "value": "הציעו לך ⁨{amount}⁩ עבור ⁨{gift}⁩."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncomingFiat",
+      "value": "הציעו לך ⁨{amount}⁩ (⁨{fiat}⁩) תמורת ⁨{gift}⁩."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferMenu",
+      "value": "הצע לקנות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoFunds",
+      "value": "אין מספיק כספים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOutgoing",
+      "value": "הצעת ⁨{amount}⁩ עבור ⁨{gift}⁩."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "אם המוכר ידחה את ההצעה שלך או שהיא תפוג, הGram שלך יוחזרו אליך אוטומטית."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefunded",
+      "value": "⁨{amount}⁩ הוחזרו לארנק שלך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferReview",
+      "value": "הצג"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowExpires",
+      "value": "ההצעה תפוג"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowFee",
+      "value": "עמלת פלטפורמה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYouPay",
+      "value": "תשלם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYourOffer",
+      "value": "ההצעה שלך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellButton",
+      "value": "מכור"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellFailed",
+      "value": "⁨{gift}⁩ לא נמכר: העסקה נכשלה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellText",
+      "value": "למכור את **⁨{gift}⁩** ב**⁨{amount}⁩**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellTitle",
+      "value": "אשר מכירה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentText",
+      "value": "⁨{amount}⁩ מוחזק עד ⁨{date}⁩."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentTitle",
+      "value": "ההצעה נשלחה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSoldOwner",
+      "value": "מכרת את ⁨{gift}⁩ ב⁨{amount}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusCancelling",
+      "value": "ההצעה מתבטלת…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpired",
+      "value": "פג תוקף ההצעה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpiring",
+      "value": "ההצעה תפוג…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusSettled",
+      "value": "המכירה מתבצעת…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusWithdrawn",
+      "value": "ההצעה בוטלה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTitle",
+      "value": "הצע לקנות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "ההצעה גבוהה מדי. ההצעה המקסימלית עבור **⁨{gift}⁩** היא **⁨{amount}⁩**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "ההצעה נמוכה מדי. ההצעה המינימלית עבור **⁨{gift}⁩** היא **⁨{amount}⁩**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdraw",
+      "value": "משיכה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "ההצעה עבור ⁨{gift}⁩ לא בוטלה: העסקה נכשלה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "משיכה מוקדמת עולה **⁨{fine}⁩**.\n\nבערך **⁨{amount}⁩** יוחזרו אליך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFor",
+      "value": "משוך עבור ⁨{amount}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "בערך **⁨{amount}⁩** יוחזרו אליך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawTitle",
+      "value": "לבטל את ההצעה?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "מושך את ההצעה שלך…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnBuyer",
+      "value": "משכת את ההצעה שלך של ⁨{amount}⁩ עבור ⁨{gift}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnOwner",
+      "value": "ההצעה של ⁨{amount}⁩ עבור ⁨{gift}⁩ בוטלה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainRowYouReceive",
+      "value": "תקבל"
     },
     {
       "_": "types.LangPackString",
@@ -9930,6 +10571,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftResaleFilterForStars",
+      "value": "עבור כוכבים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterForTon",
+      "value": "עבור Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterFromFragment",
+      "value": "מFragment"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftResaleStarsOnly",
       "value": "הצג מכירות עבור כוכבים בלבד"
     },
@@ -9952,6 +10608,11 @@
       "_": "types.LangPackString",
       "key": "GiftRibbonSale",
       "value": "למכירה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftRibbonSold",
+      "value": "נמכר"
     },
     {
       "_": "types.LangPackString",
@@ -10185,6 +10846,181 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "הינך צריך לפחות ⁨{amount}⁩ בארנק כדי לקנות את המתנה הזו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceText",
+      "value": "לשנות את המחיר של **⁨{gift}⁩** ל**⁨{amount}⁩**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceTitle",
+      "value": "שנה מחיר"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceUnlist",
+      "value": "כדי לשנות את המחיר, בטל תחילה את הצעת המתנה ולאחר מכן הצע אותה למכירה שוב עם המחיר החדש."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangeTo",
+      "value": "שנה ל⁨{amount}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletContractFee",
+      "value": "עמלת חוזה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsArrived",
+      "value": "הGram מרווחי הGram נמצאים בארנק שלך. אתה יכול לקנות את המתנה עכשיו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsMoving",
+      "value": "מעביר Gram מרווחי Gram לארנק שלך…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsPending",
+      "value": "רווחי הGram שלך בדרך לארנק שלך. קנה את המתנה ברגע שהם מגיעים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsProceed",
+      "value": "המשך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsText",
+      "value": "**⁨{amount}⁩** יועברו מרווחי Gram ליתרה שלך וישמשו לקניית המתנה הזו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsTitle",
+      "value": "להשתמש ברווחי Gram?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFeeHint",
+      "value": "הינך צריך לפחות ⁨{amount}⁩ בארנק כדי לשלם את דמי הרשת עבור פעולה זו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedHint",
+      "value": "הקונה משלם את המחיר הזה בתוספת 2% עמלה, המחיר המלא עובר ישר לארנק. המתנה יוצאת למכירה ברגע שחוזה המכר מקבל אותה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedPrice",
+      "value": "מכור במחיר קבוע"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragment",
+      "value": "מכור בFragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "הקונה משלם את המחיר הזה בFragment, ההכנסות עוברות ישירות לארנק."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFixedText",
+      "value": "להציע את **⁨{gift}⁩** למכירה במחיר קבוע עבור **⁨{amount}⁩**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFor",
+      "value": "הצע למכירה ב⁨{amount}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFragmentText",
+      "value": "להציע את **⁨{gift}⁩** למכירה בFragment עבור **⁨{amount}⁩**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListTitle",
+      "value": "הצע למכירה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "מציע את ⁨{gift}⁩ למכירה…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListingFragment",
+      "value": "רושם את ⁨{gift}⁩ בFragment…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletNotEnoughTitle",
+      "value": "אין מספיק Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletRepricing",
+      "value": "משנה את המחיר של ⁨{gift}⁩…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "⁨{gift}⁩ מוצע כעת למכירה עבור ⁨{amount}⁩."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "העסקה עבור ⁨{gift}⁩ נכשלה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTopUp",
+      "value": "טען"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferHint",
+      "value": "הינך צריך לפחות ⁨{amount}⁩ כדי להעביר את המתנה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "העבר למשתמש"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferring",
+      "value": "מעביר את ⁨{gift}⁩ אל ⁨{peer}⁩…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistFragmentText",
+      "value": "המתנה תוסר מהמכירה בFragment ותשאר בארנק שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistText",
+      "value": "המתנה תוסר מהמכירה ותשאר בארנק שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistTitle",
+      "value": "הסר מהרשימה ⁨{gift}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlisting",
+      "value": "מסיר את ⁨{gift}⁩ מהמכירה…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWasNotFound",
       "value": "המתנה לא נמצאה"
     },
@@ -10293,8 +11129,64 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramEarningsWithdraw",
+      "value": "משוך"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramGiftReceived",
       "value": "טעינת Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawError",
+      "value": "אירעה שגיאה, נא לנסות שוב מאוחר יותר."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNoPassword",
+      "value": "כדי למשוך Gram, הגדר תחילה סיסמת אימות דו-שלבי בפרטיות ואבטחה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNothing",
+      "value": "אין לך עדיין Gram למשוך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawOnlyTon",
+      "value": "ניתן למשוך רק Gram לארנק שלך."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GramWithdrawSent",
+      "many_value": "⁨{amount}⁩ Gram נשלחו",
+      "one_value": "Gram ⁨{amount}⁩ נשלח",
+      "other_value": "⁨{amount}⁩ Gram נשלחו",
+      "two_value": "⁨{amount}⁩ Gram נשלחו"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawSentText",
+      "value": "היכנס לכסף בתפריט הראשי."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawText",
+      "value": "הGram יעברו לארנק השמירה העצמית שלך (⁨{settings}⁩ ← ⁨{money}⁩)."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GramWithdrawTitle",
+      "many_value": "משוך ⁨{amount}⁩ Gram",
+      "one_value": "משוך Gram ⁨{amount}⁩",
+      "other_value": "משוך ⁨{amount}⁩ Gram",
+      "two_value": "משוך ⁨{amount}⁩ Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawUnavailable",
+      "value": "משיכה לארנק שלך אינה זמינה עדיין."
     },
     {
       "_": "types.LangPackString",
@@ -11358,6 +12250,54 @@
       "_": "types.LangPackString",
       "key": "LimitReachedSharedFoldersPremium",
       "value": "באפשרותך להחזיק בעד ⁨{limit}⁩ תיקיות משותפות. נסה למחוק אחת מהתיקיות המשותפות הקיימות שלך."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiring",
+      "many_value": "באפשרותך לפרסם עד **⁨{count}⁩** סטוריז ב**24** שעות.",
+      "one_value": "באפשרותך לפרסם סטורי **⁨{count}⁩** ב**24** שעות.",
+      "other_value": "באפשרותך לפרסם עד **⁨{count}⁩** סטוריז ב**24** שעות.",
+      "two_value": "באפשרותך לפרסם עד **⁨{count}⁩** סטוריז ב**24** שעות."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesExpiringFinal",
+      "many_value": "מצטערים, אין באפשרותך לנעוץ יותר מ**⁨{count}⁩** סטוריז תוך **24** שעות.",
+      "one_value": "מצטערים, אין באפשרותך לנעוץ יותר מסטורי **⁨{count}⁩** תוך **24** שעות.",
+      "other_value": "מצטערים, אין באפשרותך לנעוץ יותר מ**⁨{count}⁩** סטוריז תוך **24** שעות.",
+      "two_value": "מצטערים, אין באפשרותך לנעוץ יותר מ**⁨{count}⁩** סטוריז תוך **24** שעות."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthly",
+      "many_value": "באפשרותך לפרסם **⁨{count}⁩** סטוריז בחודש. הירשם ל**Telegram Premium** כדי להגדיל את המגבלה הזו.",
+      "one_value": "באפשרותך לפרסם סטורי **⁨{count}⁩** בחודש. הירשם ל**Telegram Premium** כדי להגדיל את המגבלה הזו.",
+      "other_value": "באפשרותך לפרסם **⁨{count}⁩** סטוריז בחודש. הירשם ל**Telegram Premium** כדי להגדיל את המגבלה הזו.",
+      "two_value": "באפשרותך לפרסם **⁨{count}⁩** סטוריז בחודש. הירשם ל**Telegram Premium** כדי להגדיל את המגבלה הזו."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesMonthlyFinal",
+      "many_value": "מצטערים, לא ניתן לפרסם יותר מ**⁨{count}⁩** סטוריז בחודש.",
+      "one_value": "מצטערים, לא ניתן לפרסם יותר מסטורי **⁨{count}⁩** בחודש.",
+      "other_value": "מצטערים, לא ניתן לפרסם יותר מ**⁨{count}⁩** סטוריז בחודש.",
+      "two_value": "מצטערים, לא ניתן לפרסם יותר מ**⁨{count}⁩** סטוריז בחודש."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeekly",
+      "many_value": "באפשרותך לפרסם עד **⁨{count}⁩** סטוריז בשבוע. הירשם ל**Telegram Premium** כדי להגדיל את המגבלה.",
+      "one_value": "באפשרותך לפרסם סטורי **⁨{count}⁩** בשבוע. הירשם ל**Telegram Premium** כדי להגדיל את המגבלה.",
+      "other_value": "באפשרותך לפרסם עד **⁨{count}⁩** סטוריז בשבוע. הירשם ל**Telegram Premium** כדי להגדיל את המגבלה.",
+      "two_value": "באפשרותך לפרסם עד **⁨{count}⁩** סטוריז בשבוע. הירשם ל**Telegram Premium** כדי להגדיל את המגבלה."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LimitReachedStoriesWeeklyFinal",
+      "many_value": "מצטערים, אין באפשרותך לפרסם יותר מ**⁨{count}⁩** סטוריז בשבוע.",
+      "one_value": "מצטערים, אין באפשרותך לפרסם יותר מסטורי **⁨{count}⁩** בשבוע.",
+      "other_value": "מצטערים, אין באפשרותך לפרסם יותר מ**⁨{count}⁩** סטוריז בשבוע.",
+      "two_value": "מצטערים, אין באפשרותך לפרסם יותר מ**⁨{count}⁩** סטוריז בשבוע."
     },
     {
       "_": "types.LangPackString",
@@ -13061,6 +14001,11 @@
       "two_value": "⁨{count}⁩ התראות"
     },
     {
+      "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "התשלום עבור הודעות השתנה. אנא נסה שוב."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "PaidMessageTransaction",
       "many_value": "עמלה עבור ⁨{count}⁩ הודעות",
@@ -13235,6 +14180,21 @@
       "_": "types.LangPackString",
       "key": "PasscodePasskeyUnsupported",
       "value": "המכשיר או הדפדפן שלך לא תומכים בפתיחה באמצעות מפתח גישה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthHigh",
+      "value": "חוזק: גבוה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthLow",
+      "value": "חוזק: נמוך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthMedium",
+      "value": "חוזק: בינוני"
     },
     {
       "_": "types.LangPackString",
@@ -14601,6 +15561,38 @@
       "two_value": "חודשיים"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumFiles",
+      "many_value": "⁨{count}⁩ קבצים",
+      "one_value": "קובץ ⁨{count}⁩",
+      "other_value": "⁨{count}⁩ קבצים",
+      "two_value": "⁨{count}⁩ קבצים"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumMusic",
+      "many_value": "⁨{count}⁩ קובצי שמע",
+      "one_value": "קובץ שמע ⁨{count}⁩",
+      "other_value": "⁨{count}⁩ קובצי שמע",
+      "two_value": "⁨{count}⁩ קובצי שמע"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumPhotos",
+      "many_value": "⁨{count}⁩ תמונות",
+      "one_value": "תמונה ⁨{count}⁩",
+      "other_value": "⁨{count}⁩ תמונות",
+      "two_value": "⁨{count}⁩ תמונות"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumVideos",
+      "many_value": "⁨{count}⁩ סרטונים",
+      "one_value": "סרטון ⁨{count}⁩",
+      "other_value": "⁨{count}⁩ סרטונים",
+      "two_value": "⁨{count}⁩ סרטונים"
+    },
+    {
       "_": "types.LangPackString",
       "key": "PreviewDeletePhoto",
       "value": "מחק תמונה"
@@ -14617,6 +15609,16 @@
       "one_value": "הודעה שהועברה",
       "other_value": "⁨{count}⁩ הודעות שהועברו",
       "two_value": "⁨{count}⁩ הודעות שהועברו"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructPhoto",
+      "value": "תמונה בהשמדה עצמית"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructVideo",
+      "value": "סרטון בהשמדה עצמית"
     },
     {
       "_": "types.LangPackString",
@@ -15013,6 +16015,16 @@
       "one_value": "⁨{date}⁩ (גיל שנה)",
       "other_value": "⁨{date}⁩ (גיל ⁨{age}⁩)",
       "two_value": "⁨{date}⁩ (גיל שנתיים)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "הבעלים הנוכחי של הבוט: ⁨{owner}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotInvitedBy",
+      "value": "הוזמן על ידי: ⁨{user}⁩"
     },
     {
       "_": "types.LangPackString",
@@ -17682,6 +18694,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SettingsPerformanceGlassEffect",
+      "value": "אפקט זכוכית"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SettingsPerformanceGranularTitle",
       "value": "תהליכים זוללי משאבים"
     },
@@ -17884,6 +18901,11 @@
       "_": "types.LangPackString",
       "key": "ShareWith",
       "value": "שתף עם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShareYouLocationUnable",
+      "value": "היישום לא הצליח לקבוע את המיקום הנוכחי שלך"
     },
     {
       "_": "types.LangPackString",
@@ -19428,6 +20450,59 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryAdd",
+      "value": "הוסף סטורי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAlbumsAll",
+      "value": "כל הסטוריז"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryAlbumsCount",
+      "many_value": "⁨{count}⁩ אלבומים",
+      "one_value": "אלבום ⁨{count}⁩",
+      "other_value": "⁨{count}⁩ אלבומים",
+      "two_value": "⁨{count}⁩ אלבומים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAllowScreenshots",
+      "value": "אפשר צילומי מסך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistCount",
+      "value": "⁨{link}⁩ לא יראו לעולם את הסטוריז שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmpty",
+      "value": "⁨{link}⁩ שלעולם לא יוכלו לראות את הסטוריז שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmptyLink",
+      "value": "בחר משתמשים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistTitle",
+      "value": "הסתר את הסטוריז שלי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBoostsRequired",
+      "value": "הערוץ הזה צריך עוד בוסט כדי לפרסם סטוריז."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCanceledMaybePosted",
+      "value": "ייתכן שהסטורי שבוטל פורסם. בדוק את הסטוריז שלך."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryCloseFriendsHint",
       "value": "אתה רואה סטורי זה בגלל ש**⁨{user}⁩** הוסיף/ה אותך לרשימת החברים הקרובים"
     },
@@ -19443,8 +20518,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryDeleteDraft",
+      "value": "מחק טיוטה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftFailed",
+      "value": "לא ניתן היה לשמור את הטיוטה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftLost",
+      "value": "לא ניתן היה לטעון את טיוטת המדיה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftSaved",
+      "value": "הטיוטה נשמרה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDrafts",
+      "value": "טיוטות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsEmpty",
+      "value": "עדיין אין טיוטות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsMenu",
+      "value": "טיוטות סטורי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdit",
+      "value": "ערוך סטורי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditLoadFailed",
+      "value": "לא ניתן היה לטעון את הסטורי לעריכה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditPrivacy",
+      "value": "ערוך פרטיות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdited",
+      "value": "הסטורי עודכן."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEntitiesPremium",
+      "value": "רק מנויי Telegram Premium יכולים להשתמש בעיצוב בכותרת סטורי."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryExpiredSubtitle",
       "value": "פג תוקף הסטורי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryFrameHint",
+      "value": "גרור את המדיה כדי להזיז אותה. צבוט או גלול עם Ctrl כדי להגדיל."
     },
     {
       "_": "types.LangPackString",
@@ -19458,8 +20598,44 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryInvalidFile",
+      "value": "מצטערים, לא נמצאו קבצים מתאימים."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryKeep",
       "value": "פרסם לפורפיל שלי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepChannel",
+      "value": "פרסם לעמוד הערוץ"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryKeepChannelInfo",
+      "many_value": "השאר את הסטורי בעמוד הערוץ גם אחרי שיפוג התוקף בעוד ⁨{count}⁩ שעות.",
+      "one_value": "השאר את הסטורי בעמוד הערוץ גם אחרי שיפוג התוקף בעוד שעה ⁨{count}⁩.",
+      "other_value": "השאר את הסטורי בעמוד הערוץ גם אחרי שיפוג התוקף בעוד ⁨{count}⁩ שעות.",
+      "two_value": "השאר את הסטורי בעמוד הערוץ גם אחרי שיפוג התוקף בעוד שעתיים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepDraft",
+      "value": "השאר טיוטה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepGroup",
+      "value": "פרסם לעמוד הקבוצה"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryKeepGroupInfo",
+      "many_value": "שמור את הסטורי בעמוד הקבוצה גם אחרי שהתוקף יפוג בעוד ⁨{count}⁩ שעות.",
+      "one_value": "שמור את הסטורי בעמוד הקבוצה גם אחרי שהתוקף יפוג בעוד שעה.",
+      "other_value": "שמור את הסטורי בעמוד הקבוצה גם אחרי שהתוקף יפוג בעוד ⁨{count}⁩ שעות.",
+      "two_value": "שמור את הסטורי בעמוד הקבוצה גם אחרי שהתוקף יפוג בעוד שעתיים."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -19468,6 +20644,19 @@
       "one_value": "השאר את הסטורי בפרופיל שלך גם אחרי שיפוג תוקפו עוד שעה ⁨{count}⁩.\nהגדרות הפרטיות יחולו.",
       "other_value": "השאר את הסטורי בפרופיל שלך גם אחרי שיפוג תוקפו עוד ⁨{count}⁩ שעות.\nהגדרות הפרטיות יחולו.",
       "two_value": "השאר את הסטורי בפרופיל שלך גם אחרי שיפוג תוקפו עוד שעתיים.\nהגדרות הפרטיות יחולו."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryLinkLimit",
+      "many_value": "באפשרותך להוסיף עד ⁨{count}⁩ קישורים לסטורי.",
+      "one_value": "באפשרותך להוסיף עד קישור ⁨{count}⁩ לסטורי.",
+      "other_value": "באפשרותך להוסיף עד ⁨{count}⁩ קישורים לסטורי.",
+      "two_value": "באפשרותך להוסיף עד ⁨{count}⁩ קישורים לסטורי."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLinkPremium",
+      "value": "קישורים בסטוריז זמינים עם **Telegram Premium**."
     },
     {
       "_": "types.LangPackString",
@@ -19493,6 +20682,31 @@
       "_": "types.LangPackString",
       "key": "StoryListSavedEmptyStateTitle",
       "value": "אין סטוריז שפורסמו"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "סטורי חי כבר מוזרם."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMaybePosted",
+      "value": "ייתכן שהסטורי פורסם. בדוק את הסטוריז שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenProceed",
+      "value": "המשך בכל זאת"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenText",
+      "value": "הגדרות הפרטיות של הסטורי שלך ימנעו ממשתמשים שתייגת (⁨{users}⁩) לצפות בו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenTitle",
+      "value": "הגבלות פרטיות"
     },
     {
       "_": "types.LangPackString",
@@ -19541,8 +20755,81 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryMusicLoadFailed",
+      "value": "לא ניתן היה לטעון את המוזיקה. אנא נסה שוב."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMusicUnsupported",
+      "value": "הדפדפן שלך לא יכול להוסיף מוזיקה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbum",
+      "value": "אלבום חדש"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumCreate",
+      "value": "צור"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumPlaceholder",
+      "value": "כותרת"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumText",
+      "value": "בחר שם לאלבום שלך והוסף את הסטוריז שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumTitle",
+      "value": "צור אלבום חדש"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewTitle",
+      "value": "סטורי חדש"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNotFound",
       "value": "הסטורי אינו זמין יותר"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPeriodHint",
+      "value": "בחר למשך כמה זמן הסטורי יהיה זמין."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryPeriodPremium",
+      "many_value": "הירשם ל**Telegram Premium** כדי לגרום לסטוריז שלך להיעלם אחרי ⁨{count}⁩ שעות.",
+      "one_value": "הירשם ל**Telegram Premium** כדי לגרום לסטוריז שלך להיעלם אחרי שעה.",
+      "other_value": "הירשם ל**Telegram Premium** כדי לגרום לסטוריז שלך להיעלם אחרי ⁨{count}⁩ שעות.",
+      "two_value": "הירשם ל**Telegram Premium** כדי לגרום לסטוריז שלך להיעלם אחרי שעתיים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPost",
+      "value": "פרסם סטורי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPostAs",
+      "value": "פרסם סטורי בתור"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPosted",
+      "value": "הסטורי פורסם."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPreparingVideo",
+      "value": "מכין סרטון..."
     },
     {
       "_": "types.LangPackString",
@@ -19568,6 +20855,11 @@
       "_": "types.LangPackString",
       "key": "StoryPrivacyButtonSave",
       "value": "שמור הגדרות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPrivacyHeader",
+      "value": "מי יכול לצפות בסטורי שלך"
     },
     {
       "_": "types.LangPackString",
@@ -19626,9 +20918,32 @@
       "value": "שלח רגשון כהודעה פרטית"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryReactionsLimit",
+      "many_value": "באפשרותך להוסיף עד ⁨{count}⁩ תגובות לסטורי.",
+      "one_value": "באפשרותך להוסיף עד תגובה ⁨{count}⁩ לסטורי.",
+      "other_value": "באפשרותך להוסיף עד ⁨{count}⁩ תגובות לסטורי.",
+      "two_value": "באפשרותך להוסיף עד ⁨{count}⁩ תגובות לסטורי."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryReactionsLimitPremium",
+      "value": "הירשם ל**Telegram Premium** כדי להוסיף עוד תגובות לסטורי."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryRepliesLockedButton",
       "value": "קבל"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepost",
+      "value": "פרסם מחדש סטורי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepostToStory",
+      "value": "פרסם מחדש לסטורי"
     },
     {
       "_": "types.LangPackString",
@@ -19642,8 +20957,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StorySaveDraft",
+      "value": "שמור טיוטה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFile",
+      "value": "שמור לקובץ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileDone",
+      "value": "הסטורי נשמר בקובץ."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileFailed",
+      "value": "שמירת הסטורי נכשלה."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StorySelectedContactsHint",
       "value": "רק חלק מהמשתמשים ש**⁨{user}⁩** בחר/ה יכולים לצפות בסטורי זה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryShareFailed",
+      "value": "לא ניתן היה לטעון מדיה לשיתוף."
     },
     {
       "_": "types.LangPackString",
@@ -19707,6 +21047,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryUploadFailed",
+      "value": "העלאת הסטורי נכשלה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadFailedWithReason",
+      "value": "העלאת הסטורי נכשלה. (⁨{error}⁩)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadRetry",
+      "value": "נסה שוב"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVideoUnsupported",
+      "value": "הדפדפן שלך לא יכול לעבד וידאו."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "לא נמצאו צפיות"
     },
@@ -19714,6 +21074,56 @@
       "_": "types.LangPackString",
       "key": "StoryViewListNotFullyRecorded",
       "value": "לא הוקלט מידע אודות שאר הצפיות."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVolumeUnsupported",
+      "value": "הדפדפן שלך לא יכול לשנות את עוצמת הקול של הסרטון."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWeatherFailed",
+      "value": "לא ניתן היה לטעון מזג אוויר."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetChangeReaction",
+      "value": "שנה רגשון"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetFlip",
+      "value": "הפוך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLink",
+      "value": "קישור"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLinkPlaceholder",
+      "value": "הכנס קישור"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetOpaque",
+      "value": "אטום"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetReaction",
+      "value": "רגשון"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetSemiTransparent",
+      "value": "חצי שקוף"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetWeather",
+      "value": "מזג אויר"
     },
     {
       "_": "types.LangPackString",
@@ -21215,6 +22625,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ViewButtonBotInvite",
+      "value": "הזמן לבוט"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ViewButtonChannel",
       "value": "הצג ערוץ"
     },
@@ -21594,6 +23009,11 @@
       "_": "types.LangPackString",
       "key": "WalletCollectibleNumber",
       "value": "מספר לאיסוף"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletCollectibleOnCard",
+      "value": "על הכרטיס"
     },
     {
       "_": "types.LangPackString",
@@ -22145,6 +23565,81 @@
       "_": "types.LangPackString",
       "key": "WalletFeatureVerifiedTitle",
       "value": "מאומת בבלוקצ'יין"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftBoughtFor",
+      "value": "נקנה ב⁨{amount}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAccepted",
+      "value": "ההצעה התקבלה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAcceptedFor",
+      "value": "ההצעה התקבלה עבור ⁨{amount}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferCancelled",
+      "value": "ההצעה בוטלה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferDeclined",
+      "value": "ההצעה נדחתה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferExpired",
+      "value": "פג תוקף ההצעה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferSent",
+      "value": "ההצעה נכשלה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPriceChanged",
+      "value": "המחיר שונה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPurchased",
+      "value": "נרכש"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSale",
+      "value": "הצע למכירה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSaleFor",
+      "value": "הצע למכירה ב⁨{amount}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRemovedFromSale",
+      "value": "הוסר מהמכירה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRepriced",
+      "value": "תומחר מחדש מ⁨{from}⁩ ל⁨{to}⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSold",
+      "value": "נמכר"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSoldFor",
+      "value": "נמכר ב⁨{amount}⁩"
     },
     {
       "_": "types.LangPackString",
@@ -23242,5 +24737,5 @@
       "value": "השם שלך"
     }
   ],
-  "version": 404067
+  "version": 408531
 }

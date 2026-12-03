@@ -835,7 +835,10 @@ var NewAd = {
     if (target_type == 'users' && !fv.politic) {
       $politicWrap.find('.checkbox').prop('checked', false);
     }
-    $('.js-preview', $form).toggleClass('picture', !Ads.isUserpicCostAllowed($form) || !!fv.picture && picture_checked).toggleClass('media', !!fv.media && media_on);
+    var userpic_required = !Ads.isUserpicCostAllowed($form);
+    $('.js-preview', $form)
+      .toggleClass('picture', userpic_required || !!fv.picture && picture_checked)
+      .toggleClass('media', !!fv.media && media_on);
   },
   onPictureChange: function() {
     var $form = $(this.form);

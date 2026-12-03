@@ -6261,6 +6261,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AppDelegate.LocalErasureFailedInfo",
+      "value": "Alcuni elementi nella cartella dei dati di Telegram sono bloccati o protetti da scrittura, quindi non possono essere rimossi o spostati e Telegram non può avviarsi finché non sarà possibile.\n\nNel Finder, seleziona gli elementi bloccati nella cartella qui sotto, scegli File > Ottieni informazioni e disattiva Bloccato (oppure assegnati il permesso Lettura e scrittura), oppure elimina la cartella. Poi clicca su Riprova.\n\n%1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AppDelegate.Quit",
       "value": "Esci"
     },
@@ -6736,6 +6741,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AppearanceExtrasActions.AccentMissing",
+      "value": "Non esiste alcun colore in evidenza %1$d per il tema attuale; app_appearance li elenca."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AppearanceExtrasActions.AccentUnavailable",
       "value": "I colori in evidenza non possono essere cambiati qui."
     },
@@ -7061,8 +7071,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.KeepUnmutedArchived",
+      "value": "mantenere archiviate le chat non silenziate all'arrivo di nuovi messaggi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ArchiveSettingsActions.RequestedChanges",
       "value": "L'agente vuole "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.SettingsLoadFailed",
+      "value": "Le impostazioni dell'archivio non si sono caricate. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.StopArchivingNonContacts",
+      "value": "smettere di archiviare le nuove chat dai non contatti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.UnarchiveFolders",
+      "value": "estrarre le chat nelle cartelle dall'archivio all'arrivo di nuovi messaggi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.UnarchiveUnmuted",
+      "value": "estrarre le chat non silenziate dall'archivio all'arrivo di nuovi messaggi"
     },
     {
       "_": "types.LangPackString",
@@ -7766,13 +7801,60 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.AlreadyStarted",
+      "value": "Le persone selezionate hanno già una chat attiva con questo bot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.ChooseDifferentPeople",
+      "value": "Scegli persone diverse da invitare."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.InvitationSent",
+      "value": "Invito inviato ad almeno una persona selezionata."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.Invite",
+      "value": "Invita"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.OnlyOwner",
+      "value": "Solo l'attuale proprietario del bot può invitare persone."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Bot.InvitePicker.PrivacyRestricted",
       "value": "Le impostazioni privacy delle persone selezionate impediscono questo invito."
     },
     {
       "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.RateLimited",
+      "value": "Troppi inviti. Riprova più tardi."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Bot.InvitePicker.RecipientLimit",
+      "one_value": "Scegli fino a %1$d persona da invitare in %2$@.",
+      "other_value": "Scegli fino a %1$d persone da invitare in %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.SendFailed",
+      "value": "Impossibile inviare gli inviti. Riprova più tardi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Bot.InvitePicker.Title",
       "value": "Invita nel bot"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Bot.InvitePicker.TooManyUsers",
+      "one_value": "Puoi invitare al massimo %1$d persona alla volta.",
+      "other_value": "Puoi invitare al massimo %1$d persone alla volta."
     },
     {
       "_": "types.LangPackString",
@@ -8018,6 +8100,56 @@
       "_": "types.LangPackString",
       "key": "BotVerification.Verify.Verify",
       "value": "Verifica"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.AnswerTimedOut",
+      "value": "Il bot non ha risposto in tempo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.CommandsLoadFailed",
+      "value": "I comandi del bot non si sono caricati. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.InlineBotUnavailable",
+      "value": "%1$@ non ha risposto; potrebbe non essere un bot inline."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.InlineQuery",
+      "value": "chiedere “%2$@” a %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.InlineResultGone",
+      "value": "quel risultato non c'è più; esegui di nuovo inline_query"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.NoButtons",
+      "value": "Quel messaggio non ha pulsanti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.PasswordRequired",
+      "value": "Questo pulsante richiede la password della verifica in due passaggi dell'utente; chiedigli di premerlo su Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.Press",
+      "value": "Premi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.PressAButton",
+      "value": "Premere un pulsante?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.PressButton",
+      "value": "L'agente vuole premere “%1$@” sotto un messaggio in “%2$@”."
     },
     {
       "_": "types.LangPackString",
@@ -66275,5 +66407,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2518490
+  "version": 2518494
 }

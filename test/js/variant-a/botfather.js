@@ -3352,7 +3352,7 @@ var BotSchedule = {
     var el = document.getElementById('schedule-input-editor');
     if (!el) return;
 
-    var taskName = $('#schedule-task').val() || 'task';
+    var taskName = Aj.state.scheduleTask || 'task';
     BotSchedule.cm = CodeMirror(el, {
       mode: 'javascript',
       theme: 'custom',
@@ -3377,8 +3377,13 @@ var BotSchedule = {
     }
     BotSchedule.guarded.setEditable(editable);
 
-    $('#schedule-task').on('change', function() {
-      BotSchedule.guarded.setPrefix(($(this).val() || 'task') + '({');
+    $(document).on('click.curPage', '.js-schedule-task-item', function() {
+      var taskName = this.dataset.value;
+      Aj.state.scheduleTask = taskName;
+      $('.js-schedule-task-value').text(taskName);
+      $('li.selected:has(.js-schedule-task-item)').removeClass('selected');
+      $(this).parent().addClass('selected');
+      BotSchedule.guarded.setPrefix(taskName + '({');
     });
   },
 
@@ -3391,7 +3396,7 @@ var BotSchedule = {
   getParams() {
     return {
       name: $('#schedule-name').length ? $('#schedule-name').val().trim() : Aj.state.scheduleName,
-      task: $('#schedule-task').val() || '',
+      task: Aj.state.scheduleTask || '',
       cron: $('#schedule-cron').val().trim(),
       input: BotSchedule.getInputJson(),
       enabled: $('.js-schedule-enabled .tm-toggle').hasClass('tm-toggle-on') ? 1 : 0,

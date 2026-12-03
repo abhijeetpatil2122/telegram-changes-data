@@ -4278,9 +4278,57 @@
       "value": "%1$@ non accetta un valore."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "AXAgent.Engine.VisibleRows",
+      "one_value": "lista con %1$d riga, %2$d visibile, scorri per altre",
+      "other_value": "lista con %1$d righe, %2$d visibili, scorri per altre"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AXAgent.RateLimiter.ActionLimitReached",
+      "one_value": "È %1$d azione sullo schermo in %2$d minuti, il massimo consentito. Completa con azioni dedicate o chiedi all'utente.",
+      "other_value": "Sono %1$d azioni sullo schermo in %2$d minuti, il massimo consentito. Completa con azioni dedicate o chiedi all'utente."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AXAgent.RateLimiter.ActionsPaused",
+      "one_value": "Diverse azioni sullo schermo non sono riuscite di fila, quindi le azioni ui_* sono in pausa per %1$d s. Esegui un ui_snapshot e controlla cosa c'è sullo schermo, oppure usa un'azione dedicata.",
+      "other_value": "Diverse azioni sullo schermo non sono riuscite di fila, quindi le azioni ui_* sono in pausa per %1$d s. Esegui un ui_snapshot e controlla cosa c'è sullo schermo, oppure usa un'azione dedicata."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.AssistantProtected",
+      "value": "Fa parte dell'assistente IA stesso, su cui l'agente non può agire."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.ConfirmationProtected",
+      "value": "È dentro un avviso di conferma, a cui risponde solo l'utente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.PasswordFieldProtected",
+      "value": "È un campo password, che l'agente non legge né compila mai."
+    },
+    {
       "_": "types.LangPackString",
       "key": "AXAgent.Safety.PrivacyChangeProtected",
       "value": "Aprire un'impostazione privacy a tutti (“%1$@”) resta a carico dell'utente; usa privacy_settings, che chiede conferma."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.ScreenProtected",
+      "value": "È su una schermata protetta (%1$@): pagamenti, stelle, wallet, codice, password, accesso, sessioni ed esportazioni restano all'utente e alle rispettive azioni dedicate."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.SensitiveAction",
+      "value": "L'azione “%1$@” sembra un'azione di pagamento o account (“%2$@”); usa l'azione dedicata, che chiede all'utente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.SensitiveControl",
+      "value": "“%1$@” sembra un controllo di pagamento o account (“%2$@”); usa l'azione dedicata, che chiede all'utente."
     },
     {
       "_": "types.LangPackString",
@@ -5655,6 +5703,156 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.PickerController.ActiveProviderChanged",
+      "value": "Il fornitore attivo è cambiato. Riapri queste impostazioni dal profilo dell'agente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ChooseModel",
+      "value": "Scegli modello"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Expert",
+      "value": "Esperto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Fast",
+      "value": "Veloce"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadFailed",
+      "value": "Impossibile caricare i modelli."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadMoreFailed",
+      "value": "Impossibile caricare altri modelli."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadMoreModels",
+      "value": "Carica altri modelli"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadingModels",
+      "value": "Carico i modelli…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Medium",
+      "value": "Medio"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ModelUnavailable",
+      "value": "Quel modello non è più disponibile. Scegli un altro modello."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Models",
+      "value": "MODELLI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.NoModels",
+      "value": "Nessun modello disponibile."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.NoSearchResults",
+      "value": "Nessun modello corrisponde alla tua ricerca."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ProviderNoResponse",
+      "value": "Il fornitore non ha risposto. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ProviderUnavailable",
+      "value": "Questo fornitore non è più disponibile. Scegli un altro fornitore nel profilo dell'agente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Reasoning",
+      "value": "Ragionamento"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReasoningEffort",
+      "value": "Sforzo di ragionamento"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReasoningUnavailable",
+      "value": "Questo livello di ragionamento non è più disponibile per il modello attuale."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReasoningUnsupported",
+      "value": "Il modello attuale non supporta i livelli di ragionamento."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReconnectProvider",
+      "value": "Riconnetti la chiave API del fornitore nel profilo dell'agente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.SaveFailed",
+      "value": "Impossibile salvare la tua scelta. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Saving",
+      "value": "Salvo…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.SearchModels",
+      "value": "Cerca modelli"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.TryAgain",
+      "value": "Riprova"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Ultra",
+      "value": "Ultra"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.AddAPIKey",
+      "value": "Aggiungi la tua chiave API IA"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.AddAnotherProvider",
+      "value": "Aggiungi un altro fornitore"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.DeleteProviderHint",
+      "value": "Clicca col tasto destro su un fornitore per eliminarlo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.LoadFailed",
+      "value": "Impossibile caricare i fornitori. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.LoadingProviders",
+      "value": "Carico i fornitori…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.ProfileRow.Model",
       "value": "Modello"
     },
@@ -5662,6 +5860,91 @@
       "_": "types.LangPackString",
       "key": "Agent.ProfileRow.ReasoningEffort",
       "value": "Sforzo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.SubscriptionRequired",
+      "value": "Questo chatbot funziona solo se disponi di un abbonamento attivo a un servizio IA."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.APIKey",
+      "value": "Chiave API"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.APIKeyHeader",
+      "value": "CHIAVE API"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.Connect",
+      "value": "Connetti %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ConnectAPIKey",
+      "value": "Connetti chiave API"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ConnectFailed",
+      "value": "Impossibile connettersi. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.Connected",
+      "value": "%1$@ connesso!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.Connecting",
+      "value": "Connetto..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.EnterAPIKey",
+      "value": "Inserisci la tua chiave API."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.GetAPIKey",
+      "value": "Ottieni la tua chiave API nella [console di %1$@](%2$@)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.GetAPIKeySettings",
+      "value": "Ottieni la tua chiave API o il token API nelle impostazioni del tuo fornitore IA."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.InvalidAPIKey",
+      "value": "Chiave API non valida"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.LoadFailed",
+      "value": "Impossibile caricare i fornitori. Riprova."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.LoadingProviders",
+      "value": "Carico i fornitori…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.PasteAPIKey",
+      "value": "Incolla la tua chiave API %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ProviderHeader",
+      "value": "FORNITORE"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ProviderNoResponse",
+      "value": "%1$@ non ha risposto. Riprova più tardi."
     },
     {
       "_": "types.LangPackString",
@@ -65685,5 +65968,5 @@
       "value": "Mostra sostituzioni"
     }
   ],
-  "version": 2518444
+  "version": 2518457
 }

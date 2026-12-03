@@ -82,6 +82,12 @@ var Ads = {
     }
     return Aj.state.ownerCurrencyDecimals;
   },
+  isUserpicCostAllowed: function($form) {
+    var target_type = $form.field('target_type').value();
+    var placement = $form.field('placement').value();
+    return target_type != 'search' &&
+           !(target_type == 'users' && placement == 'news_feed');
+  },
   wrapAmount: function(value, no_currency, field_format, decimals) {
     var base_decimals = Ads.ownerCurrencyDecimals();
     if (typeof decimals === 'undefined') {
@@ -829,7 +835,10 @@ var NewAd = {
     if (target_type == 'users' && !fv.politic) {
       $politicWrap.find('.checkbox').prop('checked', false);
     }
-    $('.js-preview', $form).toggleClass('picture', !!fv.picture && picture_checked).toggleClass('media', !!fv.media && media_on);
+    var userpic_required = !Ads.isUserpicCostAllowed($form);
+    $('.js-preview', $form)
+      .toggleClass('picture', userpic_required || !!fv.picture && picture_checked)
+      .toggleClass('media', !!fv.media && media_on);
   },
   onPictureChange: function() {
     var $form = $(this.form);
@@ -984,7 +993,8 @@ var NewAd = {
     if (Aj.state.adId) {
       params.ad_id = Aj.state.adId;
     }
-    if ($form.field('picture').prop('checked')) {
+    if (Ads.isUserpicCostAllowed($form) &&
+        $form.field('picture').prop('checked')) {
       params.picture = 1;
     }
     if (Aj.state.selectList) {
@@ -1833,8 +1843,8 @@ var NewAd = {
       $('.js-field-picture-label', $form).html(previewData.picture_label);
       $('.js-preview', $form).toggleClass('picture', !!previewData.picture).toggleClass('media', !!previewData.media_on);
       $('.js-picture-hint', $form).html(previewData.picture_hint);
-      $('.js-cpm-extra', $form).html(previewData.cpm_extra);
-      $('.js-cpm-extra-tooltip', $form).html(previewData.cpm_extra_tooltip);
+      $('.js-cpm-extra', $form).html(previewData.cpm_extra || '');
+      $('.js-cpm-extra-tooltip', $form).html(previewData.cpm_extra_tooltip || '');
       NewAd.updateAdPreviewText($form);
     }
     $('.js-preview', $form).each(function() {
@@ -2381,7 +2391,8 @@ var NewAd = {
       placement: placement,
       device: device
     };
-    if ($form.field('picture').prop('checked')) {
+    if (Ads.isUserpicCostAllowed($form) &&
+        $form.field('picture').prop('checked')) {
       params.picture = 1;
     }
     if (Aj.state.selectList) {
@@ -2501,7 +2512,8 @@ var NewAd = {
       placement: placement,
       device: device
     };
-    if ($form.field('picture').prop('checked')) {
+    if (Ads.isUserpicCostAllowed($form) &&
+        $form.field('picture').prop('checked')) {
       params.picture = 1;
     }
     if (Aj.state.selectList) {
@@ -4452,7 +4464,8 @@ var EditAd = {
       active: active,
       views_per_user: views_per_user
     };
-    if ($form.field('picture').prop('checked')) {
+    if (Ads.isUserpicCostAllowed($form) &&
+        $form.field('picture').prop('checked')) {
       params.picture = 1;
     }
     if (Aj.state.selectList) {

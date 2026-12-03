@@ -3404,7 +3404,7 @@ var BotSchedule = {
     var editable = BotSchedule.guarded.getEditable().trim();
     if (!editable) return '{}';
     try {
-      return JSON5.stringify(JSON5.parse('{' + editable + '}'));
+      return JSON.stringify(JSON5.parse('{' + editable + '}'));
     } catch (e) {
       return '{' + editable + '}';
     }

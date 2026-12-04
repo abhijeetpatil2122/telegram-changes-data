@@ -5,6 +5,21 @@
   "strings": [
     {
       "_": "types.LangPackString",
+      "key": "AIAutoRewriteOffHint",
+      "value": "**Automatisk omskriving er AV**\nTrykk og hold for å slå den på."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAutoRewriteOnHint",
+      "value": "**Automatisk omskriving er PÅ**\nTrykk og hold for å slå den av."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAutoRewriteTurnOff",
+      "value": "Slå av automatisk omskriving"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIEditor",
       "value": "AI redigering"
     },
@@ -259,6 +274,11 @@
       "key": "AIEditorUsedBy",
       "one_value": "Brukt av %d person.",
       "other_value": "Brukt av %d personer."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRewriteWithAI",
+      "value": "Omskriv med AI"
     },
     {
       "_": "types.LangPackString",
@@ -644,6 +664,11 @@
       "_": "types.LangPackString",
       "key": "AccDescrHideAccounts",
       "value": "Skjul kontoer"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescrHoldToDictate",
+      "value": "Hold inne for å diktere"
     },
     {
       "_": "types.LangPackString",
@@ -3136,6 +3161,26 @@
       "_": "types.LangPackString",
       "key": "AdsInfoCompactPowerfulText",
       "value": "Nå relevante målgrupper basert på kanalemner og offentlige søkeord."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPowerfulTitle",
+      "value": "Effektivt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPrivateText",
+      "value": "Meldingene og kontaktlistene dine brukes aldri til annonser. Se vår **Personvernerklæring**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPrivateTitle",
+      "value": "Privat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactTitle",
+      "value": "Telegram Annonser"
     },
     {
       "_": "types.LangPackString",
@@ -22833,6 +22878,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2BalanceGrams",
+      "value": "Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2BalanceStars",
+      "value": "Stjerner"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2BrowseCollectiblesInfo",
       "value": "Vis gaver på profilen din. Oppgrader begrensede utgaver til omsettelige samleobjekter."
     },
@@ -23623,6 +23678,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2NewRibbon",
+      "value": "nytt"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2NoUpgradeChannelForcedInfo",
       "value": "%s godtar kun begrensede gaver."
     },
@@ -23920,6 +23980,18 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleCollectionsLimit",
+      "one_value": "Du kan søke i opptil %d samling om gangen.",
+      "other_value": "Du kan søke i opptil %d samlinger om gangen."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleCollectionsTitle",
+      "one_value": "%d samling",
+      "other_value": "%d samlinger"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "Gift2ResaleCount",
       "one_value": "%d oppføring",
       "other_value": "%d oppføringer"
@@ -23944,6 +24016,17 @@
       "key": "Gift2ResaleFilterBackdrops",
       "one_value": "%d bakgrunn",
       "other_value": "%d bakgrunner"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleFilterCollection",
+      "value": "Samling"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleFilterCollections",
+      "one_value": "%d samling",
+      "other_value": "%d samlinger"
     },
     {
       "_": "types.LangPackString",
@@ -23979,6 +24062,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2ResaleFiltersCollectionEmpty",
+      "value": "Fant ingen samlinger."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2ResaleFiltersEmptyClear",
       "value": "Tøm filter"
     },
@@ -24011,6 +24099,11 @@
       "_": "types.LangPackString",
       "key": "Gift2ResaleNoCount",
       "value": "ingen resultater"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleSearchHint",
+      "value": "Samlinger og egenskaper"
     },
     {
       "_": "types.LangPackString",
@@ -25655,6 +25748,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSendUncertain",
+      "value": "Transaksjonen kan ha blitt sendt likevel. Sjekk lommebokhistorikken før du prøver igjen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainErrorTitle",
       "value": "Fragment"
     },
@@ -26556,6 +26654,81 @@
       "_": "types.LangPackString",
       "key": "GiftSkipAnimation",
       "value": "Hopp over"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmText",
+      "value": "Vil du kjøpe **%1$s** for **%2$s**, og betale **%3$s** fra lommeboken din?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmTextTo",
+      "value": "Vil du kjøpe **%1$s** for **%2$s** som en gave til **%4$s**, og betale **%3$s** fra lommeboken din?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmTitle",
+      "value": "Betal med Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisabled",
+      "value": "Betaling for gaver med Gram er ikke tilgjengelig for kontoen din ennå."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisallowed",
+      "value": "%s godtar ikke gaver."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorGone",
+      "value": "Denne gaven er ikke lenger til salgs."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorInProgress",
+      "value": "En betaling for denne gaven er nettopp sendt. Vent til den er fullført før du betaler på nytt."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorMessage",
+      "value": "Denne meldingen kan ikke sendes med gaven."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorPriceChanged",
+      "value": "Beløpet i Gram er endret. Sjekk det nye beløpet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorRecipient",
+      "value": "Denne gaven kan ikke kjøpes til denne mottakeren."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotNote",
+      "value": "Betalingen din krediteres som %1$s, som kjøper gaven med en gang. Hvis noen andre kjøper den først, forblir stjernene på saldoen din."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPaid",
+      "value": "Betaling bekreftet. %s kjøpes med stjernene som den ble godskrevet som."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPayButton",
+      "value": "Betal %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotRowPay",
+      "value": "Du betaler"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotSent",
+      "value": "Betaling sendt. %s blir kjøpt når nettverket bekrefter den."
     },
     {
       "_": "types.LangPackString",
@@ -29248,6 +29421,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LanguageHiDeva",
+      "value": "All Devanagari"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LanguageMrDeva",
+      "value": "All Devanagari"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LanguageName",
       "value": "Norsk"
     },
@@ -29285,6 +29468,11 @@
       "_": "types.LangPackString",
       "key": "LanguageUnsupportedError",
       "value": "Språket ble ikke funnet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LanguageUzLatinRussian",
+      "value": "Mikset"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -33109,6 +33297,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsNewPosts",
+      "value": "Nye innlegg"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsNewPostsCount",
+      "value": "%1$d ny(e)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsNotInterested",
       "value": "Ikke interessert"
     },
@@ -33891,6 +34089,21 @@
       "_": "types.LangPackString",
       "key": "NotMounted",
       "value": "Lagring er ikke montert"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedText",
+      "value": "Samtalen ble flyttet til hovedlisten din."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedTitle",
+      "value": "Notert!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamNoCaps",
+      "value": "Ikke spam"
     },
     {
       "_": "types.LangPackString",
@@ -39731,7 +39944,7 @@
     {
       "_": "types.LangPackString",
       "key": "PremiumStickerToolteip",
-      "value": "Denne klistremerkepakken inneholder premium klistremerker som denne."
+      "value": "Denne pakken inneholder premium klistremerker som denne."
     },
     {
       "_": "types.LangPackString",
@@ -42913,6 +43126,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ReorderDiscardText",
+      "value": "Den nye rekkefølgen vil ikke bli lagret."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReorderDiscardTitle",
+      "value": "Vil du forkaste endringene?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RepeatDisabled",
       "value": "Av"
     },
@@ -43560,6 +43783,11 @@
       "key": "ResellGiftBuyEq",
       "one_value": "Tilsvarer %d⭐",
       "other_value": "Tilsvarer %d⭐"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ResellGiftBuyOrTON",
+      "value": "eller %s⭐️ GRAM"
     },
     {
       "_": "types.LangPackString",
@@ -48082,6 +48310,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamAutoMarkedHint",
+      "value": "Denne meldingen ble automatisk merket som spam."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "SPAM"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Speaking",
       "value": "snakker"
     },
@@ -48089,6 +48327,31 @@
       "_": "types.LangPackString",
       "key": "SpeakingWithVolume",
       "value": "%1$d%% snakker"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccDownloaded",
+      "value": "%1$s lastet ned"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccDownloading",
+      "value": "Laster ned, %1$d%%"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccNotDownloaded",
+      "value": "Ikke lastet ned"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccUpdateAvailable",
+      "value": "Oppdatering tilgjengelig"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccVariants",
+      "value": "Velg variant"
     },
     {
       "_": "types.LangPackString",
@@ -48107,6 +48370,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextCaptionsPlateTitle",
+      "value": "Teksting"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextDeleteModels",
       "value": "Slett alle modeller"
     },
@@ -48119,6 +48387,16 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextDetecting",
       "value": "Oppdager…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDictationHeader",
+      "value": "Diktering"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDictationRowSubtitle",
+      "value": "Diktering og teksting"
     },
     {
       "_": "types.LangPackString",
@@ -48182,6 +48460,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextLangDownloaded",
+      "value": "Lastet ned"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLangDownloading",
+      "value": "Laster ned… %1$d%%"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextLanguages",
       "value": "Språk"
     },
@@ -48189,6 +48477,16 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextLearnMore",
       "value": "**Les mer** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMoreLink",
+      "value": "**Les mer** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMorePlain",
+      "value": "Les mer"
     },
     {
       "_": "types.LangPackString",
@@ -48212,6 +48510,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextLiveText",
+      "value": "Direkte teksting under opptak"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveTextInfo",
+      "value": "Lar deg sende tekst i stedet for en talemelding. Transkripsjonen gjøres på enheten din."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextNoText",
       "value": "Ingen tale oppdaget"
     },
@@ -48222,6 +48530,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextOnDevice2",
+      "value": "Transkribering av stemmer på enheten"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextOnDeviceInfo",
       "value": "Talemeldinger transkriberes privat. Ingenting forlater denne enheten."
     },
@@ -48229,6 +48542,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextPageTitle",
       "value": "Transkripsjon"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPlateTitle",
+      "value": "Diktering"
     },
     {
       "_": "types.LangPackString",
@@ -48247,8 +48565,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyFully",
+      "value": "Helt privat"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextPrivacyFullyText",
       "value": "Ingen data forlater denne enheten. Transkripsjon gjøres på enheten din."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyLanguages",
+      "value": "Kompakte språk"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyLanguagesText",
+      "value": "Kun 30 MB per språkgruppe. Behold bare de du trenger."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyModels",
+      "value": "Modeller fra Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyModelsText",
+      "value": "Egendefinerte tale-til-tekst AI-modeller trent internt av Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -48282,6 +48625,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextSelect",
+      "value": "Velg"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextSendAsText",
       "value": "Send som tekst"
     },
@@ -48307,8 +48655,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionCloudPremium",
+      "value": "Abonner på **Telegram Premium** for å låse opp skybasert transkribering."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextTranscriptionHeader",
       "value": "Transkribering av talemeldinger"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionInfo",
+      "value": "Skybasert transkribering (kun Premium) er mer nøyaktig og støtter flere språk."
     },
     {
       "_": "types.LangPackString",
@@ -50852,6 +51210,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryCaptionsDownloading",
+      "value": "Laster ned %s-modell…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCaptionsDownloadingSize",
+      "value": "%1$s / %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCaptionsFailed",
+      "value": "Kunne ikke lage teksting for denne videoen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryChannelDisableKeep",
       "value": "Denne historien vil forsvinne etter at den utløper."
     },
@@ -51944,6 +52317,11 @@
       "_": "types.LangPackString",
       "key": "StoryWidgetAudio",
       "value": "Lyd"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetCaptions",
+      "value": "Bildetekster"
     },
     {
       "_": "types.LangPackString",
@@ -56609,6 +56987,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptions",
+      "value": "Direkteteksting"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptionsOff",
+      "value": "Deaktivert"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptionsOn",
+      "value": "Aktivert"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VideoPlayerLoop",
       "value": "Gjenta"
     },
@@ -59027,6 +59420,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletErrorUnlockFailed",
+      "value": "Kunne ikke låse opp lommeboken. Vennligst prøv igjen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletFailed",
       "value": "Feilet"
     },
@@ -59703,8 +60101,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeEarnEmptyTitle",
+      "value": "Inntil ~%1$s per year"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakeEarnInfo",
       "value": "tjener du pr. år med %1$s. Ta ut når som helst."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnTitle",
+      "value": "~%1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeMinimum",
+      "value": "Minimum: %1$s"
     },
     {
       "_": "types.LangPackString",
@@ -59723,8 +60136,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingAprPerYear",
+      "value": "+%1$s (%2$s) pr. år"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingCardEarn",
       "value": "Tjen %1$s pr. år"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingCardWithdrawAnyTime",
+      "value": "Ta ut når som helst"
     },
     {
       "_": "types.LangPackString",
@@ -59735,6 +60158,11 @@
       "_": "types.LangPackString",
       "key": "WalletStakingDepositsClosed",
       "value": "Puljen tar ikke imot nye innskudd for øyeblikket. Du kan fortsatt ta ut."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorBalanceLow",
+      "value": "Ikke nok gram på saldoen for denne operasjonen og tilhørende gebyr."
     },
     {
       "_": "types.LangPackString",
@@ -59753,6 +60181,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingErrorMismatch",
+      "value": "Beløpet er endret. Sjekk det og prøv igjen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingErrorNothing",
       "value": "Du har ingen Gram i staking."
     },
@@ -59768,6 +60201,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingErrorWalletUnavailable",
+      "value": "Lommeboken din er ikke tilgjengelig akkurat nå."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingFooterMore",
       "value": "**Stake resten av dine Gram** og tjen %1$s pr. år."
     },
@@ -59775,6 +60213,11 @@
       "_": "types.LangPackString",
       "key": "WalletStakingHalted",
       "value": "Puljen er satt på pause. Dine Gram forblir i staking, og både staking og uttak er utilgjengelig for øyeblikket."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingInTime",
+      "value": "om %1$s"
     },
     {
       "_": "types.LangPackString",
@@ -59793,8 +60236,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdraw",
+      "value": "Ta ut"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingIntroWithdrawInfo",
       "value": "Ta ut når som helst. Gram kommer tilbake umiddelbart eller senest når runden slutter."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRatePerYear",
+      "value": "%1$s pr. år"
     },
     {
       "_": "types.LangPackString",
@@ -59818,13 +60271,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingReturningSoon",
+      "value": "Returneres snart"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRowRate",
       "value": "Avkastning"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingRowReason",
+      "value": "Årsak"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowRequested",
+      "value": "uttak forespurt"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRowStaked",
       "value": "I staking"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowStatus",
+      "value": "Status"
     },
     {
       "_": "types.LangPackString",
@@ -59838,6 +60311,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingSoon",
+      "value": "snart"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingStakeMore",
       "value": "Stake mer"
     },
@@ -59848,8 +60326,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingStatusUnlocksIn",
+      "value": "Låses opp om %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusUnlocksSoon",
+      "value": "Låses opp snart"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingTitle",
       "value": "Gram-staking"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocks",
+      "value": "%1$s låses opp om %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocksSoon",
+      "value": "%1$s låses opp snart"
     },
     {
       "_": "types.LangPackString",
@@ -59863,8 +60361,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingWaitTransfer",
+      "value": "Vent til den forrige overføringen er bekreftet."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingWithdrawal",
       "value": "staking-uttak"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawalRequested",
+      "value": "Uttak forespurt"
     },
     {
       "_": "types.LangPackString",
@@ -60068,13 +60576,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeAll",
+      "value": "Ta ut alt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeAmountButton",
+      "value": "Ta ut %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantInfo",
+      "value": "Gram kommer tilbake til lommeboken din rett etter overføringen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantTitle",
+      "value": "Returneres umiddelbart"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakeNeedFee",
       "value": "Uttak krever ~%1$s på saldoen din."
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakePartLater",
+      "value": "%1$s %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartNow",
+      "value": "%1$s nå"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRoundInfo",
+      "value": "%1$s %2$s når gjeldende runde er ferdig."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRoundTitle",
+      "value": "Returneres etter runden"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTitle",
+      "value": "Ta ut Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTwoPartsTitle",
+      "value": "Returneres i 2 deler"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingAllSent",
+      "value": "Tar ut alle Gram…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakingErrorTooSmall",
       "value": "Beløpet er for lite for uttak."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingSent",
+      "value": "Tar ut %1$s…"
     },
     {
       "_": "types.LangPackString",
@@ -61244,5 +61812,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 62623170
+  "version": 62623939
 }

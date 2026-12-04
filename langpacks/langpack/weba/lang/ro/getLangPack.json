@@ -204,6 +204,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInvite",
+      "value": "{user} te-a invitat la acest robot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionBotInviteUnknown",
+      "value": "Ai fost invitat la acest robot"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionChangeCreator",
       "value": "{from} a transferat proprietatea grupului către {user}."
     },
@@ -777,6 +787,11 @@
       "_": "types.LangPackString",
       "key": "ActionSharingStillDisabled",
       "value": "Partajarea în această conversație este încă dezactivată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionStarGiftAssignedSelf",
+      "value": "Ai început să afișezi {gift} pe pagina de profil Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -3217,6 +3232,78 @@
       "_": "types.LangPackString",
       "key": "BotInfoTitle",
       "value": "Ce poate face robotul?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStarted",
+      "value": "**{user}** are deja o conversație cu **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStartedMany",
+      "value": "Acești utilizatori au deja o conversație cu **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteButton",
+      "value": "Invită"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteDone",
+      "value": "**{user}** a fost invitat la **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteFailed",
+      "value": "Nu poți invita acești utilizatori la **{bot}**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Poți selecta maximum {count} utilizatori.",
+      "key": "BotInviteLimit",
+      "one_value": "Poți selecta maximum {count} utilizator.",
+      "other_value": "Poți selecta maximum {count} de utilizatori."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteNotOwner",
+      "value": "Doar proprietarul **{bot}** poate invita utilizatori la el."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneText",
+      "value": "**{user}** te-a invitat la acest robot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneTextOwner",
+      "value": "**{user}** te-a invitat la acest robot deținut de **{owner}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportConfirm",
+      "value": "Sigur vrei să raportezi ca spam pe **{user}**, care te-a invitat la acest robot?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportSpam",
+      "value": "Raportează spam"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteSentMany",
+      "value": "Invitații trimise."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteTitle",
+      "value": "Invită la {bot}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteToBot",
+      "value": "Invită la robot"
     },
     {
       "_": "types.LangPackString",
@@ -6500,6 +6587,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSelfBuy",
+      "value": "Nu poți cumpăra propriul cadou."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorTransactionCreation",
       "value": "Tranzacția nu a putut fi pregătită. Încearcă iar."
     },
@@ -6755,6 +6847,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChats",
+      "value": "Nicio conversație necitită"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsText",
+      "value": "Conversațiile cu mesaje noi vor apărea aici."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContacts",
       "value": "Necunoscuți"
     },
@@ -6772,6 +6874,21 @@
       "_": "types.LangPackString",
       "key": "FilterShare",
       "value": "Partajează"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowAllChats",
+      "value": "Afișează toate conversațiile"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowUnread",
+      "value": "Afișează necitite"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterUnreadChatsShown",
+      "value": "doar conversațiile necitite afișate"
     },
     {
       "_": "types.LangPackString",
@@ -8217,8 +8334,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageAddHint",
+      "value": "Adaugă mesaj…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageHint",
+      "value": "Mesajul tău…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageMakeMessagePublic",
+      "value": "Fă mesajul public"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "Introdu Mesaj (Opțional)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePreviewInChat",
+      "value": "Previzualizează"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePublicHint",
+      "value": "Numele și mesajul tău vor fi vizibile pe profilul destinatarului. Destinatarul le vede mereu în conversație."
     },
     {
       "_": "types.LangPackString",
@@ -8274,6 +8416,383 @@
       "_": "types.LangPackString",
       "key": "GiftOfferRejectTitle",
       "value": "Respinge Oferta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBought",
+      "value": "Ai cumpărat {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmButton",
+      "value": "Cumpără"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmText",
+      "value": "Cumperi **{gift}** pe Fragment pt. **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTextFixed",
+      "value": "Cumperi **{gift}** pt. **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTitle",
+      "value": "Confirmare achiziție"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "Cumpărare {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotGiftable",
+      "value": "Acest cadou este acum la vânzare pe Fragment și nu mai poate fi cumpărat pt. alt utilizator."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "Prețul cadoului s-a schimbat. Verifică prețul actualizat și confirmă din nou."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptPending",
+      "value": "Ai acceptat oferta. Vânzarea se finalizează."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedBuyer",
+      "value": "Oferta ta de {amount} pentru {gift} a fost acceptată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedOwner",
+      "value": "Ai acceptat oferta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAccepting",
+      "value": "Vânzare {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "Introdu suma în Gram pe care ai vrea să o oferi pt. **{gift}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountLabel",
+      "value": "Gram de oferit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferBalance",
+      "value": "Sold: {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButton",
+      "value": "Oferă {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButtonEmpty",
+      "value": "Oferă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "Vrei să faci această ofertă pentru **{gift}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmTitle",
+      "value": "Confirmare ofertă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDecline",
+      "value": "Refuză"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineText",
+      "value": "Refuzi oferta de **{amount}** pentru **{gift}**? Gram vor fi restituiți cumpărătorului."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineTitle",
+      "value": "Refuzare ofertă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclined",
+      "value": "Ofertă refuzată."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedBuyer",
+      "value": "Oferta ta de {amount} pentru {gift} a fost refuzată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedOwner",
+      "value": "Ai refuzat oferta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeposit",
+      "value": "Depune fonduri"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDuration",
+      "value": "Durată ofertă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "Alege cât timp are proprietarul să îți accepte oferta. Când expiră, suma în Gram îți va fi restituită automat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "Ai deja o ofertă activă pentru acest cadou. Pentru a o modifica, retrage-o mai întâi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorInactive",
+      "value": "Această ofertă nu mai este activă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorIntent",
+      "value": "Oferta nu a putut fi pregătită. Încearcă iar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "Cadoul este la vânzare. Elimină-l de la vânzare mai întâi pentru a accepta oferta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredBuyer",
+      "value": "Oferta ta de {amount} pentru {gift} a expirat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredOwner",
+      "value": "Oferta de {amount} pentru {gift} a expirat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiresIn",
+      "value": "Oferta expiră peste {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFailed",
+      "value": "Oferta pentru {gift} nu a fost făcută: tranzacția a eșuat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFined",
+      "value": "Taxa de retragere anticipată a fost {amount}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} ore",
+      "key": "GiftOnchainOfferHours",
+      "one_value": "{count} oră",
+      "other_value": "{count} de ore"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncoming",
+      "value": "Ți s-au oferit {amount} pentru {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncomingFiat",
+      "value": "Ți s-au oferit {amount} ({fiat}) pentru {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferMenu",
+      "value": "Ofertă cumpărare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoFunds",
+      "value": "Fonduri insuficiente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOutgoing",
+      "value": "Ai oferit {amount} pentru {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "Dacă vânzătorul refuză oferta ta sau aceasta expiră, suma ta în Gram îți va fi restituită automat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefunded",
+      "value": "{amount} ți-au fost restituiți în portofel"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferReview",
+      "value": "Vezi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowExpires",
+      "value": "Oferta expiră"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowFee",
+      "value": "Taxă platformă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYouPay",
+      "value": "Plătești"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYourOffer",
+      "value": "Oferta ta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellButton",
+      "value": "Vinde"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellFailed",
+      "value": "{gift} nu a fost vândut: tranzacția a eșuat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellText",
+      "value": "Vinzi **{gift}** pentru **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellTitle",
+      "value": "Confirmare vânzare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentText",
+      "value": "{amount} blocat până la {date}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentTitle",
+      "value": "Ofertă trimisă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSoldOwner",
+      "value": "Ai vândut {gift} pentru {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusCancelling",
+      "value": "Retragere ofertă…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpired",
+      "value": "Oferta a expirat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpiring",
+      "value": "Oferta expiră…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusSettled",
+      "value": "Finalizare vânzare…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusWithdrawn",
+      "value": "Oferta a fost retrasă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTitle",
+      "value": "Ofertă cumpărare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "Oferta este prea mare. Oferta maximă pentru **{gift}** este **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "Oferta este prea mică. Oferta minimă pentru **{gift}** este **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdraw",
+      "value": "Retragere"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "Oferta pentru {gift} nu a fost retrasă: tranzacția a eșuat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "Retragerea anticipată costă aproximativ **{fine}**.\n\nAproximativ **{amount}** îți vor fi restituiți."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFor",
+      "value": "Retrage pentru {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "Aproximativ **{amount}** îți vor fi restituiți."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawTitle",
+      "value": "Retragi oferta?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "Retragere ofertă…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnBuyer",
+      "value": "Ți-ai retras oferta de {amount} pentru {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnOwner",
+      "value": "Oferta de {amount} pentru {gift} a fost retrasă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainRowYouReceive",
+      "value": "Primești"
     },
     {
       "_": "types.LangPackString",
@@ -8410,6 +8929,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftResaleFilterForStars",
+      "value": "Pentru Stele"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftResaleFilterForTon",
       "value": "Pentru Gram"
     },
@@ -8442,6 +8966,11 @@
       "_": "types.LangPackString",
       "key": "GiftRibbonSale",
       "value": "de vânzare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftRibbonSold",
+      "value": "vândut"
     },
     {
       "_": "types.LangPackString",
@@ -8675,8 +9204,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceText",
+      "value": "Schimbi prețul pt. **{gift}** la **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceTitle",
+      "value": "Schimbare preț"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceUnlist",
+      "value": "Pentru a schimba prețul, delistează cadoul mai întâi și apoi listează iar cu prețul nou."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletChangeTo",
       "value": "Schimbă la {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletContractFee",
+      "value": "Taxă contract"
     },
     {
       "_": "types.LangPackString",
@@ -8735,13 +9284,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletListFixedText",
+      "value": "Pui **{gift}** la vânzare cu un preț fix de **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletListFor",
       "value": "Listează pt. {amount}"
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletListFragmentText",
+      "value": "Pui **{gift}** la vânzare pe Fragment pt. **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListTitle",
+      "value": "Punere la vânzare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "Vânzare {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListingFragment",
+      "value": "Vânzare {gift} pe Fragment…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletNotEnoughTitle",
       "value": "Gram insuficienți"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletRepricing",
+      "value": "Schimbare preț {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "{gift} este acum de vânzare pt. {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "Tranzacția pentru {gift} a eșuat."
     },
     {
       "_": "types.LangPackString",
@@ -8752,6 +9341,36 @@
       "_": "types.LangPackString",
       "key": "GiftWalletTransferHint",
       "value": "Ai nevoie de cel puțin {amount} pentru a transfera cadoul."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "Transfer către utilizator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferring",
+      "value": "Transferare {gift} către {peer}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistFragmentText",
+      "value": "Cadoul va fi eliminat de la vânzare pe Fragment și va sta în portofelul tău."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistText",
+      "value": "Cadoul va fi eliminat de la vânzare și va sta în portofelul tău."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistTitle",
+      "value": "Elimină {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlisting",
+      "value": "Eliminare {gift} de la vânzare…"
     },
     {
       "_": "types.LangPackString",
@@ -9808,6 +10427,27 @@
       "_": "types.LangPackString",
       "key": "LimitReachedPublicLinksPremium",
       "value": "Ai rezervat prea multe linkuri publice. Încearcă să revoci unul dintr-un grup sau canal mai vechi."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Poți posta **{count}** povești într-o lună. Abonează-te la **Telegram Premium** pentru a extinde această limită.",
+      "key": "LimitReachedStoriesMonthly",
+      "one_value": "Poți posta **{count}** poveste într-o lună. Abonează-te la **Telegram Premium** pentru a extinde această limită.",
+      "other_value": "Poți posta **{count}** de povești într-o lună. Abonează-te la **Telegram Premium** pentru a extinde această limită."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Nu poți posta mai mult de **{count}** povești pe lună.",
+      "key": "LimitReachedStoriesMonthlyFinal",
+      "one_value": "Nu poți posta mai mult de **{count}** poveste pe lună.",
+      "other_value": "Nu poți posta mai mult de **{count}** de povești pe lună."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Nu poți posta mai mult de **{count}** povești într-o săptămână.",
+      "key": "LimitReachedStoriesWeeklyFinal",
+      "one_value": "Nu poți posta mai mult de **{count}** poveste într-o săptămână.",
+      "other_value": "Nu poți posta mai mult de **{count}** de povești într-o săptămână."
     },
     {
       "_": "types.LangPackString",
@@ -11325,6 +11965,11 @@
       "value": "Conținut nesuportat"
     },
     {
+      "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "Taxa pentru mesaje s-a schimbat. Încearcă iar."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "Taxă pentru {count} Mesaje",
       "key": "PaidMessageTransaction",
@@ -11452,6 +12097,21 @@
       "_": "types.LangPackString",
       "key": "PasscodePasskeyTitle",
       "value": "Cheie de acces"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthHigh",
+      "value": "Putere: Mare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthLow",
+      "value": "Putere: Slabă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthMedium",
+      "value": "Putere: Medie"
     },
     {
       "_": "types.LangPackString",
@@ -12601,6 +13261,34 @@
       "value": "Abonează-te la Telegram Premium pentru a debloca stickere premium."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} Fișiere",
+      "key": "PreviewAlbumFiles",
+      "one_value": "{count} Fișier",
+      "other_value": "{count} de Fișiere"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} fișiere audio",
+      "key": "PreviewAlbumMusic",
+      "one_value": "{count} fișier audio",
+      "other_value": "{count} de fișiere audio"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} Poze",
+      "key": "PreviewAlbumPhotos",
+      "one_value": "{count} Poză",
+      "other_value": "{count} de Poze"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} Clipuri",
+      "key": "PreviewAlbumVideos",
+      "one_value": "{count} Clip",
+      "other_value": "{count} de Clipuri"
+    },
+    {
       "_": "types.LangPackString",
       "key": "PreviewDeletePhoto",
       "value": "Șterge poza"
@@ -12616,6 +13304,16 @@
       "key": "PreviewForwardedMessage",
       "one_value": "{count} mesaj redirecționat",
       "other_value": "{count} de mesaje redirecționate"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructPhoto",
+      "value": "Poză cu autodistrugere"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructVideo",
+      "value": "Video cu autodistrugere"
     },
     {
       "_": "types.LangPackString",
@@ -12980,6 +13678,16 @@
       "key": "ProfileBirthdayValueAge",
       "one_value": "{date} ({age} an)",
       "other_value": "{date} ({age} de ani)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "Proprietar curent robot: **{owner}**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotInvitedBy",
+      "value": "Invitat de: {user}"
     },
     {
       "_": "types.LangPackString",
@@ -15056,6 +15764,11 @@
       "_": "types.LangPackString",
       "key": "SettingsPerformanceDesc",
       "value": "Animații, Tranziții, Redare Automată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SettingsPerformanceGlassEffect",
+      "value": "Efect sticlă"
     },
     {
       "_": "types.LangPackString",
@@ -18556,6 +19269,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ViewButtonBotInvite",
+      "value": "INVITĂ LA ROBOT"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ViewButtonChannel",
       "value": "VEZI CANALUL"
     },
@@ -19487,5 +20205,5 @@
       "value": "Numele tău"
     }
   ],
-  "version": 409586
+  "version": 410635
 }

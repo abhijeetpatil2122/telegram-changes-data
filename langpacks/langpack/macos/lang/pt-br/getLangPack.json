@@ -22218,6 +22218,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.ForEveryone",
+      "value": " para todos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.ForYou",
+      "value": " para você"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "HyV-fh-RgO.title",
       "value": "Ver"
     },
@@ -23227,8 +23237,324 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.",
+      "value": "O agente deseja %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.AddYouToGroups",
+      "value": "adicionar você a grupos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.AgentRequest",
+      "value": "Solicitação do agente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.Allow",
+      "value": "Permitir"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.CallYou",
+      "value": "ligar para você"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.LinkToYourAccountWhenForwardingYourMessages",
+      "value": "adicionar link para sua conta ao encaminhar suas mensagens"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.SeeYourBio",
+      "value": "ver sua bio"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.SeeYourBirthday",
+      "value": "ver seu aniversário"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.SeeYourLastSeenTime",
+      "value": "ver seu visto por último"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.SeeYourPhoneNumber",
+      "value": "ver seu número de telefone"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.SeeYourProfilePhoto",
+      "value": "ver sua foto de perfil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionDispatcher.Params.SendYouVoiceMessages",
+      "value": "te enviar mensagens de voz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionService.DraftCannotBeSentFromHereOpen",
+      "value": "Este rascunho não pode ser enviado daqui. Abra-o no chat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionService.TelegramCanTCheckForDictatorUpdatesRightNow",
+      "value": "O Telegram não pode procurar atualizações do Dictator no momento."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionService.TelegramIsSwitchingAccountsTryAgain",
+      "value": "O Telegram está trocando de conta; tente novamente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionService.TheAIAssistantChatIsnTReady",
+      "value": "O chat do Assistente de IA não está pronto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.ActionService.ThisConversationSTelegramAccountIsLoggedOutItMust",
+      "value": "A conta do Telegram desta conversa está desconectada; ela deve estar conectada novamente antes que você possa agir."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.AgentRequest",
+      "value": "Solicitação do agente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.Allow",
+      "value": "Permitir"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.IsNeverAvailableToTheAgentSecretChatsAnd",
+      "value": "%1$@ nunca está disponível para o agente (chats secretos e mensagens de serviço do Telegram são protegidos)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.LockdownActionDisabled",
+      "value": "O Modo de Isolamento está ativado no Telegram, então %1$@ está desativado para o agente. Diga ao usuário o que você faria e deixe que ele faça isso sozinho."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.NoChatMatches",
+      "value": "Nenhum chat corresponde a %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.NotAllowedByTheUserSTelegramPermissions",
+      "value": "Não permitido pelas permissões do Telegram do usuário: %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.ShowsSomethingOnScreenAndThisConversationSTelegramAccount",
+      "value": "%1$@ mostra algo na tela, e a conta do Telegram desta conversa não é a que está aberta no app. Faça o resto sem ela ou chame switch_account primeiro."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.TelegramIsLockedUnlockTelegramAndMakeANew",
+      "value": "O Telegram está bloqueado. Desbloqueie o Telegram e faça uma nova solicitação."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.TheUserBlockedTheAgentFrom",
+      "value": "O usuário bloqueou o agente de %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.TheUserDeclinedThisRequest",
+      "value": "O usuário recusou esta solicitação."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.TheUserTurnedOffTelegramActionsForTheAgent",
+      "value": "O usuário desativou as ações do Telegram para o agente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.ThisNeedsTheUserSConfirmationAndThisRequest",
+      "value": "Isso precisa da confirmação do usuário, e esta solicitação pedia para não mostrar uma."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Client.CouldNotReachTheLocalAgent",
+      "value": "Erro ao contatar o agente local: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Client.LocalAgentFailed",
+      "value": "O agente local falhou: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Client.LocalAgentIsNotRunningOpenDictatorOn",
+      "value": "O agente local não está em execução. Abra o Dictator neste Mac e inicie o agente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Client.Stopped",
+      "value": "Parou."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Client.TheGroupTurnEndedBeforeEveryAgentFinished",
+      "value": "o turno do grupo terminou antes de cada agente terminar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ALocation",
+      "value": "um local"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Call",
+      "value": "Ligar?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Call2",
+      "value": "Ligar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Change",
+      "value": "Alterar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ChangeUsername",
+      "value": "Alterar nome de usuário?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LocalAgent.EngineActions.Days",
+      "one_value": "%1$d dia",
+      "other_value": "%1$d dias"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.DidnTResolveToAChatItMayNotExist",
+      "value": "@%1$@ não correspondeu a um chat: ele pode não existir, ou o Telegram está limitando as buscas por nome de usuário no momento. Tente novamente em alguns minutos ou forneça o ID do chat, caso se trate de um dos chats do usuário."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.DidnTResolveToAChatOrBotItMay",
+      "value": "@%1$@ não correspondeu a um chat ou bot: pode ser que não exista, ou o Telegram está limitando as buscas por nomes de usuário no momento. Nada foi aberto."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.DownloadAFileFrom",
       "value": "baixar um arquivo de \"%1$@\""
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.HasNoTopicsItIsnTAForum",
+      "value": "“%1$@” não possui tópicos; não é um fórum."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LocalAgent.EngineActions.Hours",
+      "one_value": "%1$d hora",
+      "other_value": "%1$d horas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.MessageDidnTLoadFromTelegramTryAgain",
+      "value": "A mensagem %1$d não carregou do Telegram. Tente novamente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.MessageIsnTInItWasDeletedOrThisAccount",
+      "value": "A mensagem %1$d não está em “%2$@”: ela foi apagada ou esta conta não pode vê-la."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.MissingMessage",
+      "value": "A mensagem %1$d não está em “%2$@”: foi apagada ou o id está errado."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LocalAgent.EngineActions.MissingMessages",
+      "one_value": "A mensagem não está em \"%1$@\": ela foi apagada ou o id está errado",
+      "other_value": "Nenhuma das mensagem está em \"%1$@\": elas foram apagadas ou os ids estão errados."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LocalAgent.EngineActions.Months",
+      "one_value": "%1$d mês",
+      "other_value": "%1$d meses"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.NoLinkPrivateChatsAndBasicGroupsHaveNoMessage",
+      "value": "sem link: chats privados e grupos básicos não possuem links para mensagens"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.NothingIsSentUntilYouTapSend",
+      "value": ". Nada é enviado até você tocar em Enviar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.OpenATelegramLink",
+      "value": "abre um link do Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.OpenInTelegram",
+      "value": "abre %1$@ no Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.PhotoAbove",
+      "value": "a foto acima"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Poll",
+      "value": "enquete"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Quiz",
+      "value": "quiz"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LocalAgent.EngineActions.ReadMessages",
+      "one_value": "ler %1$d mensagem em “%2$@”",
+      "other_value": "ler %1$d mensagens em “%2$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ReadMessagesAroundAMessageIn",
+      "value": "ler mensagens em torno de uma mensagem em “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.RemoveTheUsernameOf",
+      "value": "O agente deseja remover o nome de usuário de %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.RetractYourVoteIn",
+      "value": "retirar seu voto em “%1$@”"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "LocalAgent.EngineActions.Seconds",
+      "one_value": "%1$d segundo",
+      "other_value": "%1$d segundos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SeeTheGroupsYouShareWith",
+      "value": "ver os grupos que você compartilha com %1$@"
     },
     {
       "_": "types.LangPackString",
@@ -23524,12 +23850,12 @@
     {
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.ConfirmNonContactChatsInfo",
-      "value": "Pergunta antes de abrir um chat privado com alguém fora dos seus contatos quando o Modo de Bloqueio ativado."
+      "value": "Pergunta antes de abrir um chat privado com alguém fora dos seus contatos quando o Modo de Isolamento está ativado."
     },
     {
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.ContactsManual",
-      "value": "Eles já eram limitados antes do Modo de Bloqueio. Altere quem pode ligar para você, convidar para grupos e enviar mensagens em Privacidade e Segurança."
+      "value": "Eles já eram limitados antes do Modo de Isolamento. Altere quem pode ligar para você, convidar para grupos e enviar mensagens em Privacidade e Segurança."
     },
     {
       "_": "types.LangPackString",
@@ -23559,17 +23885,22 @@
     {
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.DisableTitle",
-      "value": "Desativar Modo de Bloqueio?"
+      "value": "Desativar Modo de Isolamento?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.EnableInfo",
+      "value": "Mensagens e mídia: apenas fotos de contatos e fotos enviadas por você podem ser baixadas automaticamente. Abrir conversas de pessoas fora dos seus contatos exige confirmação por padrão.\n\nLinks e web: sem prévias de links nem carregamento da Leitura Rápida a partir de mensagens recebidas; os widgets ficam ocultos até você confirmar; e páginas da web, miniapps e a Leitura Rápida rodam no Modo de Isolamento do WebKit. Os miniapps pedem confirmação a cada vez, e páginas de pagamento são bloqueadas.\n\nArquivos: arquivos de risco exigem confirmação antes do download e de novo antes de abrir. O Telegram mantém os arquivos em uma pasta temporária. Executáveis e arquivos disfarçados só podem ser exibidos no Finder. As imagens ficam limitadas a JPEG, PNG, WebP, HEIC e GIF.\n\nLigações e privacidade: opcionais, abaixo.\n\nAgente de IA: ele só pode ler; toda ação é confirmada com você antes, nada que não venha de você o aciona, o computador dele fica offline e as respostas dele são em texto simples."
     },
     {
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.EnableOk",
-      "value": "Ativar Modo de Bloqueio"
+      "value": "Ativar Modo de Isolamento"
     },
     {
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.EnableTitle",
-      "value": "Ativar o Modo de Bloqueio?"
+      "value": "Ativar Modo de Isolamento?"
     },
     {
       "_": "types.LangPackString",
@@ -23584,7 +23915,7 @@
     {
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.Footer",
-      "value": "O Modo de Bloqueio é uma proteção extrema e opcional para pessoas que podem ser alvo pessoais de ataques digitais sofisticados. O Telegram pergunta antes de abrir links, Miniapps e outros conteúdos de risco, e limita downloads automáticos de mídia."
+      "value": "O Modo de Isolamento é uma proteção extrema e opcional para pessoas que podem ser alvo pessoais de ataques digitais sofisticados. O Telegram pergunta antes de abrir links, Miniapps e outros conteúdos de risco, e limita downloads automáticos de mídia."
     },
     {
       "_": "types.LangPackString",
@@ -23599,12 +23930,12 @@
     {
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.IntroTitle",
-      "value": "Modo de Bloqueio"
+      "value": "Modo de Isolamento"
     },
     {
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.LockdownMode",
-      "value": "Modo de Bloqueio"
+      "value": "Modo de Isolamento"
     },
     {
       "_": "types.LangPackString",
@@ -23618,13 +23949,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.WebText",
+      "value": "Sem prévia ou Leitura Rápida de links recebidos, e widgets esperam por você. Os sites e miniapps são abertos em um navegador isolado e as páginas de pagamento são bloqueadas."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.WebTitle",
       "value": "Links e web mais seguros"
     },
     {
       "_": "types.LangPackString",
       "key": "Lockdown.StickerPlaceholderView.HiddenAccessibility",
-      "value": "Sticker oculto pelo Modo de Bloqueio, %1$@. Toque para mostrar"
+      "value": "Sticker oculto pelo Modo de Isolamento, %1$@. Toque para mostrar"
     },
     {
       "_": "types.LangPackString",
@@ -23639,7 +23975,7 @@
     {
       "_": "types.LangPackString",
       "key": "Lockdown.WidgetRowItem.HiddenAccessibility",
-      "value": "Widget oculto pelo Modo de Bloqueio. Clique para carregá-lo"
+      "value": "Widget oculto pelo Modo de Isolamento. Clique para carregá-lo"
     },
     {
       "_": "types.LangPackString",
@@ -23659,7 +23995,7 @@
     {
       "_": "types.LangPackString",
       "key": "Lockdown.WidgetRowItem.WidgetHiddenByLockdownMode",
-      "value": "Widget oculto pelo Modo de Bloqueio"
+      "value": "Widget oculto pelo Modo de Isolamento"
     },
     {
       "_": "types.LangPackString",
@@ -24975,6 +25311,16 @@
       "_": "types.LangPackString",
       "key": "MessagesActions.Allow",
       "value": "Permitir"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.ForEveryone",
+      "value": " para todos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.ForYou",
+      "value": " para você"
     },
     {
       "_": "types.LangPackString",
@@ -27435,7 +27781,7 @@
     {
       "_": "types.LangPackString",
       "key": "PaymentWeb.InteractionController.LockdownBlocked",
-      "value": "As páginas de pagamento são bloqueadas enquanto o Modo de Bloqueio está ativado. Desative-o em Configurações › Privacidade e Segurança para pagar aqui."
+      "value": "As páginas de pagamento são bloqueadas enquanto o Modo de Isolamento está ativado. Desative-o em Configurações › Privacidade e Segurança para pagar aqui."
     },
     {
       "_": "types.LangPackString",
@@ -29520,6 +29866,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PeerMediaGiftsController.HideGiftsWithoutTONListings",
+      "value": "Oculte presentes sem listagens GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PeerMediaGiftsController.HideTONListings",
+      "value": "Ocultar Listagens GRAM"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PeerRating.Preview.Negative",
       "value": "Classificação Negativa"
     },
@@ -31120,12 +31476,12 @@
     {
       "_": "types.LangPackString",
       "key": "PrivacyAndSecurity.ViewController.LockdownHeader",
-      "value": "MODO DE BLOQUEIO"
+      "value": "MODO DE ISOLAMENTO"
     },
     {
       "_": "types.LangPackString",
       "key": "PrivacyAndSecurity.ViewController.LockdownMode",
-      "value": "Modo de Bloqueio"
+      "value": "Modo de Isolamento"
     },
     {
       "_": "types.LangPackString",
@@ -32066,6 +32422,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "QRCode.Actions.Caption",
+      "value": " com este texto:\n\n%1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "QRCode.Actions.NothingIsSentUntilYouTapSend",
+      "value": ". Nada é enviado até você tocar em Enviar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "QRCode.Actions.Send",
+      "value": "Enviar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "QRCode.Actions.SendAQRCode",
+      "value": "Enviar QR code?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "QRCode.Actions.SendQRCodeInfo",
+      "value": "O agente deseja enviar o QR code acima de %1$@ para “%2$@”%3$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "QrStudio.ColorsTabView.Title",
       "value": "Cores"
     },
@@ -32256,6 +32637,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "QuickReaction.Actions.Change",
+      "value": "Alterar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "QuickReaction.Actions.ChangeQuickReactionInfo",
+      "value": "O agente deseja dar clique duplo na mensagem para reagir %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "QuickReaction.Actions.ChangeTheQuickReaction",
+      "value": "Alterar a reação rápida?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "QuickReply.ChatRemoveAwayMessage.Text",
       "value": "Você não criou uma mensagem de ausência. Se sair, ela não será salva."
     },
@@ -32371,6 +32767,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ReactionNotifications.Actions.And",
+      "value": " e "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReactionNotifications.Actions.Change",
+      "value": "Alterar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReactionNotifications.Actions.ChangeNotificationsInfo",
+      "value": "O agente deseja te notificar sobre %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReactionNotifications.Actions.ChangeReactionNotifications",
+      "value": "Alterar notificações de reação?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReactionNotifications.Actions.ReactionsToYourMessagesFrom",
+      "value": "reações às suas mensagens de %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReactionNotifications.Actions.ReactionsToYourStoriesFrom",
+      "value": "reações aos seus stories de %1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Reactions.Popular",
       "value": "Populares"
     },
@@ -32388,6 +32814,37 @@
       "_": "types.LangPackString",
       "key": "Reactions.RecentlyUsed",
       "value": "Usados Recentemente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Reading.Actions.Export",
+      "value": "Exportar"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Reading.Actions.ExportChatInfo",
+      "one_value": "O agente deseja salvar até %1$d mensagem de “%2$@” no arquivo em %3$@.",
+      "other_value": "O agente deseja salvar até %1$d mensagens de “%2$@” no arquivo em %3$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Reading.Actions.ExportTheChat",
+      "value": "Exportar o chat?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Reading.Actions.FindChannelsSimilarTo",
+      "value": "encontrar canais similares a “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Reading.Actions.SummarizeAMessageInWithTelegram",
+      "value": "resumir uma mensagem em “%1$@” com o Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Reading.Actions.TranscribeAVoiceMessageIn",
+      "value": "transcrever uma mensagem de voz em “%1$@”"
     },
     {
       "_": "types.LangPackString",
@@ -32481,6 +32938,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RecognizeText.Actions.ReadTheTextInAPhotoFrom",
+      "value": "ler o texto na foto de “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RenameDevice.Controller.DeviceNameHeader",
       "value": "NOME DO DISPOSITIVO"
     },
@@ -32493,6 +32955,26 @@
       "_": "types.LangPackString",
       "key": "RenameDevice.Controller.Title",
       "value": "Renomear Dispositivo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Report.Actions.Comment",
+      "value": "\nComentário: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Report.Actions.Report",
+      "value": "Denunciar?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Report.Actions.ReportAction",
+      "value": "Denunciar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Report.Actions.ReportInfo",
+      "value": "O agente deseja denunciar %1$@ aos moderadores do Telegram por: %2$@%3$@."
     },
     {
       "_": "types.LangPackString",
@@ -37160,8 +37642,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Star.ListScreen.AboveWithdrawalLimit",
+      "value": "Seu saldo de GRAM disponível excede o limite de retirada."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Star.ListScreen.BelowWithdrawalMinimum",
+      "value": "Seu saldo de GRAM disponível está abaixo do mínimo de retirada."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Star.ListScreen.WithdrawMinimumGrams",
       "value": "Você não pode sacar menos de 10 Grams."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Star.ListScreen.WithdrawalOptions",
+      "value": "Retire seu GRAM disponível para a Carteira ou pelo Fragment."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -38822,6 +39319,17 @@
       "_": "types.LangPackString",
       "key": "StarsGift.Preview.Limited.Text",
       "value": "Este presente é limitado e está disponível somente para usuários do **Telegram Premium**. Você pode enviá-lo mais **%d** vezes."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsSubscriptionsActions.Months",
+      "one_value": "%1$d mês",
+      "other_value": "%1$d meses"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsSubscriptionsActions.ReadOnlyNote",
+      "value": "Somente leitura. Cancelar ou renovar uma assinatura fica a cargo do usuário nas configurações de Estrelas do Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -50957,5 +51465,5 @@
       "value": "Mostrar Substituições"
     }
   ],
-  "version": 2518738
+  "version": 2521377
 }

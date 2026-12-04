@@ -632,7 +632,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.LiveTranscript",
-      "value": "Transcripción en tiempo real"
+      "value": "Transcripción en vivo"
     },
     {
       "_": "types.LangPackString",
@@ -1109,6 +1109,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.GetAKey",
+      "value": " [Obtener una clave %1$@](%2$@)."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ConnectController.MacPermissionsInfo",
       "value": "Recordatorios, notas y notificaciones, cada uno con tu permiso."
     },
@@ -1286,13 +1291,44 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.CallEnded",
+      "value": "La llamada terminó, así que la transcripción en vivo se detuvo. Pregúntame lo que quieras sobre ella."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.LiveTranscript.CallWith",
       "value": "Llamar con %1$@"
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.DetachTranscript",
+      "value": "Dejar de usar la transcripción de esta llamada"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.EndedCallContext",
+      "value": "[La llamada de Telegram con el usuario “%1$@” terminó. Su transcripción en vivo:\n%2$@\n]"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.LiveTranscript.SkippedSeconds",
+      "one_value": "La transcripción en vivo omitió %1$d s de la llamada grabada mientras Telegram estaba bloqueado.",
+      "other_value": "La transcripción en vivo omitió %1$d s de la llamada grabada mientras Telegram estaba bloqueado."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.LiveTranscript.Someone",
       "value": "Alguien"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.StopTheLiveTranscript",
+      "value": "Detener la transcripción en vivo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.StoppedTheLiveTranscript",
+      "value": "La transcripción en vivo se detuvo."
     },
     {
       "_": "types.LangPackString",
@@ -1302,7 +1338,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.LiveTranscript.UnsupportedMacOS",
-      "value": "Las transcripciones en directo requieren macOS 14.2 o posterior."
+      "value": "Las transcripciones en vivo requieren macOS 14.2 o posterior."
     },
     {
       "_": "types.LangPackString",
@@ -59104,5 +59140,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 2521938
+  "version": 2521943
 }

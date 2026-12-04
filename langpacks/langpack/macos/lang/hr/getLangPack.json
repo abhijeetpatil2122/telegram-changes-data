@@ -65,13 +65,697 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.Done",
+      "value": "Gotovo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.Stopped",
+      "value": "Zaustavljen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityWidget.Done",
+      "value": "Gotovo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.CallWith",
+      "value": "Poziv: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.You",
+      "value": "Vi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Agent",
+      "value": "Agent"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d agenta",
+      "key": "AIAssistant.ChatContents.Agents",
+      "one_value": "%1$d agent",
+      "other_value": "%1$d agenata"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AskAbout",
+      "value": "Pitaj o %1$@…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Checking",
+      "value": "Provjera"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Edit",
+      "value": "Uredi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Expired",
+      "value": "Isteklo"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Najviše %1$d datoteke i 40 MB po poruci.",
+      "key": "AIAssistant.ChatContents.FileLimit",
+      "one_value": "Najviše %1$d datoteka i 40 MB po poruci.",
+      "other_value": "Najviše %1$d datoteka i 40 MB po poruci."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.FirstName",
+      "value": "AI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Forward",
+      "value": "Proslijedi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Help",
+      "value": "**Naredbe**\n/compact: sažmi ovaj razgovor kako bi asistent zadržao suštinu uz manji kontekst\n/new ili /reset: započni novi razgovor\n/retry: ponovno pokreni posljednji zahtjev koji nije uspio\n/commands: naredbe za status, model, dodatke, zadatke, automatizacije i memoriju koje rade čak i kada AI model ne radi\n\n**Sve ostalo radi tako da jednostavno zatražite.** Na primjer:\n- „Poveži Playwright MCP poslužitelj” ili „Instaliraj dodatak Fly.io”\n- „Evo datoteke dodatka, instaliraj je” (priložite .md dodatak)\n- „Postavi dnevno ograničenje na 2000” ili „Prebaci model na brži”\n- „Postavi Alice za administratora grupe Team i uključi spori način rada”\n- „Prati grupu Design Team i javi mi ako se spomene novo izdanje”\n- „Izradi asistenta koji piše bilješke o izdanjima” i „Pitaj ga o jučerašnjem pozivu”\n\nSve što smanjuje razinu sigurnosti ili povećava potrošnju zatražit će vaše odobrenje na Macu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.InChat",
+      "value": "U razgovoru"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.LastName",
+      "value": "pomoćnik"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Location",
+      "value": "Lokacija"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.NotSent",
+      "value": "Nije poslano"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Opening",
+      "value": "Otvaranje"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Queued",
+      "value": "Čeka se završetak trenutnog zadatka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Remove",
+      "value": "Ukloni"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Retry",
+      "value": "Pokušaj ponovno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RetryNow",
+      "value": "Pokušaj ponovno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Retrying",
+      "value": "Ponovni pokušaj"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Scheduled",
+      "value": "Zakazano"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Send",
+      "value": "Pošalji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.SendNowTo",
+      "value": "Pošalji sada prema %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Sending",
+      "value": "Slanje"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Sent",
+      "value": "Poslano"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Stop",
+      "value": "Zaustavi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.StopAgent",
+      "value": "Zaustavi %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.StopLoop",
+      "value": "Zaustavi petlju"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Thinking",
+      "value": "Razmišlja"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThisChat",
+      "value": "ovaj razgovor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Title",
+      "value": "AI pomoćnik"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ToChat",
+      "value": "Za %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Typing",
+      "value": "piše…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Welcome",
+      "value": "Bok! Ja sam vaš AI pomoćnik. Pokrećem se u privatnom virtualnom okruženju na ovom Macu.\n\nMogu vas uputiti u nepročitane razgovore, pretraživati vaše poruke, sastavljati skice odgovora, postavljati podsjetnike i još mnogo toga. Uvijek vas pitam prije nego što bilo što pošaljem u vaše ime.\n\nIsprobajte: **Što sam danas propustio?**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Working",
+      "value": "Radi…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.You",
+      "value": "Vi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.AIAssistant",
+      "value": "AI pomoćnik"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.AIChat",
+      "value": "AI razgovor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.Agent",
+      "value": "agent"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.AgentGroup",
+      "value": "grupa agenata"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.AIAssistant",
+      "value": "AI pomoćnik"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.Agent",
+      "value": "Agent"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.ChatLimitReached",
+      "value": "Ima previše AI razgovora. Izbrišite nekoliko razgovora da biste započeli novi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.Clear",
+      "value": "Očisti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.ClearChat",
+      "value": "Očisti razgovor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewChat",
+      "value": "Novi razgovor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewMessage",
+      "value": "Nova poruka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewTemporaryChat",
+      "value": "Novi privremeni razgovor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.RecentChats",
+      "value": "Nedavni razgovori"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.SwitchTo",
+      "value": "Prebaci na %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Conversations.General",
+      "value": "Općenito"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Conversations.NewChat",
+      "value": "Novi razgovor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Create",
+      "value": "Napravi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Lead",
+      "value": "Vodeći"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Name",
+      "value": "NAZIV"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Checklist",
+      "value": "Popis zadataka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Done",
+      "value": "Gotovo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Location",
+      "value": "Lokacija"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.MessageFrom",
+      "value": "Poruka od %1$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$@, %2$@ i još %3$d",
+      "key": "AIAssistant.History.MoreNames",
+      "one_value": "%1$@, %2$@ i još %3$d",
+      "other_value": "%1$@, %2$@ i još %3$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Photo",
+      "value": "Slika"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "· %1$d koraka",
+      "key": "AIAssistant.History.StepsCount",
+      "one_value": "· %1$d korak",
+      "other_value": "· %1$d koraka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Stopped",
+      "value": "Zaustavljen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.ThreeNames",
+      "value": "%1$@, %2$@ i %3$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.TwoNames",
+      "value": "%1$@ i %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Video",
+      "value": "Video"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.VoiceMessage",
+      "value": "Glasovna poruka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Widget",
+      "value": "Widget"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Working",
+      "value": "Radi…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.Someone",
+      "value": "Netko"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.You",
+      "value": "Vi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.Explanation",
+      "value": "Asistent samo čita. Za sve što želi promijeniti najprije pita vas, ne može pritiskati gumbe u Telegramu, događaji u Telegramu ne pokreću asistente, a njegovi se odgovori prikazuju kao običan tekst: bez widgeta, bez slika s weba, a linkovi prikazuju svoju web-stranicu. Isključite način izolacije u Postavkama → Privatnost i sigurnost."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Lockdown.ExplanationTitle",
       "value": "Način izolacije je uključen"
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.ImageFrom",
+      "value": "(slika od %1$@)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Lockdown.WidgetNote",
       "value": "Widget je skriven u načinu izolacije."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.MoreModels",
+      "value": "Više modela"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.Other",
+      "value": "Ostalo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.Provider",
+      "value": "Pružatelj: %1$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d reda",
+      "key": "AIAssistant.PastedText.LinesCount",
+      "one_value": "%1$d red",
+      "other_value": "%1$d redova"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PastedText.Pasted",
+      "value": "Zalijepljeno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PlanWidget.Approved",
+      "value": " · odobreno"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d koraka",
+      "key": "AIAssistant.PlanWidget.Steps",
+      "one_value": "%1$d korak",
+      "other_value": "%1$d koraka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ChooseModel",
+      "value": "Odaberi model"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Connecting",
+      "value": "Povezivanje"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotConnected",
+      "value": "Nije povezano"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotRunning",
+      "value": "Dictator nije pokrenut"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Off",
+      "value": "Isključeno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Offline",
+      "value": "Izvan mreže"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.OfflineStatus",
+      "value": "izvan mreže"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Online",
+      "value": "Na mreži"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.OnlineStatus",
+      "value": "na mreži"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SettingUp",
+      "value": "postavljanje"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SignInAgain",
+      "value": "Ponovno se prijavite"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Stopped",
+      "value": "zaustavljen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.On",
+      "value": "Uključeno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.Connect",
+      "value": "Poveži"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.LoadModel",
+      "value": "Učitaj model u %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.LocalModel",
+      "value": "Lokalni model"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.NoModels",
+      "value": "%1$@ ne navodi nijedan model"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.NotRunning",
+      "value": "Dictator nije pokrenut"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SignIn",
+      "value": "Prijava"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.CannotRun",
+      "value": "%1$@ **%2$@** se ne može pokrenuti: %3$@. Kliknite ga desnom tipkom miša i uredite."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.Continue",
+      "value": "Nastavi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.Delete",
+      "value": "Izbriši"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.Done",
+      "value": "Gotovo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.DontSuggest",
+      "value": "Ne predlaži"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.Edit",
+      "value": "Uredi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.NewShortcut",
+      "value": "Novi prečac"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.Stop",
+      "value": "Zaustavi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Edit",
+      "value": "Uredi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Name",
+      "value": "Naziv"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NewProject",
+      "value": "Novi projekt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Pin",
+      "value": "Prikvači"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Save",
+      "value": "Spremi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Stop",
+      "value": "Zaustavi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarRows.Clear",
+      "value": "Očisti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarRows.NewChatIn",
+      "value": "Novi razgovo u %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.Answered",
+      "value": "Odgovoreno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.NotSent",
+      "value": "Nije poslano"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Tab.FloatingAssistant",
+      "value": "Plutajući pomoćnik"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Tab.NewChat",
+      "value": "Novi razgovor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Tab.NewGroup",
+      "value": "Nova grupa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Tab.NewProject",
+      "value": "Novi projekt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Tab.Shortcuts",
+      "value": "Prečaci"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Tab.Title",
+      "value": "AI pomoćnik"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.Done",
+      "value": "Gotovo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.DoneIn",
+      "value": "Završeno za %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.Result",
+      "value": "REZULTAT"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d koraka",
+      "key": "AIAssistant.TaskController.Steps",
+      "one_value": "%1$d korak",
+      "other_value": "%1$d koraka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.Task",
+      "value": "ZADATAK"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.Title",
+      "value": "Zadatak u pozadini"
     },
     {
       "_": "types.LangPackString",
@@ -7826,6 +8510,11 @@
       "_": "types.LangPackString",
       "key": "Chat.ContextMenu.AutoDelete",
       "value": "Briše se za %@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Controller.AIAssistant",
+      "value": "AI pomoćnik"
     },
     {
       "_": "types.LangPackString",
@@ -24286,6 +24975,11 @@
       "_": "types.LangPackString",
       "key": "MESSAGE_INVOICE",
       "value": "%1$@ vam šalje račun za %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MainViewController.AIAssistant",
+      "value": "AI pomoćnik"
     },
     {
       "_": "types.LangPackString",
@@ -50550,5 +51244,5 @@
       "value": "Prikaži zamjene"
     }
   ],
-  "version": 2517732
+  "version": 2520461
 }

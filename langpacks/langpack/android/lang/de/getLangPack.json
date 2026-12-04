@@ -9921,7 +9921,7 @@
     {
       "_": "types.LangPackString",
       "key": "BotWebViewRequestMicrophonePermissionWithHint",
-      "value": "Darf **%1$s** auf dein Mikrofon zugreifen?\n\nDer Entwickler von **%1$s** kann dann auf dein Mikrofon zugreifen, wenn diese Web-App geöffnet ist.\n\nAktiviere den Mikrofonzugriff unter Einstellungen → Berechtigungen → Mikrofon."
+      "value": "**%1$s** den Zugriff auf dein Mikrofon erlauben?\n\nDer Entwickler von **%1$s** kann auf dein Mikrofon zugreifen, solange diese Web-App geöffnet ist.\n\nAktiviere den Mikrofonzugriff unter Einstellungen > Berechtigungen > Mikrofon."
     },
     {
       "_": "types.LangPackString",
@@ -11932,6 +11932,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddedToNewsBulletin",
+      "value": "**%1$s** wurde dem Tab **News** hinzugefügt."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAdmin",
       "value": "Admin"
     },
@@ -13010,6 +13015,11 @@
       "_": "types.LangPackString",
       "key": "ChannelRemovedFromChatsBulletin",
       "value": "**%1$s** aus **Chats** entfernt."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemovedFromNewsBulletin",
+      "value": "**%1$s** wurde aus **News** entfernt."
     },
     {
       "_": "types.LangPackString",
@@ -15817,6 +15827,11 @@
       "_": "types.LangPackString",
       "key": "CreateGroupForThis",
       "value": "Eine neue Gruppe dafür erstellen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CreateGroupWith",
+      "value": "Gruppe mit %1$s erstellen"
     },
     {
       "_": "types.LangPackString",
@@ -48277,6 +48292,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextPlateTitle",
+      "value": "Diktat"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextPrivacyCompact",
       "value": "Kleine Sprachmodelle"
     },
@@ -48339,6 +48359,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextPrivacyTitle",
       "value": "Von Grund auf privat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextSelect",
+      "value": "Auswählen"
     },
     {
       "_": "types.LangPackString",
@@ -59758,6 +59783,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeEarnInfo",
+      "value": "verdienst du pro Jahr bei %1$s. Jederzeit auszahlbar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeTitle",
+      "value": "Grams ins Staking geben"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingDeposit",
+      "value": "Staking-Einzahlung"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingErrorBalanceLow",
       "value": "Nicht genügend Grams als Guthaben für diesen Vorgang und die anfallende Gebühr."
     },
@@ -59818,13 +59858,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingReturningIn",
+      "value": "Kommt zurück in %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowRate",
+      "value": "Bewerten"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRowReason",
       "value": "Grund"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingRowRequested",
+      "value": "Auszahlung beantragt"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRowStatus",
       "value": "Status"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowTitle",
+      "value": "Gram-Staking"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingSoon",
+      "value": "Bald"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStakeMore",
+      "value": "Mehr ins Staking geben"
     },
     {
       "_": "types.LangPackString",
@@ -59838,8 +59908,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingUnstake",
+      "value": "Aus dem Staking nehmen"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingWaitTransfer",
       "value": "Warte, bis deine vorherige Übertragung bestätigt wurde."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawal",
+      "value": "Staking-Auszahlung"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawalRequested",
+      "value": "Auszahlung beantragt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingYourStake",
+      "value": "Dein Staking-Guthaben"
     },
     {
       "_": "types.LangPackString",
@@ -60038,8 +60128,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeAll",
+      "value": "Alles aus dem Staking nehmen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTitle",
+      "value": "Grams aus dem Staking nehmen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingAllSent",
+      "value": "Alle Grams werden aus dem Staking genommen…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakingErrorTooSmall",
       "value": "Dieser Betrag ist zu gering, um ihn aus dem Staking zu nehmen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingSent",
+      "value": "%1$s werden aus dem Staking genommen…"
     },
     {
       "_": "types.LangPackString",
@@ -61209,5 +61319,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 62551760
+  "version": 62620825
 }

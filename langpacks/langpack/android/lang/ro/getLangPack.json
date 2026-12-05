@@ -12159,6 +12159,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddedToChatsToast",
+      "value": "Canal adăugat la **Conversații**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAddedToNews",
       "value": "Adăugat la știri"
     },
@@ -12166,6 +12171,11 @@
       "_": "types.LangPackString",
       "key": "ChannelAddedToNewsBulletin",
       "value": "**%1$s** adăugat la **Știri**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelAddedToNewsToast",
+      "value": "Canal adăugat la **Știri**."
     },
     {
       "_": "types.LangPackString",
@@ -13256,8 +13266,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelRemovedFromChatsToast",
+      "value": "Canal eliminat de la **Conversații**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelRemovedFromNewsBulletin",
       "value": "**%1$s** eliminat de la **Știri**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemovedFromNewsToast",
+      "value": "Canal eliminat de la **Știri**."
     },
     {
       "_": "types.LangPackString",
@@ -33734,6 +33754,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsHiddenChannelsLimit",
+      "value": "Poți ascunde până la 1000 de canale. Afișează unele în Setări Știri pt. a ascunde mai multe."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsInteresting",
       "value": "Interesant"
     },
@@ -33779,6 +33804,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsPinchInHint",
+      "value": "Apropie degetele pt. a restrânge lista"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsPinchOutHint",
+      "value": "Depărtează degetele pt. a extinde lista"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsReloadFeed",
       "value": "Reîncarcă flux"
     },
@@ -33789,8 +33824,185 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsSettings",
+      "value": "Setări Știri"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFolders",
+      "value": "Canale din dosare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFoldersInfo",
+      "value": "Selectează dosare pt. a le vedea canalele în Știri."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHidden",
+      "value": "Canale ascunse"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenEmpty",
+      "value": "Niciun canal ascuns"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenInfo",
+      "value": "Canalele marcate ca neinteresante."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchive",
+      "value": "Include canalele arhivate"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchiveInfo",
+      "value": "Afișează postări din canalele tale arhivate."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterests",
+      "value": "Interese"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterestsInfo",
+      "value": "Postările pe aceste subiecte apar în Pentru tine."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSaved",
+      "value": "Setări salvate"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSavedText",
+      "value": "Le poți modifica aici oricând."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsShowInNews",
+      "value": "Afișează"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSources",
+      "value": "Surse"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslatePosts",
+      "value": "Traducere postări"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslateTo",
+      "value": "Tradu postările în"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslation",
+      "value": "Traducere"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsUnhidden",
+      "value": "**%1$s** va apărea iar în Pentru tine."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsShowTranslation",
+      "value": "Afișează traducere"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Incluzi aici %1$d canale arhivate?",
+      "key": "NewsSourcesArchive",
+      "one_value": "Incluzi aici %1$d canal arhivat?",
+      "other_value": "Incluzi aici %1$d de canale arhivate?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesFolders",
+      "value": "Afișează canale din aceste dosare:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesFoldersSave",
+      "value": "Salvează"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesNo",
+      "value": "Nu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesYes",
+      "value": "Da"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsTitle",
       "value": "Știri"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateMore",
+      "value": "Mai multe"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateNotNow",
+      "value": "Nu acum"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatePrompt",
+      "value": "Traduci postările în alte limbi în %1$s?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSave",
+      "value": "Salvează"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSkip",
+      "value": "Nu traduce postările în"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateYes",
+      "value": "Tradu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslated",
+      "value": "Tradusă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatedFrom",
+      "value": "Tradusă din %1$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatedFromOther",
+      "value": "Tradusă din %1$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslating",
+      "value": "Traducere…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatingShort",
+      "value": "Traducere"
     },
     {
       "_": "types.LangPackString",
@@ -49125,6 +49337,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphs",
+      "value": "Împarte în paragrafe"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphsInfo",
+      "value": "Împarte transcrierile de text mai lungi de 300 de caractere în paragrafe pt. o citire mai ușoară."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextPlateTitle",
       "value": "Dictare"
     },
@@ -62530,5 +62752,5 @@
       "value": "Pașaport Telegram"
     }
   ],
-  "version": 62631350
+  "version": 62650795
 }

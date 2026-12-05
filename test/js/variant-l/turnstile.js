@@ -289,7 +289,15 @@ var Turnstile = {
       state.widgetId = widget_id;
       el.data('cf-widget-id', widget_id);
       el.removeAttr('data-cf-pending-render');
-      el.siblings('.turnstile-loading').remove();
+      var $loading = el.siblings('.turnstile-loading');
+      var $iframe = el.find('iframe');
+      if ($iframe.length) {
+        $iframe.one('load', function() {
+          $loading.remove();
+        });
+      } else {
+        $loading.remove();
+      }
     });
   }
 };

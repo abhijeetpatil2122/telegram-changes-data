@@ -16,7 +16,21 @@
   line-height: inherit;
 }
 
-.support-form-dialog .cd-dialog-options .radio-item .radio-input + .radio-label,
+.support-form-dialog .cd-dialog-options .radio-item-block {
+  display: flex;
+  align-items: center;
+}
+
+.support-form-dialog .cd-dialog-options .radio-item .radio-input {
+  flex: none;
+}
+
+.support-form-dialog .cd-dialog-options .radio-item .radio-input + .radio-label {
+  padding-top: 0;
+  font-size: 15px;
+  line-height: 20px;
+}
+
 .support-form-dialog .cd-comment-input {
   font-size: 15px;
   line-height: 1.5;

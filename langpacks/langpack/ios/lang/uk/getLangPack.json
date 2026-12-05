@@ -64496,8 +64496,83 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Wallet.Staking.Deposit",
+      "value": "Поповнення стейкінгу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.DepositReason",
+      "value": "Поповнення стейкінгу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.EarnPerYear",
+      "value": "Отримуйте %@ річних"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.EarnText",
+      "value": "Отримуйте %@ річних за GRAM у стейкінгу. Винагорода нараховується кожні 18 годин."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.EarnTitle",
+      "value": "Заробіток"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.ErrorAmountTooSmall",
+      "value": "Недостатня сума."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.ErrorDepositsClosed",
+      "value": "Наразі нові кошти не приймаються. Спробуйте ще раз пізніше."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.ErrorHalted",
+      "value": "Стейкінг тимчасово недоступний. Спробуйте ще раз пізніше."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.ErrorInsufficientFunds",
+      "value": "Для цієї операції в гаманці має бути щонайменше %@. Більша частина комісії повернеться назад."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.ErrorNothingStaked",
+      "value": "Ви не маєте GRAM у стейкінгу."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Wallet.Staking.ErrorTitle",
       "value": "Помилка"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.ErrorUnreachable",
+      "value": "Не вдалося звʼязатися з пулом стейкінгу. Спробуйте ще раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.PartLater",
+      "value": "%1$@ через %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.PartNow",
+      "value": "%@ одразу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.Rate",
+      "value": "Дохідність"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.RatePerYear",
+      "value": "%@ річних"
     },
     {
       "_": "types.LangPackString",
@@ -64506,13 +64581,168 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Wallet.Staking.ReturnedInParts",
+      "value": "Повернення двома частинами"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.ReturnedLater",
+      "value": "Повернення після завершення раунду"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.ReturnedNow",
+      "value": "Миттєве повернення"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.ReturningIn",
+      "value": "Повернеться через %@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.Stake",
+      "value": "Внести"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakeAll",
+      "value": "Внести все"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakeAllReward",
+      "value": "До ~%@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakeAllRewardInfo",
+      "value": "на рік, якщо ви внесете все під %@.\nВиведення будь-коли."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakeGrams",
+      "value": "Внести GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakeMaximum",
+      "value": "Можна внести до %@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakeMore",
+      "value": "Внести ще"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakeRemaining",
+      "value": "[Внесіть решту GRAM]() та отримуйте %@ річних."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakeReward",
+      "value": "ви заробите за рік під %@.\nВиведення будь-коли."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.Staked",
+      "value": "У стейкінгу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakedAmount",
+      "value": "%@ у стейкінгу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakedBalance",
+      "value": "У стейкінгу: %@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.StakedReward",
+      "value": "+%1$@ (+%2$@) на рік"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Wallet.Staking.Status",
       "value": "Статус"
     },
     {
       "_": "types.LangPackString",
+      "key": "Wallet.Staking.StatusCompleted",
+      "value": "Завершено"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Wallet.Staking.StatusUnlocksIn",
       "value": "Розблокування через %@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.Title",
+      "value": "Стейкінг Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.Understood",
+      "value": "Зрозуміло"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.UnlocksInBanner",
+      "value": "%1$@ будуть доступні через %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.Unstake",
+      "value": "Вивести"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.UnstakeAll",
+      "value": "Вивести все"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.UnstakeGrams",
+      "value": "Вивести GRAM зі стейкінгу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.WithdrawAnyTime",
+      "value": "Виводьте будь-коли"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.WithdrawText",
+      "value": "Виводьте зі стейкінгу будь-коли. GRAM повертаються миттєво або щонайпізніше після завершення раунду."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.WithdrawTitle",
+      "value": "Виведення"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.Withdrawal",
+      "value": "Виведення зі стейкінгу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.WithdrawalReason",
+      "value": "Виведення зі стейкінгу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.WithdrawalUnlocksIn",
+      "value": "Виведення буде доступне через %@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.YourStake",
+      "value": "Кошти в стейкінгу"
     },
     {
       "_": "types.LangPackString",
@@ -66970,5 +67200,5 @@
       "value": "Ви ввели неправильний код безпеки."
     }
   ],
-  "version": 23271552
+  "version": 23290726
 }

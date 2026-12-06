@@ -9504,7 +9504,7 @@
     {
       "_": "types.LangPackString",
       "key": "BotInviteErrorAlreadyStarted",
-      "value": "**%1$s** уже начал(а) общение с **%2$s**."
+      "value": "У **%1$s** уже есть чат с **%2$s**."
     },
     {
       "_": "types.LangPackString",
@@ -12351,6 +12351,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddedToChatsToast",
+      "value": "Канал добавлен в раздел **«Чаты»**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAddedToNews",
       "value": "Добавлен в новости"
     },
@@ -12358,6 +12363,11 @@
       "_": "types.LangPackString",
       "key": "ChannelAddedToNewsBulletin",
       "value": "**%1$s** добавлен в **новости**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelAddedToNewsToast",
+      "value": "Канал добавлен в раздел **«Новости»**."
     },
     {
       "_": "types.LangPackString",
@@ -13459,8 +13469,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelRemovedFromChatsToast",
+      "value": "Канал удалён из раздела **«Чаты»**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelRemovedFromNewsBulletin",
       "value": "**%1$s** скрыт из **новостей**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemovedFromNewsToast",
+      "value": "Канал удалён из раздела **«Новости»**."
     },
     {
       "_": "types.LangPackString",
@@ -26609,6 +26629,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainFailed",
+      "value": "Ошибка при продаже подарка %s: транзакция не прошла."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainGramAmount",
       "value": "%s GRAM"
     },
@@ -26649,6 +26674,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedToast",
+      "value": "Вы приняли предложение о покупке %s. Продажа будет совершена, когда покупатель получит подарок."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferBalance",
       "value": "Баланс: %s >"
     },
@@ -26656,6 +26686,16 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferButton",
       "value": "Предложить %s GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "Отправить это предложение о покупке **%1$s**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmTextUser",
+      "value": "Отправить это предложение о покупке **%2$s** **%1$s**?"
     },
     {
       "_": "types.LangPackString",
@@ -26690,7 +26730,7 @@
     {
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferErrorAlreadyActive",
-      "value": "Вы уже сделали предложение о покупке этого подарка. Чтобы изменить условия, сперва отзовите его. "
+      "value": "Вы уже сделали предложение о покупке этого подарка. Чтобы изменить условия, сперва отзовите его."
     },
     {
       "_": "types.LangPackString",
@@ -26706,6 +26746,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferExpiresIn",
       "value": "Предложение действует ещё\n**%s**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFailed",
+      "value": "Не удалось отправить предложение о покупке %s: ошибка транзакции."
     },
     {
       "_": "types.LangPackString",
@@ -26744,6 +26789,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoteAccepted",
+      "value": "Ваше предложение о покупке **%2$s** за **%1$s** принято"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoteDeclined",
+      "value": "Ваше предложение о покупке **%2$s** за **%1$s** отклонено"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferNoteFine",
       "value": "Сбор за досрочный отзыв составил **%s**"
     },
@@ -26751,6 +26806,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferNoteRefunded",
       "value": "В кошелёк поступил возврат на сумму **%s**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoteWithdrawn",
+      "value": "Вы отозвали предложение о покупке **%2$s** за **%1$s**"
     },
     {
       "_": "types.LangPackString",
@@ -26889,6 +26949,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSummaryExpired",
+      "value": "Срок действия предложения о покупке **%2$s** за **%1$s** истёк"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSummaryWithdrawn",
+      "value": "Предложение о покупке **%2$s** за **%1$s** отозвано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSummaryYouDeclined",
+      "value": "Вы отклонили предложение о покупке **%2$s** за **%1$s**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSummaryYourExpired",
+      "value": "Срок действия Вашего предложения о покупке **%2$s** за **%1$s** истёк"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferUnlistFirst",
       "value": "Подарок выставлен на продажу. Чтобы принять предложение, сперва снимите подарок с продажи."
     },
@@ -26896,6 +26976,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdraw",
       "value": "Отозвать"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "Не удалось отозвать предложение о покупке %s: ошибка транзакции."
     },
     {
       "_": "types.LangPackString",
@@ -34231,6 +34316,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsHiddenChannelsLimit",
+      "value": "Можно скрыть до 1000 каналов. Чтобы скрыть, верните часть каналов в настройках новостей."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsInteresting",
       "value": "Интересно"
     },
@@ -34276,6 +34366,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsPinchInHint",
+      "value": "Ленту можно свернуть двумя пальцами"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsPinchOutHint",
+      "value": "Ленту можно развернуть двумя пальцами"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsReloadFeed",
       "value": "Обновить ленту"
     },
@@ -34286,8 +34386,186 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsSettings",
+      "value": "Настройки новостей"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFolders",
+      "value": "Каналы из папок"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFoldersInfo",
+      "value": "Выберите папки с каналами, публикации из которых будут отображаться в новостях."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHidden",
+      "value": "Скрытые каналы"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenEmpty",
+      "value": "Нет скрытых каналов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenInfo",
+      "value": "Каналы, которые Вы отметили как неинтересные."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchive",
+      "value": "Показывать каналы из архива"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchiveInfo",
+      "value": "Показывать публикации из каналов, добавленных в архив чатов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterests",
+      "value": "Сфера интересов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterestsInfo",
+      "value": "Публикации на эти темы появляются в разделе «Для Вас»."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSaved",
+      "value": "Настройки сохранены"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSavedText",
+      "value": "Их всегда можно изменить здесь."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsShowInNews",
+      "value": "Вернуть"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSources",
+      "value": "Источники"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslatePosts",
+      "value": "Переводить публикации"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslateTo",
+      "value": "Перевод публикаций на"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslation",
+      "value": "Перевод"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsUnhidden",
+      "value": "**%1$s** снова будет отображаться в разделе «Для Вас»."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsShowTranslation",
+      "value": "Показать перевод"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Добавить %1$d канала из архива?",
+      "key": "NewsSourcesArchive",
+      "many_value": "Добавить %1$d каналов из архива?",
+      "one_value": "Добавить %1$d канал из архива?",
+      "other_value": "Добавить %1$d канала из архива?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesFolders",
+      "value": "Показывать каналы из этих папок:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesFoldersSave",
+      "value": "Сохранить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesNo",
+      "value": "Нет"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesYes",
+      "value": "Да"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsTitle",
       "value": "Новости"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateMore",
+      "value": "Другие"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateNotNow",
+      "value": "Не сейчас"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatePrompt",
+      "value": "Переводить посты на других языках на %1$s?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSave",
+      "value": "Сохранить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSkip",
+      "value": "Без перевода"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateYes",
+      "value": "Переводить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslated",
+      "value": "Переведено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatedFrom",
+      "value": "Язык оригинала: %1$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatedFromOther",
+      "value": "Язык оригинала: %1$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslating",
+      "value": "Перевод…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatingShort",
+      "value": "Перевод"
     },
     {
       "_": "types.LangPackString",
@@ -44253,6 +44531,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ReorderDiscardText",
+      "value": "Новый порядок не будет сохранён."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReorderDiscardTitle",
+      "value": "Сбросить изменения?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RepeatDisabled",
       "value": "Откл."
     },
@@ -44910,6 +45198,11 @@
       "many_value": "Эквивалентно ⭐%d",
       "one_value": "Эквивалентно ⭐%d",
       "other_value": "Эквивалентно ⭐%d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ResellGiftBuyOrTON",
+      "value": "или ⭐%s GRAM"
     },
     {
       "_": "types.LangPackString",
@@ -49720,6 +50013,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphs",
+      "value": "Деление на абзацы"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphsInfo",
+      "value": "Если включено, продиктованные сообщения длиннее 300 символов разбиваются на абзацы для удобства чтения."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextPlateTitle",
       "value": "Диктовка"
     },
@@ -49797,6 +50100,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextPrivacyTitle",
       "value": "Конфиденциально по умолчанию"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextSelect",
+      "value": "Выбрать"
     },
     {
       "_": "types.LangPackString",
@@ -61179,7 +61487,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletOnchainGiftOfferAcceptedFor",
-      "value": "Предложение принято за %s"
+      "value": "Предложение %s принято"
     },
     {
       "_": "types.LangPackString",
@@ -63266,5 +63574,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 62602519
+  "version": 62670870
 }

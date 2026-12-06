@@ -216,6 +216,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInvite",
+      "value": "{user} пригласил(а) Вас в этого бота"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionBotInviteUnknown",
+      "value": "Вас пригласили в этого бота"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionChangeCreator",
       "value": "{from} передал(а) группу новому владельцу — {user}."
     },
@@ -950,6 +960,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionStarGiftAssignedSelf",
+      "value": "Теперь подарок {gift} отображается в Вашем профиле в Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionStarGiftAuctionBought",
       "value": "Вы купили этот подарок на аукционе за {cost}."
     },
@@ -1542,6 +1557,76 @@
       "_": "types.LangPackString",
       "key": "Adjust",
       "value": "Настроить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorGeneric",
+      "value": "Не удалось обработать сообщение. Нажмите «Отправить» для отправки без изменений."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorLimit",
+      "value": "Лимит запросов к ИИ исчерпан. Нажмите «Отправить» для отправки без изменений."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorNoStyle",
+      "value": "Сообщение не отправлено, поскольку стиль больше не доступен; он отключён для будущих сообщений."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseFooter",
+      "value": "Выбранные настройки будут применяться ко всем сообщениям, которые Вы отправите в этот чат."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseLeftChatNotSent",
+      "value": "Сообщение не отправлено, поскольку Вы вышли из чата во время обработки ИИ-редактором."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendAsWritten",
+      "value": "Отправить как есть"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendLabel",
+      "value": "{label}, ИИ-редактор: {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStopRewriting",
+      "value": "Не переписывать"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStyledLanguage",
+      "value": "{style} {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummary",
+      "value": "→ {value}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryEmoji",
+      "value": "эмодзи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryWithEmoji",
+      "value": "{value} + эмодзи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTitle",
+      "value": "Запомнить для этого чата"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTurnOff",
+      "value": "Не применять {style}"
     },
     {
       "_": "types.LangPackString",
@@ -3676,8 +3761,76 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStarted",
+      "value": "У **{user}** уже есть чат с **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStartedMany",
+      "value": "У этих пользователей уже есть чат с **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteButton",
+      "value": "Пригласить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteDone",
+      "value": "**{user}** приглашен(а) в **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteFailed",
+      "value": "Вы не можете пригласить этих пользователей в **{bot}**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Можно выбрать не более {count} пользователей.",
+      "key": "BotInviteLimit",
+      "many_value": "Можно выбрать не более {count} пользователей.",
+      "one_value": "Можно выбрать не более {count} пользователя.",
+      "other_value": "Можно выбрать не более {count} пользователей."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteNotOwner",
+      "value": "Приглашать пользователей в **{bot}** может только владелец."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneText",
+      "value": "**{user}** пригласил(а) Вас в этого бота."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneTextOwner",
+      "value": "**{user}** пригласил(а) Вас в бота, которым владеет **{owner}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportConfirm",
+      "value": "Хотите сообщить о спаме от пользователя **{user}**, который пригласил Вас в этого бота?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportSpam",
+      "value": "Сообщить о спаме"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotInviteSentMany",
       "value": "Приглашения отправлены."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteTitle",
+      "value": "Приглашение в бота {bot}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteToBot",
+      "value": "Пригласить в бота"
     },
     {
       "_": "types.LangPackString",
@@ -7811,6 +7964,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainDisabled",
+      "value": "Продажа по фиксированной цене сейчас недоступна."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainInactive",
+      "value": "Этот подарок не продаётся."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotForSale",
+      "value": "Этот подарок больше не продаётся."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotOwner",
+      "value": "Этого подарка нет в Вашем кошельке."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainPrice",
+      "value": "Цена выходит за пределы допустимого диапазона."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSaleActive",
+      "value": "Этот подарок уже выставлен на продажу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSelfBuy",
+      "value": "Вы не можете купить свой подарок."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStargiftConvertTooOld",
       "value": "Этот подарок больше нельзя обменять на звёзды"
     },
@@ -7818,6 +8006,11 @@
       "_": "types.LangPackString",
       "key": "ErrorSubscriptionAlreadyActive",
       "value": "Вы уже подписаны"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorTransactionCreation",
+      "value": "Не удалось подготовить транзакцию. Попробуйте ещё раз."
     },
     {
       "_": "types.LangPackString",
@@ -7878,6 +8071,11 @@
       "_": "types.LangPackString",
       "key": "ErrorUsersTooMuch",
       "value": "Превышено максимальное количество пользователей"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorWalletCreating",
+      "value": "Создание кошелька ещё не завершено. Подождите немного и попробуйте снова."
     },
     {
       "_": "types.LangPackString",
@@ -7948,6 +8146,11 @@
       "_": "types.LangPackString",
       "key": "Exposure",
       "value": "Экспозиция"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Eyedropper",
+      "value": "Пипетка"
     },
     {
       "_": "types.LangPackString",
@@ -8139,6 +8342,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChats",
+      "value": "Непрочитанных чатов пока нет"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsText",
+      "value": "Здесь появятся чаты с новыми сообщениями."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContacts",
       "value": "Не контакты"
     },
@@ -8156,6 +8369,21 @@
       "_": "types.LangPackString",
       "key": "FilterShare",
       "value": "Поделиться"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowAllChats",
+      "value": "Показать все чаты"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowUnread",
+      "value": "Показать непрочитанные"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterUnreadChatsShown",
+      "value": "Только непрочитанные"
     },
     {
       "_": "types.LangPackString",
@@ -9688,8 +9916,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageAddHint",
+      "value": "Сообщение…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageHint",
+      "value": "Ваше сообщение…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageMakeMessagePublic",
+      "value": "Сделать сообщение публичным"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "Ваше сообщение (необязательно)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePreviewInChat",
+      "value": "Вид в чате"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePublicHint",
+      "value": "Ваши имя и сообщение будут отображаться в профиле получателя. Получатель всегда сможет видеть их в чате."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageSendNow",
+      "value": "Отправить сейчас"
     },
     {
       "_": "types.LangPackString",
@@ -9775,6 +10033,384 @@
       "_": "types.LangPackString",
       "key": "GiftOfferRejectTitle",
       "value": "Отказ от предложения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBought",
+      "value": "Вы купили {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmButton",
+      "value": "Купить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmText",
+      "value": "Купить **{gift}** на Fragment за **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTextFixed",
+      "value": "Купить **{gift}** за **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTitle",
+      "value": "Подтверждение покупки"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "Покупка {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotGiftable",
+      "value": "Этот подарок теперь продаётся на Fragment, его больше нельзя купить для другого пользователя."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "Цена подарка изменилась. Убедитесь, что согласны с новой ценой, и подтвердите покупку ещё раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptPending",
+      "value": "Вы приняли предложение. Сделка оформляется."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedBuyer",
+      "value": "Ваше предложение о покупке {gift} за {amount} принято"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedOwner",
+      "value": "Вы приняли предложение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAccepting",
+      "value": "Продажа {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "Укажите, сколько GRAM Вы хотите предложить за **{gift}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountLabel",
+      "value": "Цена в GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferBalance",
+      "value": "Баланс: {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButton",
+      "value": "Предложить {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButtonEmpty",
+      "value": "Предложение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "Отправить это предложение о покупке **{gift}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmTitle",
+      "value": "Подтверждение предложения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDecline",
+      "value": "Отклонить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineText",
+      "value": "Отклонить предложение о покупке **{gift}** за **{amount}**? Сумма в GRAM будет возвращена покупателю."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineTitle",
+      "value": "Отказ от предложения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclined",
+      "value": "Предложение отклонено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedBuyer",
+      "value": "Ваше предложение о покупке {gift} за {amount} отклонено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedOwner",
+      "value": "Вы отклонили предложение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeposit",
+      "value": "Пополнить баланс"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDuration",
+      "value": "Срок действия"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "Выберите срок действия предложения о покупке подарка. По истечении этого срока GRAM будут автоматически возвращены Вам."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "Вы уже сделали предложение о покупке этого подарка. Чтобы изменить условия, сперва отзовите его."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorInactive",
+      "value": "Это предложение больше не действует."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorIntent",
+      "value": "Не удалось подготовить предложение. Попробуйте ещё раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "Подарок выставлен на продажу. Чтобы принять предложение, сперва снимите подарок с продажи."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredBuyer",
+      "value": "Срок действия Вашего предложения о покупке {gift} за {amount} истёк"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredOwner",
+      "value": "Срок действия предложения о покупке {gift} за {amount} истёк"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiresIn",
+      "value": "Предложение действует ещё {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFailed",
+      "value": "Не удалось отправить предложение о покпке {gift}: ошибка транзакции."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFined",
+      "value": "Сбор за досрочный отзыв составил {amount}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} часа",
+      "key": "GiftOnchainOfferHours",
+      "many_value": "{count} часов",
+      "one_value": "{count} час",
+      "other_value": "{count} часа"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncoming",
+      "value": "Вам предложили {amount} за {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncomingFiat",
+      "value": "Вам предложили {amount} ({fiat}) за {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferMenu",
+      "value": "Предложить сделку"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoFunds",
+      "value": "Недостаточно средств."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOutgoing",
+      "value": "Вы предложили {amount} за {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "Если предложение будет отклонено или истечёт его срок действия, уплаченная сумма автоматически вернётся на Ваш баланс."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefunded",
+      "value": "В кошелёк поступил возврат на сумму {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferReview",
+      "value": "Посмотреть"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowExpires",
+      "value": "Срок истекает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowFee",
+      "value": "Комиссия платформы"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYouPay",
+      "value": "Вы платите"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYourOffer",
+      "value": "Ваше предложение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellButton",
+      "value": "Продать"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellFailed",
+      "value": "Не удалось продать {gift}: ошибка транзакции."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellText",
+      "value": "Продать **{gift}** за **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellTitle",
+      "value": "Подтверждение продажи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentText",
+      "value": "Сумма в {amount} зарезервирована до {date}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentTitle",
+      "value": "Предложение отправлено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSoldOwner",
+      "value": "Вы продали {gift} за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusCancelling",
+      "value": "Предложение отзывается…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpired",
+      "value": "Срок действия предложения истёк."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpiring",
+      "value": "Срок действия предложения истекает…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusSettled",
+      "value": "Сделка совершается..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusWithdrawn",
+      "value": "Предложение отозвано."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTitle",
+      "value": "Предложение о покупке"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "Слишком высокая цена. За **{gift}** можно предложить до **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "Слишком низкая цена. За **{gift}** можно предложить от **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdraw",
+      "value": "Отозвать"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "Не удалось отозвать предложение о покупке {gift}: ошибка транзакции."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "Сбор за досрочный отзыв предложения составит около **{fine}**.\n\nНа Ваш баланс вернётся около **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFor",
+      "value": "Отозвать за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "На Ваш баланс вернётся около **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawTitle",
+      "value": "Отозвать предложение?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "Отзыв предложения…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnBuyer",
+      "value": "Вы отозвали предложение о покупке {gift} за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnOwner",
+      "value": "Предложение о покупке {gift} за {amount} отозвано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainRowYouReceive",
+      "value": "Вы получите"
     },
     {
       "_": "types.LangPackString",
@@ -9925,6 +10561,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftResaleFilterForStars",
+      "value": "За звёзды"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterForTon",
+      "value": "За GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterFromFragment",
+      "value": "На Fragment"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftResaleStarsOnly",
       "value": "Только предложения за звёзды"
     },
@@ -9947,6 +10598,11 @@
       "_": "types.LangPackString",
       "key": "GiftRibbonSale",
       "value": "продаётся"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftRibbonSold",
+      "value": "продан"
     },
     {
       "_": "types.LangPackString",
@@ -10180,6 +10836,181 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "Для покупки этого подарка в кошельке должно быть не менее {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceText",
+      "value": "Изменить цену **{gift}** на **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceTitle",
+      "value": "Изменение цены"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceUnlist",
+      "value": "Чтобы изменить цену, снимите подарок с продажи, а затем выставьте его по новой цене."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangeTo",
+      "value": "Изменить на {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletContractFee",
+      "value": "Комиссия за вызов контракта"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsArrived",
+      "value": "Средства из раздела «Заработанные GRAM» зачислены в кошелёк. Теперь можно купить подарок."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsMoving",
+      "value": "Перевод средств из раздела «Заработанные GRAM» в кошелёк…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsPending",
+      "value": "Заработанные GRAM скоро поступят в кошелёк. Вы сможете купить подарок, как только средства будут зачислены."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsProceed",
+      "value": "Продолжить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsText",
+      "value": "Сумма в **{amount}** будет переведена из раздела «Заработанные GRAM» на баланс, а затем списана в счёт оплаты подарка."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsTitle",
+      "value": "Использовать заработанные GRAM?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFeeHint",
+      "value": "Для покрытия сетевой комиссии в кошельке должно быть не менее {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedHint",
+      "value": "Покупатель заплатит эту цену плюс комиссию (2% от суммы), а вырученная сумма поступит в Ваш кошелёк. Подарок появится в продаже сразу после его передачи в смарт-контракт."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedPrice",
+      "value": "Продать по фиксированной цене"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragment",
+      "value": "Продать на Fragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "Покупатель заплатит эту цену на Fragment, а вырученные средства поступят в Ваш кошелёк."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFixedText",
+      "value": "Выставить **{gift}** на продажу по фиксированной цене **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFor",
+      "value": "Выставить за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFragmentText",
+      "value": "Выставить **{gift}** на продажу на Fragment за **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListTitle",
+      "value": "Продажа подарка"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "Размещение {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListingFragment",
+      "value": "Размещение {gift} на Fragment…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletNotEnoughTitle",
+      "value": "Недостаточно GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletRepricing",
+      "value": "Изменение цены {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "{gift} выставлен на продажу за {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "Ошибка при продаже подарка {gift}: транзакция не прошла."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTopUp",
+      "value": "Пополнить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferHint",
+      "value": "Для передачи подарка у Вас должно быть не менее {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "Передать пользователю"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferring",
+      "value": "Передача {gift} пользователю {peer}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistFragmentText",
+      "value": "Подарок будет снят с продажи на Fragment и останется в Вашем кошельке."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistText",
+      "value": "Подарок будет снят с продажи и останется в Вашем кошельке."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistTitle",
+      "value": "Отмена продажи {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlisting",
+      "value": "Снятие {gift} с продажи…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWasNotFound",
       "value": "Подарок не найден"
     },
@@ -10288,8 +11119,64 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramEarningsWithdraw",
+      "value": "Вывести"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramGiftReceived",
       "value": "Покупка GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawError",
+      "value": "Произошла ошибка. Пожалуйста, попробуйте позже."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNoPassword",
+      "value": "Чтобы вывести GRAM, сперва установите облачный пароль в разделе «Конфиденциальность»."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNothing",
+      "value": "У Вас пока нет GRAM, доступных для вывода. "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawOnlyTon",
+      "value": "В кошелёк можно вывести только GRAM."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{amount} GRAM отправлено",
+      "key": "GramWithdrawSent",
+      "many_value": "{amount} GRAM отправлено",
+      "one_value": "{amount} GRAM отправлен",
+      "other_value": "{amount} GRAM отправлено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawSentText",
+      "value": "Транзакция появится в разделе «Деньги» в главном меню."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawText",
+      "value": "GRAM поступят в Ваш некастодиальный кошелёк ({settings} → {money})."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Вывести {amount} GRAM",
+      "key": "GramWithdrawTitle",
+      "many_value": "Вывести {amount} GRAM",
+      "one_value": "Вывести {amount} GRAM",
+      "other_value": "Вывести {amount} GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawUnavailable",
+      "value": "Вам пока недоступен вывод в кошелёк."
     },
     {
       "_": "types.LangPackString",
@@ -11353,6 +12240,54 @@
       "_": "types.LangPackString",
       "key": "LimitReachedSharedFoldersPremium",
       "value": "У Вас может быть не более {limit} общих папок. Попробуйте удалить одну из них."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Вы можете публиковать только **{count}** истории в течение **24** часов. Чтобы увеличить лимит, оформите подписку **Telegram Premium**.",
+      "key": "LimitReachedStoriesExpiring",
+      "many_value": "Вы можете публиковать только **{count}** историй в течение **24** часов. Чтобы увеличить лимит, оформите подписку **Telegram Premium**.",
+      "one_value": "Вы можете публиковать только **{count}** историю в течение **24** часов. Чтобы увеличить лимит, оформите подписку **Telegram Premium**.",
+      "other_value": "Вы можете публиковать только **{count}** истории в течение **24** часов. Чтобы увеличить лимит, оформите подписку **Telegram Premium**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "В течение **24** часов можно опубликовать не более **{count}** историй.",
+      "key": "LimitReachedStoriesExpiringFinal",
+      "many_value": "В течение **24** часов можно опубликовать не более **{count}** историй.",
+      "one_value": "В течение **24** часов можно опубликовать только **{count}** историю.",
+      "other_value": "В течение **24** часов можно опубликовать не более **{count}** историй."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "За месяц можно опубликовать **{count}** истории. Чтобы увеличить лимит, оформите подписку **Telegram Premium**.",
+      "key": "LimitReachedStoriesMonthly",
+      "many_value": "За месяц можно опубликовать **{count}** историй. Чтобы увеличить лимит, оформите подписку **Telegram Premium**.",
+      "one_value": "За месяц можно опубликовать **{count}** историю. Чтобы увеличить лимит, оформите подписку **Telegram Premium**.",
+      "other_value": "За месяц можно опубликовать **{count}** истории. Чтобы увеличить лимит, оформите подписку **Telegram Premium**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "За месяц можно опубликовать не более **{count}** историй.",
+      "key": "LimitReachedStoriesMonthlyFinal",
+      "many_value": "За месяц можно опубликовать не более **{count}** историй.",
+      "one_value": "За месяц можно опубликовать только **{count}** историю.",
+      "other_value": "За месяц можно опубликовать не более **{count}** истории."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Вы можете публиковать до **{count}** историй в неделю. Чтобы увеличить лимит, оформите подписку **Telegram Premium**.",
+      "key": "LimitReachedStoriesWeekly",
+      "many_value": "Вы можете публиковать до **{count}** историй в неделю. Чтобы увеличить лимит, оформите подписку **Telegram Premium**.",
+      "one_value": "Вы можете публиковать только **{count}** историю в неделю. Чтобы увеличить лимит, оформите подписку **Telegram Premium**.",
+      "other_value": "Вы можете публиковать до **{count}** историй в неделю. Чтобы увеличить лимит, оформите подписку **Telegram Premium**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "За неделю нельзя опубликовать больше **{count}** историй.",
+      "key": "LimitReachedStoriesWeeklyFinal",
+      "many_value": "За неделю нельзя опубликовать больше **{count}** историй.",
+      "one_value": "За неделю нельзя опубликовать больше **{count}** истории.",
+      "other_value": "За неделю нельзя опубликовать больше **{count}** истории."
     },
     {
       "_": "types.LangPackString",
@@ -13051,6 +13986,11 @@
       "other_value": "{count} уведомлений"
     },
     {
+      "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "Цена отправки сообщений изменилась. Попробуйте снова."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "Оплата {count} сообщений",
       "key": "PaidMessageTransaction",
@@ -13225,6 +14165,21 @@
       "_": "types.LangPackString",
       "key": "PasscodePasskeyUnsupported",
       "value": "Ваше устройство или браузер не поддерживает использование ключа доступа для входа."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthHigh",
+      "value": "Надёжность: высокая"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthLow",
+      "value": "Надёжность: низкая"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthMedium",
+      "value": "Надёжность: средняя"
     },
     {
       "_": "types.LangPackString",
@@ -14591,6 +15546,38 @@
       "other_value": "на {count} месяца"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} файла",
+      "key": "PreviewAlbumFiles",
+      "many_value": "{count} файлов",
+      "one_value": "{count} файл",
+      "other_value": "{count} файла"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} аудиофайла",
+      "key": "PreviewAlbumMusic",
+      "many_value": "{count} аудиофайлов",
+      "one_value": "{count} аудиофайл",
+      "other_value": "{count} аудиофайла"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} фотографии",
+      "key": "PreviewAlbumPhotos",
+      "many_value": "{count} фотографий",
+      "one_value": "{count} фотография",
+      "other_value": "{count} фотографии"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} видеозаписи",
+      "key": "PreviewAlbumVideos",
+      "many_value": "{count} видеозаписей",
+      "one_value": "{count} видеозапись",
+      "other_value": "{count} видеозаписи"
+    },
+    {
       "_": "types.LangPackString",
       "key": "PreviewDeletePhoto",
       "value": "Удалить фотографию"
@@ -14607,6 +15594,16 @@
       "many_value": "{count} пересланных сообщений",
       "one_value": "{count} пересланное сообщение",
       "other_value": "{count} пересланных сообщения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructPhoto",
+      "value": "Самоуничтожающееся фото"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructVideo",
+      "value": "Самоуничтожающееся видео"
     },
     {
       "_": "types.LangPackString",
@@ -15003,6 +16000,16 @@
       "many_value": "{date} ({age} лет)",
       "one_value": "{date} ({age} год)",
       "other_value": "{date} ({age} года)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "Владелец бота: {owner}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotInvitedBy",
+      "value": "Пригласил(а): {user}"
     },
     {
       "_": "types.LangPackString",
@@ -17672,6 +18679,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SettingsPerformanceGlassEffect",
+      "value": "Эффект стекла"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SettingsPerformanceGranularTitle",
       "value": "Ресурсоёмкие процессы"
     },
@@ -19423,6 +20435,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryAdd",
+      "value": "Добавить историю"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryAlbumsAll",
       "value": "Все истории"
     },
@@ -19441,8 +20458,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryBlocklistCount",
+      "value": "Истории скрыты от {link}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmpty",
+      "value": "{link}, которые не будут видеть Ваши истории."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmptyLink",
+      "value": "Выберите пользователей"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryBlocklistTitle",
       "value": "Не показывать мои истории"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBoostsRequired",
+      "value": "Чтобы публиковать истории, каналу нужно собрать больше голосов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCanceledMaybePosted",
+      "value": "Вы отменили публикацию, но история, возможно, уже опубликована. Проверьте свои истории."
     },
     {
       "_": "types.LangPackString",
@@ -19501,6 +20543,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryEditLoadFailed",
+      "value": "Не удалось загрузить историю, которую Вы хотите изменить."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryEditPrivacy",
       "value": "Изменить настройки доступа"
     },
@@ -19521,6 +20568,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryFrameHint",
+      "value": "Медиафайл можно перемещать. Масштаб изменяется двумя пальцами или прокруткой колеса мыши с зажатой клавишей Ctrl."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryHeaderEdited",
       "value": "изменено"
     },
@@ -19528,6 +20580,11 @@
       "_": "types.LangPackString",
       "key": "StoryHideFrom",
       "value": "Скрыть мои истории от {user}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryInvalidFile",
+      "value": "Подходящие файлы не найдены."
     },
     {
       "_": "types.LangPackString",
@@ -19613,6 +20670,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "Трансляция в историях уже идёт."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMaybePosted",
+      "value": "Возможно, история уже опубликована. Проверьте свои истории."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryMentionHiddenProceed",
       "value": "Всё равно продолжить"
     },
@@ -19688,8 +20755,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryNewAlbumCreate",
+      "value": "Создать"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumPlaceholder",
+      "value": "Название"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumText",
+      "value": "Придумайте название для альбома и добавьте свои истории."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNewAlbumTitle",
       "value": "Новый альбом"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewTitle",
+      "value": "Новая история"
     },
     {
       "_": "types.LangPackString",
@@ -19711,8 +20798,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryPost",
+      "value": "Опубликовать историю"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryPostAs",
       "value": "Опубликовать от имени"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPosted",
+      "value": "История опубликована."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPreparingVideo",
+      "value": "Подготовка видео..."
     },
     {
       "_": "types.LangPackString",
@@ -19820,6 +20922,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryRepost",
+      "value": "Репост истории"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepostToStory",
+      "value": "Репост в историю"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryRibbonMyStory",
       "value": "Моя история"
     },
@@ -19852,6 +20964,11 @@
       "_": "types.LangPackString",
       "key": "StorySelectedContactsHint",
       "value": "Историю могут видеть только некоторые пользователи, которых выбрал(а) **{user}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryShareFailed",
+      "value": "Не удалось загрузить медиа для отправки."
     },
     {
       "_": "types.LangPackString",
@@ -19915,6 +21032,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryUploadFailed",
+      "value": "Не удалось загрузить историю."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadFailedWithReason",
+      "value": "Не удалось загрузить историю. ({error})"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadRetry",
+      "value": "Повторить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVideoUnsupported",
+      "value": "Браузер не может обработать видео."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "Просмотры не найдены"
     },
@@ -19935,13 +21072,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryWidgetChangeReaction",
+      "value": "Изменить реакцию"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetFlip",
+      "value": "Отразить"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryWidgetLink",
       "value": "Ссылка"
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryWidgetLinkPlaceholder",
+      "value": "Ссылка"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetOpaque",
+      "value": "Непрозрачный"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryWidgetReaction",
       "value": "Реакция"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetSemiTransparent",
+      "value": "Полупрозрачный"
     },
     {
       "_": "types.LangPackString",
@@ -21448,6 +22610,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ViewButtonBotInvite",
+      "value": "ПРИГЛАСИТЬ В БОТА"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ViewButtonChannel",
       "value": "ПЕРЕЙТИ В КАНАЛ"
     },
@@ -21827,6 +22994,11 @@
       "_": "types.LangPackString",
       "key": "WalletCollectibleNumber",
       "value": "Коллекционный номер"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletCollectibleOnCard",
+      "value": "На карте"
     },
     {
       "_": "types.LangPackString",
@@ -22378,6 +23550,81 @@
       "_": "types.LangPackString",
       "key": "WalletFeatureVerifiedTitle",
       "value": "Проверка в блокчейне"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftBoughtFor",
+      "value": "Куплен за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAccepted",
+      "value": "Предложение принято"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAcceptedFor",
+      "value": "Предложение {amount} принято"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferCancelled",
+      "value": "Предложение отозвано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferDeclined",
+      "value": "Предложение отклонено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferExpired",
+      "value": "Срок действия предложения истёк"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferSent",
+      "value": "Предложение отправлено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPriceChanged",
+      "value": "Цена изменена"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPurchased",
+      "value": "Куплен"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSale",
+      "value": "Выставлен на продажу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSaleFor",
+      "value": "Выставлен за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRemovedFromSale",
+      "value": "Снят с продажи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRepriced",
+      "value": "Цена изменена с {from} на {to}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSold",
+      "value": "Продан"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSoldFor",
+      "value": "Продан за {amount}"
     },
     {
       "_": "types.LangPackString",
@@ -23475,5 +24722,5 @@
       "value": "Ваше имя"
     }
   ],
-  "version": 407828
+  "version": 412389
 }

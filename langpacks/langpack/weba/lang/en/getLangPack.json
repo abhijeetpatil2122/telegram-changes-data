@@ -1430,6 +1430,46 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorGeneric",
+      "value": "Couldn't rewrite the message, so it wasn't sent. Press Send again to send it as it is."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorLimit",
+      "value": "You've reached the AI limit, so the message wasn't sent. Press Send again to send it as it is."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorNoStyle",
+      "value": "This style is no longer available, so the message wasn't sent and the style was turned off."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseLeftChatNotSent",
+      "value": "You left the chat while the message was being rewritten, so it wasn't sent."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendAsWritten",
+      "value": "Send as Written"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendLabel",
+      "value": "{label}, AI Editor: {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStopRewriting",
+      "value": "Stop Rewriting"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTurnOff",
+      "value": "Turn Off {style}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditorGenerate",
       "value": "Generate"
     },
@@ -16345,7 +16385,7 @@
     {
       "_": "types.LangPackString",
       "key": "SettingsExperimentalAbout",
-      "value": "Warning! Those are experimental settings. Some may not work. Others may break the app. Any of them may disappear in the next version without a trace. Use at your own risk."
+      "value": "Warning! These are experimental settings. Some may not work. Others may break the app. Any of them may disappear in the next version without a trace. Use at your own risk."
     },
     {
       "_": "types.LangPackString",
@@ -16816,6 +16856,11 @@
       "_": "types.LangPackString",
       "key": "ShareWith",
       "value": "Share with"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShareYouLocationUnable",
+      "value": "App was unable to determine your current location"
     },
     {
       "_": "types.LangPackString",
@@ -18006,6 +18051,57 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryAdd",
+      "value": "Add Story"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAlbumsAll",
+      "value": "All Stories"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryAlbumsCount",
+      "one_value": "{count} Album",
+      "other_value": "{count} Albums"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAllowScreenshots",
+      "value": "Allow Screenshots"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistCount",
+      "value": "{link} will never see your stories."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmpty",
+      "value": "{link} who will never see your stories."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmptyLink",
+      "value": "Select people"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistTitle",
+      "value": "Hide My Stories From"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBoostsRequired",
+      "value": "This channel needs more boosts to post stories."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCanceledMaybePosted",
+      "value": "The canceled story may have been posted. Check your stories."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryCloseFriendsHint",
       "value": "You are seeing this story because **{user}** added you to their list of Close Friends"
     },
@@ -18021,8 +18117,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryDeleteDraft",
+      "value": "Delete Draft"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftFailed",
+      "value": "Could not save the draft."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftLost",
+      "value": "The draft media could not be loaded."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftSaved",
+      "value": "Draft saved"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDrafts",
+      "value": "Drafts"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsEmpty",
+      "value": "No drafts yet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsMenu",
+      "value": "Story Drafts"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdit",
+      "value": "Edit Story"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditLoadFailed",
+      "value": "Couldn't load the story to edit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditPrivacy",
+      "value": "Edit Privacy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdited",
+      "value": "Story updated."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEntitiesPremium",
+      "value": "Only Telegram Premium subscribers can use formatting in story captions."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryExpiredSubtitle",
       "value": "This story has expired"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryFrameHint",
+      "value": "Drag the media to move it. Pinch or scroll with Ctrl to zoom."
     },
     {
       "_": "types.LangPackString",
@@ -18036,14 +18197,57 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryInvalidFile",
+      "value": "Sorry, no valid files found."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryKeep",
       "value": "Post to My Profile"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepChannel",
+      "value": "Post to Channel Page"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryKeepChannelInfo",
+      "one_value": "Keep this story on the channel page even after it expires in {count} hour.",
+      "other_value": "Keep this story on the channel page even after it expires in {count} hours."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepDraft",
+      "value": "Keep Draft"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepGroup",
+      "value": "Post to Group Page"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryKeepGroupInfo",
+      "one_value": "Keep this story on the group page even after it expires in {count} hour.",
+      "other_value": "Keep this story on the group page even after it expires in {count} hours."
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "StoryKeepInfo",
       "one_value": "Keep this story on your profile even after it expires in {count} hour. Privacy settings will apply.",
       "other_value": "Keep this story on your profile even after it expires in {count} hours. Privacy settings will apply."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryLinkLimit",
+      "one_value": "You can add up to {count} link to a story.",
+      "other_value": "You can add up to {count} links to a story."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLinkPremium",
+      "value": "Links in stories are available with **Telegram Premium**."
     },
     {
       "_": "types.LangPackString",
@@ -18069,6 +18273,31 @@
       "_": "types.LangPackString",
       "key": "StoryListSavedEmptyStateTitle",
       "value": "No posted stories"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "A live story is already being streamed."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMaybePosted",
+      "value": "The story may have been posted. Check your stories."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenProceed",
+      "value": "Proceed Anyway"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenText",
+      "value": "The privacy settings of your story will prevent some users you tagged ({users}) from viewing it."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenTitle",
+      "value": "Privacy Restrictions"
     },
     {
       "_": "types.LangPackString",
@@ -18117,8 +18346,79 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryMusicLoadFailed",
+      "value": "Couldn't load the music. Please try again."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMusicUnsupported",
+      "value": "Your browser can't add music."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbum",
+      "value": "New Album"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumCreate",
+      "value": "Create"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumPlaceholder",
+      "value": "Title"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumText",
+      "value": "Choose a name for your album and start adding your stories there."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumTitle",
+      "value": "Create a New Album"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewTitle",
+      "value": "New Story"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNotFound",
       "value": "This story is no longer available"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPeriodHint",
+      "value": "Choose how long the story will be visible."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryPeriodPremium",
+      "one_value": "Subscribe to **Telegram Premium** to make your stories disappear after {count} hour.",
+      "other_value": "Subscribe to **Telegram Premium** to make your stories disappear after {count} hours."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPost",
+      "value": "Post Story"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPostAs",
+      "value": "Post story as"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPosted",
+      "value": "Story posted."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPreparingVideo",
+      "value": "Preparing video..."
     },
     {
       "_": "types.LangPackString",
@@ -18144,6 +18444,11 @@
       "_": "types.LangPackString",
       "key": "StoryPrivacyButtonSave",
       "value": "Save Settings"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPrivacyHeader",
+      "value": "Who can view your story"
     },
     {
       "_": "types.LangPackString",
@@ -18198,9 +18503,30 @@
       "value": "Send reaction as a private message"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryReactionsLimit",
+      "one_value": "You can add up to {count} reaction to a story.",
+      "other_value": "You can add up to {count} reactions to a story."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryReactionsLimitPremium",
+      "value": "Subscribe to **Telegram Premium** to add more reactions to a story."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryRepliesLockedButton",
       "value": "Unlock"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepost",
+      "value": "Repost Story"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepostToStory",
+      "value": "Repost to Story"
     },
     {
       "_": "types.LangPackString",
@@ -18214,8 +18540,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StorySaveDraft",
+      "value": "Save Draft"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFile",
+      "value": "Save to File"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileDone",
+      "value": "Story saved to file."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileFailed",
+      "value": "Failed to save story."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StorySelectedContactsHint",
       "value": "Only some contacts **{user}** selected can view this story."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryShareFailed",
+      "value": "Couldn't load media to share."
     },
     {
       "_": "types.LangPackString",
@@ -18279,6 +18630,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryUploadFailed",
+      "value": "Failed to upload the story."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadFailedWithReason",
+      "value": "Failed to upload the story. ({error})"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadRetry",
+      "value": "Try Again"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVideoUnsupported",
+      "value": "Your browser can't process video."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "No views found"
     },
@@ -18286,6 +18657,56 @@
       "_": "types.LangPackString",
       "key": "StoryViewListNotFullyRecorded",
       "value": "Information about the other viewers wasn’t recorded."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVolumeUnsupported",
+      "value": "Your browser can't change the video volume."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWeatherFailed",
+      "value": "Could not load weather."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetChangeReaction",
+      "value": "Change Reaction"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetFlip",
+      "value": "Flip"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLink",
+      "value": "Link"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLinkPlaceholder",
+      "value": "Enter a link"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetOpaque",
+      "value": "Opaque"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetReaction",
+      "value": "Reaction"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetSemiTransparent",
+      "value": "Semi-Transparent"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetWeather",
+      "value": "Weather"
     },
     {
       "_": "types.LangPackString",
@@ -20059,6 +20480,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletCollectibleOnCard",
+      "value": "On Card"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletCollectibleOnSale",
       "value": "This collectible is up for sale. Take it off sale to transfer it."
     },
@@ -20522,6 +20948,81 @@
       "_": "types.LangPackString",
       "key": "WalletFeatureVerifiedTitle",
       "value": "Blockchain Verified"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftBoughtFor",
+      "value": "Bought for {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAccepted",
+      "value": "Offer accepted"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAcceptedFor",
+      "value": "Offer accepted for {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferCancelled",
+      "value": "Offer cancelled"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferDeclined",
+      "value": "Offer declined"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferExpired",
+      "value": "Offer expired"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferSent",
+      "value": "Offer sent"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPriceChanged",
+      "value": "Price changed"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPurchased",
+      "value": "Purchased"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSale",
+      "value": "Put on sale"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSaleFor",
+      "value": "Put on sale for {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRemovedFromSale",
+      "value": "Removed from sale"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRepriced",
+      "value": "Repriced from {from} to {to}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSold",
+      "value": "Sold"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSoldFor",
+      "value": "Sold for {amount}"
     },
     {
       "_": "types.LangPackString",
@@ -21458,5 +21959,5 @@
       "value": "Your Name"
     }
   ],
-  "version": 400432
+  "version": 412391
 }

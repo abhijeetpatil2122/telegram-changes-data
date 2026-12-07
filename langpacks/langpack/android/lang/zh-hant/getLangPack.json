@@ -11785,6 +11785,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddedToChatsToast",
+      "value": "頻道已加入至「**聊天室**」。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAddedToNews",
       "value": "已新增至新聞"
     },
@@ -11792,6 +11797,11 @@
       "_": "types.LangPackString",
       "key": "ChannelAddedToNewsBulletin",
       "value": "「**%1$s**」已新增至「**新聞**」。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelAddedToNewsToast",
+      "value": "頻道已加入至「**新聞**」。"
     },
     {
       "_": "types.LangPackString",
@@ -12870,8 +12880,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelRemovedFromChatsToast",
+      "value": "頻道已從「**聊天室**」中移除。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelRemovedFromNewsBulletin",
       "value": "已從「**新聞**」中移除「**%1$s**」。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemovedFromNewsToast",
+      "value": "頻道已從「**新聞**」中移除。"
     },
     {
       "_": "types.LangPackString",
@@ -32810,6 +32830,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsHiddenChannelsLimit",
+      "value": "您最多可隱藏 1000 個頻道。請在「新聞設定」中取消隱藏部分頻道，以便隱藏其他頻道。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsInteresting",
       "value": "很有意思"
     },
@@ -32855,6 +32880,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsPinchInHint",
+      "value": "捏合以摺叠清單"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsPinchOutHint",
+      "value": "雙指向外拉伸以展開清單"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsReloadFeed",
       "value": "重新載入動態"
     },
@@ -32865,8 +32900,183 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsSettings",
+      "value": "新聞設定"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFolders",
+      "value": "資料夾中的頻道"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFoldersInfo",
+      "value": "選擇要在「新聞」中查看其中頻道的資料夾。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHidden",
+      "value": "隱藏頻道"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenEmpty",
+      "value": "沒有隱藏頻道"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenInfo",
+      "value": "您標示為「不感興趣」的頻道。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchive",
+      "value": "包含已封存的頻道"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchiveInfo",
+      "value": "顯示來自您已封存的頻道的貼文。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterests",
+      "value": "興趣"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterestsInfo",
+      "value": "這些主題的貼文會出現在「為您精選」中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSaved",
+      "value": "已儲存設定"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSavedText",
+      "value": "您隨時可在此處進行變更。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsShowInNews",
+      "value": "取消隱藏"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSources",
+      "value": "來源"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslatePosts",
+      "value": "翻譯貼文"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslateTo",
+      "value": "將貼文翻譯為"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslation",
+      "value": "翻譯"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsUnhidden",
+      "value": "**%1$s** 將再次出現在「為您精選」中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsShowTranslation",
+      "value": "顯示翻譯"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "NewsSourcesArchive",
+      "other_value": "是否在此處包含 %1$d 個已封存的頻道？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesFolders",
+      "value": "顯示來自以下資料夾的頻道："
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesFoldersSave",
+      "value": "儲存"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesNo",
+      "value": "否"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesYes",
+      "value": "是"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsTitle",
       "value": "新聞"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateMore",
+      "value": "更多"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateNotNow",
+      "value": "現在不要"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatePrompt",
+      "value": "將其他語言的貼文翻譯為%1$s？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSave",
+      "value": "儲存"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSkip",
+      "value": "不翻譯此語言的貼文："
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateYes",
+      "value": "翻譯"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslated",
+      "value": "已翻譯。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatedFrom",
+      "value": "翻譯自%1$s。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatedFromOther",
+      "value": "翻譯自%1$s。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslating",
+      "value": "正在翻譯…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatingShort",
+      "value": "正在翻譯"
     },
     {
       "_": "types.LangPackString",
@@ -47965,6 +48175,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphs",
+      "value": "分成段落"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphsInfo",
+      "value": "將超過 300 個字元的文字轉錄內容分割為段落，以便閱讀。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextPlateTitle",
       "value": "語音輸入"
     },
@@ -61094,5 +61314,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 62620198
+  "version": 62716653
 }

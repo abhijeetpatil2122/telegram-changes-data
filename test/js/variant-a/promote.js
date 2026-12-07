@@ -973,7 +973,6 @@ var NewAd = {
   },
   updateCpmRecommendation: function($form, response) {
     $form.data('cpmRecommendationResponse', response);
-    $form.data('cpmRecommendationResponseSignature', $form.data('cpmRecommendationSignature'));
     var $hint = $form.find('.js-cpm-recommendation');
     if (!response || !response.currency_factor || !response.low || !response.recommended || !response.high) {
       $hint.empty().removeAttr('title');
@@ -1002,6 +1001,7 @@ var NewAd = {
     if (Aj.state.cpmRecommendationEnabled === false ||
         (['channels', 'users'].indexOf(target_type) === -1 && !Aj.state.adId)) {
       $form.data('cpmRecommendationSignature', false);
+      $form.data('cpmRecommendationResponseSignature', false);
       NewAd.updateCpmRecommendation($form, false);
       return;
     }
@@ -1044,6 +1044,7 @@ var NewAd = {
     $form.data('cpmRecommendationSignature', request_signature);
     Aj.apiRequest('getAdCpmRecommendation', params, function(result) {
       if ($form.data('cpmRecommendationSignature') === request_signature) {
+        $form.data('cpmRecommendationResponseSignature', request_signature);
         NewAd.updateCpmRecommendation($form, result);
       }
     });

@@ -565,6 +565,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CouldNotReadFile",
+      "value": "No se pudo leer %1$@, por lo que no fue enviado."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.CouldNotSaveFile",
       "value": "No se pudo guardar %1$@."
     },
@@ -581,7 +586,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.DictatorUnavailable",
-      "value": "Dictado no se está ejecutando. Ábrelo en este Mac y reinténtalo."
+      "value": "Dictator no se está ejecutando. Ábrelo en este Mac y reinténtalo."
     },
     {
       "_": "types.LangPackString",
@@ -684,7 +689,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.OpenDictator",
-      "value": "Abrir Dictado"
+      "value": "Abrir Dictator"
     },
     {
       "_": "types.LangPackString",
@@ -1024,6 +1029,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.ClearChatConfirmation",
+      "value": "¿Quieres eliminar todos los mensajes en este chat y la memoria del agente sobre él?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Chats.NewChat",
       "value": "Nuevo chat"
     },
@@ -1070,7 +1080,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.ConnectController.AIAssistant",
-      "value": "Dictado"
+      "value": "Dictator"
     },
     {
       "_": "types.LangPackString",
@@ -1100,12 +1110,12 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.ConnectController.ConnectAIAssistant",
-      "value": "Conectar Dictado"
+      "value": "Conectar Dictator"
     },
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.ConnectController.ConnectionInfo",
-      "value": "Dictado, de este Mac, quiere conectarse a Telegram. Tu asistente se ejecuta en una máquina virtual privada y tiene su propio chat en la parte superior."
+      "value": "Dictator, de este Mac, quiere conectarse a Telegram. Tu asistente se ejecuta en una máquina virtual privada y tiene su propio chat en la parte superior."
     },
     {
       "_": "types.LangPackString",
@@ -1140,7 +1150,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.ConnectController.VoicePluginInfo",
-      "value": "Envía mensajes de voz una vez que el plugin Whisper esté instalado en Dictado."
+      "value": "Envía mensajes de voz una vez que el plugin Whisper esté instalado en Dictator."
     },
     {
       "_": "types.LangPackString",
@@ -1315,6 +1325,21 @@
       "value": "[La llamada de Telegram con el usuario “%1$@” terminó. Su transcripción en vivo:\n%2$@\n]"
     },
     {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.ListeningFailed",
+      "value": "🎙 No se pudo escuchar a **%1$@**: %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.NothingSaidYet",
+      "value": "(aún no se dijo nada)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.NothingWasSaid",
+      "value": "(no se dijo nada)"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "AIAssistant.LiveTranscript.SkippedSeconds",
       "one_value": "La transcripción en vivo omitió %1$d s de la llamada grabada mientras Telegram estaba bloqueado.",
@@ -1342,6 +1367,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.TranscribingInFromNowOn",
+      "value": "Transcribiendo en %1$@ a partir de ahora."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.TranscriptDetached",
+      "value": "Listo: ya no uso la transcripción de la llamada."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.LiveTranscript.UnsupportedMacOS",
       "value": "Las transcripciones en vivo requieren macOS 14.2 o posterior."
     },
@@ -1354,6 +1389,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.Lockdown.ChipTitle",
       "value": "Modo hermético"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.Explanation",
+      "value": "El asistente sólo lee. Todo lo que quiera cambiar te lo pregunta primero, no puede pulsar botones en Telegram, los eventos de Telegram no inician agentes y sus respuestas se muestran como texto sin formato: sin widgets, sin imágenes de la web y los enlaces muestran su sitio. Desactiva el modo hermético en Ajustes → Privacidad y seguridad."
     },
     {
       "_": "types.LangPackString",
@@ -1428,6 +1468,12 @@
       "value": "Pegado"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PastedText.ThousandsCharactersCount",
+      "one_value": "~%1$@K carácter",
+      "other_value": "~%1$@K caracteres"
+    },
+    {
       "_": "types.LangPackString",
       "key": "AIAssistant.Plan.ChangePlanPrefix",
       "value": "Cambia este plan:"
@@ -1443,6 +1489,11 @@
       "value": " · aprobado"
     },
     {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PlanWidget.NothingChangesUntilYouRunIt",
+      "value": " · nada cambia hasta que lo ejecutas"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "AIAssistant.PlanWidget.Steps",
       "one_value": "%1$d paso",
@@ -1455,6 +1506,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AgentAccessInfo",
+      "value": "Limita qué puede cambiar cada agente y qué carpetas puede ver. Los agentes nunca ven chats fuera de las carpetas, ni siquiera al buscar."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SafetyController.Agents",
       "value": "AGENTES"
     },
@@ -1462,6 +1518,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SafetyController.AllChats",
       "value": "Todos los chats"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AskBeforeChangesInfo",
+      "value": "Lee libremente y te pregunta antes de enviar, editar o eliminar cualquier cosa."
     },
     {
       "_": "types.LangPackString",
@@ -1516,13 +1577,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.SelectFoldersInfo",
+      "value": "Elige una o más carpetas para mantener este agente dentro de ellas. Los chats secretos nunca están disponibles para los agentes."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Service.ChooseModel",
       "value": "Elige un modelo"
     },
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.Service.ChooseModelStatus",
-      "value": "elige un modelo en Dictado"
+      "value": "elige un modelo en Dictator"
     },
     {
       "_": "types.LangPackString",
@@ -1552,7 +1618,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.Service.NotRunning",
-      "value": "Dictado no se está ejecutando"
+      "value": "Dictator no se está ejecutando"
     },
     {
       "_": "types.LangPackString",
@@ -1616,6 +1682,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AgentAccessInfo",
+      "value": "Elige qué puede cambiar y ver cada agente. Todo lo que hicieron en Telegram aparece en Dictator, en su página de Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.AssistantRunning",
       "value": "Tu asistente se está ejecutando en una máquina virtual privada en este Mac."
     },
@@ -1642,22 +1713,27 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.ConnectDictator",
-      "value": "Conectar Dictado"
+      "value": "Conectar Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.ConnectDictatorInfo",
+      "value": "Pulsa Conectar en Dictator para vincularlo a esta cuenta de Telegram."
     },
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.Dictator",
-      "value": "Dictado"
+      "value": "Dictator"
     },
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.DictatorNotInstalled",
-      "value": "Dictado no está instalado en este Mac."
+      "value": "Dictator no está instalado en este Mac."
     },
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.DictatorUnavailable",
-      "value": "Dictado no responde. Revisa si se está ejecutando."
+      "value": "Dictator no responde. Revisa si se está ejecutando."
     },
     {
       "_": "types.LangPackString",
@@ -1671,8 +1747,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.DisconnectConfirmation",
+      "value": "Telegram dejará de comunicarse con Dictator y el chat del asistente se eliminará de tu lista de chats."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.DisconnectInfo",
+      "value": "Al desconectarte se elimina el chat del asistente. Dictator conserva tu clave hasta que la elimines allí."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.InstallWhisperInfo",
-      "value": "Instala el plugin Whisper en Dictado → Plugins para enviar mensajes de voz."
+      "value": "Instala el plugin Whisper en Dictator → Plugins para enviar mensajes de voz."
     },
     {
       "_": "types.LangPackString",
@@ -1712,12 +1798,12 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.OpenDictator",
-      "value": "Abrir Dictado"
+      "value": "Abrir Dictator"
     },
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.OpenDictatorInfo",
-      "value": "Abre Dictado en este Mac para usar tu asistente."
+      "value": "Abre Dictator en este Mac para usar tu asistente."
     },
     {
       "_": "types.LangPackString",
@@ -1767,7 +1853,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SetupStage.AgentStoppedInfo",
-      "value": "Inícialo en Dictado para continuar."
+      "value": "Inícialo en Dictator para continuar."
     },
     {
       "_": "types.LangPackString",
@@ -1792,7 +1878,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SetupStage.ConnectDictator",
-      "value": "Conectar Dictado"
+      "value": "Conectar Dictator"
     },
     {
       "_": "types.LangPackString",
@@ -1837,12 +1923,12 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SetupStage.NotRunning",
-      "value": "Dictado no se está ejecutando"
+      "value": "Dictator no se está ejecutando"
     },
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SetupStage.OpenDictator",
-      "value": "Abrir Dictado"
+      "value": "Abrir Dictator"
     },
     {
       "_": "types.LangPackString",
@@ -1872,7 +1958,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.SetupStage.Unreachable",
-      "value": "No se pudo contactar con Dictado"
+      "value": "No se pudo contactar con Dictator"
     },
     {
       "_": "types.LangPackString",
@@ -1997,6 +2083,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallRecordingInfo",
+      "value": "Graba tus llamadas y llamadas grupales en este Mac, las transcribe con Whisper etiquetadas por hablante y envía la transcripción aquí cuando finaliza la llamada. Úsalo sólo cuando todos los participantes de la llamada estén de acuerdo con ser grabados."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Chats",
       "value": "Chats"
     },
@@ -2037,6 +2128,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteGroupInfo",
+      "value": "¿Quieres eliminar “%1$@”, su chat y la memoria de los miembros sobre él? Los agentes se quedan."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.DeleteGroupTitle",
       "value": "Eliminar grupo"
     },
@@ -2054,6 +2150,12 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.DeleteProject",
       "value": "Eliminar proyecto"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.SidebarController.DeleteRecentsInfo",
+      "one_value": "¿Quieres eliminar %1$d chat reciente y la memoria que el agente tiene de él?",
+      "other_value": "¿Quieres eliminar %1$d chats recientes y la memoria que el agente tiene de ellos?"
     },
     {
       "_": "types.LangPackString",
@@ -2285,6 +2387,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.TranslatorInstructions",
+      "value": "Traduce cada mensaje que envíe el usuario. Al inglés si están en otro idioma; de lo contrario, al último idioma que el usuario haya pedido traducir. Mantén el tono, el formato y los nombres. Responde únicamente con la traducción."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.TranslatorSummary",
       "value": "Traduce todo lo que envías."
     },
@@ -2356,12 +2463,12 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.StatusWidget.DictatorNotRunning",
-      "value": "Dictado no se está ejecutando"
+      "value": "Dictator no se está ejecutando"
     },
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.StatusWidget.DictatorWasNotRunning",
-      "value": "Dictado no se estaba ejecutando"
+      "value": "Dictator no se estaba ejecutando"
     },
     {
       "_": "types.LangPackString",
@@ -2381,7 +2488,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.StatusWidget.OpeningDictator",
-      "value": "Abrir Dictado"
+      "value": "Abrir Dictator"
     },
     {
       "_": "types.LangPackString",
@@ -2748,14 +2855,155 @@
       "value": "Añadir chat"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIRoutine.EditorController.ChatCount",
+      "one_value": "%1$d chat",
+      "other_value": "%1$d chats"
+    },
+    {
       "_": "types.LangPackString",
       "key": "AIRoutine.EditorController.DeleteHook",
       "value": "Eliminar gancho"
     },
     {
       "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.DeleteRoutine",
+      "value": "Eliminar rutina"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.Done",
+      "value": "Listo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.EveryChat",
+      "value": "Cada chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.EveryDay",
+      "value": "Cada día"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIRoutine.EditorController.EveryDays",
+      "one_value": "Cada %1$d día",
+      "other_value": "Cada %1$d días"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.EveryHour",
+      "value": "Cada hora"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIRoutine.EditorController.EveryHours",
+      "one_value": "Cada %1$d hora",
+      "other_value": "Cada %1$d horas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.EveryMinute",
+      "value": "Cada minuto"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIRoutine.EditorController.EveryMinutes",
+      "one_value": "Cada %1$d minuto",
+      "other_value": "Cada %1$d minutos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.EveryWeek",
+      "value": "Cada semana"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIRoutine.EditorController.EveryWeeks",
+      "one_value": "Cada %1$d semana",
+      "other_value": "Cada %1$d semanas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.InChat",
+      "value": " en %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.InPrivateChat",
+      "value": " en un chat privado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.Instructions",
+      "value": "INSTRUCCIONES"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.Prompt",
+      "value": "PROMPT"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.RoutineName",
+      "value": "Nombre de la rutina"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.Save",
+      "value": "Guardar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.Saving",
+      "value": "Guardando…"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIRoutine.EditorController.SingleChat",
+      "one_value": "%1$d chat",
+      "other_value": "%1$d chats"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.Title",
+      "value": "TÍTULO"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRoutine.EditorController.TwoChats",
+      "value": "%1$@ y %2$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIRoutine.EditorController.WhenYouPostAStory",
       "value": "Cuando publicas una historia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.AddStep",
+      "value": "Añadir paso"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ConfirmFirst",
+      "value": "Confirmar primero"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.Continue",
+      "value": "Continuar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.DeleteShortcut",
+      "value": "Eliminar atajo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.EditShortcut",
+      "value": "Editar atajo"
     },
     {
       "_": "types.LangPackString",
@@ -2771,6 +3019,36 @@
       "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.NewShortcut",
       "value": "Nuevo atajo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.Save",
+      "value": "Guardar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.SendToTheChat",
+      "value": "Enviar al chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ShowInAllChats",
+      "value": "Mostrar en todos los chats"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.Steps",
+      "value": "Pasos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.WriteWithAI",
+      "value": "Escribir con IA"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.WritingSteps",
+      "value": "Escribiendo pasos…"
     },
     {
       "_": "types.LangPackString",
@@ -3504,7 +3782,7 @@
     {
       "_": "types.LangPackString",
       "key": "AccountViewController.Dictator",
-      "value": "Dictado"
+      "value": "Dictator"
     },
     {
       "_": "types.LangPackString",
@@ -4867,6 +5145,16 @@
       "_": "types.LangPackString",
       "key": "AppearanceSettings.ColorTheme.mojave",
       "value": "Oscuro Mojave"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceSettings.ColorTheme.monochrome",
+      "value": "Monocromo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceSettings.ColorTheme.monochromeDark",
+      "value": "Monocromo"
     },
     {
       "_": "types.LangPackString",
@@ -6844,6 +7132,11 @@
       "_": "types.LangPackString",
       "key": "BusinessActions.DeleteAQuickReply",
       "value": "¿Eliminar una respuesta rápida?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BusinessActions.QuickReplySendFailed",
+      "value": "La respuesta rápida no fue enviada."
     },
     {
       "_": "types.LangPackString",
@@ -17472,8 +17765,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "ChatListUI.HooksInstall.DictatorQuitUnexpectedly",
-      "one_value": "Dictado se detuvo",
-      "other_value": "Dictado se detuvo %1$d veces"
+      "one_value": "Dictator se detuvo",
+      "other_value": "Dictator se detuvo %1$d veces"
     },
     {
       "_": "types.LangPackString",
@@ -21381,22 +21674,22 @@
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.Dictator",
-      "value": "Dictado"
+      "value": "Dictator"
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.DictatorIsInstalled",
-      "value": "Dictado %1$@ está instalado."
+      "value": "Dictator %1$@ está instalado."
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.DictatorIsUpToDate",
-      "value": "Dictado está actualizado."
+      "value": "Dictator está actualizado."
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.DictatorWasMovedToTheTrash",
-      "value": "Dictado fue trasladado a la papelera."
+      "value": "Dictator fue trasladado a la papelera."
     },
     {
       "_": "types.LangPackString",
@@ -21406,12 +21699,12 @@
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.InstallDictator",
-      "value": "Instalar Dictado"
+      "value": "Instalar Dictator"
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.InstallInfo",
-      "value": "Descarga la última versión de Dictado desde su canal de actualizaciones, comprueba que Telegram la haya firmado y la guarda en “Aplicaciones”."
+      "value": "Descarga la última versión de Dictator desde su canal de actualizaciones, comprueba que Telegram la haya firmado y la guarda en “Aplicaciones”."
     },
     {
       "_": "types.LangPackString",
@@ -21436,12 +21729,12 @@
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.OpenDictator",
-      "value": "Abrir Dictado"
+      "value": "Abrir Dictator"
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.QuittingDictator",
-      "value": "Saliendo de Dictado…"
+      "value": "Saliendo de Dictator…"
     },
     {
       "_": "types.LangPackString",
@@ -21456,22 +21749,22 @@
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.UninstallConfirmationInfo",
-      "value": "Dictado se cerrará y trasladará a la papelera. Sus datos y su máquina virtual permanecen en este Mac."
+      "value": "Dictator se cerrará y trasladará a la papelera. Sus datos y su máquina virtual permanecen en este Mac."
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.UninstallConfirmationTitle",
-      "value": "¿Desinstalar Dictado?"
+      "value": "¿Desinstalar Dictator?"
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.UninstallDictator",
-      "value": "Desinstalar Dictado"
+      "value": "Desinstalar Dictator"
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Controller.UninstallInfo",
-      "value": "Dictado se trasladará a la papelera. Sus datos y máquina virtual permanecen en este Mac, así que al reinstalarlo continuarás donde la dejaste."
+      "value": "Dictator se trasladará a la papelera. Sus datos y máquina virtual permanecen en este Mac, así que al reinstalarlo continuarás donde la dejaste."
     },
     {
       "_": "types.LangPackString",
@@ -21496,27 +21789,27 @@
     {
       "_": "types.LangPackString",
       "key": "Dictator.Install.DictatorCouldNotBePutInApplications",
-      "value": "Dictado no se pudo guardar en Aplicaciones: %1$@"
+      "value": "Dictator no se pudo guardar en Aplicaciones: %1$@"
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Installer.DictatorCouldNotBeDownloaded",
-      "value": "Dictado no se pudo descargar."
+      "value": "Dictator no se pudo descargar."
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Installer.DictatorCouldNotBeMovedToTheTrash",
-      "value": "Dictado no se pudo trasladar a la papelera: %1$@"
+      "value": "Dictator no se pudo trasladar a la papelera: %1$@"
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Installer.DictatorCouldNotBeMovedToTheTrashIn",
-      "value": "Dictado no se pudo trasladar a la papelera a tiempo."
+      "value": "Dictator no se pudo trasladar a la papelera a tiempo."
     },
     {
       "_": "types.LangPackString",
       "key": "Dictator.Installer.DictatorIsNotInstalled",
-      "value": "Dictado no está instalado."
+      "value": "Dictator no está instalado."
     },
     {
       "_": "types.LangPackString",
@@ -28761,7 +29054,7 @@
     {
       "_": "types.LangPackString",
       "key": "LocalAgent.ActionService.TelegramCanTCheckForDictatorUpdatesRightNow",
-      "value": "Telegram no puede buscar actualizaciones de Dictado en este momento."
+      "value": "Telegram no puede buscar actualizaciones de Dictator en este momento."
     },
     {
       "_": "types.LangPackString",
@@ -28851,7 +29144,7 @@
     {
       "_": "types.LangPackString",
       "key": "LocalAgent.Client.LocalAgentIsNotRunningOpenDictatorOn",
-      "value": "El agente local no está funcionando. Abre Dictado en esta Mac e inicia el agente."
+      "value": "El agente local no está funcionando. Abre Dictator en este Mac e inicia el agente."
     },
     {
       "_": "types.LangPackString",
@@ -32429,10 +32722,15 @@
       "value": "Marcar todo como leído"
     },
     {
+      "_": "types.LangPackString",
+      "key": "News.Controller.MoreSimilar",
+      "value": "Más posts como este en Para ti."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "News.Controller.NewCount",
-      "one_value": "%1$d noticia",
-      "other_value": "%1$d noticias"
+      "one_value": "%1$d nuevo",
+      "other_value": "%1$d nuevos"
     },
     {
       "_": "types.LangPackString",
@@ -59426,5 +59724,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 2527214
+  "version": 2527216
 }

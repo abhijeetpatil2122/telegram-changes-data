@@ -963,6 +963,9 @@ var NewAd = {
     if (!response || !response.currency_factor || !response.recommended) {
       return false;
     }
+    if ($form.data('cpmRecommendationResponseSignature') !== $form.data('cpmRecommendationSignature')) {
+      return false;
+    }
     var $cpmField = $form.field('cpm');
     $cpmField.value(Ads.wrapAmount(response.recommended / response.currency_factor, true, true)).trigger('change');
     NewAd.saveDraftAuto(true);
@@ -970,6 +973,7 @@ var NewAd = {
   },
   updateCpmRecommendation: function($form, response) {
     $form.data('cpmRecommendationResponse', response);
+    $form.data('cpmRecommendationResponseSignature', $form.data('cpmRecommendationSignature'));
     var $hint = $form.find('.js-cpm-recommendation');
     if (!response || !response.currency_factor || !response.low || !response.recommended || !response.high) {
       $hint.empty().removeAttr('title');

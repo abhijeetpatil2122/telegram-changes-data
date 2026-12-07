@@ -986,7 +986,7 @@ var NewAd = {
   cpmRecommendationCheck: function($form) {
     var target_type = $form.field('target_type').value();
     if (Aj.state.cpmRecommendationEnabled === false ||
-        (target_type !== 'channels' && !Aj.state.adId)) {
+        (['channels', 'users'].indexOf(target_type) === -1 && !Aj.state.adId)) {
       $form.data('cpmRecommendationSignature', false);
       NewAd.updateCpmRecommendation($form, false);
       return;
@@ -1003,7 +1003,19 @@ var NewAd = {
     if ($form.field('picture').prop('checked')) {
       params.picture = 1;
     }
-    var supported_fields = ['langs', 'topics', 'exclude_topics', 'channels', 'exclude_channels'];
+    if (target_type === 'users') {
+      params.placement = $form.field('placement').value();
+      params.device = $form.field('device').value();
+      var user_flags = ['intersect_topics', 'exclude_politic', 'only_politic', 'exclude_crypto', 'only_crypto'];
+      for (var i = 0; i < user_flags.length; i++) {
+        if ($form.field(user_flags[i]).prop('checked')) {
+          params[user_flags[i]] = 1;
+        }
+      }
+    }
+    var supported_fields = ['langs', 'topics', 'exclude_topics', 'channels', 'exclude_channels',
+      'countries', 'locations', 'user_langs', 'user_topics', 'exclude_user_topics',
+      'user_channels', 'exclude_user_channels', 'audiences', 'exclude_audiences'];
     if (Aj.state.selectList) {
       for (var i = 0; i < Aj.state.selectList.length; i++) {
         var selectData = Aj.state.selectList[i];

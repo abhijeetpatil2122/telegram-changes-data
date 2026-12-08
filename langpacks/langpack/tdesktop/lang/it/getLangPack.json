@@ -4146,6 +4146,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off",
+      "value": "Riscrittura automatica NO"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off_about",
+      "value": "Clic destro per attivare."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_turn_off",
+      "value": "Disattiva riscrittura"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_before",
       "value": "Prima"
     },
@@ -4161,6 +4176,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_about",
+      "value": "Ogni messaggio che invierai in questa chat sarà riscritto in base a queste impostazioni."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_chat_style_option",
       "value": "{style}, {option}"
     },
@@ -4173,6 +4193,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_chat_style_title",
       "value": "Usa sempre in questa chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_tone_language",
+      "value": "{tone} {language}"
     },
     {
       "_": "types.LangPackString",
@@ -4253,6 +4278,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_result",
       "value": "Risultato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_rewrite_with_ai",
+      "value": "Riscrivi con IA"
     },
     {
       "_": "types.LangPackString",
@@ -8751,8 +8781,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_channel_added_to_chats_toast",
+      "value": "Canale aggiunto alle **Chat**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_channel_added_to_news",
       "value": "Aggiunto alle Notizie"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_added_to_news_toast",
+      "value": "Canale aggiunto alle **Notizie**."
     },
     {
       "_": "types.LangPackString",
@@ -9152,6 +9192,16 @@
       "_": "types.LangPackString",
       "key": "lng_channel_remove_from_news_sure",
       "value": "Rimuovendo questo canale privato dalle Notizie perderai l'accesso ai suoi post."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_chats_toast",
+      "value": "Canale rimosso dalle **Chat**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_news_toast",
+      "value": "Canale rimosso dalle **Notizie**."
     },
     {
       "_": "types.LangPackString",
@@ -18106,6 +18156,11 @@
       "_": "types.LangPackString",
       "key": "lng_gift_buy_onchain_gas",
       "value": "Gas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_network_fee",
+      "value": "Costo di rete"
     },
     {
       "_": "types.LangPackString",
@@ -27232,6 +27287,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels",
+      "value": "Canali nascosti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_about",
+      "value": "Canali che hai segnato come non interessanti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_unhide",
+      "value": "Mostra"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_hidden_fewer",
       "value": "Vedrai meno post come questo"
     },
@@ -27317,8 +27387,89 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_settings_archive",
+      "value": "Includi i canali archiviati"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_archive_about",
+      "value": "Mostra i post dai tuoi canali archiviati."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders",
+      "value": "Canali dalle cartelle"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders_about",
+      "value": "Seleziona le cartelle per vedere i loro canali in Notizie."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_interests_about",
+      "value": "I post su questi argomenti appaiono in Per te."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_saved",
+      "value": "**Impostazioni salvate**\nPuoi cambiarle qui in qualsiasi momento."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_title",
+      "value": "Impostazioni Notizie"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate",
+      "value": "Traduci i post"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_skip",
+      "value": "Non tradurre i post in"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_to",
+      "value": "Traduci i post in {language}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_news_sources_archive",
+      "one_value": "Includere qui {count} canale archiviato?",
+      "other_value": "Includere qui {count} canali archiviati?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_sources_folders",
+      "value": "Mostra i canali da queste cartelle:"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_title",
       "value": "Notizie"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer",
+      "value": "Tradurre in {language} i post in altre lingue?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated",
+      "value": "Tradotto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated_from",
+      "value": "Tradotto da: {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translating",
+      "value": "Traduco..."
     },
     {
       "_": "types.LangPackString",
@@ -31110,6 +31261,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_caption_formatting",
+      "value": "Link e formattazione"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_download",
       "value": "Scarica le storie"
     },
@@ -31125,8 +31281,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_longer_captions",
+      "value": "Didascalie più lunghe"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_order",
       "value": "Ordine prioritario"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_period",
+      "value": "Opzioni di scadenza"
     },
     {
       "_": "types.LangPackString",
@@ -37107,6 +37273,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers",
+      "value": "Cancella gli sticker recenti"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_close_sure",
       "value": "Vuoi davvero chiudere questa pagina? Non hai salvato le tue modifiche."
     },
@@ -37615,6 +37786,11 @@
       "_": "types.LangPackString",
       "key": "lng_settings_drop_area_subtitle",
       "value": "per impostarla come foto profilo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order",
+      "value": "Ordine dei set dinamico"
     },
     {
       "_": "types.LangPackString",
@@ -38675,8 +38851,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions",
+      "value": "Suggerisci sticker da emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_all",
+      "value": "Tutti i set"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_my",
+      "value": "I miei set"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_none",
+      "value": "Nessuno"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_stickers_emoji",
       "value": "Sticker ed emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_installed",
+      "value": "I miei set di sticker"
     },
     {
       "_": "types.LangPackString",
@@ -42277,6 +42478,16 @@
       "_": "types.LangPackString",
       "key": "lng_stories_no_views",
       "value": "Nessuna visualizzazione"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_add_post",
+      "value": "Aggiungi un post"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_archive_button",
+      "value": "Post archiviati"
     },
     {
       "_": "types.LangPackString",
@@ -47511,5 +47722,5 @@
       "other_value": "Hai pagato {count} stelle."
     }
   ],
-  "version": 6420401
+  "version": 6420445
 }

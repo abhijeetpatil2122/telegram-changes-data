@@ -60,8 +60,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.DidNotFinish",
+      "value": "Não terminou"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ActivityRuns.Done",
       "value": "Pronto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.Stopped",
+      "value": "Interrompido"
     },
     {
       "_": "types.LangPackString",
@@ -191,13 +201,233 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.History.ChecklistTitle",
+      "value": "**%1$@**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.ConversationCompacted",
+      "value": "Conversa compactada"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.History.Done",
       "value": "Pronto"
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.History.Location",
+      "value": "Localização"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.MessageFrom",
+      "value": "Mensagem de %1$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.History.MoreNames",
+      "one_value": "%1$@, %2$@ e mais %3$d",
+      "other_value": "%1$@, %2$@ e mais %3$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Photo",
+      "value": "Foto"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.History.StepsCount",
+      "one_value": " · %1$d etapa",
+      "other_value": " · %1$d etapas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Stopped",
+      "value": "Interrompido"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.StoppedWithError",
+      "value": "Interrompido com erro"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.ThreeNames",
+      "value": "%1$@, %2$@ e %3$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.TwoNames",
+      "value": "%1$@ e %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Video",
+      "value": "Vídeo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.VoiceMessage",
+      "value": "Mensagem de voz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Widget",
+      "value": "Widget"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Working",
+      "value": "Trabalhando…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PastedText.AccessibilityLabel",
+      "value": "Texto colado, "
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PastedText.CharactersCount",
+      "one_value": "~%1$d caractere",
+      "other_value": "~%1$d caracteres"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PastedText.LinesCount",
+      "one_value": "%1$d linha",
+      "other_value": "%1$d linhas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PastedText.Pasted",
+      "value": "Colado"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PastedText.ThousandsCharactersCount",
+      "one_value": "~%1$@K caracteres",
+      "other_value": "~%1$@K caracteres"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Plan.ChangePlanPrefix",
+      "value": "Alterar este plano:\n"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Plan.DefaultTitle",
+      "value": "Plano"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Plan.ExecutionRefusal",
+      "value": "Apenas planejamento: nada é alterado até o usuário pressionar Executar Plano. Coloque esta etapa no plano em vez de executá-la."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SafetyController.GeneralAssistant",
       "value": "Assistente Geral"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ChooseModel",
+      "value": "Escolher um Modelo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ChooseModelStatus",
+      "value": "escolha um modelo no Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Connecting",
+      "value": "Conectando"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ConnectingStatus",
+      "value": "conectando…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.InstallingPlugin",
+      "value": "instalando um plugin"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotConnected",
+      "value": "Não conectado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotConnectedStatus",
+      "value": "não conectado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotRunning",
+      "value": "O Dictator não está em execução"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Off",
+      "value": "Desativado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Offline",
+      "value": "Offline"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.OfflineStatus",
+      "value": "offline"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Online",
+      "value": "Online"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.OnlineStatus",
+      "value": "online"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SettingUp",
+      "value": "configurando"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SettingUpDetail",
+      "value": "configurando · %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SignInAgain",
+      "value": "Entrar Novamente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SignInAgainStatus",
+      "value": "entre no ChatGPT novamente no Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SomethingWentWrong",
+      "value": "algo deu errado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Stopped",
+      "value": "interrompido"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.WaitingForApproval",
+      "value": "aguardando aprovação"
     },
     {
       "_": "types.LangPackString",
@@ -211,8 +441,198 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.AgentStopped",
+      "value": "O agente está parado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.AgentStoppedInfo",
+      "value": "Inicie-o no Dictator para continuar conversando."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ApproveConnection",
+      "value": "Aprove a conexão"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ApproveConnectionInfo",
+      "value": "O Dictator está aguardando você permitir esta conta do Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.CheckModelAddress",
+      "value": "Confira o endereço de %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ChooseModel",
+      "value": "Escolha um modelo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ChooseModelAction",
+      "value": "Escolher Modelo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ChooseModelInfo",
+      "value": "Escolha o modelo de IA que seu assistente usa no Dictator para concluir a configuração."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.Connect",
+      "value": "Conectar"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SetupStage.ConnectDictator",
       "value": "Conectar Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ConnectInfo",
+      "value": "Conecte o Dictator ao Telegram para começar a conversar com seu assistente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.DetailProgress",
+      "value": "…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.FirstSetupInfo",
+      "value": "Isso leva alguns minutos na primeira vez."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.InstallingNamedPlugin",
+      "value": "Instalando %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.InstallingPlugin",
+      "value": "Instalando um plugin"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.InstallingPluginInfo",
+      "value": "O agente volta assim que for instalado."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.LoadModel",
+      "value": "Carregue um modelo em %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.LocalModel",
+      "value": "O modelo local"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ModelNotLoadedInfo",
+      "value": "%1$@ está em execução, mas não tem nenhum modelo carregado."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ModelNotRunning",
+      "value": "%1$@ não está em execução"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ModelUnavailable",
+      "value": "%1$@ não oferece este modelo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.NoModels",
+      "value": "%1$@ não lista nenhum modelo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.NotRunning",
+      "value": "O Dictator não está em execução"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.NotRunningInfo",
+      "value": "Seu assistente é executado no Dictator neste Mac. Abra-o para começar a conversar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.OpenDictator",
+      "value": "Abrir o Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SetUp",
+      "value": "Configurar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SetUpComputer",
+      "value": "Configure o computador do agente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SetUpComputerInfo",
+      "value": "Seu assistente é executado em uma máquina virtual própria. Configure-a no Dictator para começar a conversar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SettingUpComputer",
+      "value": "Configurando o computador do agente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SetupFailed",
+      "value": "A configuração não terminou"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SetupFailedInfo",
+      "value": "Abra o Dictator para ver o que deu errado."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SignIn",
+      "value": "Entrar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SignInAgain",
+      "value": "Entre no ChatGPT novamente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SignInAgainInfo",
+      "value": "O Dictator não está mais conectado ao ChatGPT, então seu assistente está pausado. Entre novamente no Dictator para continuar conversando."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.StartModelInfo",
+      "value": "Inicie %1$@ neste Mac e depois envie sua mensagem."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.StartingAgent",
+      "value": "Iniciando o agente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.StartingAgentInfo",
+      "value": "Isso costuma levar menos de um minuto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.Unreachable",
+      "value": "Erro ao contatar o Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.UnreachableInfo",
+      "value": "O Dictator está aberto, mas não responde. Abra-o para verificar o agente."
     },
     {
       "_": "types.LangPackString",
@@ -223,6 +643,86 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.DoneDuration",
       "value": "Pronto · %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarRows.Clear",
+      "value": "Limpar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarRows.NewChatIn",
+      "value": "Novo chat em %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.AgentAway",
+      "value": "O agente está ausente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.AgentBack",
+      "value": "O agente voltou"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.Answered",
+      "value": "Respondida"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.AnsweredInfo",
+      "value": "Sua mensagem salva foi respondida abaixo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.AnsweringInfo",
+      "value": "Sua mensagem salva está sendo respondida."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.AnsweringNow",
+      "value": "Respondendo agora"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.CheckingAgent",
+      "value": "Verificando o agente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.CheckingAgentInfo",
+      "value": "Perguntando ao Dictator se o agente voltou."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.Connecting",
+      "value": "Conectando"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.DictatorNotRunning",
+      "value": "O Dictator não está em execução"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.DictatorWasNotRunning",
+      "value": "O Dictator não estava em execução"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.MessageNotSentInfo",
+      "value": "Esta mensagem não foi enviada."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.MessageSaved",
+      "value": "Mensagem salva"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.OpenDictatorInfo",
+      "value": "Seu assistente é executado no Dictator neste Mac. Abra-o e sua mensagem sai sozinha."
     },
     {
       "_": "types.LangPackString",
@@ -61458,6 +61958,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUI.Integration.WithdrawOfferConfirmation",
+      "value": "Retirar sua oferta de **%1$@** por **%2$@**? Seu reembolso será exibido após a confirmação on-chain."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUI.Integration.WithdrawalStatusUnknown",
       "value": "Status da retirada desconhecido"
     },
@@ -62522,5 +63027,5 @@
       "value": "Mostrar Substituições"
     }
   ],
-  "version": 2530688
+  "version": 2530927
 }

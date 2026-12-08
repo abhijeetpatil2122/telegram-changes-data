@@ -3,8 +3,7 @@ var Forms = {
     promptBinding: false,
     renderMessageExtensions: function(root, result) {},
     startOver: false,
-    inputModes: {},
-    defaultInputPlaceholder: ''
+    inputModes: {}
   },
   configure: function(options) {
     Forms.options = $.extend({}, Forms.options, options || {});
@@ -521,30 +520,19 @@ Forms.Dialog = {
       $dialog.find('.js-start-over').toggleClass('hide', !has_answer);
     }
   },
-  updateTextInput: function(input_mode, input_placeholder) {
+  updateTextInput: function(input_mode) {
     var definitions = Forms.options.inputModes;
     var definition = Object.prototype.hasOwnProperty.call(definitions, input_mode) ? definitions[input_mode] : false;
     if (!definition) {
       input_mode = '';
     }
-    var default_placeholder = typeof Forms.options.defaultInputPlaceholder === 'string' ? Forms.options.defaultInputPlaceholder : '';
-    var placeholder = typeof input_placeholder === 'string' && input_placeholder.length > 0 ? input_placeholder : default_placeholder;
     var $field = $('.cd-comment-form .cd-comment-input');
-    if (!$field.length) {
-      return;
-    }
     var current_mode = $field.attr('data-input-mode') || '';
-    var current_placeholder = $field.attr('data-placeholder') || $field.attr('placeholder') || '';
-    if (current_mode === input_mode) {
-      if (current_placeholder !== placeholder) {
-        $field.attr('data-placeholder', placeholder);
-        if (input_mode) {
-          $field.attr('placeholder', placeholder);
-        }
-      }
+    if (!$field.length || current_mode === input_mode) {
       return;
     }
     var value = $field.value();
+    var placeholder = $field.attr('data-placeholder') || $field.attr('placeholder') || '';
     if ($field.is('[contenteditable]')) {
       $field.destroyTextarea();
     }
@@ -622,7 +610,7 @@ Forms.Dialog = {
       return;
     }
     $('.cd-comment-form').toggleClass('hide', !result.need_text_reply);
-    Forms.Dialog.updateTextInput(result.input_mode || '', result.input_placeholder);
+    Forms.Dialog.updateTextInput(result.input_mode || '');
     $('.cd-comment-input-wrap').toggleClass('with-attach', !!result.need_file_reply);
     $('.bt-restart-form').toggleClass('hide', !result.need_restart);
     if (result.messages_html) {

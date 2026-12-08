@@ -5,6 +5,16 @@
   "strings": [
     {
       "_": "types.LangPackString",
+      "key": "AIAutoRewriteOffHint",
+      "value": "**Переписування вимкнено**\nУтримуйте, щоб вимкнути."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAutoRewriteOnHint",
+      "value": "**Переписування увімкнено**\nУтримуйте, щоб вимкнути."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAutoRewriteTurnOff",
       "value": "Вимкнути переписування"
     },
@@ -9686,11 +9696,11 @@
     },
     {
       "_": "types.LangPackStringPluralized",
-      "few_value": "Можна вибрати не більше %1$d підписників.",
+      "few_value": "Можна вибрати не більш як %1$d підписників.",
       "key": "BotMultiContactsSelectorLimit",
-      "many_value": "Можна вибрати не більше %1$d підписників.",
-      "one_value": "Можна вибрати не більше %1$d підписника.",
-      "other_value": "Можна вибрати не більше %1$d підписників."
+      "many_value": "Можна вибрати не більш як %1$d підписників.",
+      "one_value": "Можна вибрати не більш як %1$d підписника.",
+      "other_value": "Можна вибрати не більш як %1$d підписників."
     },
     {
       "_": "types.LangPackString",
@@ -24660,6 +24670,14 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "few_value": "Можна шукати не більш як %d колекції одночасно.",
+      "key": "Gift2ResaleCollectionsLimit",
+      "many_value": "Можна шукати не більш як %d колекцій одночасно.",
+      "one_value": "Можна шукати не більш як %d колекцію одночасно.",
+      "other_value": "Можна шукати не більш як %d колекцій одночасно."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "few_value": "%d колекції",
       "key": "Gift2ResaleCollectionsTitle",
       "many_value": "%d колекцій",
@@ -26476,6 +26494,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSendUncertain",
+      "value": "Можливо, транзакцію було надіслано. Перш ніж спробувати ще раз, перевірте історію гаманця."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainErrorTitle",
       "value": "Fragment"
     },
@@ -26557,7 +26580,7 @@
     {
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferAcceptedToast",
-      "value": "Ви прийняли пропозицію за %s. Продаж завершиться, коли подарунок надійде до покупця."
+      "value": "Ви прийняли пропозицію щодо купівлі %s. Продаж завершиться, коли подарунок надійде до покупця."
     },
     {
       "_": "types.LangPackString",
@@ -26572,12 +26595,12 @@
     {
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferConfirmText",
-      "value": "Зробити цю пропозицію за **%1$s**?"
+      "value": "Зробити цю пропозицію щодо купівлі **%1$s**?"
     },
     {
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferConfirmTextUser",
-      "value": "Зробити цю пропозицію за **%2$s** користувачу **%1$s**?"
+      "value": "Зробити цю пропозицію щодо купівлі ***%2$s* користувачу **%1$s**?"
     },
     {
       "_": "types.LangPackString",
@@ -26867,7 +26890,7 @@
     {
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdrawFee",
-      "value": "Дострокове відкликання коштує **%1$s**.\n\n**%2$s** повернеться на ваш рахунок."
+      "value": "Дострокове відкликання коштує **%1$s**.\n\nПриблизно **%2$s** повернеться на ваш рахунок."
     },
     {
       "_": "types.LangPackString",
@@ -27398,13 +27421,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmText",
+      "value": "Купити **%1$s** за **%2$s**, заплативши **%3$s** з вашого гаманця?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmTextTo",
+      "value": "Купити **%1$s** за **%2$s** у подарунок для **%4$s**, заплативши **%3$s** з вашого гаманця?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftStarsLotConfirmTitle",
       "value": "Оплата в GRAM"
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisabled",
+      "value": "Оплата подарунків у Gram поки недоступна для вашого акаунта."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftStarsLotErrorDisallowed",
       "value": "%s не приймає подарунків."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorGone",
+      "value": "Цей подарунок більше не продається."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorInProgress",
+      "value": "Платіж за цей подарунок щойно було надіслано. Зачекайте завершення операції, перш ніж оплачувати знову."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorMessage",
+      "value": "Це повідомлення не можна надіслати разом з подарунком."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorPriceChanged",
+      "value": "Сума в Gram змінилася. Перевірте нову суму, перш ніж продовжити."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorRecipient",
+      "value": "Це повідомлення не можна придбати для цього отримувача."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotNote",
+      "value": "Платіж зараховано як %1$s: ці кошти одразу буде використано для купівлі подарунка. Якщо хтось купить його раніше, зірки залишаться на вашому балансі."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPaid",
+      "value": "Платіж підтверджено. Для купівлі %s буде використано зараховану суму в зірках."
     },
     {
       "_": "types.LangPackString",
@@ -27415,6 +27488,11 @@
       "_": "types.LangPackString",
       "key": "GiftStarsLotRowPay",
       "value": "Ви заплатите"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotSent",
+      "value": "Платіж надіслано. %s буде придбано, щойно мережа підтвердить транзакцію."
     },
     {
       "_": "types.LangPackString",
@@ -27876,27 +27954,27 @@
     {
       "_": "types.LangPackString",
       "key": "GramEarningsUseArrived",
-      "value": "Кошти з рахунку «Надходження в Gram» вже у гаманці. Тепер ви можете придбати подарунок."
+      "value": "Кошти з рахунку «Надходження в Gram» уже в гаманці. Тепер ви можете придбати подарунок."
     },
     {
       "_": "types.LangPackString",
       "key": "GramEarningsUseLate",
-      "value": "GRAM, отримані в рамках програми Gram Earnings, вже прямують до вашого гаманця. Щойно вони надійдуть — купуйте подарунок."
+      "value": "Кошти з рахунку «Надходження в Gram» скоро зʼявляться у гаманці. Щойно кошти надійдуть, ви зможете придбати подарунок."
     },
     {
       "_": "types.LangPackString",
       "key": "GramEarningsUseMoving",
-      "value": "Переведення коштів з рахунку «Надходження в Gram» у гаманець…"
+      "value": "Переказ коштів з рахунку «Надходження в Gram» у гаманець…"
     },
     {
       "_": "types.LangPackString",
       "key": "GramEarningsUseText",
-      "value": "**%1$s** буде перенесено з Надходжень в Gram на ваш баланс, а потім використано для купівлі цього подарунка."
+      "value": "**%1$s** буде переказано з рахунку «Надходження в Gram» на ваш баланс, а потім використано для купівлі цього подарунка."
     },
     {
       "_": "types.LangPackString",
       "key": "GramEarningsUseTitle",
-      "value": "Використати Надходження в Gram?"
+      "value": "Використати «Надходження в Gram»?"
     },
     {
       "_": "types.LangPackString",
@@ -27916,12 +27994,12 @@
     {
       "_": "types.LangPackString",
       "key": "GramEarningsWithdrawNothing",
-      "value": "У вас поки що немає Grams для виведення."
+      "value": "У вас поки немає Gram, доступних для виведення."
     },
     {
       "_": "types.LangPackString",
       "key": "GramEarningsWithdrawOnlyTon",
-      "value": "На ваш гаманець можна вивести лише Grams."
+      "value": "На гаманець можна вивести тільки Gram."
     },
     {
       "_": "types.LangPackString",
@@ -28611,7 +28689,7 @@
     {
       "_": "types.LangPackString",
       "key": "GroupsEmojiPackUpdated",
-      "value": "Набір емоджі групи оновлено"
+      "value": "Набір емоджі групи змінено"
     },
     {
       "_": "types.LangPackString",
@@ -30175,6 +30253,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LanguageHiDeva",
+      "value": "письмо деванагарі"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LanguageMrDeva",
+      "value": "письмо деванагарі"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LanguageName",
       "value": "Українська"
     },
@@ -30714,19 +30802,19 @@
     },
     {
       "_": "types.LangPackStringPluralized",
-      "few_value": "Ви можете опублікувати **%d** історії протягом **24** годин.",
+      "few_value": "Ви можете публікувати до **%d** історій протягом **24** годин.",
       "key": "LimitReachedStoriesCount2First",
-      "many_value": "Ви можете опублікувати **%d** історій протягом **24** годин.",
-      "one_value": "Ви можете опублікувати **%d** історію протягом **24** годин.",
-      "other_value": "Ви можете опублікувати **%d** історій протягом **24** годин."
+      "many_value": "Ви можете публікувати до **%d** історій протягом **24** годин.",
+      "one_value": "Ви можете публікувати до **%d** історії протягом **24** годин.",
+      "other_value": "Ви можете публікувати до **%d** історій протягом **24** годин."
     },
     {
       "_": "types.LangPackStringPluralized",
-      "few_value": "На жаль, ви не можете публікувати більше **%d** історій за **24** години.",
+      "few_value": "За добу можна опублікувати до **%d** історій.",
       "key": "LimitReachedStoriesCount2Premium",
-      "many_value": "На жаль, ви не можете публікувати більше **%d** історій за **24** години.",
-      "one_value": "На жаль, ви не можете публікувати більше **%d** історії за **24** години.",
-      "other_value": "На жаль, ви не можете публікувати більше **%d** історій за **24** години."
+      "many_value": "За добу можна опублікувати до **%d** історій.",
+      "one_value": "За добу можна опублікувати до **%d** історії.",
+      "other_value": "За добу можна опублікувати до **%d** історій."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -34290,6 +34378,14 @@
       "_": "types.LangPackString",
       "key": "NewsShowTranslation",
       "value": "Показати переклад"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Додати сюди %1$d канали з архіву?",
+      "key": "NewsSourcesArchive",
+      "many_value": "Додати сюди %1$d каналів з архіву?",
+      "one_value": "Додати сюди %1$d канал з архіву?",
+      "other_value": "Додати сюди %1$d каналів з архіву?"
     },
     {
       "_": "types.LangPackString",
@@ -42074,7 +42170,7 @@
     {
       "_": "types.LangPackString",
       "key": "ProfileActionsEditPhoto2",
-      "value": "Встановити фото"
+      "value": "Додати фото"
     },
     {
       "_": "types.LangPackString",
@@ -45005,6 +45101,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ResellGiftBuyOrTON",
+      "value": "або ⭐️%s GRAM"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ResellGiftBuyTON",
       "value": "Купити за ⭐️%s GRAM"
     },
@@ -47930,7 +48031,7 @@
     {
       "_": "types.LangPackString",
       "key": "SetEmojiStatus",
-      "value": "Емоджі-статус"
+      "value": "Встановити статус"
     },
     {
       "_": "types.LangPackString",
@@ -49819,6 +49920,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextParagraphs",
       "value": "Розділяти на абзаци"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphsInfo",
+      "value": "Розділяє текст, довший за 300 символів, на абзаци для зручнішого читання."
     },
     {
       "_": "types.LangPackString",
@@ -60957,6 +61063,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletErrorUnlockFailed",
+      "value": "Не вдалося розблокувати гаманець. Спробуйте ще раз пізніше."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletFailed",
       "value": "Не виконано"
     },
@@ -61248,7 +61359,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletNotEnoughGramToTransferGift",
-      "value": "Для передачі подарунка у вас повинно бути не менш як %s."
+      "value": "Для передачі подарунка у вас повинно бути щонайменше %s."
     },
     {
       "_": "types.LangPackString",
@@ -61625,13 +61736,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeAmountButton",
+      "value": "Внести %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnEmptyInfo",
+      "value": "нараховується на GRAM у стейкінгу. Виводьте кошти будь-коли."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnEmptyTitle",
+      "value": "До ~%1$s річних"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakeEarnInfo",
-      "value": "ви заробите за рік під %1$s. Виведення будь-коли."
+      "value": "ви заробите зі ставкою в %1$s річних. Виводьте кошти будь-коли."
     },
     {
       "_": "types.LangPackString",
       "key": "WalletStakeEarnTitle",
       "value": "~%1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeMinimum",
+      "value": "Мінімум: %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeNeedReserve",
+      "value": "Для стейкінгу необхідно ще %1$s\nна резерв для оплати комісії."
     },
     {
       "_": "types.LangPackString",
@@ -61656,7 +61792,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletStakingCardWithdrawAnyTime",
-      "value": "Виводьте будь-коли"
+      "value": "Виводьте кошти будь-коли"
     },
     {
       "_": "types.LangPackString",
@@ -61665,8 +61801,68 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingDepositsClosed",
+      "value": "Нові внески зараз не приймаються. Спробуйте ще раз пізніше."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorBalanceLow",
+      "value": "На вашому балансі недостатньо GRAM для здійснення цієї операції та сплати комісії мережі."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorDepositsClosed",
+      "value": "Наразі пул не приймає нові внески."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorDisabled",
+      "value": "Стейкінг для вас недоступний."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorHalted",
+      "value": "Робота пулу призупинена. Спробуйте ще раз пізніше."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorMismatch",
+      "value": "Сума змінилася. Перевірте нову суму й спробуйте ще раз."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingErrorNothing",
       "value": "Ви не маєте GRAM у стейкінгу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorTooSmall",
+      "value": "Цієї суми недостатньо для стейкінгу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorUnreachable",
+      "value": "Пул зараз недоступний. Трохи зачекайте й спробуйте ще раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorWalletUnavailable",
+      "value": "Ваш гаманець зараз недоступний."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingFooterMore",
+      "value": "**Внесіть решту GRAM** та отримуйте %1$s річних."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingHalted",
+      "value": "Робота пулу призупинена. Ваші GRAM залишаються в стейкінгу, але внесення та виведення зі стейкінгу зараз недоступні."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingInTime",
+      "value": "через %1$s"
     },
     {
       "_": "types.LangPackString",
@@ -61681,7 +61877,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletStakingIntroEarnInfo",
-      "value": "Отримуйте %1$s річних за GRAM у стейкінгу. Винагорода нараховується кожні 18 годин."
+      "value": "Отримуйте %1$s річних на GRAM у стейкінгу. Винагорода нараховується кожні 18 годин."
     },
     {
       "_": "types.LangPackString",
@@ -61691,7 +61887,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletStakingIntroWithdrawInfo",
-      "value": "Виводьте зі стейкінгу будь-коли. GRAM повертаються миттєво або щонайпізніше після завершення раунду."
+      "value": "Виводьте кошти будь-коли. Повернення миттєве або щонайпізніше після завершення раунду."
     },
     {
       "_": "types.LangPackString",
@@ -61710,8 +61906,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingReasonWithdrawalRequest",
+      "value": "Запит на виведення зі стейкінгу"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingReturningIn",
       "value": "Повернеться через %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReturningSoon",
+      "value": "Скоро повернеться"
     },
     {
       "_": "types.LangPackString",
@@ -61725,6 +61931,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingRowRequested",
+      "value": "запитано виведення"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRowStaked",
       "value": "У стейкінгу"
     },
@@ -61732,6 +61943,21 @@
       "_": "types.LangPackString",
       "key": "WalletStakingRowStatus",
       "value": "Статус"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowTitle",
+      "value": "Стейкінг GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingSent",
+      "value": "Внесення %1$s у стейкінг…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingSoon",
+      "value": "скоро"
     },
     {
       "_": "types.LangPackString",
@@ -61750,6 +61976,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingStatusUnlocksSoon",
+      "value": "Скоро буде доступно"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingTitle",
       "value": "Стейкінг Gram"
     },
@@ -61760,13 +61991,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingUnlocksSoon",
+      "value": "%1$s скоро будуть доступні"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingUnstake",
       "value": "Вивести"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingUpdating",
+      "value": "Оновлення даних стейкінгу…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWaitTransfer",
+      "value": "Дочекайтеся підтвердження попереднього переказу."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingWithdrawal",
       "value": "виведення зі стейкінгу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawalRequested",
+      "value": "Запитано виведення"
     },
     {
       "_": "types.LangPackString",
@@ -61975,13 +62226,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeAmountButton",
+      "value": "Вивести %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantInfo",
+      "value": "GRAM повернуться в гаманець одразу після переказу."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakeInstantTitle",
       "value": "Миттєве повернення"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeNeedFee",
+      "value": "Для виведення коштів необхідно мати ~%1$s на балансі."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartLater",
+      "value": "%1$s %2$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakePartNow",
       "value": "%1$s одразу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRoundInfo",
+      "value": "%1$s %2$s після завершення поточного циклу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRoundTitle",
+      "value": "Повернення після завершення раунду"
     },
     {
       "_": "types.LangPackString",
@@ -61992,6 +62273,21 @@
       "_": "types.LangPackString",
       "key": "WalletUnstakeTwoPartsTitle",
       "value": "Повернення двома частинами"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingAllSent",
+      "value": "Виведення всіх GRAM зі стейкінгу…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingErrorTooSmall",
+      "value": "Цієї суми недостатньо для виведення зі стейкінгу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingSent",
+      "value": "Виведення %1$s зі стейкінгу…"
     },
     {
       "_": "types.LangPackString",
@@ -63175,5 +63471,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 62687497
+  "version": 62780303
 }

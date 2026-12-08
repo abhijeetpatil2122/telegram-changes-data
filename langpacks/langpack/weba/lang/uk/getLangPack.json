@@ -216,6 +216,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInvite",
+      "value": "{user} запрошує вас до цього бота"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionBotInviteUnknown",
+      "value": "Вас запросили до цього бота"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionChangeCreator",
       "value": "{from} передає {user} право власності на групу."
     },
@@ -950,6 +960,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionStarGiftAssignedSelf",
+      "value": "Тепер подарунок {gift} показується у вашому профілі в Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionStarGiftAuctionBought",
       "value": "Ви придбали цей подарунок на аукціоні за {cost}."
     },
@@ -1545,8 +1560,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorGeneric",
+      "value": "Не вдалося переписати повідомлення. Ви можете надіслати його без змін."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorLimit",
+      "value": "Ви досягли ліміту ШІ-редактора. Ви можете надіслати повідомлення без змін."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseErrorNoStyle",
+      "value": "Цей стиль більше недоступний, його вимкнено. Повідомлення не надіслано."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseFooter",
+      "value": "Кожне повідомлення, яке ви надішлете в цьому чаті, буде переписуватися відповідно до цих налаштувань."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseLeftChatNotSent",
+      "value": "Повідомлення не надіслано. Ви вийшли з чату під час його переписування."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendAsWritten",
+      "value": "Надіслати, як є"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSendLabel",
+      "value": "{label}, ШІ-редактор: {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStopRewriting",
+      "value": "Зупинити переписування"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseStyledLanguage",
+      "value": "{style} {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummary",
+      "value": "→ {value}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryEmoji",
+      "value": "емоджі"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseSummaryWithEmoji",
+      "value": "{value} + емоджі"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiAlwaysUseTitle",
       "value": "Запамʼятати для цього чату"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiAlwaysUseTurnOff",
+      "value": "Вимкнути {style}"
     },
     {
       "_": "types.LangPackString",
@@ -3476,6 +3556,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotAllowWriteDescription",
+      "value": "Це дозволить боту **{bot}** писати вам у Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotAllowWriteTitle",
       "value": "Дозволити писати"
     },
@@ -3676,6 +3761,79 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStarted",
+      "value": "**{user}** вже має чат з **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteAlreadyStartedMany",
+      "value": "Ці користувачі вже мають чат з **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteButton",
+      "value": "Запросити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteDone",
+      "value": "**{user}** запрошено до **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteFailed",
+      "value": "Ви не можете запросити цих користувачів до **{bot}**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Можна вибрати не більш як {count} підписників.",
+      "key": "BotInviteLimit",
+      "many_value": "Можна вибрати не більш як {count} підписників.",
+      "one_value": "Можна вибрати не більш як {count} підписника.",
+      "other_value": "Можна вибрати не більш як {count} підписників."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteNotOwner",
+      "value": "Запрошувати користувачів може лише власник **{bot}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneText",
+      "value": "**{user}** запрошує вас до цього бота."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvitePaneTextOwner",
+      "value": "**{user}** запрошує вас до цього бота, яким володіє **{owner}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportConfirm",
+      "value": "Ви впевнені, що хочете поскаржитися на спам від **{user}**? Цей користувач запросив вас до цього бота."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportSpam",
+      "value": "Скарга на спам"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteSentMany",
+      "value": "Запрошення надіслано."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteTitle",
+      "value": "Запросити до {bot}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteToBot",
+      "value": "Запросити до бота"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotManageInfo",
       "value": "Керування ботом доступне в @BotFather."
     },
@@ -3763,6 +3921,11 @@
       "_": "types.LangPackString",
       "key": "BotShareMessageShare",
       "value": "Поділитися з..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotSharePhoneDescription",
+      "value": "**{bot}** знатиме номер вашого телефону. Це корисно для інтеграції з деякими службами.\n\n⚠️ Увага! Ніколи не вводьте коди для входу до Telegram у мінізастосунках."
     },
     {
       "_": "types.LangPackString",
@@ -7811,6 +7974,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainDisabled",
+      "value": "Продаж за фіксованою ціною зараз недоступний."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainInactive",
+      "value": "Цей подарунок не продається."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotForSale",
+      "value": "Цей подарунок більше не продається."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotOwner",
+      "value": "Цього подарунка немає у вашому гаманці."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainPrice",
+      "value": "Ця ціна виходить за межі допустимого діапазону."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSaleActive",
+      "value": "Цей подарунок уже виставлено на продаж."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSelfBuy",
+      "value": "Не можна купити власний подарунок."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStargiftConvertTooOld",
       "value": "Цей подарунок більше не можна обміняти на зірки"
     },
@@ -7818,6 +8016,11 @@
       "_": "types.LangPackString",
       "key": "ErrorSubscriptionAlreadyActive",
       "value": "Ви вже підписник"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorTransactionCreation",
+      "value": "Не вдалося підготувати транзакцію. Спробуйте ще раз."
     },
     {
       "_": "types.LangPackString",
@@ -7878,6 +8081,11 @@
       "_": "types.LangPackString",
       "key": "ErrorUsersTooMuch",
       "value": "Перевищено максимальну кількість користувачів"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorWalletCreating",
+      "value": "Ваш гаманець ще створюється. Трохи зачекайте й спробуйте ще раз."
     },
     {
       "_": "types.LangPackString",
@@ -7948,6 +8156,11 @@
       "_": "types.LangPackString",
       "key": "Exposure",
       "value": "Експозиція"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Eyedropper",
+      "value": "Піпетка"
     },
     {
       "_": "types.LangPackString",
@@ -8139,6 +8352,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChats",
+      "value": "Немає непрочитаних чатів"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsText",
+      "value": "Тут зʼявляться чати з новими повідомленнями."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContacts",
       "value": "Неконтакти"
     },
@@ -8156,6 +8379,21 @@
       "_": "types.LangPackString",
       "key": "FilterShare",
       "value": "Поділитися"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowAllChats",
+      "value": "Показати всі чати"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowUnread",
+      "value": "Показати непрочитані"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterUnreadChatsShown",
+      "value": "Показуються непрочитані"
     },
     {
       "_": "types.LangPackString",
@@ -9688,8 +9926,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageAddHint",
+      "value": "Повідомлення…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageHint",
+      "value": "Ваш текст…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageMakeMessagePublic",
+      "value": "Зробити повідомлення публічним"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "Повідомлення (необовʼязково)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePreviewInChat",
+      "value": "Передогляд у чаті"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePublicHint",
+      "value": "Ваше імʼя та повідомлення будуть показані в профілі отримувача. Отримувач завжди може бачити їх у чаті."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageSendNow",
+      "value": "Надіслати зараз"
     },
     {
       "_": "types.LangPackString",
@@ -9775,6 +10043,384 @@
       "_": "types.LangPackString",
       "key": "GiftOfferRejectTitle",
       "value": "Відхилити пропозицію"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBought",
+      "value": "Ви купили {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmButton",
+      "value": "Купити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmText",
+      "value": "Купити **{gift}** на Fragment за **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTextFixed",
+      "value": "Купити **{gift}** за **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTitle",
+      "value": "Підтвердження покупки"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "Купівля {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotGiftable",
+      "value": "Цей подарунок тепер продається на Fragment, його більше не можна придбати для іншого користувача."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "Ціна подарунка змінилася. Перевірте нову ціну й підтвердьте ще раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptPending",
+      "value": "Ви прийняли пропозицію. Триває завершення продажу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedBuyer",
+      "value": "Вашу пропозицію купити {amount} за {gift} прийнято"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedOwner",
+      "value": "Ви приймаєте пропозицію"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAccepting",
+      "value": "Продаж {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "Вкажіть, скільки GRAM ви готові запропонувати за **{gift}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountLabel",
+      "value": "Пропозиція в GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferBalance",
+      "value": "Баланс: {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButton",
+      "value": "Запропонувати {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButtonEmpty",
+      "value": "Запропонувати"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "Зробити цю пропозицію щодо купівлі **{gift}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmTitle",
+      "value": "Підтвердження пропозиції"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDecline",
+      "value": "Відхилити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineText",
+      "value": "Відхилити пропозицію про купівлю **{amount}** за **{gift}**? GRAM повернуться покупцю."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineTitle",
+      "value": "Відхилити пропозицію"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclined",
+      "value": "Пропозицію відхилено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedBuyer",
+      "value": "Вашу пропозицію купити {amount} за {gift} відхилено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedOwner",
+      "value": "Ви відхиляєте пропозицію"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeposit",
+      "value": "Поповнити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDuration",
+      "value": "Строк пропозиції"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "Виберіть, скільки часу матиме власник, щоб прийняти пропозицію. Коли строк спливе, Gram повернуться вам автоматично."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "Ви вже маєте активну пропозицію про купівлю цього подарунка. Щоб змінити її, спершу відкликайте її."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorInactive",
+      "value": "Ця пропозиція більше не діє."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorIntent",
+      "value": "Не вдалося підготувати пропозицію. Спробуйте ще раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "Подарунок виставлено на продаж. Перш ніж прийняти пропозицію, зніміть його з продажу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredBuyer",
+      "value": "Ваша пропозиція купити {amount} за {gift} застаріла"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredOwner",
+      "value": "Пропозиція купити {amount} за {gift} застаріла"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiresIn",
+      "value": "Пропозиція діє ще {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFailed",
+      "value": "Пропозицію про купівлю {gift} не зроблено: не вдалося виконати транзакцію."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFined",
+      "value": "Комісія за дострокове відкликання склала {amount}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} години",
+      "key": "GiftOnchainOfferHours",
+      "many_value": "{count} годин",
+      "one_value": "{count} годину",
+      "other_value": "{count} години"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncoming",
+      "value": "Вам пропонують {amount} за {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncomingFiat",
+      "value": "Вам пропонують {amount} ({fiat}) за {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferMenu",
+      "value": "Запропонувати купити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoFunds",
+      "value": "Недостатньо коштів."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOutgoing",
+      "value": "Ви пропонуєте {amount} за {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "Якщо продавець відхилить пропозицію або строк її дії спливе, Gram повернуться вам автоматично."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefunded",
+      "value": "{amount} повернуто у ваш гаманець"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferReview",
+      "value": "Переглянути"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowExpires",
+      "value": "Пропозиція діє до"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowFee",
+      "value": "Комісія платформи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYouPay",
+      "value": "Ви заплатите"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYourOffer",
+      "value": "Ваша пропозиція"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellButton",
+      "value": "Продати"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellFailed",
+      "value": "{gift} не продано: не вдалося виконати транзакцію."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellText",
+      "value": "Продати **{gift}** за **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellTitle",
+      "value": "Підтвердження продажу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentText",
+      "value": "{amount} зарезервовано до {date}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentTitle",
+      "value": "Пропозицію надіслано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSoldOwner",
+      "value": "Ви продали {gift} за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusCancelling",
+      "value": "Триває скасування пропозиції…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpired",
+      "value": "Пропозиція застаріла."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpiring",
+      "value": "Строк дії пропозиції спливає…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusSettled",
+      "value": "Триває завершення продажу…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusWithdrawn",
+      "value": "Пропозицію відкликано."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTitle",
+      "value": "Пропозиція про купівлю"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "Пропозиція зависока. Максимальна пропозиція за **{gift}** — **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "Пропозиція занизька. Мінімальна пропозиція за **{gift}** — **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdraw",
+      "value": "Відкликати"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "Не вдалося відкликати пропозицію про купівлю {gift}: помилка транзакції."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "Дострокове відкликання коштує **{fine}**.\n\nПриблизно **{amount}** повернеться на ваш рахунок."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFor",
+      "value": "Відкликати за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "На ваш баланс повернеться приблизно **{amount}**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawTitle",
+      "value": "Відкликати пропозицію?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "Відкликання пропозиції…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnBuyer",
+      "value": "Ви відкликали свою пропозицію купити {amount} за {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnOwner",
+      "value": "Пропозицію купити {amount} за {gift} відкликано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainRowYouReceive",
+      "value": "Ви отримаєте"
     },
     {
       "_": "types.LangPackString",
@@ -9925,6 +10571,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftResaleFilterForStars",
+      "value": "За зірки"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterForTon",
+      "value": "За Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterFromFragment",
+      "value": "З Fragment"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftResaleStarsOnly",
       "value": "Тільки оголошення за зірки"
     },
@@ -9947,6 +10608,11 @@
       "_": "types.LangPackString",
       "key": "GiftRibbonSale",
       "value": "продаж"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftRibbonSold",
+      "value": "продано"
     },
     {
       "_": "types.LangPackString",
@@ -10180,6 +10846,181 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "Для купівлі цього подарунка в гаманці має бути щонайменше {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceText",
+      "value": "Змінити ціну **{gift}** на **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceTitle",
+      "value": "Змінити ціну"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceUnlist",
+      "value": "Щоб змінити ціну, спершу зніміть подарунок з продажу, а потім знову виставте його за новою ціною."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangeTo",
+      "value": "Змінити на {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletContractFee",
+      "value": "Комісія контракту"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsArrived",
+      "value": "Кошти з рахунку «Надходження в Gram» уже в гаманці. Тепер ви можете придбати подарунок."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsMoving",
+      "value": "Переказ коштів з рахунку «Надходження в Gram» у гаманець…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsPending",
+      "value": "Кошти з рахунку «Надходження в Gram» скоро зʼявляться у гаманці. Щойно кошти надійдуть, ви зможете придбати подарунок."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsProceed",
+      "value": "Продовжити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsText",
+      "value": "**{amount}** буде переказано з рахунку «Надходження в Gram» на ваш баланс, а потім використано для купівлі цього подарунка."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsTitle",
+      "value": "Використати «Надходження в Gram»?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFeeHint",
+      "value": "Для сплати комісії мережі за цю дію в гаманці має бути щонайменше {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedHint",
+      "value": "Покупець сплатить цю ціну плюс комісію у 2%, а вторговані кошти надійдуть безпосередньо на ваш гаманець. Подарунок зʼявиться в продажі, щойно він перейде в смартконтракт."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedPrice",
+      "value": "Продати за фіксованою ціною"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragment",
+      "value": "Продати на Fragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "Покупець сплатить цю ціну на Fragment, а вторговані кошти надійдуть безпосередньо на ваш гаманець."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFixedText",
+      "value": "Виставити **{gift}** на продаж за фіксованою ціною **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFor",
+      "value": "Виставити за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFragmentText",
+      "value": "Виставити **{gift}** на продаж на Fragment за **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListTitle",
+      "value": "Виставити на продаж"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "Виставлення {gift} на продаж…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListingFragment",
+      "value": "Виставлення {gift} на продаж на Fragment…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletNotEnoughTitle",
+      "value": "Недостатньо GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletRepricing",
+      "value": "Змінення ціни {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "{gift} тепер у продажу за {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "Не вдалося виконати транзакцію щодо {gift}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTopUp",
+      "value": "Поповнити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferHint",
+      "value": "Для передачі подарунка у вас повинно бути щонайменше {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "Передати користувачу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferring",
+      "value": "Передача {gift} користувачу {peer}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistFragmentText",
+      "value": "Подарунок буде знято з продажу на Fragment. Він залишиться у вашому гаманці."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistText",
+      "value": "Подарунок буде знято з продажу. Він залишиться у вашому гаманці."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistTitle",
+      "value": "Не продавати {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlisting",
+      "value": "Зняття {gift} з продажу…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWasNotFound",
       "value": "Подарунок не знайдено"
     },
@@ -10288,8 +11129,64 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramEarningsWithdraw",
+      "value": "Вивести"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramGiftReceived",
       "value": "Поповнення Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawError",
+      "value": "Виникла помилка, спробуйте пізніше."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNoPassword",
+      "value": "Щоб вивести Gram, спершу ввімкніть двоетапну перевірку в розділі «Приватність і безпека»."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawNothing",
+      "value": "У вас поки немає Gram, доступних для виведення."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawOnlyTon",
+      "value": "На гаманець можна вивести тільки Gram."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{amount} GRAM надіслано",
+      "key": "GramWithdrawSent",
+      "many_value": "{amount} GRAM надіслано",
+      "one_value": "{amount} GRAM надіслано",
+      "other_value": "{amount} GRAM надіслано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawSentText",
+      "value": "Перевірте «Гроші» у головному меню."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawText",
+      "value": "Gram надійдуть у ваш особистий гаманець ({settings} → {money})."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Вивести {amount} GRAM",
+      "key": "GramWithdrawTitle",
+      "many_value": "Вивести {amount} GRAM",
+      "one_value": "Вивести {amount} GRAM",
+      "other_value": "Вивести {amount} GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramWithdrawUnavailable",
+      "value": "Виведення коштів у ваш гаманець поки недоступне."
     },
     {
       "_": "types.LangPackString",
@@ -11353,6 +12250,54 @@
       "_": "types.LangPackString",
       "key": "LimitReachedSharedFoldersPremium",
       "value": "Ви можете мати до {limit} папок з посиланнями. Видаліть якусь з них, щоб створити нову."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Ви можете публікувати до **{count}** історій протягом **24** годин. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт.",
+      "key": "LimitReachedStoriesExpiring",
+      "many_value": "Ви можете публікувати до **{count}** історій протягом **24** годин. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт.",
+      "one_value": "Ви можете публікувати до **{count}** історії протягом **24** годин. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт.",
+      "other_value": "Ви можете публікувати до **{count}** історій протягом **24** годин. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "За добу можна опублікувати до **{count}** історій.",
+      "key": "LimitReachedStoriesExpiringFinal",
+      "many_value": "За добу можна опублікувати до **{count}** історій.",
+      "one_value": "За добу можна опублікувати до **{count}** історії.",
+      "other_value": "За добу можна опублікувати до **{count}** історій."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Ви можете публікувати до **{count}** історій на місяць. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт.",
+      "key": "LimitReachedStoriesMonthly",
+      "many_value": "Ви можете публікувати до **{count}** історій на місяць. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт.",
+      "one_value": "Ви можете публікувати до **{count}** історії на місяць. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт.",
+      "other_value": "Ви можете публікувати до **{count}** історій на місяць. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "За місяць можна опублікувати до **{count}** історій.",
+      "key": "LimitReachedStoriesMonthlyFinal",
+      "many_value": "За місяць можна опублікувати до **{count}** історій.",
+      "one_value": "За місяць можна опублікувати до **{count}** історії.",
+      "other_value": "За місяць можна опублікувати до **{count}** історій."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Ви можете публікувати до **{count}** історій на тиждень. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт.",
+      "key": "LimitReachedStoriesWeekly",
+      "many_value": "Ви можете публікувати до **{count}** історій на тиждень. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт.",
+      "one_value": "Ви можете публікувати до **{count}** історії на тиждень. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт.",
+      "other_value": "Ви можете публікувати до **{count}** історій на тиждень. Підпишіться на **Telegram Premium**, щоб збільшити цей ліміт."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "За тиждень можна опублікувати до **{count}** історій.",
+      "key": "LimitReachedStoriesWeeklyFinal",
+      "many_value": "За тиждень можна опублікувати до **{count}** історій.",
+      "one_value": "За тиждень можна опублікувати до **{count}** історії.",
+      "other_value": "За тиждень можна опублікувати до **{count}** історій."
     },
     {
       "_": "types.LangPackString",
@@ -13056,6 +14001,11 @@
       "other_value": "{count} сповіщень"
     },
     {
+      "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "Плата за повідомлення змінилася. Спробуйте ще раз."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "Плата за {count} повідомлення",
       "key": "PaidMessageTransaction",
@@ -13230,6 +14180,21 @@
       "_": "types.LangPackString",
       "key": "PasscodePasskeyUnsupported",
       "value": "Ваш пристрій або браузер не підтримує розблокування ключем доступу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthHigh",
+      "value": "Надійність: висока"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthLow",
+      "value": "Надійність: низька"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthMedium",
+      "value": "Надійність: середня"
     },
     {
       "_": "types.LangPackString",
@@ -14596,6 +15561,38 @@
       "other_value": "на {count} місяців"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} файли",
+      "key": "PreviewAlbumFiles",
+      "many_value": "{count} файлів",
+      "one_value": "{count} файл",
+      "other_value": "{count} файлів"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} аудіофайли",
+      "key": "PreviewAlbumMusic",
+      "many_value": "{count} аудіофайлів",
+      "one_value": "{count} аудіофайл",
+      "other_value": "{count} аудіофайлів"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} фото",
+      "key": "PreviewAlbumPhotos",
+      "many_value": "{count} фото",
+      "one_value": "{count} фото",
+      "other_value": "{count} фото"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} відео",
+      "key": "PreviewAlbumVideos",
+      "many_value": "{count} відео",
+      "one_value": "{count} відео",
+      "other_value": "{count} відео"
+    },
+    {
       "_": "types.LangPackString",
       "key": "PreviewDeletePhoto",
       "value": "Видалити фото"
@@ -14612,6 +15609,16 @@
       "many_value": "{count} пересланих повідомлень",
       "one_value": "{count} переслане повідомлення",
       "other_value": "{count} пересланих повідомлень"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructPhoto",
+      "value": "Самознищуване фото"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructVideo",
+      "value": "Самознищуване відео"
     },
     {
       "_": "types.LangPackString",
@@ -15008,6 +16015,16 @@
       "many_value": "{date} ({age} років)",
       "one_value": "{date} ({age} рік)",
       "other_value": "{date} ({age} роки)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "Поточний власник бота: {owner}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotInvitedBy",
+      "value": "Запрошено: {user}"
     },
     {
       "_": "types.LangPackString",
@@ -17677,6 +18694,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SettingsPerformanceGlassEffect",
+      "value": "Ефект скла"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SettingsPerformanceGranularTitle",
       "value": "Ресурсоємні процеси"
     },
@@ -17879,6 +18901,11 @@
       "_": "types.LangPackString",
       "key": "ShareWith",
       "value": "Пересилання"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShareYouLocationUnable",
+      "value": "Застосунок не зміг визначити ваше місцезнаходження"
     },
     {
       "_": "types.LangPackString",
@@ -19423,6 +20450,59 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryAdd",
+      "value": "Додати історію"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAlbumsAll",
+      "value": "Всі історії"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "{count} альбоми",
+      "key": "StoryAlbumsCount",
+      "many_value": "{count} альбомів",
+      "one_value": "{count} альбом",
+      "other_value": "{count} альбомів"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAllowScreenshots",
+      "value": "Дозволити знімки екрана"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistCount",
+      "value": "Історії приховані від {link}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmpty",
+      "value": "{link}, які не бачитимуть ваших історій."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmptyLink",
+      "value": "Виберіть людей"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistTitle",
+      "value": "Приховати історії від"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBoostsRequired",
+      "value": "Каналу не вистачає зарядів, щоб публікувати історії."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCanceledMaybePosted",
+      "value": "Можливо, скасовану історію вже було опубліковано. Перевірте свої історії."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryCloseFriendsHint",
       "value": "**{user}** дозволяє вам бачити цю історію, додавши вас до свого списку близьких друзів"
     },
@@ -19438,8 +20518,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryDeleteDraft",
+      "value": "Видалити чернетку"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftFailed",
+      "value": "Не вдалося зберегти чернетку."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftLost",
+      "value": "Не вдалося завантажити медіа чернетки."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftSaved",
+      "value": "Чернетку збережено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDrafts",
+      "value": "Чернетки"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsEmpty",
+      "value": "Чернеток ще немає"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsMenu",
+      "value": "Чернетки історій"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdit",
+      "value": "Змінити історію"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditLoadFailed",
+      "value": "Не вдалося завантажити історію для редагування."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditPrivacy",
+      "value": "Змінити приватність"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdited",
+      "value": "Історію оновлено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEntitiesPremium",
+      "value": "Форматування в описах історій доступне лише з Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryExpiredSubtitle",
       "value": "Історія застаріла"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryFrameHint",
+      "value": "Медіа можна перетягувати. Масштаб змінюється двома пальцями або колесом миші із затиснутою клавішею Ctrl."
     },
     {
       "_": "types.LangPackString",
@@ -19453,8 +20598,44 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryInvalidFile",
+      "value": "Не знайдено файлів, які задовольняють вимогам."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryKeep",
       "value": "Опублікувати в моєму профілі"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepChannel",
+      "value": "Опублікувати в профілі каналу"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Залишити історію у профілі каналу після того, як вона зникне через {count} години.",
+      "key": "StoryKeepChannelInfo",
+      "many_value": "Залишити історію у профілі каналу після того, як вона зникне через {count} годин.",
+      "one_value": "Залишити історію у профілі каналу після того, як вона зникне через {count} годину.",
+      "other_value": "Залишити історію у профілі каналу після того, як вона зникне через {count} годин."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepDraft",
+      "value": "Залишити чернетку"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepGroup",
+      "value": "Опублікувати в профілі групи"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Залишити історію у профілі групи після того, як вона зникне через {count} години.",
+      "key": "StoryKeepGroupInfo",
+      "many_value": "Залишити історію у профілі групи після того, як вона зникне через {count} годин.",
+      "one_value": "Залишити історію у профілі групи після того, як вона зникне через {count} годину.",
+      "other_value": "Залишити історію у профілі групи після того, як вона зникне через {count} годин."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -19463,6 +20644,19 @@
       "many_value": "Залишити історію у вашому профілі після того, як вона зникне через {count} годин. Враховуються ваші налаштування приватності.",
       "one_value": "Залишити історію у вашому профілі після того, як вона зникне через {count} годину. Враховуються ваші налаштування приватності.",
       "other_value": "Залишити історію у вашому профілі після того, як вона зникне через {count} годин. Враховуються ваші налаштування приватності."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "В історію можна додати до {count} посилань.",
+      "key": "StoryLinkLimit",
+      "many_value": "В історію можна додати до {count} посилань.",
+      "one_value": "В історію можна додати до {count} посилання.",
+      "other_value": "В історію можна додати до {count} посилань."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLinkPremium",
+      "value": "Посилання в історіях доступні з **Telegram Premium**."
     },
     {
       "_": "types.LangPackString",
@@ -19488,6 +20682,31 @@
       "_": "types.LangPackString",
       "key": "StoryListSavedEmptyStateTitle",
       "value": "Немає опублікованих історій"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "Трансляція вже триває."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMaybePosted",
+      "value": "Можливо, історію вже опубліковано. Перевірте свої історії."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenProceed",
+      "value": "Усе одно продовжити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenText",
+      "value": "Налаштування приватності вашої історії не дозволять деяким зі згаданих користувачів ({users}) переглянути її."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenTitle",
+      "value": "Обмеження перегляду"
     },
     {
       "_": "types.LangPackString",
@@ -19536,8 +20755,81 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryMusicLoadFailed",
+      "value": "Не вдалося завантажити музику. Спробуйте ще раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMusicUnsupported",
+      "value": "Ваш браузер не підтримує додавання музики."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbum",
+      "value": "Новий альбом"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumCreate",
+      "value": "Створити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumPlaceholder",
+      "value": "Назва"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumText",
+      "value": "Виберіть назву для альбому та додайте свої історії."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewAlbumTitle",
+      "value": "Створити новий альбом"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryNewTitle",
+      "value": "Нова історія"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryNotFound",
       "value": "Ця історія більше недоступна"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPeriodHint",
+      "value": "Виберіть, як довго буде видно історію."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Строк показу історій можна змінити на {count} години з підпискою **Telegram Premium**.",
+      "key": "StoryPeriodPremium",
+      "many_value": "Строк показу історій можна змінити на {count} годин з підпискою **Telegram Premium**.",
+      "one_value": "Строк показу історій можна змінити на {count} годину з підпискою **Telegram Premium**.",
+      "other_value": "Строк показу історій можна змінити на {count} години з підпискою **Telegram Premium**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPost",
+      "value": "Опублікувати історію"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPostAs",
+      "value": "Історія від імені"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPosted",
+      "value": "Історію опубліковано."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPreparingVideo",
+      "value": "Підготовка відео..."
     },
     {
       "_": "types.LangPackString",
@@ -19563,6 +20855,11 @@
       "_": "types.LangPackString",
       "key": "StoryPrivacyButtonSave",
       "value": "Зберегти налаштування"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPrivacyHeader",
+      "value": "Хто може бачити цю історію"
     },
     {
       "_": "types.LangPackString",
@@ -19621,9 +20918,32 @@
       "value": "Надіслати реакцію в особисті повідомлення"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "В історію можна додати до {count} реакцій.",
+      "key": "StoryReactionsLimit",
+      "many_value": "В історію можна додати до {count} реакцій.",
+      "one_value": "В історію можна додати до {count} реакції.",
+      "other_value": "В історію можна додати до {count} реакцій."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryReactionsLimitPremium",
+      "value": "Більше реакції можна додати з підпискою **Telegram Premium**."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryRepliesLockedButton",
       "value": "Розблокувати"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepost",
+      "value": "Поширити історію"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryRepostToStory",
+      "value": "Поширити в історії"
     },
     {
       "_": "types.LangPackString",
@@ -19637,8 +20957,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StorySaveDraft",
+      "value": "Зберегти чернетку"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFile",
+      "value": "Зберегти у файл"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileDone",
+      "value": "Історію збережено у файл."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileFailed",
+      "value": "Не вдалося зберегти історію."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StorySelectedContactsHint",
       "value": "**{user}** дозволяє бачити цю історію лише деяким вибраним користувачам."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryShareFailed",
+      "value": "Не вдалося завантажити медіа для поширення."
     },
     {
       "_": "types.LangPackString",
@@ -19702,6 +21047,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryUploadFailed",
+      "value": "Не вдалося завантажити історію."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadFailedWithReason",
+      "value": "Не вдалося завантажити історію. ({error})"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadRetry",
+      "value": "Спробувати ще раз"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVideoUnsupported",
+      "value": "Ваш браузер не підтримує обробку відео."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "Переглядів не знайдено"
     },
@@ -19709,6 +21074,56 @@
       "_": "types.LangPackString",
       "key": "StoryViewListNotFullyRecorded",
       "value": "Немає записів про інші перегляди."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryVolumeUnsupported",
+      "value": "Ваш браузер не підтримує зміну гучності відео."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWeatherFailed",
+      "value": "Не вдалося завантажити погоду."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetChangeReaction",
+      "value": "Змінити реакцію"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetFlip",
+      "value": "Віддзеркалити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLink",
+      "value": "Посилання"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLinkPlaceholder",
+      "value": "URL"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetOpaque",
+      "value": "Непрозорий"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetReaction",
+      "value": "Реакція"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetSemiTransparent",
+      "value": "Напівпрозорий"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetWeather",
+      "value": "Погода"
     },
     {
       "_": "types.LangPackString",
@@ -21210,6 +22625,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ViewButtonBotInvite",
+      "value": "ПЕРЕГЛЯНУТИ ЗАПРОШЕННЯ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ViewButtonChannel",
       "value": "ПЕРЕГЛЯНУТИ КАНАЛ"
     },
@@ -21589,6 +23009,11 @@
       "_": "types.LangPackString",
       "key": "WalletCollectibleNumber",
       "value": "Колекційний номер"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletCollectibleOnCard",
+      "value": "На картці"
     },
     {
       "_": "types.LangPackString",
@@ -22140,6 +23565,81 @@
       "_": "types.LangPackString",
       "key": "WalletFeatureVerifiedTitle",
       "value": "Підтверджено блокчейном"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftBoughtFor",
+      "value": "Придбано за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAccepted",
+      "value": "Пропозицію прийнято"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAcceptedFor",
+      "value": "Пропозицію про купівлю {amount} прийнято"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferCancelled",
+      "value": "Пропозицію скасовано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferDeclined",
+      "value": "Пропозицію відхилено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferExpired",
+      "value": "Пропозиція застаріла"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferSent",
+      "value": "Пропозицію надіслано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPriceChanged",
+      "value": "Ціна змінилася"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPurchased",
+      "value": "Придбано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSale",
+      "value": "Виставлено на продаж"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSaleFor",
+      "value": "Виставлено на продаж за {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRemovedFromSale",
+      "value": "Знято з продажу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftRepriced",
+      "value": "Ціну змінено з {from} на {to}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSold",
+      "value": "Продано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSoldFor",
+      "value": "Продано за {amount}"
     },
     {
       "_": "types.LangPackString",
@@ -23237,5 +24737,5 @@
       "value": "Ваше імʼя"
     }
   ],
-  "version": 412829
+  "version": 413762
 }

@@ -545,8 +545,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionGramReceivedPreview",
+      "value": "Ai primit {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGramReceivedText",
+      "value": "Ai primit {amount}{worth}:"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionGramTransferPreview",
       "value": "{from} ți-a trimis {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGramTransferPreviewYou",
+      "value": "Ai trimis lui {from} {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGramTransferReceived",
+      "value": "Primit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGramTransferSent",
+      "value": "Trimis"
     },
     {
       "_": "types.LangPackString",
@@ -557,6 +582,16 @@
       "_": "types.LangPackString",
       "key": "ActionGramTransferTextYou",
       "value": "Ai trimis lui {from} {amount}{worth}:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGramTransferTicker",
+      "value": "Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGramTransferWorth",
+      "value": "({fiat})"
     },
     {
       "_": "types.LangPackString",
@@ -2926,7 +2961,7 @@
     {
       "_": "types.LangPackString",
       "key": "BlockedUsersInfo",
-      "value": "Utilizatorii blocați nu îți pot trimite mesaje sau adăuga în grupuri. Nu îți vor vedea pozele de profil, poveștile sau activitatea online."
+      "value": "Utilizatorii blocați nu îți pot trimite mesaje sau adăuga în grupuri. Nu îți vor vedea pozele de profil, poveștile, starea online sau ultima accesare."
     },
     {
       "_": "types.LangPackString",
@@ -6647,7 +6682,7 @@
     {
       "_": "types.LangPackString",
       "key": "DescriptionPayInGram",
-      "value": "Plătește cu Gram pentru a omite timpul de așteptare de 21 de zile înainte de a transfera cadoul iar."
+      "value": "Plătește cu Gram pentru a omite timpul de așteptare de 21 de zile înainte de a transfera cadoul din nou."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -10956,6 +10991,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramEarningsText",
+      "value": "Gram din cadouri, reclame și Fragment"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramEarningsWithdraw",
       "value": "Retragere"
     },
@@ -12718,14 +12758,14 @@
     {
       "_": "types.LangPackString",
       "key": "MessageContainsEmojiPack",
-      "value": "Mesajul conține emojiuri din pachetul {pack}."
+      "value": "Mesajul conține emojiuri din setul {pack}."
     },
     {
       "_": "types.LangPackStringPluralized",
-      "few_value": "Mesajul conține emojiuri din **{count} pachete**.",
+      "few_value": "Mesajul conține emojiuri din **{count} seturi**.",
       "key": "MessageContainsEmojiPacks",
-      "one_value": "Mesajul conține emojiuri din **{count} pachet**.",
-      "other_value": "Mesajul conține emojiuri din **{count} de pachete**."
+      "one_value": "Mesajul conține emojiuri din **{count} set**.",
+      "other_value": "Mesajul conține emojiuri din **{count} de seturi**."
     },
     {
       "_": "types.LangPackString",
@@ -13989,6 +14029,11 @@
       "_": "types.LangPackString",
       "key": "PasscodeUsePasskey",
       "value": "Deblochează cu cheie de acces"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeWalletKeyOtherAccounts",
+      "value": "Cheile de portofel din alt cont Telegram sunt protejate de acest cod de acces. Treci la fiecare cont și elimină-i cheile de portofel înainte de a dezactiva codul de acces al aplicației."
     },
     {
       "_": "types.LangPackString",
@@ -16698,6 +16743,66 @@
       "_": "types.LangPackString",
       "key": "RequestPeerConfirmBotRights",
       "value": "Va și adăuga pe **{bot}** în **{peer}** cu următoarele drepturi de admin: {rights}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqAdminRights",
+      "value": "Trebuie să ai aceste drepturi de admin: {rights}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqBotMember",
+      "value": "Robotul trebuie să fie în grup."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqForum",
+      "value": "Grupul trebuie să aibă rubricile activate."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqNoForum",
+      "value": "Grupul trebuie să aibă subiectele dezactivate."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqNoPremium",
+      "value": "Utilizatorul trebuie să nu aibă un abonament Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqOwnerChannel",
+      "value": "Trebuie să fii proprietarul canalului."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqOwnerGroup",
+      "value": "Trebuie să fii proprietarul grupului."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqPremium",
+      "value": "Utilizatorul trebuie să aibă un abonament Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqPrivateChannel",
+      "value": "Canalul trebuie să fie privat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqPrivateGroup",
+      "value": "Grupul trebuie să fie privat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqPublicChannel",
+      "value": "Canalul trebuie să fie public."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RequestPeerReqPublicGroup",
+      "value": "Grupul trebuie să fie public."
     },
     {
       "_": "types.LangPackString",
@@ -22321,7 +22426,7 @@
     {
       "_": "types.LangPackString",
       "key": "ViewButtonVoiceChat",
-      "value": "CONV. VOCALĂ"
+      "value": "CONV. VIDEO"
     },
     {
       "_": "types.LangPackString",
@@ -22548,8 +22653,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletAlsoHaveEarnings",
+      "value": "Mai ai încă {amount} în câștiguri în Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletAlsoHaveOldWallets",
+      "value": "Mai ai încă {amount} în portofelele vechi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletAppPasscodeDescription",
       "value": "Introdu-ți codul de acces pt. a continua."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletAppPasscodePlaceholder",
+      "value": "Cod de acces"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletBackupDisabledError",
+      "value": "Backup dezactivat pt. acest portofel"
     },
     {
       "_": "types.LangPackString",
@@ -22563,8 +22688,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletBackupFailedError",
+      "value": "Actualizarea backupului portofelului a eșuat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletBackupHint",
+      "value": "Cheia secretă a backupului tău este divizată în trei părți și stocată pe trei continente.\n\nPoate fi reasamblată doar pe dispozitivele tale, așa că nimeni — nici măcar Telegram — nu îți poate accesa cheia."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletBackupOffHint",
+      "value": "Cheia secretă a backupului tău va fi divizată în trei părți și stocată pe trei continente.\n\nPoate fi reasamblată doar pe dispozitivele tale, așa că nimeni — nici măcar Telegram — nu îți poate accesa cheia."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletBackupPartsMissingError",
+      "value": "Backupul portofelului este incomplet pe server"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletBackupTitle",
+      "value": "Backup criptat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletBuyCurrency",
+      "value": "Monedă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletBuyError",
+      "value": "Achiziția nu a putut fi începută. Încearcă iar."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletCollectibleGift",
       "value": "Cadou Colecționabil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletCollectibleItemIn",
+      "value": "+1 articol"
     },
     {
       "_": "types.LangPackString",
@@ -22578,6 +22743,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletCollectibleNotReady",
+      "value": "Acest colecționabil nu este încă gata de transfer."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletCollectibleNumber",
       "value": "Număr colecționabil"
     },
@@ -22588,8 +22758,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletCollectibleOnSale",
+      "value": "Colecționabilul e la vânzare. Scoate-l de la vânzare pt. a-l transfera."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletCollectibleSell",
+      "value": "Vinde"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletCollectibleShowInGifts",
       "value": "afișează și la cadourile mele"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletCollectibleTitle",
+      "value": "Colecționabil"
     },
     {
       "_": "types.LangPackString",
@@ -22598,13 +22783,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletCollectibleUnavailable",
+      "value": "Transferul colecționabilului nu a putut fi pregătit."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletCollectibleUsername",
       "value": "Nume Colecționabil"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletCommentEncrypted",
+      "value": "🔒 Comentariu criptat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletCommentEncryptionUnavailable",
+      "value": "Portofelul nu poate primi încă comentarii criptate"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletCommentTooLong",
+      "value": "Comentariul criptat este prea lung"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletConnect",
       "value": "Conectare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectAccess",
+      "value": "Aplicațiile conectate îți pot vedea adresa, soldul și activitatea portofelului. Nu pot muta fonduri fără aprobarea ta."
     },
     {
       "_": "types.LangPackString",
@@ -22653,8 +22863,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletConnectActive",
+      "value": "Conexiuni active"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectApp",
+      "value": "App conectată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectAppAccess",
+      "value": "Aplicația îți poate vedea adresa, soldul și activitatea portofelului. Nu poate muta fonduri fără aprobarea ta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectBinaryData",
+      "value": "Date binare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectBlindSign",
+      "value": "Semnezi fără să verifici. Semnează doar de la surse de încredere."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectBusyError",
+      "value": "O altă cerere pt. portofel este în curs"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectConfirmed",
+      "value": "Confirmat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectContractData",
+      "value": "Date de contract"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletConnectData",
       "value": "Date"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectDataCopied",
+      "value": "Date copiate în clipboard"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectDeclined",
+      "value": "Refuzată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectDisconnected",
+      "value": "{name} deconectată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectDisconnectedAll",
+      "value": "Toate aplicațiile deconectate"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectEmpty",
+      "value": "Nicio app conectată"
     },
     {
       "_": "types.LangPackString",
@@ -22668,8 +22943,50 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletConnectError",
+      "value": "Cererea portofelului nu a putut fi finalizată. Încearcă iar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectExpired",
+      "value": "Această solicitare a expirat."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Expiră în {count} minute",
+      "key": "WalletConnectExpiresIn",
+      "one_value": "Expiră în {count} minut",
+      "other_value": "Expiră în {count} de minute"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectFee",
+      "value": "Taxă de rețea estimată: {amount}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletConnectFeeEstimating",
       "value": "Estimare taxă de rețea…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectFeeUnavailable",
+      "value": "Simulare tranzacție eșuată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectHandled",
+      "value": "Solicitarea a fost gestionată pe alt dispozitiv."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectInvalid",
+      "value": "Această solicitare de portofel nu este validă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectManifestError",
+      "value": "Informațiile despre aplicație nu au putut fi încărcate. Încearcă iar."
     },
     {
       "_": "types.LangPackString",
@@ -22678,8 +22995,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletConnectPermissionInfo",
+      "value": "Aplicația nu va putea să mute fonduri fără permisiune."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletConnectPreview",
       "value": "Previzualizare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectProofAccess",
+      "value": "Aplicația va putea să-ți vadă adresa TON, soldul și activitatea, și să solicite o semnătură pentru a te autentifica. Acesta nu este un transfer."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -22687,6 +23014,126 @@
       "key": "WalletConnectRecipients",
       "one_value": "{count} destinatar",
       "other_value": "{count} de destinatari"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectRequest",
+      "value": "Solicitare portofel"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectRequestAppDeclined",
+      "value": "Solicitarea de tranzacție de la {name} a fost refuzată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectRequestAppExpired",
+      "value": "Solicitarea de tranzacție de la {name} a expirat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectRequestAppPending",
+      "value": "{name} solicită o tranzacție. Atinge pt. revizuire."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectRequestAppProcessed",
+      "value": "Solicitarea de tranzacție de la {name} a fost procesată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectRequestMissing",
+      "value": "Solicitarea nu mai este disponibilă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectRequestTitle",
+      "value": "{name} solicită un transfer"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectRetry",
+      "value": "Reîncearcă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectReviewSign",
+      "value": "Revizuiește cu atenție mesajul și, dacă ești de acord, semnează datele."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectScreenTitle",
+      "value": "Solicitare portofel"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectSessionChanged",
+      "value": "Portofelul sau sesiunea TON Connect s-a schimbat. Deschide din nou solicitarea."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectSessionClosed",
+      "value": "Această conexiune nu mai este activă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectSign",
+      "value": "Semnează"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectSignData",
+      "value": "Semnează datele"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectSignMessageNote",
+      "value": "Acest transfer este semnat, dar netrimis. Aplicația îl poate trimite mai târziu, iar fondurile se vor muta atunci."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectStale",
+      "value": "Această solicitare este depășită. Solicită una nouă din aplicație."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectStateInit",
+      "value": "Date de publicare a contractului"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectSuccess",
+      "value": "Conectat la {name}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectTitle",
+      "value": "Conectare Bani"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectToApp",
+      "value": "Conectează Bani la {name}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectTransfer",
+      "value": "Confirmă tranzacția"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectUnavailable",
+      "value": "Portofelul tău nu este disponibil."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectUnlock",
+      "value": "Deblochează pt. a vedea solicitarea"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectUnsupported",
+      "value": "Această aplicație a solicitat o metodă nesuportată. Poți trimite un refuz."
     },
     {
       "_": "types.LangPackString",
@@ -22705,8 +23152,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletCurrencyTicker",
+      "value": "GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletDecryptError",
+      "value": "Comentariul nu a putut fi decriptat. Încearcă iar."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletDeleteAnyway",
       "value": "Șterge oricum"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletDeleteSave",
+      "value": "Salvează portofelul pe dispozitiv"
     },
     {
       "_": "types.LangPackString",
@@ -22735,8 +23197,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletDisableBackupConfirm",
+      "value": "Dezactivează"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletDisableBackupFee",
       "value": "Taxă de rețea: {amount} GRAM{fiat}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletDisableBackupRotateText",
+      "value": "Backupul tău criptat distribuit va fi șters. Portofelul tău va comuta la noua frază secretă. Această frază secretă va fi singura modalitate de a recupera acest portofel."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletDisableBackupText",
+      "value": "Backupul tău criptat distribuit va fi șters. Fraza ta secretă va fi singura modalitate de a recupera acest portofel."
     },
     {
       "_": "types.LangPackString",
@@ -22747,6 +23224,26 @@
       "_": "types.LangPackString",
       "key": "WalletDisconnect",
       "value": "Deconectează"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletDisconnectAll",
+      "value": "Deconectează toate aplicațiile"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletDisconnectAllConfirm",
+      "value": "Deconectează toate"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletDisconnectAllText",
+      "value": "Aceste aplicații vor pierde accesul la portofelul tău. Le poți reconecta oricând."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletDisconnectAllTitle",
+      "value": "Deconectezi toate aplicațiile?"
     },
     {
       "_": "types.LangPackString",
@@ -22765,8 +23262,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletEnterSecretPhrase",
+      "value": "Introdu fraza secretă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletExistingWaltBalance",
+      "value": "Ai fonduri și în Walt"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletExportError",
       "value": "Exportarea frazei secrete a eșuat. Încearcă iar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletFeatureInstantText",
+      "value": "Trimite Gram în conversații, la fel ca partajarea unei poze."
     },
     {
       "_": "types.LangPackString",
@@ -22775,8 +23287,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletFeatureNoFeesText",
+      "value": "Primele 5 transferuri pe zi sunt gratuite, restul aproape că nu costă nimic."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletFeatureNoFeesTitle",
       "value": "Zero taxe"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletFeatureVerifiedText",
+      "value": "Toate tranzacțiile sunt înregistrate și verificabile în registrul public."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletFeatureVerifiedTitle",
+      "value": "Verificat pe blockchain"
     },
     {
       "_": "types.LangPackString",
@@ -22855,8 +23382,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletHowItWorksDone",
+      "value": "Am înțeles"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletHowItWorksSubtitle",
+      "value": "Doar tu îți controlezi fondurile —\nnimeni altcineva nu are acces."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletHowItWorksTitle",
+      "value": "Cum funcționează"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletImportPhraseSubtitle",
       "value": "Introdu fraza secretă a portofelului pe care vrei să-l imporți."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletIntroRate",
+      "value": "1 Gram este acum egal cu {rate}."
     },
     {
       "_": "types.LangPackString",
@@ -22865,8 +23412,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletIntroSendTitle",
+      "value": "Trimite"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletIntroStoreText",
+      "value": "Păstrează Gram pe Telegram\n(💬 → ⋮ → Bani) sau alte portofele."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletIntroStoreTitle",
+      "value": "Stoca"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletIntroTitle",
+      "value": "Primii tăi Gram!"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletIntroTradeText",
       "value": "Schimbă Gram în cash sau crypto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletIntroTradeTitle",
+      "value": "Tranzacționa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletIntroYouCan",
+      "value": "Poți:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletKeyMismatchError",
+      "value": "Cheia portofelului a fost schimbată pe alt dispozitiv. Introdu fraza secretă actuală pt. a trimite în continuare de pe acest dispozitiv."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletLinkNoWallet",
+      "value": "Acest utilizator nu are încă un portofel."
     },
     {
       "_": "types.LangPackString",
@@ -22882,6 +23469,11 @@
       "_": "types.LangPackString",
       "key": "WalletLogoutWarning",
       "value": "Frazele secrete salvate pe acest dispozitiv pt. portofelele tale vor fi șterse când te deconectezi. Asigură-te mai întâi că fiecare frază are un backup în cloud sau o copie scrisă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletMenuItem",
+      "value": "Bani"
     },
     {
       "_": "types.LangPackString",
@@ -22906,9 +23498,21 @@
       "other_value": "Fiecare transfer costă o mică taxă de rețea (**~{fee}**). Telegram îți acoperă primele **{count}** de transferuri zilnic."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Fiecare transfer costă o mică taxă de rețea. Telegram acoperă primele tale **{count}** transferuri pe zi.",
+      "key": "WalletNetworkFeesInfoShort",
+      "one_value": "Fiecare transfer costă o mică taxă de rețea. Telegram acoperă primul tău **{count}** transfer pe zi.",
+      "other_value": "Fiecare transfer costă o mică taxă de rețea. Telegram acoperă primele tale **{count}** de transferuri pe zi."
+    },
+    {
       "_": "types.LangPackString",
       "key": "WalletNetworkFeesTitle",
       "value": "Taxe de Rețea"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletNoLocalSecretError",
+      "value": "Cheia portofelului nu este stocată pe dispozitiv"
     },
     {
       "_": "types.LangPackString",
@@ -22917,8 +23521,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletOtherWalletsTitle",
+      "value": "Portofele precedente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPasscodeInvalid",
+      "value": "Cod de acces incorect, încearcă iar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPasscodeRequiredSetUp",
+      "value": "Configurează codul de acces"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPasscodeRequiredText",
+      "value": "O cheie de portofel este păstrată pe acest dispozitiv doar sub codul de acces al aplicației, care o protejează împreună cu restul datelor stocate aici."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPasscodeRequiredTitle",
+      "value": "Cod de acces necesar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPasscodeTitle",
+      "value": "Cod de acces"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletPaste",
       "value": "Lipește"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPastePhrase",
+      "value": "Lipește din clipboard"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPhrase12Words",
+      "value": "12 cuvinte"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPhrase24Words",
+      "value": "24 de cuvinte"
     },
     {
       "_": "types.LangPackString",
@@ -22934,6 +23583,16 @@
       "_": "types.LangPackString",
       "key": "WalletPhraseInfoSupport",
       "value": "Asistența Telegram **nu îți va solicita niciodată** fraza ta secretă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPhraseKeepError",
+      "value": "Păstrarea frazei pe acest dispozitiv a eșuat. Încearcă iar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPhraseKept",
+      "value": "Fraza ta secretă este acum păstrată pe acest dispozitiv."
     },
     {
       "_": "types.LangPackString",
@@ -22957,6 +23616,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletProtectAccountBanner",
+      "value": "Protejează-ți contul"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletProtectBanner",
+      "value": "Protejează Bani"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletProvisioning",
+      "value": "Creare portofel…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletPublicCommentInfo",
       "value": "Comentariul este vizibil tuturor."
     },
@@ -22977,6 +23651,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletReceiveNetworkNote",
+      "value": "Partajează-ți adresa sau codul QR pentru a primi GRAM."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletReceivePeerNote",
       "value": "Trimite Gram la această adresă sau scanează acest cod QR."
     },
@@ -22989,6 +23668,11 @@
       "_": "types.LangPackString",
       "key": "WalletReceiveShowQr",
       "value": "Afișează-mi codul QR"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletReceiveTitle",
+      "value": "Adaugă fonduri"
     },
     {
       "_": "types.LangPackString",
@@ -23012,13 +23696,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletReleaseKeyRemove",
+      "value": "Elimină cheile"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletReleaseKeyText",
       "value": "Cheile portofelului tău Gram sunt protejate de codul de acces al aplicației și îl urmează. Asigură-te că backupul este pornit sau că frazele secrete sunt notate înainte să-l dezactivezi."
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletReleaseKeyTitle",
+      "value": "Cheia portofelului"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletReplaceCreate",
       "value": "Creează un Portofel Nou"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletReplaceError",
+      "value": "Înlocuirea portofelului a eșuat"
     },
     {
       "_": "types.LangPackString",
@@ -23032,8 +23731,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletReplaced",
+      "value": "Noul tău portofel este gata de utilizare."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletReplacedElsewhere",
+      "value": "Portofelul tău a fost înlocuit pe alt dispozitiv."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletRestored",
       "value": "Portofelul tău a fost recuperat folosind fraza ta secretă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletRotationPendingError",
+      "value": "Schimbarea cheii este încă în curs de confirmare. Încearcă iar peste un minut."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSavedImport",
+      "value": "Importă acest portofel"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSecretPhraseSubtitle",
+      "value": "Introdu fraza secretă a portofelului tău pentru a continua. {why}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSecretPhraseTitle",
+      "value": "Frază secretă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSecretPhraseWhy",
+      "value": "De ce?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSecretPhraseWhyText",
+      "value": "Pentru că ai dezactivat backupurile portofelului tău, va trebui să introduci manual fraza ta secretă în fiecare sesiune Telegram nouă."
     },
     {
       "_": "types.LangPackString",
@@ -23042,8 +23781,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletSendAddressLinked",
+      "value": "Această adresă de pe Blockchain-ul TON este asociată cu **{name}** pe Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendAmount",
+      "value": "Sumă"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletSendAmountButton",
       "value": "Trimite {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendBalance",
+      "value": "Sold: {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendCollectibleSuccess",
+      "value": "Colecționabil trimis"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendCollectibleTitle",
+      "value": "Transferă colecționabil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendComment",
+      "value": "Comentariu (opțional)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendContinue",
+      "value": "Continuă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendDomainLookupFailed",
+      "value": "Domeniul nu a putut fi verificat. Încearcă iar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendDomainNotFound",
+      "value": "Acest domeniu nu are adresă de portofel"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendError",
+      "value": "Trimiterea de Gram a eșuat. Încearcă iar."
     },
     {
       "_": "types.LangPackString",
@@ -23052,8 +23841,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletSendFeeUnavailable",
+      "value": "Estimare taxă de rețea eșuată."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendGaslessUnavailable",
+      "value": "Transferul gratuit nu este disponibil acum. Verifică taxa de rețea și încearcă iar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendInactiveAddress",
+      "value": "Această adresă nu a fost folosită niciodată, așa că transferul s-ar întoarce. Cere destinatarului adresa afișată în portofelul lui."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletSendInsufficientFunds",
       "value": "Fonduri insuficiente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendInvalidAddress",
+      "value": "Adresă de portofel invalidă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendMax",
+      "value": "Max"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendMinAmount",
+      "value": "Transfer minim: {amount}"
     },
     {
       "_": "types.LangPackString",
@@ -23077,6 +23896,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletSendPendingError",
+      "value": "Transferul tău anterior este încă în curs. Încearcă iar peste un minut."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendRecent",
+      "value": "Recente"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletSendRecipient",
       "value": "Adresă sau nume"
     },
@@ -23084,6 +23913,16 @@
       "_": "types.LangPackString",
       "key": "WalletSendRecipientWallet",
       "value": "Portofelul lui {name}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendSuccess",
+      "value": "Gram trimiși"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendSuccessGasless",
+      "value": "Gram trimiși, fără taxă"
     },
     {
       "_": "types.LangPackString",
@@ -23099,6 +23938,26 @@
       "_": "types.LangPackString",
       "key": "WalletSendUnlinkedWallet",
       "value": "Portofel neasociat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSendWalletChanged",
+      "value": "Portofelul tău s-a schimbat. Te rugăm începe iar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSessionTooFreshError",
+      "value": "Din motive de securitate, această acțiune nu este disponibilă în primele 24 de ore după autentificare. Încearcă mai târziu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSettingsTitle",
+      "value": "Setări"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletShowAddress",
+      "value": "Afișează adresa"
     },
     {
       "_": "types.LangPackString",
@@ -23179,8 +24038,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletSwitchAnyway",
+      "value": "Schimbă fără să-l păstrezi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSwitchConfirm",
+      "value": "Schimbă portofelul"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSwitchKeep",
+      "value": "Păstrează portofelul curent pe acest dispozitiv"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletSwitchText",
       "value": "Portofelul {address} îl va înlocui pe cel curent. Păstrează portofelul curent pe acest dispozitiv pt. a reveni la el mai târziu, altfel vei pierde accesul la fondurile lui, dacă nu ai salvat fraza lui secretă."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletSwitchTitle",
+      "value": "Schimbi portofelul?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletTabCollectibles",
+      "value": "Colecționabile"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletTabTransactions",
+      "value": "Tranzacții"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletTermsLink",
+      "value": "Termenii de utilizare"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletTermsNotice",
+      "value": "Prin folosirea acestui serviciu, ești de acord cu {link}."
     },
     {
       "_": "types.LangPackString",
@@ -23194,6 +24093,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletTransactionComment",
+      "value": "Comentariu"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletTransactionDate",
       "value": "Dată"
     },
@@ -23201,6 +24105,11 @@
       "_": "types.LangPackString",
       "key": "WalletTransactionDeposit",
       "value": "Depunere"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletTransactionDomain",
+      "value": "Domeniu"
     },
     {
       "_": "types.LangPackString",
@@ -23229,6 +24138,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletTransactionKeyChange",
+      "value": "Actualizare cheie"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletTransactionMovedFromProfile",
       "value": "Mutat de la profil"
     },
@@ -23236,6 +24150,11 @@
       "_": "types.LangPackString",
       "key": "WalletTransactionMovedToProfile",
       "value": "Mutat la profil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletTransactionNotFound",
+      "value": "Tranzacția nu a fost găsită."
     },
     {
       "_": "types.LangPackString",
@@ -23254,6 +24173,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletTransactionProvider",
+      "value": "Furnizor"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletTransactionRecipient",
       "value": "Destinatar"
     },
@@ -23264,8 +24188,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletTransactionSending",
+      "value": "Trimitere…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletTransactionSimulationFailed",
       "value": "Simulare tranzacție eșuată"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletTransactionTitle",
+      "value": "Tranzacție"
     },
     {
       "_": "types.LangPackString",
@@ -23279,8 +24213,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletTransactionUnsupportedPeer",
+      "value": "Nesuportat"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletTransactionWithdrawal",
       "value": "Retragere"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletTransactionsHidden",
+      "value": "Tranzacțiile sub {amount} sunt ascunse."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnavailable",
+      "value": "Portofelul Gram nu este încă disponibil."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnknownUser",
+      "value": "Utilizator necunoscut"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnsupportedWallet",
+      "value": "Acest portofel nu este încă acceptat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUpdatePhrase",
+      "value": "Actualizează fraza secretă"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUpdatePhraseHint",
+      "value": "Vei primi o nouă frază pe care s-o notezi. Adresa și soldul rămân la fel."
     },
     {
       "_": "types.LangPackString",
@@ -23301,6 +24270,16 @@
       "_": "types.LangPackString",
       "key": "WalletWrongPhraseError",
       "value": "Această frază secretă nu se potrivește cu portofelul tău"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletWrongPhraseText",
+      "value": "Cuvintele pe care le-ai introdus nu se potrivesc cu portofelul."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletWrongPhraseTitle",
+      "value": "Frază secretă incorectă"
     },
     {
       "_": "types.LangPackString",
@@ -23492,5 +24471,5 @@
       "value": "Numele tău"
     }
   ],
-  "version": 412829
+  "version": 413551
 }

@@ -4171,6 +4171,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_option",
+      "value": "{style}, {option}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_proofread",
+      "value": "oikoluku"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_chat_style_subtitle",
       "value": "→ {style}"
     },
@@ -4178,6 +4188,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_chat_style_title",
       "value": "Käytä aina tässä keskustelussa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_tone_language",
+      "value": "{tone} {language}"
     },
     {
       "_": "types.LangPackString",
@@ -18184,6 +18199,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done",
+      "value": "Saat lahjan {gift}, kun maksu on vahvistettu. Jos osto epäonnistuu, tähdet jäävät saldoosi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done_recipient",
+      "value": "{user} saa lahjan {gift}, kun maksu on vahvistettu. Jos osto epäonnistuu, tähdet jäävät saldoosi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_link",
+      "value": "Maksa grameilla lompakostani {arrow}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_warnings",
+      "value": "• Maksa koko summa yhdessä tapahtumassa. Osittaiset tai pilkotut maksut menetetään.\n• Enemmän maksamisesta ei lisätä lisätähtiä; ainoastaan lahjan hinnan verran.\n• Samaa maksua ei koskaan lisätä saldoon enemmän kuin kerran.\n• Jos osto epäonnistuu, tähdet jäävät saldoosi, vaikka olisit ostanut lahjan jollekulle muulle."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_gift_channel_about",
       "value": "Osoita arvostusta käyttäjälle {name} lahjalla."
     },
@@ -27372,6 +27407,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_settings_saved",
+      "value": "**Asetukset tallennettiin**\nVoit muuttaa niitä täältä koska vain."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_settings_title",
       "value": "Uutisasetukset"
     },
@@ -27391,6 +27431,12 @@
       "value": "Käännä julkaisut kielelle {language}"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_news_sources_archive",
+      "one_value": "Näytetäänkö {count} arkistoitu kanava täällä?",
+      "other_value": "Näytetäänkö {count} arkistoitua kanavaa täällä?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_news_sources_folders",
       "value": "Näytä kanavat näistä kansioista:"
@@ -27402,8 +27448,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_translate_offer",
+      "value": "Käännetäänkö muunkieliset julkaisut kielelle {language}?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_translated_from",
       "value": "Käännetty lähdekielestä {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe_sure",
+      "value": "Haluatko varmasti lopettaa kanavan {channel} tilauksen?"
     },
     {
       "_": "types.LangPackString",
@@ -30131,6 +30187,12 @@
       "_": "types.LangPackString",
       "key": "lng_pinned_pin",
       "value": "Kiinnitä"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_pinned_pin_many_sure",
+      "one_value": "Haluatko kiinnittää {count} viestin?",
+      "other_value": "Haluatko kiinnittää {count} viestiä?"
     },
     {
       "_": "types.LangPackString",
@@ -36760,6 +36822,12 @@
       "value": "Käytä"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_archive_packs_sure",
+      "one_value": "Arkistoidaanko {count} paketti?",
+      "other_value": "Arkistoidaanko {count} pakettia?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_archive_title",
       "value": "Arkistoasetukset"
@@ -37748,6 +37816,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_emoji_installed",
+      "value": "Emojipakettini"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_packs",
+      "value": "Emojipaketit"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_empty_bio",
       "value": "Tyhjä"
     },
@@ -38132,6 +38210,12 @@
       "_": "types.LangPackString",
       "key": "lng_settings_open_system_settings",
       "value": "Avaa asetukset"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_packs_selected",
+      "one_value": "{count} paketti valittu",
+      "other_value": "{count} pakettia valittu"
     },
     {
       "_": "types.LangPackString",
@@ -38524,6 +38608,12 @@
       "value": "Lopeta sovellus"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_remove_packs_sure",
+      "one_value": "Poistetaanko {count} paketti?",
+      "other_value": "Poistetaanko {count} pakettia?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_rename_device",
       "value": "Nimeä uudelleen"
@@ -38772,6 +38862,11 @@
       "_": "types.LangPackString",
       "key": "lng_settings_start_min",
       "value": "Käynnistä pienennettynä"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_packs_empty",
+      "value": "Ei vielä paketteja."
     },
     {
       "_": "types.LangPackString",
@@ -41729,6 +41824,71 @@
       "_": "types.LangPackString",
       "key": "lng_stealth_mode_unlock_about",
       "value": "Katsele muiden tarinoita salaa tilaamalla Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_change",
+      "value": "Vaihda paketin kantta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_updated",
+      "value": "Paketin kantta muutettiin"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_use",
+      "value": "Valitse paketin kanneksi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create",
+      "value": "Luo tarrapaketti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create_emoji",
+      "value": "Luo emojipaketti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_created",
+      "value": "Pakettisi on valmis jaettavaksi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_discard",
+      "value": "Hylätäänkö pakettiluonnos?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_name",
+      "value": "Paketin nimi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_preparing",
+      "value": "Valmistellaan pakettia…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish",
+      "value": "Julkaise paketti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish_failed",
+      "value": "Pakettiasi ei voitu julkaista. Luonnos on tallella, ja voit yrittää uudelleen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publishing",
+      "value": "Julkaistaan pakettia…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_uploading",
+      "value": "Lähetetään {index}/{total} · {percent}%"
     },
     {
       "_": "types.LangPackString",
@@ -47631,5 +47791,5 @@
       "other_value": "Maksoit {count} tähteä."
     }
   ],
-  "version": 6421004
+  "version": 6421039
 }

@@ -3731,7 +3731,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_admin_log_removed_emoji_group",
-      "value": "{from}がグループの絵文字を削除"
+      "value": "{from}がグループの絵文字セットを削除"
     },
     {
       "_": "types.LangPackString",
@@ -4090,6 +4090,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off",
+      "value": "自動書き換えはオフです"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off_about",
+      "value": "右クリックでオンにできます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_turn_off",
+      "value": "自動書き換えをオフにする"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_before",
       "value": "編集前"
     },
@@ -4102,6 +4117,36 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_bind_use_hotkey",
       "value": "{keys}で適用する"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_about",
+      "value": "このチャットで送信するすべてのメッセージが、この設定で書き換えられます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_option",
+      "value": "{style}、{option}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_proofread",
+      "value": "校正する"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_subtitle",
+      "value": "→ {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_title",
+      "value": "このチャットで常に使用"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_tone_language",
+      "value": "{language} ({tone})"
     },
     {
       "_": "types.LangPackString",
@@ -4182,6 +4227,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_result",
       "value": "結果"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_rewrite_with_ai",
+      "value": "AIで書き換える"
     },
     {
       "_": "types.LangPackString",
@@ -6406,7 +6456,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "lng_boost_group_needs_level_emoji",
-      "other_value": "グループで絵文字パックを使用するには**レベル {count}**が必要です。\n\nこのリンクを使用して、プレミアム利用者からの後押しを依頼してください。"
+      "other_value": "絵文字セットを使用するには**レベル {count}**が必要です。\n\nこのリンクを使用して、プレミアム利用者からの後押しを依頼してください。"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -8590,8 +8640,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_channel_added_to_chats_toast",
+      "value": "チャンネルを**チャット**に追加しました。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_channel_added_to_news",
       "value": "ニュースに追加済み"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_added_to_news_toast",
+      "value": "チャンネルを**ニュース**に追加しました。"
     },
     {
       "_": "types.LangPackString",
@@ -8982,6 +9042,16 @@
       "_": "types.LangPackString",
       "key": "lng_channel_remove_from_news_sure",
       "value": "この非公開チャンネルをニュースから削除すると、投稿にアクセスできなくなります。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_chats_toast",
+      "value": "チャンネルを**チャット**から削除しました。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_news_toast",
+      "value": "チャンネルを**ニュース**から削除しました。"
     },
     {
       "_": "types.LangPackString",
@@ -11815,6 +11885,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_context_pin_selected",
+      "value": "選択した内容を固定"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_context_pin_to_top",
       "value": "上部に固定"
     },
@@ -13791,7 +13866,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_disable_sharing_no_forwarding_about",
-      "value": "他のチャットへのメッセージ転送を無効にします。"
+      "value": "その他のチャットへのメッセージ転送を無効にします。"
     },
     {
       "_": "types.LangPackString",
@@ -15341,7 +15416,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_emoji_view_pack",
-      "value": "パックを表示"
+      "value": "セットを表示"
     },
     {
       "_": "types.LangPackString",
@@ -16136,7 +16211,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_feature_custom_emoji_pack",
-      "value": "カスタム絵文字パック"
+      "value": "カスタム絵文字セット"
     },
     {
       "_": "types.LangPackString",
@@ -17795,6 +17870,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_network_fee",
+      "value": "ネットワーク手数料"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_gift_buy_onchain_not_for_sale",
       "value": "このギフトは現在販売していません。"
     },
@@ -17852,6 +17932,31 @@
       "_": "types.LangPackString",
       "key": "lng_gift_buy_resale_title",
       "value": "{name}を購入"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done",
+      "value": "支払いが確定すると、{gift}を受け取れます。購入に失敗した場合、スターは残高に残ります。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done_recipient",
+      "value": "支払いが確定すると、{user}に{gift}が届きます。購入に失敗した場合、スターはあなたの残高に残ります。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_link",
+      "value": "自分のウォレットのGramで購入 {arrow}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_repriced",
+      "value": "Gramでの価格が変更されました。新しい金額を確認して、もう一度「購入」をクリックしてください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_warnings",
+      "value": "・正確な金額を1回の送金で支払ってください。一部のみの支払いや、複数回に分けた支払いは失われます。\n・多く支払っても追加のスターは得られません。付与されるのは販売価格分のみです。\n・同じ支払いに対してスターが二重に付与される事はありません。\n・購入に失敗した場合、他の人へのギフトであっても、スターはあなたの残高に残ります。"
     },
     {
       "_": "types.LangPackString",
@@ -18501,7 +18606,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_gift_offer_button",
-      "value": "購入で依頼"
+      "value": "購入を申請"
     },
     {
       "_": "types.LangPackString",
@@ -21841,7 +21946,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_group_emoji",
-      "value": "グループの絵文字"
+      "value": "グループの絵文字セット"
     },
     {
       "_": "types.LangPackString",
@@ -24891,7 +24996,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_manage_peer_reactions_own",
-      "value": "絵文字パックを{link}する事もできます。"
+      "value": "絵文字セットは{link}する事もできます。"
     },
     {
       "_": "types.LangPackString",
@@ -26770,6 +26875,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels",
+      "value": "非表示のチャンネル"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_about",
+      "value": "「興味なし」に設定したチャンネルです。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_limit",
+      "value": "これ以上チャンネルを非表示にできません。先にニュースの設定でチャンネルの非表示を解除してください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_unhide",
+      "value": "非表示を解除"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_hidden_fewer",
       "value": "似た投稿の表示が減ります"
     },
@@ -26855,8 +26980,113 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_settings_archive",
+      "value": "アーカイブしたチャンネルを含める"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_archive_about",
+      "value": "アーカイブしたチャンネルの投稿を表示します。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded",
+      "value": "拡大表示"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded_about",
+      "value": "フィードで投稿とメディアを大きく表示します。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders",
+      "value": "フォルダ内のチャンネル"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders_about",
+      "value": "選択したフォルダ内のチャンネルがニュースに表示されます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_interests_about",
+      "value": "選択した興味・関心に関する投稿が「おすすめ」に表示されます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_saved",
+      "value": "**設定を保存しました**\nここからいつでも変更できます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_title",
+      "value": "ニュースの設定"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate",
+      "value": "投稿を翻訳"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_skip",
+      "value": "翻訳しない言語"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_to",
+      "value": "投稿の翻訳先：{language}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_news_sources_archive",
+      "other_value": "アーカイブした{count}件のチャンネルもここに含めますか？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_sources_folders",
+      "value": "次のフォルダ内のチャンネルを表示："
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_title",
       "value": "ニュース"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer",
+      "value": "他の言語の投稿を{language}に翻訳しますか？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer_error",
+      "value": "翻訳の設定を保存できませんでした。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated",
+      "value": "翻訳済み"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated_from",
+      "value": "{language}から翻訳"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translating",
+      "value": "翻訳中…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe",
+      "value": "登録を解除"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe_sure",
+      "value": "本当に{channel}の登録を解除しますか？"
     },
     {
       "_": "types.LangPackString",
@@ -29564,6 +29794,11 @@
       "value": "固定"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_pinned_pin_many_sure",
+      "other_value": "{count}件のメッセージを固定しますか？"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_pinned_pin_old_sure",
       "value": "新しい内容を固定したまま、メッセージを固定しますか？"
@@ -30595,6 +30830,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_caption_formatting",
+      "value": "リンクと書式"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_download",
       "value": "ストーリーをダウンロード"
     },
@@ -30610,8 +30850,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_longer_captions",
+      "value": "より長い見出し"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_order",
       "value": "優先順位"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_period",
+      "value": "有効期限"
     },
     {
       "_": "types.LangPackString",
@@ -36074,6 +36324,11 @@
       "value": "適用"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_archive_packs_sure",
+      "other_value": "選択した{count}個のパックを収納しますか？"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_archive_title",
       "value": "アーカイブ設定"
@@ -36502,6 +36757,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_clear_payment_info",
       "value": "配送情報と決済情報を消去"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers",
+      "value": "ステッカー履歴を消去"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers_sure",
+      "value": "最近使用したステッカーの履歴を消去しますか？"
     },
     {
       "_": "types.LangPackString",
@@ -37015,6 +37280,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order",
+      "value": "パックの自動並べ替え"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_about",
+      "value": "最近使用したステッカーセットをパネルの先頭に移動します。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_off",
+      "value": "パックの自動並べ替えをオフにしました"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_edit",
       "value": "編集"
     },
@@ -37042,6 +37322,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_edit_ip_confirm_about",
       "value": "IPアドレスが公開される可能性のある\nファイルを開く際に確認を表示します。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_installed",
+      "value": "私の絵文字セット"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_packs",
+      "value": "絵文字セット"
     },
     {
       "_": "types.LangPackString",
@@ -37405,6 +37695,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_notify_active_only",
+      "value": "使用中のアカウントのみ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_notify_all",
       "value": "すべてのアカウント"
     },
@@ -37427,6 +37722,11 @@
       "_": "types.LangPackString",
       "key": "lng_settings_open_system_settings",
       "value": "設定を開く"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_packs_selected",
+      "other_value": "{count}個のパックを選択"
     },
     {
       "_": "types.LangPackString",
@@ -37819,6 +38119,11 @@
       "value": "アプリケーションを終了"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_remove_packs_sure",
+      "other_value": "選択した{count}個のパックを削除しますか？"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_rename_device",
       "value": "名前を変更"
@@ -38070,8 +38375,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_sticker_packs_empty",
+      "value": "パックはまだありません。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions",
+      "value": "絵文字からステッカーを提案"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_all",
+      "value": "すべてのセット"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_my",
+      "value": "自分のセット"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_none",
+      "value": "なし"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_created",
+      "value": "自分で作成"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_stickers_emoji",
       "value": "ステッカーと絵文字"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_installed",
+      "value": "自分のステッカーセット"
     },
     {
       "_": "types.LangPackString",
@@ -38147,6 +38487,11 @@
       "_": "types.LangPackString",
       "key": "lng_settings_suggestion_phone_number_title",
       "value": "{phone}はあなたの電話番号ですか？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_switch_notify_active_only",
+      "value": "使用中のアカウントのみ通知"
     },
     {
       "_": "types.LangPackString",
@@ -38702,6 +39047,11 @@
       "_": "types.LangPackString",
       "key": "lng_shortcuts_folder_previous",
       "value": "以前のフォルダ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_shortcuts_highlighted_message_menu",
+      "value": "ハイライト中のメッセージのメニューを表示"
     },
     {
       "_": "types.LangPackString",
@@ -40970,6 +41320,76 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_sticker_cover_change",
+      "value": "パックのカバーを変更"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_updated",
+      "value": "パックのカバーを更新しました"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_use",
+      "value": "パックのカバーに使用"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create",
+      "value": "ステッカーセットを作成"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create_emoji",
+      "value": "絵文字パックを作成"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_created",
+      "value": "パックを共有できるようになりました。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_discard",
+      "value": "このパックの下書きを破棄しますか？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_link",
+      "value": "短いリンク名（任意）"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_name",
+      "value": "パック名"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_preparing",
+      "value": "パックを準備中…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish",
+      "value": "パックを公開"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish_failed",
+      "value": "パックを公開できませんでした。下書きは残っているので、やり直せます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publishing",
+      "value": "パックを公開中…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_uploading",
+      "value": "アップロード中 {index}/{total} · {percent}%"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_sticker_premium_text",
       "value": "このようなプレミアムステッカーが含まれています。"
     },
@@ -41630,6 +42050,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_stories_profile_add_post",
+      "value": "投稿を追加"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_archive_button",
+      "value": "アーカイブした投稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_recent_button",
+      "value": "投稿"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_stories_reaction_as_message",
       "value": "反応を私的なメッセージとして送信"
     },
@@ -41762,6 +42197,11 @@
       "_": "types.LangPackString",
       "key": "lng_story_boosts_required",
       "value": "ストーリーの投稿には、このチャンネルにさらに後押しが必要です。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_story_boosts_required_group",
+      "value": "ストーリーの投稿には、このグループにさらに後押しが必要です。"
     },
     {
       "_": "types.LangPackString",
@@ -46784,5 +47224,5 @@
       "other_value": "{count}スターを支払いました"
     }
   ],
-  "version": 6344970
+  "version": 6425600
 }

@@ -3994,6 +3994,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off",
+      "value": "Η αυτόματη αναδιατύπωση είναι απενεργοποιημένη"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off_about",
+      "value": "Ενεργοποίηση με δεξί κλικ."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_turn_off",
+      "value": "Διακοπή αυτόματης αναδιατύπωσης"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_before",
       "value": "Πριν"
     },
@@ -4006,6 +4021,36 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_bind_use_hotkey",
       "value": "Εφαρμογή με {keys}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_about",
+      "value": "Κάθε μήνυμα που στέλνετε σε αυτή τη συνομιλία θα αναδιατυπώνεται με αυτές τις ρυθμίσεις."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_option",
+      "value": "{style}, {option}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_proofread",
+      "value": "με διόρθωση"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_subtitle",
+      "value": "→ {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_title",
+      "value": "Χρήση πάντα σε αυτή τη συνομιλία"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_tone_language",
+      "value": "{tone} στα {language}"
     },
     {
       "_": "types.LangPackString",
@@ -4081,6 +4126,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_result",
       "value": "Αποτέλεσμα"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_rewrite_with_ai",
+      "value": "Αναδιατύπωση με AI"
     },
     {
       "_": "types.LangPackString",
@@ -8280,8 +8330,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_channel_added_to_chats_toast",
+      "value": "Το κανάλι προστέθηκε στις **Συνομιλίες**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_channel_added_to_news",
       "value": "Προστέθηκε στις Ειδήσεις"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_added_to_news_toast",
+      "value": "Το κανάλι προστέθηκε στις **Ειδήσεις**."
     },
     {
       "_": "types.LangPackString",
@@ -8617,6 +8677,16 @@
       "_": "types.LangPackString",
       "key": "lng_channel_remove_from_news_sure",
       "value": "Αν αφαιρέσετε αυτό το ιδιωτικό κανάλι από τις Ειδήσεις, θα χάσετε την πρόσβαση στις αναρτήσεις του."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_chats_toast",
+      "value": "Το κανάλι αφαιρέθηκε από τις **Συνομιλίες**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_news_toast",
+      "value": "Το κανάλι αφαιρέθηκε από τις **Ειδήσεις**."
     },
     {
       "_": "types.LangPackString",
@@ -11240,6 +11310,11 @@
       "_": "types.LangPackString",
       "key": "lng_context_pin_msg",
       "value": "Καρφίτσωμα"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_context_pin_selected",
+      "value": "Καρφίτσωμα επιλεγμένων"
     },
     {
       "_": "types.LangPackString",
@@ -16917,6 +16992,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_network_fee",
+      "value": "Τέλος δικτύου"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_gift_buy_onchain_not_for_sale",
       "value": "Αυτό το δώρο δεν διατίθεται πλέον προς πώληση."
     },
@@ -16969,6 +17049,31 @@
       "_": "types.LangPackString",
       "key": "lng_gift_buy_resale_pay_ton",
       "value": "Με Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done",
+      "value": "Θα λάβετε το {gift} μόλις επιβεβαιωθεί η πληρωμή. Αν η αγορά αποτύχει, τα αστέρια θα παραμείνουν στο υπόλοιπό σας."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done_recipient",
+      "value": "{user} θα λάβει το {gift} μόλις επιβεβαιωθεί η πληρωμή. Αν η αγορά αποτύχει, τα αστέρια θα παραμείνουν στο υπόλοιπό σας."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_link",
+      "value": "Αγορά με Gram από το πορτοφόλι μου {arrow}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_repriced",
+      "value": "Η τιμή σε Gram άλλαξε. Ελέγξτε το νέο ποσό και πατήστε ξανά «Αγορά»."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_warnings",
+      "value": "• Πληρώστε το ακριβές ποσό με μία μεταφορά. Οι ελλιπείς ή τμηματικές πληρωμές χάνονται.\n• Αν πληρώσετε περισσότερα, δεν θα λάβετε επιπλέον αστέρια: πιστώνεται ακριβώς η τιμή πώλησης.\n• Η ίδια πληρωμή δεν πιστώνεται ποτέ δύο φορές.\n• Αν η αγορά αποτύχει, τα αστέρια παραμένουν στο υπόλοιπό σας, ακόμη κι αν το δώρο ήταν για κάποιον άλλο."
     },
     {
       "_": "types.LangPackString",
@@ -25331,6 +25436,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels",
+      "value": "Κρυφά κανάλια"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_about",
+      "value": "Κανάλια που σημειώσατε ότι δεν σας ενδιαφέρουν."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_limit",
+      "value": "Δεν μπορείτε να αποκρύψετε άλλα κανάλια. Εμφανίστε πρώτα ξανά ένα κανάλι στις Ρυθμίσεις ειδήσεων."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_unhide",
+      "value": "Εμφάνιση"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_hidden_fewer",
       "value": "Θα βλέπετε λιγότερες αναρτήσεις σαν αυτή"
     },
@@ -25416,8 +25541,114 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_settings_archive",
+      "value": "Συμπερίληψη αρχειοθετημένων καναλιών"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_archive_about",
+      "value": "Εμφάνιση αναρτήσεων από αρχειοθετημένα κανάλια."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded",
+      "value": "Διευρυμένη προβολή"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded_about",
+      "value": "Μεγαλύτερες αναρτήσεις και πολυμέσα στη ροή."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders",
+      "value": "Κανάλια από φακέλους"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders_about",
+      "value": "Επιλέξτε φακέλους για να εμφανίζονται τα κανάλια τους στις Ειδήσεις."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_interests_about",
+      "value": "Οι αναρτήσεις με αυτά τα θέματα εμφανίζονται στην ενότητα «Για εσάς»."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_saved",
+      "value": "**Οι ρυθμίσεις αποθηκεύτηκαν**\nΜπορείτε να τις αλλάξετε εδώ οποιαδήποτε στιγμή."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_title",
+      "value": "Ρυθμίσεις ειδήσεων"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate",
+      "value": "Μετάφραση αναρτήσεων"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_skip",
+      "value": "Γλώσσες χωρίς μετάφραση"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_to",
+      "value": "Μετάφραση αναρτήσεων στα {language}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_news_sources_archive",
+      "one_value": "Προσθήκη {count} αρχειοθετημένου καναλιού;",
+      "other_value": "Προσθήκη {count} αρχειοθετημένων καναλιών;"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_sources_folders",
+      "value": "Κανάλια από αυτούς τους φακέλους:"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_title",
       "value": "Ειδήσεις"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer",
+      "value": "Μετάφραση αναρτήσεων στα {language};"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer_error",
+      "value": "Οι ρυθμίσεις μετάφρασης δεν αποθηκεύτηκαν."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated",
+      "value": "Μεταφράστηκε"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated_from",
+      "value": "Μεταφράστηκε από τα {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translating",
+      "value": "Μετάφραση…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe",
+      "value": "Απεγγραφή"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe_sure",
+      "value": "Θέλετε σίγουρα να απεγγραφείτε από το κανάλι {channel};"
     },
     {
       "_": "types.LangPackString",
@@ -28010,6 +28241,12 @@
       "value": "Καρφίτσωμα"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_pinned_pin_many_sure",
+      "one_value": "Θέλετε να καρφιτσώσετε {count} μήνυμα;",
+      "other_value": "Θέλετε να καρφιτσώσετε {count} μηνύματα;"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_pinned_pin_old_sure",
       "value": "Θέλετε να καρφιτσώσετε ένα παλαιότερο μήνυμα, ενώ ένα πιο πρόσφατο παραμένει καρφιτσωμένο;"
@@ -28923,6 +29160,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_caption_formatting",
+      "value": "Σύνδεσμοι και μορφοποίηση"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_download",
       "value": "Λήψη ιστοριών"
     },
@@ -28938,8 +29180,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_longer_captions",
+      "value": "Μεγαλύτερες λεζάντες"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_order",
       "value": "Προτεραιότητα εμφάνισης"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_period",
+      "value": "Επιλογές λήξης"
     },
     {
       "_": "types.LangPackString",
@@ -33943,6 +34195,12 @@
       "value": "Εφαρμογή"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_archive_packs_sure",
+      "one_value": "Αρχειοθέτηση {count} επιλεγμένου πακέτου;",
+      "other_value": "Αρχειοθέτηση {count} επιλεγμένων πακέτων;"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_archive_title",
       "value": "Ρυθμίσεις Αρχειοθήκης"
@@ -34296,6 +34554,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_clear_payment_info",
       "value": "Εκκαθάριση στοιχείων πληρωμής και αποστολής"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers",
+      "value": "Εκκαθάριση πρόσφατων"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers_sure",
+      "value": "Εκκαθάριση πρόσφατων αυτοκόλλητων;"
     },
     {
       "_": "types.LangPackString",
@@ -34760,6 +35028,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order",
+      "value": "Δυναμική σειρά πακέτων"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_about",
+      "value": "Τα πακέτα αυτοκόλλητων που χρησιμοποιήσατε πρόσφατα μετακινούνται στην αρχή του πάνελ."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_off",
+      "value": "Η δυναμική σειρά πακέτων απενεργοποιήθηκε"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_edit_extensions",
       "value": "Επιτρεπόμενες επεκτάσεις"
     },
@@ -34777,6 +35060,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_edit_ip_confirm_about",
       "value": "Εμφάνιση επιβεβαίωσης κατά το άνοιγμα αρχείων που μπορεί να αποκαλύψουν τη διεύθυνση IP σας."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_installed",
+      "value": "Τα πακέτα emoji μου"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_packs",
+      "value": "Πακέτα emoji"
     },
     {
       "_": "types.LangPackString",
@@ -35075,6 +35368,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_notify_active_only",
+      "value": "Μόνο ο ενεργός λογαριασμός"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_notify_all",
       "value": "Όλοι οι λογαριασμοί"
     },
@@ -35097,6 +35395,12 @@
       "_": "types.LangPackString",
       "key": "lng_settings_open_system_settings",
       "value": "Άνοιγμα ρυθμίσεων"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_packs_selected",
+      "one_value": "{count} επιλεγμένο πακέτο",
+      "other_value": "{count} επιλεγμένα πακέτα"
     },
     {
       "_": "types.LangPackString",
@@ -35474,6 +35778,12 @@
       "value": "Έξοδος από την εφαρμογή"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_remove_packs_sure",
+      "one_value": "Αφαίρεση {count} επιλεγμένου πακέτου;",
+      "other_value": "Αφαίρεση {count} επιλεγμένων πακέτων;"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_rename_device",
       "value": "Μετονομασία"
@@ -35675,8 +35985,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_sticker_packs_empty",
+      "value": "Δεν υπάρχουν ακόμη πακέτα εδώ."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions",
+      "value": "Πρόταση αυτοκόλλητων για emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_all",
+      "value": "Όλα τα πακέτα"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_my",
+      "value": "Τα πακέτα μου"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_none",
+      "value": "Κανένα"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_created",
+      "value": "Οι δημιουργίες σας"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_stickers_emoji",
       "value": "Αυτοκόλλητα και emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_installed",
+      "value": "Τα πακέτα αυτοκόλλητών μου"
     },
     {
       "_": "types.LangPackString",
@@ -35752,6 +36097,11 @@
       "_": "types.LangPackString",
       "key": "lng_settings_suggestion_phone_number_title",
       "value": "Είναι ακόμη δικός σας ο αριθμός {phone};"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_switch_notify_active_only",
+      "value": "Ειδοποιήσεις μόνο από τον ενεργό"
     },
     {
       "_": "types.LangPackString",
@@ -36241,6 +36591,11 @@
       "_": "types.LangPackString",
       "key": "lng_shortcuts_folder_previous",
       "value": "Προηγούμενος φάκελος"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_shortcuts_highlighted_message_menu",
+      "value": "Μενού επισημασμένου μηνύματος"
     },
     {
       "_": "types.LangPackString",
@@ -38446,6 +38801,76 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_sticker_cover_change",
+      "value": "Αλλαγή εξωφύλλου πακέτου"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_updated",
+      "value": "Το εξώφυλλο του πακέτου ενημερώθηκε"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_use",
+      "value": "Χρήση ως εξώφυλλο πακέτου"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create",
+      "value": "Δημιουργία πακέτου αυτοκόλλητων"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create_emoji",
+      "value": "Δημιουργία πακέτου emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_created",
+      "value": "Το πακέτο σας είναι έτοιμο για κοινοποίηση."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_discard",
+      "value": "Θέλετε να απορρίψετε το πρόχειρο αυτού του πακέτου;"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_link",
+      "value": "Σύντομο όνομα συνδέσμου (προαιρετικό)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_name",
+      "value": "Όνομα πακέτου"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_preparing",
+      "value": "Προετοιμασία πακέτου…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish",
+      "value": "Δημοσίευση πακέτου"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish_failed",
+      "value": "Δεν ήταν δυνατή η δημοσίευση του πακέτου σας. Το πρόχειρο είναι έτοιμο για νέα προσπάθεια."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publishing",
+      "value": "Δημοσίευση πακέτου…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_uploading",
+      "value": "Μεταφόρτωση {index} από {total} · {percent}%"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_sticker_premium_text",
       "value": "Αυτό το πακέτο περιέχει αυτοκόλλητα Premium σαν αυτό."
     },
@@ -39039,6 +39464,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_stories_profile_add_post",
+      "value": "Προσθήκη ανάρτησης"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_archive_button",
+      "value": "Αρχειοθετημένες αναρτήσεις"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_recent_button",
+      "value": "Αναρτήσεις"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_stories_reaction_as_message",
       "value": "Αποστολή αντίδρασης ως ιδιωτικό μήνυμα"
     },
@@ -39177,6 +39617,11 @@
       "_": "types.LangPackString",
       "key": "lng_story_boosts_required",
       "value": "Αυτό το κανάλι χρειάζεται περισσότερες ενισχύσεις για να δημοσιεύει ιστορίες."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_story_boosts_required_group",
+      "value": "Αυτή η ομάδα χρειάζεται περισσότερες ενισχύσεις για να δημοσιεύει ιστορίες."
     },
     {
       "_": "types.LangPackString",
@@ -44129,5 +44574,5 @@
       "other_value": "Πληρώσατε {count} αστέρια."
     }
   ],
-  "version": 6344966
+  "version": 6425596
 }

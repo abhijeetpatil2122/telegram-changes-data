@@ -4146,6 +4146,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off",
+      "value": "Automatikus átírás KI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off_about",
+      "value": "Jobb klikk a bekapcsoláshoz."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_turn_off",
+      "value": "Automatikus átírás kikapcsolása"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_before",
       "value": "Előtte"
     },
@@ -4158,6 +4173,36 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_bind_use_hotkey",
       "value": "Alkalmazás: {keys}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_about",
+      "value": "Minden üzenet, amit ebben a csevegésben küldesz, ezekkel a beállításokkal íródik át."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_option",
+      "value": "{style}, {option}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_proofread",
+      "value": "javít"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_subtitle",
+      "value": "→ {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_title",
+      "value": "Mindig ebben a csevegésben"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_tone_language",
+      "value": "{tone} {language}"
     },
     {
       "_": "types.LangPackString",
@@ -4238,6 +4283,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_result",
       "value": "Eredmény"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_rewrite_with_ai",
+      "value": "Átírás AI-jal"
     },
     {
       "_": "types.LangPackString",
@@ -8726,8 +8776,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_channel_added_to_chats_toast",
+      "value": "Csatorna hozzáadva a **Csevegésekhez**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_channel_added_to_news",
       "value": "Hozzáadva a Hírekhez"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_added_to_news_toast",
+      "value": "Csatorna hozzáadva a **Hírekhez**."
     },
     {
       "_": "types.LangPackString",
@@ -9122,6 +9182,16 @@
       "_": "types.LangPackString",
       "key": "lng_channel_remove_from_news_sure",
       "value": "Ha eltávolítod ezt a privát csatornát a Hírekből, elveszíted a hozzáférést a bejegyzéseihez."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_chats_toast",
+      "value": "Csatorna eltávolítva a **Csevegésekből**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_news_toast",
+      "value": "Csatorna eltávolítva a **Hírekből**."
     },
     {
       "_": "types.LangPackString",
@@ -11976,6 +12046,11 @@
       "_": "types.LangPackString",
       "key": "lng_context_pin_msg",
       "value": "Rögzítés"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_context_pin_selected",
+      "value": "Kiválasztottak rögzítése"
     },
     {
       "_": "types.LangPackString",
@@ -18053,6 +18128,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_network_fee",
+      "value": "Hálózati díj"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_gift_buy_onchain_not_for_sale",
       "value": "Ez az ajándék már nem eladó."
     },
@@ -18110,6 +18190,31 @@
       "_": "types.LangPackString",
       "key": "lng_gift_buy_resale_title",
       "value": "{name} megvásárlása"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done",
+      "value": "A(z) {gift} ajándékot a fizetés megerősítése után kapod meg. Ha a vásárlás sikertelen, a Csillagok az egyenlegeden maradnak."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done_recipient",
+      "value": "{user} a fizetés megerősítése után megkapja a(z) {gift} ajándékot. Ha a vásárlás sikertelen, a Csillagok az egyenlegeden maradnak."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_link",
+      "value": "Vásárlás Grammal a pénztárcámból {arrow}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_repriced",
+      "value": "A Gramban megadott ár megváltozott. Ellenőrizd az új összeget, és kattints újra a Megvásárlás gombra."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_warnings",
+      "value": "• Pontosan a megadott összeget fizesd ki, egyetlen átutalással. A részleges vagy több részletben küldött fizetések elvesznek.\n• A túlfizetéssel nem kapsz több Csillagot: pontosan a meghirdetett árat írjuk jóvá.\n• Ugyanazt a fizetést sosem írjuk jóvá kétszer.\n• Ha a vásárlás sikertelen, a Csillagok az egyenlegeden maradnak, akkor is, ha az ajándékot másnak szántad."
     },
     {
       "_": "types.LangPackString",
@@ -27151,6 +27256,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels",
+      "value": "Elrejtett csatornák"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_about",
+      "value": "Azok a csatornák, amelyeket nem érdekesnek jelöltél."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_limit",
+      "value": "Nem rejthetsz el több csatornát. Előbb jeleníts meg egy csatornát a Hírek beállításaiban."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_unhide",
+      "value": "Megjelenítés"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_hidden_fewer",
       "value": "Kevesebb ilyen bejegyzést fogsz látni"
     },
@@ -27236,8 +27361,114 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_settings_archive",
+      "value": "Archivált csatornák bevonása"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_archive_about",
+      "value": "Az archivált csatornáid bejegyzései is megjelennek."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded",
+      "value": "Kibővített nézet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded_about",
+      "value": "Nagyobb bejegyzések és médiatartalmak a hírfolyamban."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders",
+      "value": "Csatornák mappákból"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders_about",
+      "value": "Válaszd ki a mappákat, amelyek csatornáit látni szeretnéd a Hírekben."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_interests_about",
+      "value": "Az ezekről a témákról szóló bejegyzések a Neked lapon jelennek meg."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_saved",
+      "value": "**Beállítások mentve**\nBármikor módosíthatod őket itt."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_title",
+      "value": "Hírek beállításai"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate",
+      "value": "Bejegyzések fordítása"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_skip",
+      "value": "Nem fordítandó nyelvek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_to",
+      "value": "Bejegyzések fordítása erre: {language}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_news_sources_archive",
+      "one_value": "Bevonsz {count} archivált csatornát?",
+      "other_value": "Bevonsz {count} archivált csatornát?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_sources_folders",
+      "value": "Csatornák ezekből a mappákból:"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_title",
       "value": "Hírek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer",
+      "value": "Lefordítsuk a más nyelvű bejegyzéseket {language} nyelvre?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer_error",
+      "value": "Nem sikerült menteni a fordítási beállításokat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated",
+      "value": "Lefordítva"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated_from",
+      "value": "{language} nyelvről fordítva"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translating",
+      "value": "Fordítás..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe",
+      "value": "Leiratkozás"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe_sure",
+      "value": "Biztosan leiratkozol a(z) {channel} csatornáról?"
     },
     {
       "_": "types.LangPackString",
@@ -29967,6 +30198,12 @@
       "value": "Rögzítés"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_pinned_pin_many_sure",
+      "one_value": "Szeretnél rögzíteni {count} üzenetet?",
+      "other_value": "Szeretnél rögzíteni {count} üzenetet?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_pinned_pin_old_sure",
       "value": "Szeretnél rögzíteni egy régebbi üzenetet, miközben egy újabbat rögzítve hagysz?"
@@ -31029,6 +31266,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_caption_formatting",
+      "value": "Linkek és formázás"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_download",
       "value": "Történetek letöltése"
     },
@@ -31044,8 +31286,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_longer_captions",
+      "value": "Hosszabb képaláírások"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_order",
       "value": "Prioritási sorrend"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_period",
+      "value": "Lejárati opciók"
     },
     {
       "_": "types.LangPackString",
@@ -36589,6 +36841,12 @@
       "value": "Alkalmaz"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_archive_packs_sure",
+      "one_value": "Archiválod a kiválasztott {count} csomagot?",
+      "other_value": "Archiválod a kiválasztott {count} csomagot?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_archive_title",
       "value": "Archívum beállítások"
@@ -37018,6 +37276,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_clear_payment_info",
       "value": "Fizetési & szállítási információk törlése"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers",
+      "value": "Nemrég használtak törlése"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers_sure",
+      "value": "Törlöd a nemrég használt matricáidat?"
     },
     {
       "_": "types.LangPackString",
@@ -37532,6 +37800,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order",
+      "value": "Dinamikus csomagsorrend"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_about",
+      "value": "A nemrég használt matricacsomagok a panel elejére kerülnek."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_off",
+      "value": "Dinamikus csomagsorrend kikapcsolva"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_edit",
       "value": "Módosítás"
     },
@@ -37559,6 +37842,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_edit_ip_confirm_about",
       "value": "Megerősítés megjelenítése olyan fájlok megnyitásakor, amelyek felfedhetik az IP-címedet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_installed",
+      "value": "Emoji csomagjaim"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_packs",
+      "value": "Emoji csomagok"
     },
     {
       "_": "types.LangPackString",
@@ -37924,6 +38217,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_notify_active_only",
+      "value": "Csak az aktív fiók"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_notify_all",
       "value": "Minden fiók"
     },
@@ -37946,6 +38244,12 @@
       "_": "types.LangPackString",
       "key": "lng_settings_open_system_settings",
       "value": "Beállítások megnyitása"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_packs_selected",
+      "one_value": "{count} csomag kiválasztva",
+      "other_value": "{count} csomag kiválasztva"
     },
     {
       "_": "types.LangPackString",
@@ -38338,6 +38642,12 @@
       "value": "Kilépés az alkalmazásból"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_remove_packs_sure",
+      "one_value": "Eltávolítod a kiválasztott {count} csomagot?",
+      "other_value": "Eltávolítod a kiválasztott {count} csomagot?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_rename_device",
       "value": "Átnevezés"
@@ -38589,8 +38899,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_sticker_packs_empty",
+      "value": "Még nincsenek itt csomagok."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions",
+      "value": "Matricák ajánlása emojikhoz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_all",
+      "value": "Minden készlet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_my",
+      "value": "Saját készletek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_none",
+      "value": "Nincs"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_created",
+      "value": "Általad létrehozott"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_stickers_emoji",
       "value": "Matricák és Emojik"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_installed",
+      "value": "Matricakészleteim"
     },
     {
       "_": "types.LangPackString",
@@ -38666,6 +39011,11 @@
       "_": "types.LangPackString",
       "key": "lng_settings_suggestion_phone_number_title",
       "value": "Még mindig ez a telefonszámod: {phone}?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_switch_notify_active_only",
+      "value": "Értesítések csak az aktív fiókból"
     },
     {
       "_": "types.LangPackString",
@@ -39230,6 +39580,11 @@
       "_": "types.LangPackString",
       "key": "lng_shortcuts_folder_previous",
       "value": "Előző mappa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_shortcuts_highlighted_message_menu",
+      "value": "Kiemelt üzenet menü megnyitása"
     },
     {
       "_": "types.LangPackString",
@@ -41526,6 +41881,76 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_sticker_cover_change",
+      "value": "Csomagborító módosítása"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_updated",
+      "value": "Csomagborító frissítve"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_use",
+      "value": "Beállítás csomagborítóként"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create",
+      "value": "Matricacsomag létrehozása"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create_emoji",
+      "value": "Emoji csomag létrehozása"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_created",
+      "value": "A csomagod készen áll a megosztásra."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_discard",
+      "value": "Elveted ezt a csomagvázlatot?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_link",
+      "value": "Rövid link neve (nem kötelező)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_name",
+      "value": "Csomag neve"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_preparing",
+      "value": "Csomag előkészítése…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish",
+      "value": "Csomag közzététele"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish_failed",
+      "value": "Nem sikerült közzétenni a csomagot. A vázlatod megmaradt, újra megpróbálhatod."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publishing",
+      "value": "Csomag közzététele…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_uploading",
+      "value": "Feltöltés: {index}/{total} · {percent}%"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_sticker_premium_text",
       "value": "Ez a készlet hasonló prémium matricákat tartalmaz."
     },
@@ -42194,6 +42619,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_stories_profile_add_post",
+      "value": "Bejegyzés hozzáadása"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_archive_button",
+      "value": "Archivált bejegyzések"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_recent_button",
+      "value": "Bejegyzések"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_stories_reaction_as_message",
       "value": "Reakció küldése magánüzenetben"
     },
@@ -42332,6 +42772,11 @@
       "_": "types.LangPackString",
       "key": "lng_story_boosts_required",
       "value": "A csatornának további boostokra van szüksége a történetek közzétételéhez."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_story_boosts_required_group",
+      "value": "A csoportnak további boostokra van szüksége a történetek közzétételéhez."
     },
     {
       "_": "types.LangPackString",
@@ -47415,5 +47860,5 @@
       "other_value": "{count} Csillagot fizettél."
     }
   ],
-  "version": 6344967
+  "version": 6425597
 }

@@ -11972,6 +11972,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddedToChatsToast",
+      "value": "Canal ajoutée aux **Échanges**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAddedToNews",
       "value": "Ajouté aux actualités"
     },
@@ -11979,6 +11984,11 @@
       "_": "types.LangPackString",
       "key": "ChannelAddedToNewsBulletin",
       "value": "**%1$s** a été ajouté aux **actualités**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelAddedToNewsToast",
+      "value": "canal ajouté aux **Actualités**."
     },
     {
       "_": "types.LangPackString",
@@ -13063,8 +13073,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelRemovedFromChatsToast",
+      "value": "Canal supprimé des **Échanges**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelRemovedFromNewsBulletin",
       "value": "**%1$s** a été retiré des **actualités**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemovedFromNewsToast",
+      "value": "Canal supprimé des **Actualités**."
     },
     {
       "_": "types.LangPackString",
@@ -33272,6 +33292,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsHiddenChannelsLimit",
+      "value": "Vous pouvez cacher jusqu'à 1 000 canaux. Réaffichez-en certains dans les paramètres d'actualités pour en cacher plus."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsInteresting",
       "value": "Intéressant"
     },
@@ -33317,6 +33342,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsPinchInHint",
+      "value": "Pincez pour réduire la liste"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsPinchOutHint",
+      "value": "Zoomez pour agrandir la liste"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsReloadFeed",
       "value": "Actualiser le flux"
     },
@@ -33327,8 +33362,184 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsSettings",
+      "value": "Paramètres d'actualités"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFolders",
+      "value": "Canaux des dossiers"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFoldersInfo",
+      "value": "Sélectionnez des dossiers pour voir leurs canaux dans Actualités."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHidden",
+      "value": "Canaux cachés"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenEmpty",
+      "value": "Aucun canal caché"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenInfo",
+      "value": "Canaux que vous avez marquées comme non intéressants."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchive",
+      "value": "Inclure les canaux archivés"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchiveInfo",
+      "value": "Afficher les publications de vos canaux archivés."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterests",
+      "value": "Intérêts"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterestsInfo",
+      "value": "Les publications sur ces sujets apparaissent dans Pour vous."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSaved",
+      "value": "Paramètres enregistrés"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSavedText",
+      "value": "Vous pouvez les modifier ici à tout moment."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsShowInNews",
+      "value": "Réafficher"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSources",
+      "value": "Sources"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslatePosts",
+      "value": "Traduire les publications"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslateTo",
+      "value": "Traduire les publications en"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslation",
+      "value": "Traduction"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsUnhidden",
+      "value": "**%1$s** réapparaîtra dans Pour vous."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsShowTranslation",
+      "value": "Afficher la traduction"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "NewsSourcesArchive",
+      "one_value": "Inclure %1$d canal archivé ici ?",
+      "other_value": "Inclure %1$d canaux archivé ici ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesFolders",
+      "value": "Afficher les canaux de ces dossiers :"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesFoldersSave",
+      "value": "Enregtistrer"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesNo",
+      "value": "Non"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesYes",
+      "value": "Oui"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsTitle",
       "value": "Actualités"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateMore",
+      "value": "Plus"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateNotNow",
+      "value": "Pas maintenant"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatePrompt",
+      "value": "Traduire les messages dans d'autres langues en %1$s ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSave",
+      "value": "Enregistrer"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSkip",
+      "value": "Ne pas traduire les messages en"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateYes",
+      "value": "Traduire"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslated",
+      "value": "Traduit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatedFrom",
+      "value": "Traduit de %1$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatedFromOther",
+      "value": "Traduit de %1$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslating",
+      "value": "Traduction…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatingShort",
+      "value": "Traduction"
     },
     {
       "_": "types.LangPackString",
@@ -43126,6 +43337,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ReorderDiscardText",
+      "value": "Le nouvel ordre ne sera pas enregistré."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReorderDiscardTitle",
+      "value": "Annuler les changements ?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RepeatDisabled",
       "value": "Jamais"
     },
@@ -43773,6 +43994,11 @@
       "key": "ResellGiftBuyEq",
       "one_value": "Equivaut à %d ⭐️",
       "other_value": "Equivaut à %d ⭐️"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ResellGiftBuyOrTON",
+      "value": "ou ⭐️%s GRAM"
     },
     {
       "_": "types.LangPackString",
@@ -46600,7 +46826,7 @@
     {
       "_": "types.LangPackString",
       "key": "SetAsGroupEmojiPackSet",
-      "value": "Définir comme lot d'emoji du groupe"
+      "value": "Ajouter comme lot d'emoji du groupe"
     },
     {
       "_": "types.LangPackString",
@@ -48506,7 +48732,7 @@
     {
       "_": "types.LangPackString",
       "key": "SpeechToTextNoText",
-      "value": "Aucun texte reconnu"
+      "value": "Aucune parole détectée"
     },
     {
       "_": "types.LangPackString",
@@ -48527,6 +48753,16 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextPageTitle",
       "value": "Transcription"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphs",
+      "value": "Diviser en paragraphes"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphsInfo",
+      "value": "Divise les transcriptions de texte de plus de 300 caractères en paragraphes pour faciliter la lecture."
     },
     {
       "_": "types.LangPackString",
@@ -61797,5 +62033,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 62721035
+  "version": 62789685
 }

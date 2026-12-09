@@ -216,6 +216,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInvite",
+      "value": "{user} vás pozval/a do tohoto bota"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionBotInviteUnknown",
       "value": "Byl/a jste pozván/a do tohoto bota"
     },
@@ -3476,6 +3481,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotAllowWriteDescription",
+      "value": "Díky tomu vám bude moci bot **{bot}** posílat zprávy na Telegramu."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotAllowWriteTitle",
       "value": "Povolit posílaní zpráv"
     },
@@ -3778,6 +3788,11 @@
       "_": "types.LangPackString",
       "key": "BotShareMessageShare",
       "value": "Sdílet s..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotSharePhoneDescription",
+      "value": "**{bot}** bude znát vaše telefonní číslo. To se může hodit při integraci s jinými službami.\n\n⚠️ Upozornění! Nikdy nezadávejte své přihlašovací kódy pro Telegram v miniaplikacích."
     },
     {
       "_": "types.LangPackString",
@@ -7826,6 +7841,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainDisabled",
+      "value": "Prodej za pevnou cenu není v současné době k dispozici."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainPrice",
+      "value": "Tato cena je mimo povolený rozsah."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStargiftConvertTooOld",
       "value": "Tento dárek již nelze převést na hvězdy"
     },
@@ -7833,6 +7858,11 @@
       "_": "types.LangPackString",
       "key": "ErrorSubscriptionAlreadyActive",
       "value": "Již jste odběratelem"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorTransactionCreation",
+      "value": "Transakci se nepodařilo zpracovat. Zkuste to znovu."
     },
     {
       "_": "types.LangPackString",
@@ -9833,6 +9863,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "Chcete učinit tuto nabídku za **{gift}**?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferConfirmTitle",
       "value": "Potvrdit nabídku"
     },
@@ -9850,6 +9885,36 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferDeclined",
       "value": "Nabídka odmítnuta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "Zvolte, jak dlouho má vlastník na přijetí vaší nabídky. Po uplynutí této lhůty vám budou vaše Gram automaticky vráceny."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "Na tento dárek již máte aktivní nabídku. Chcete-li ji změnit, nejprve ji zrušte."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorInactive",
+      "value": "Tato nabídka již není platná."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorIntent",
+      "value": "Nabídku se nepodařilo připravit. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "Tento dárek je na prodej. Nejprve jej vyřaďte z nabídky, abyste mohli nabídku přijmout."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "Pokud prodávající vaši nabídku odmítne nebo její platnost vyprší, Gram vám budou automaticky vráceny."
     },
     {
       "_": "types.LangPackString",
@@ -9909,12 +9974,17 @@
     {
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferStatusWithdrawn",
-      "value": "Nabídka byla stažena."
+      "value": "Nabídka byla odvolána."
     },
     {
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdraw",
       "value": "Vybrat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "Nabídka za {gift} nebyla zrušena: transakce selhala."
     },
     {
       "_": "types.LangPackString",
@@ -9924,7 +9994,22 @@
     {
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdrawTitle",
-      "value": "Vybrat nabídku?"
+      "value": "Odvolat nabídku?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "Rušení vaší nabídky…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnBuyer",
+      "value": "Odvolal/a jste svou nabídku {amount} za **{gift}**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnOwner",
+      "value": "Nabídka {amount} za {gift} byla zrušena"
     },
     {
       "_": "types.LangPackString",
@@ -10342,6 +10427,31 @@
       "_": "types.LangPackString",
       "key": "GiftValueTitleMinimumPrice",
       "value": "Minimální cena"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "Abyste si mohli tento dárek koupit, musíte mít v peněžence alespoň {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceUnlist",
+      "value": "Chcete-li změnit cenu, nejprve dárek vyřaďte z nabídky a poté jej znovu vložte s novou cenou."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFeeHint",
+      "value": "Abyste mohli uhradit síťový poplatek za tuto akci, musíte mít v peněžence alespoň {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "Kupující tuto cenu zaplatí na Fragmentu a výtěžek putuje přímo do vaší peněženky."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistText",
+      "value": "Dárek bude stažen z prodeje a zůstane ve vaší peněžence."
     },
     {
       "_": "types.LangPackString",
@@ -15173,6 +15283,11 @@
       "many_value": "{date} ({age} let)",
       "one_value": "{date} ({age} rok)",
       "other_value": "{date} ({age} let)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileBotCurrentOwner",
+      "value": "Současný vlastník bota: {owner}"
     },
     {
       "_": "types.LangPackString",
@@ -23580,5 +23695,5 @@
       "value": "Vaše jméno"
     }
   ],
-  "version": 413023
+  "version": 413981
 }

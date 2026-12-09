@@ -4146,6 +4146,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_turn_off",
+      "value": "Slå av automatisk omskriving"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_before",
       "value": "Før"
     },
@@ -4158,6 +4163,16 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_bind_use_hotkey",
       "value": "Bruk med {keys}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_about",
+      "value": "Hver melding du sender i denne samtalen vil bli skrevet om med disse innstillingene."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_title",
+      "value": "Bruk alltid i denne samtalen"
     },
     {
       "_": "types.LangPackString",
@@ -6514,8 +6529,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "lng_boost_group_needs_level_emoji",
-      "one_value": "Gruppen din må nå **nivå {count}** for å angi en emojipakke.",
-      "other_value": "Gruppen din må nå **nivå {count}** for å angi en emojipakke."
+      "one_value": "Gruppen din må nå **nivå {count}** for å legge til en gruppeemojipakke.",
+      "other_value": "Gruppen din må nå **nivå {count}** for å legge til en gruppeemojipakke."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -8736,8 +8751,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_channel_added_to_chats_toast",
+      "value": "Kanal lagt til i **Samtaler**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_channel_added_to_news",
       "value": "Lagt til i Nyheter"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_added_to_news_toast",
+      "value": "Kanal lagt til i **Nyheter**."
     },
     {
       "_": "types.LangPackString",
@@ -9132,6 +9157,16 @@
       "_": "types.LangPackString",
       "key": "lng_channel_remove_from_news_sure",
       "value": "Hvis du fjerner denne private kanalen fra nyheter, mister du tilgangen til innleggene i den."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_chats_toast",
+      "value": "Kanal fjernet fra **Samtaler**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_news_toast",
+      "value": "Kanal fjernet fra **Nyheter**."
     },
     {
       "_": "types.LangPackString",
@@ -22191,7 +22226,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_group_emoji",
-      "value": "Gruppens emojipakke"
+      "value": "Velg emojipakke"
     },
     {
       "_": "types.LangPackString",
@@ -25289,7 +25324,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_manage_peer_reactions_own",
-      "value": "Du kan også {link} emojipakker og bruke dem."
+      "value": "Du kan også {link} emojipakker og bruke dem som reaksjoner."
     },
     {
       "_": "types.LangPackString",
@@ -27207,6 +27242,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels",
+      "value": "Skjulte kanaler"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_about",
+      "value": "Kanaler du har merket som uinteressante."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_limit",
+      "value": "Du kan ikke skjule flere kanaler. Velg noen kanaler som skal vises igjen i innstillingene for Nyheter først."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_hidden_fewer",
       "value": "Du vil se færre innlegg som dette"
     },
@@ -27292,8 +27342,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_settings_archive",
+      "value": "Inkluder arkiverte kanaler"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_archive_about",
+      "value": "Vis innlegg fra de arkiverte kanalene dine."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders",
+      "value": "Kanaler fra mapper"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders_about",
+      "value": "Velg mapper for å se kanalene deres i Nyheter."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_interests_about",
+      "value": "Innlegg om disse emnene vises i For deg."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_title",
+      "value": "Innstillinger for Nyheter"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate",
+      "value": "Oversett innlegg"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_skip",
+      "value": "Ikke oversett innlegg på"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_to",
+      "value": "Oversett innlegg til {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_sources_folders",
+      "value": "Vis kanaler fra disse mappene:"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_title",
       "value": "Nyheter"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated_from",
+      "value": "Oversatt fra {language}"
     },
     {
       "_": "types.LangPackString",
@@ -37082,6 +37187,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers",
+      "value": "Fjern nylige klistremerker"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_close_sure",
       "value": "Er du sikker på at du vil lukke denne siden? Du lagret ikke endringene dine."
     },
@@ -37593,6 +37703,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order",
+      "value": "Dynamisk rekkefølge"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_about",
+      "value": "Automatisk plasser nylige brukte klistremerkepakker til fronten på panelet."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_edit",
       "value": "Rediger"
     },
@@ -38007,6 +38127,12 @@
       "_": "types.LangPackString",
       "key": "lng_settings_open_system_settings",
       "value": "Åpne innstillinger"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_packs_selected",
+      "one_value": "{count} pakke er valgt",
+      "other_value": "{count} pakker er valgt"
     },
     {
       "_": "types.LangPackString",
@@ -38650,8 +38776,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_all",
+      "value": "Alle pakker"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_my",
+      "value": "Mine pakker"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_none",
+      "value": "Ingen"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_stickers_emoji",
       "value": "Klistremerker og emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_installed",
+      "value": "Mine klistremerkepakker"
     },
     {
       "_": "types.LangPackString",
@@ -41587,6 +41733,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_sticker_pack_name",
+      "value": "Gi nytt navn"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_sticker_premium_text",
       "value": "Denne klistremerkepakken inneholder premium klistremerker som denne."
     },
@@ -42252,6 +42403,11 @@
       "_": "types.LangPackString",
       "key": "lng_stories_no_views",
       "value": "Ingen visninger ennå"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_add_post",
+      "value": "Legg til et innlegg"
     },
     {
       "_": "types.LangPackString",
@@ -47481,5 +47637,5 @@
       "other_value": "Du betalte {count} stjerner."
     }
   ],
-  "version": 6420664
+  "version": 6420918
 }

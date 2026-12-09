@@ -4218,6 +4218,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off",
+      "value": "Автообработка выключена"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off_about",
+      "value": "Нажмите правой кнопкой, чтобы включить."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_turn_off",
+      "value": "Выключить автообработку ИИ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_before",
       "value": "До"
     },
@@ -4230,6 +4245,36 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_bind_use_hotkey",
       "value": "Применять по {keys}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_about",
+      "value": "Все отправляемые в этом чате сообщения будут переписываться с этими настройками."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_option",
+      "value": "{style}, {option}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_proofread",
+      "value": "исправление"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_subtitle",
+      "value": "→ {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_title",
+      "value": "Всегда применять в этом чате"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_tone_language",
+      "value": "{tone}, {language}"
     },
     {
       "_": "types.LangPackString",
@@ -4310,6 +4355,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_result",
       "value": "Результат"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_rewrite_with_ai",
+      "value": "Переписать с помощью ИИ"
     },
     {
       "_": "types.LangPackString",
@@ -8988,8 +9038,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_channel_added_to_chats_toast",
+      "value": "Канал добавлен в **чаты**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_channel_added_to_news",
       "value": "Добавлен в Новости"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_added_to_news_toast",
+      "value": "Канал добавлен в **Новости**."
     },
     {
       "_": "types.LangPackString",
@@ -9392,6 +9452,16 @@
       "_": "types.LangPackString",
       "key": "lng_channel_remove_from_news_sure",
       "value": "Если убрать частный канал из Новостей, Вы потеряете доступ к его постам."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_chats_toast",
+      "value": "Канал убран из **чатов**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_news_toast",
+      "value": "Канал убран из **Новостей**."
     },
     {
       "_": "types.LangPackString",
@@ -12332,6 +12402,11 @@
       "_": "types.LangPackString",
       "key": "lng_context_pin_msg",
       "value": "Закрепить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_context_pin_selected",
+      "value": "Закрепить выбранное"
     },
     {
       "_": "types.LangPackString",
@@ -18612,6 +18687,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_network_fee",
+      "value": "Сетевая комиссия"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_gift_buy_onchain_not_for_sale",
       "value": "Подарок больше не продаётся."
     },
@@ -18669,6 +18749,31 @@
       "_": "types.LangPackString",
       "key": "lng_gift_buy_resale_title",
       "value": "Купить {name}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done",
+      "value": "Вы получите {gift} после подтверждения оплаты. Если покупка не состоится, звёзды останутся на Вашем балансе."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done_recipient",
+      "value": "{user} получит {gift} после подтверждения оплаты. Если покупка не состоится, звёзды останутся на Вашем балансе."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_link",
+      "value": "Купить за GRAM из кошелька {arrow}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_repriced",
+      "value": "Цена в GRAM изменилась. Проверьте новую сумму и снова нажмите «Купить»."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_warnings",
+      "value": "• Отправьте точную сумму одним переводом. При частичной или раздельной оплате средства будут потеряны.\n• Переплата не даёт дополнительных звёзд: зачисляется ровно цена подарка.\n• Один и тот же платёж не зачисляется дважды.\n• Если покупка не состоится, звёзды останутся на Вашем балансе, даже если подарок предназначался другому пользователю."
     },
     {
       "_": "types.LangPackString",
@@ -28031,6 +28136,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels",
+      "value": "Скрытые каналы"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_about",
+      "value": "Каналы, отмеченные как неинтересные."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_limit",
+      "value": "Больше каналов скрыть нельзя. Сначала верните один из скрытых в настройках Новостей."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_unhide",
+      "value": "Не скрывать"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_hidden_fewer",
       "value": "Похожих постов станет меньше"
     },
@@ -28116,8 +28241,116 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_settings_archive",
+      "value": "Каналы из архива"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_archive_about",
+      "value": "Показывать посты каналов из архива."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded",
+      "value": "Развёрнутый вид"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded_about",
+      "value": "Показывать посты и медиа в ленте крупнее."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders",
+      "value": "Каналы из папок"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders_about",
+      "value": "Выберите папки, каналы из которых будут показываться в Новостях."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_interests_about",
+      "value": "Посты на эти темы показываются в разделе «Для Вас»."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_saved",
+      "value": "**Настройки сохранены**\nИзменить их можно здесь в любое время."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_title",
+      "value": "Настройки Новостей"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate",
+      "value": "Переводить посты"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_skip",
+      "value": "Не переводить посты на языках"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_to",
+      "value": "Перевод постов на {language}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Добавить {count} канала из архива?",
+      "key": "lng_news_sources_archive",
+      "many_value": "Добавить {count} каналов из архива?",
+      "one_value": "Добавить {count} канал из архива?",
+      "other_value": "Добавить {count} канала из архива?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_sources_folders",
+      "value": "Показывать каналы из этих папок:"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_title",
       "value": "Новости"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer",
+      "value": "Переводить посты на {language}?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer_error",
+      "value": "Не удалось сохранить настройки перевода."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated",
+      "value": "Переведено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated_from",
+      "value": "Переведено с языка: {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translating",
+      "value": "Перевод..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe",
+      "value": "Отписаться"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe_sure",
+      "value": "Вы точно хотите отписаться от канала {channel}?"
     },
     {
       "_": "types.LangPackString",
@@ -30891,6 +31124,14 @@
       "value": "Закрепить"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Закрепить {count} сообщения?",
+      "key": "lng_pinned_pin_many_sure",
+      "many_value": "Закрепить {count} сообщений?",
+      "one_value": "Закрепить {count} сообщение?",
+      "other_value": "Закрепить {count} сообщений?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_pinned_pin_old_sure",
       "value": "Закрепить более старое сообщение, сохранив закреплённым более новое?"
@@ -32015,6 +32256,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_caption_formatting",
+      "value": "Ссылки и форматирование"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_download",
       "value": "Сохранение историй"
     },
@@ -32030,8 +32276,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_longer_captions",
+      "value": "Более длинные подписи"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_order",
       "value": "Приоритетный показ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_period",
+      "value": "Выбор срока показа"
     },
     {
       "_": "types.LangPackString",
@@ -37752,6 +38008,14 @@
       "value": "Применить"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Архивировать {count} выбранных набора?",
+      "key": "lng_settings_archive_packs_sure",
+      "many_value": "Архивировать {count} выбранных наборов?",
+      "one_value": "Архивировать {count} выбранный набор?",
+      "other_value": "Архивировать {count} выбранных набора?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_archive_title",
       "value": "Настройки архива"
@@ -38183,6 +38447,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_clear_payment_info",
       "value": "Удалить данные о платежах и доставке"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers",
+      "value": "Очистить недавние"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers_sure",
+      "value": "Очистить список недавних стикеров?"
     },
     {
       "_": "types.LangPackString",
@@ -38699,6 +38973,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order",
+      "value": "Динамический порядок наборов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_about",
+      "value": "Перемещать недавно использованные наборы стикеров в начало панели."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_off",
+      "value": "Динамический порядок наборов отключён"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_edit",
       "value": "Изменить"
     },
@@ -38726,6 +39015,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_edit_ip_confirm_about",
       "value": "Запрашивать подтверждение перед открытием файлов, которые могут раскрыть Ваш IP-адрес."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_installed",
+      "value": "Мои наборы эмодзи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_packs",
+      "value": "Наборы эмодзи"
     },
     {
       "_": "types.LangPackString",
@@ -39095,6 +39394,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_notify_active_only",
+      "value": "Только активного аккаунта"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_notify_all",
       "value": "Всех аккаунтов"
     },
@@ -39117,6 +39421,14 @@
       "_": "types.LangPackString",
       "key": "lng_settings_open_system_settings",
       "value": "Перейти в настройки"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Выбрано {count} набора",
+      "key": "lng_settings_packs_selected",
+      "many_value": "Выбрано {count} наборов",
+      "one_value": "Выбран {count} набор",
+      "other_value": "Выбрано {count} набора"
     },
     {
       "_": "types.LangPackString",
@@ -39509,6 +39821,14 @@
       "value": "Выход из приложения"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Удалить {count} выбранных набора?",
+      "key": "lng_settings_remove_packs_sure",
+      "many_value": "Удалить {count} выбранных наборов?",
+      "one_value": "Удалить {count} выбранный набор?",
+      "other_value": "Удалить {count} выбранных набора?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_rename_device",
       "value": "Переименовать"
@@ -39760,8 +40080,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_sticker_packs_empty",
+      "value": "Здесь пока нет наборов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions",
+      "value": "Предлагать стикеры по эмодзи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_all",
+      "value": "Все наборы"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_my",
+      "value": "Мои наборы"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_none",
+      "value": "Нет"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_created",
+      "value": "Созданные Вами"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_stickers_emoji",
       "value": "Стикеры и эмодзи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_installed",
+      "value": "Мои наборы стикеров"
     },
     {
       "_": "types.LangPackString",
@@ -39837,6 +40192,11 @@
       "_": "types.LangPackString",
       "key": "lng_settings_suggestion_phone_number_title",
       "value": "{phone} всё ещё Ваш номер?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_switch_notify_active_only",
+      "value": "Уведомлять только из активного аккаунта"
     },
     {
       "_": "types.LangPackString",
@@ -40419,6 +40779,11 @@
       "_": "types.LangPackString",
       "key": "lng_shortcuts_folder_previous",
       "value": "Предыдущая папка"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_shortcuts_highlighted_message_menu",
+      "value": "Меню выделенного сообщения"
     },
     {
       "_": "types.LangPackString",
@@ -42771,6 +43136,76 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_sticker_cover_change",
+      "value": "Изменить обложку набора"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_updated",
+      "value": "Обложка набора обновлена"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_use",
+      "value": "Сделать обложкой набора"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create",
+      "value": "Создать набор стикеров"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create_emoji",
+      "value": "Создать набор эмодзи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_created",
+      "value": "Набор готов, теперь им можно поделиться."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_discard",
+      "value": "Сбросить черновик набора?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_link",
+      "value": "Короткая ссылка (необязательно)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_name",
+      "value": "Название набора"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_preparing",
+      "value": "Подготовка набора…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish",
+      "value": "Опубликовать набор"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish_failed",
+      "value": "Не удалось опубликовать набор. Черновик сохранён, попробуйте ещё раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publishing",
+      "value": "Публикация набора…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_uploading",
+      "value": "Загрузка {index} из {total} · {percent}%"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_sticker_premium_text",
       "value": "Premium-стикер из этого набора."
     },
@@ -43455,6 +43890,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_stories_profile_add_post",
+      "value": "Добавить пост"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_archive_button",
+      "value": "Архив постов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_recent_button",
+      "value": "Посты"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_stories_reaction_as_message",
       "value": "Отправить реакцию в личный чат"
     },
@@ -43605,6 +44055,11 @@
       "_": "types.LangPackString",
       "key": "lng_story_boosts_required",
       "value": "Чтобы публиковать истории, каналу нужно собрать больше голосов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_story_boosts_required_group",
+      "value": "Чтобы публиковать истории, группе нужно собрать больше голосов."
     },
     {
       "_": "types.LangPackString",
@@ -48825,5 +49280,5 @@
       "other_value": "Вы заплатили {count} звезды."
     }
   ],
-  "version": 6365682
+  "version": 6425614
 }

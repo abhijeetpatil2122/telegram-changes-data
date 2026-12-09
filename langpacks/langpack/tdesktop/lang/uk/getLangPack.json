@@ -4218,6 +4218,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off",
+      "value": "Автопереписування вимкнено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off_about",
+      "value": "Клацніть правою кнопкою, щоб увімкнути."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_turn_off",
+      "value": "Вимкнути автопереписування"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_before",
       "value": "До"
     },
@@ -4233,13 +4248,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_about",
+      "value": "Усі ваші повідомлення в цьому чаті переписуватимуться за цими налаштуваннями."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_chat_style_option",
       "value": "{style}, {option}"
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_proofread",
+      "value": "виправлення"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_chat_style_subtitle",
       "value": "→ {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_title",
+      "value": "Завжди для цього чату"
     },
     {
       "_": "types.LangPackString",
@@ -4325,6 +4355,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_result",
       "value": "Результат"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_rewrite_with_ai",
+      "value": "Переписати за допомогою ШІ"
     },
     {
       "_": "types.LangPackString",
@@ -9003,8 +9038,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_channel_added_to_chats_toast",
+      "value": "Канал додано до **Чатів**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_channel_added_to_news",
       "value": "Додано до Новин"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_added_to_news_toast",
+      "value": "Канал додано до **Новин**."
     },
     {
       "_": "types.LangPackString",
@@ -9407,6 +9452,16 @@
       "_": "types.LangPackString",
       "key": "lng_channel_remove_from_news_sure",
       "value": "Якщо вилучити цей приватний канал із Новин, ви втратите доступ до його дописів."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_chats_toast",
+      "value": "Канал вилучено з **Чатів**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_news_toast",
+      "value": "Канал вилучено з **Новин**."
     },
     {
       "_": "types.LangPackString",
@@ -12347,6 +12402,11 @@
       "_": "types.LangPackString",
       "key": "lng_context_pin_msg",
       "value": "Прикріпити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_context_pin_selected",
+      "value": "Прикріпити вибране"
     },
     {
       "_": "types.LangPackString",
@@ -18627,6 +18687,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_network_fee",
+      "value": "Комісія мережі"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_gift_buy_onchain_not_for_sale",
       "value": "Цей подарунок більше не продається."
     },
@@ -18684,6 +18749,31 @@
       "_": "types.LangPackString",
       "key": "lng_gift_buy_resale_title",
       "value": "Купити {name}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done",
+      "value": "Ви отримаєте {gift}, щойно платіж буде підтверджено. Якщо купівля не вдасться, зірки залишаться на вашому балансі."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done_recipient",
+      "value": "{user} отримає {gift}, щойно платіж буде підтверджено. Якщо купівля не вдасться, зірки залишаться на вашому балансі."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_link",
+      "value": "Купити за Gram з гаманця {arrow}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_repriced",
+      "value": "Ціну в Gram змінено. Перевірте нову суму й натисніть «Купити» ще раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_warnings",
+      "value": "• Сплатіть точну суму одним переказом. Неповні або поділені на частини платежі буде втрачено.\n• Переплата не дає додаткових зірок: зараховується рівно ціна з оголошення.\n• Той самий платіж ніколи не зараховується двічі.\n• Якщо купівля не вдасться, зірки залишаться на вашому балансі, навіть якщо подарунок був для іншої людини."
     },
     {
       "_": "types.LangPackString",
@@ -28046,6 +28136,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels",
+      "value": "Приховані канали"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_about",
+      "value": "Канали, які ви позначили як нецікаві."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_limit",
+      "value": "Більше каналів приховати не можна. Спершу поверніть один із прихованих у налаштуваннях Новин."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_unhide",
+      "value": "Не приховувати"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_hidden_fewer",
       "value": "Ви бачитимете менше подібних публікацій"
     },
@@ -28131,8 +28241,116 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_settings_archive",
+      "value": "Враховувати канали з архіву"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_archive_about",
+      "value": "Показувати дописи з ваших каналів в архіві."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded",
+      "value": "Розгорнутий вигляд"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded_about",
+      "value": "Показувати більші дописи й медіа у стрічці."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders",
+      "value": "Канали з папок"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders_about",
+      "value": "Виберіть папки, щоб бачити їхні канали в Новинах."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_interests_about",
+      "value": "Дописи на ці теми зʼявляються в розділі «Для вас»."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_saved",
+      "value": "**Налаштування збережено**\nЇх можна змінити тут будь-коли."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_title",
+      "value": "Налаштування Новин"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate",
+      "value": "Перекладати дописи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_skip",
+      "value": "Не перекладати дописи такими мовами"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_to",
+      "value": "Мова перекладу дописів: {language}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Показувати тут {count} канали з архіву?",
+      "key": "lng_news_sources_archive",
+      "many_value": "Показувати тут {count} каналів з архіву?",
+      "one_value": "Показувати тут {count} канал з архіву?",
+      "other_value": "Показувати тут {count} каналів з архіву?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_sources_folders",
+      "value": "Показувати канали з цих папок:"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_title",
       "value": "Новини"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer",
+      "value": "Перекладати дописи іншими мовами? Мова перекладу: {language}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer_error",
+      "value": "Не вдалося зберегти налаштування перекладу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated",
+      "value": "Перекладено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated_from",
+      "value": "Перекладено з мови: {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translating",
+      "value": "Переклад..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe",
+      "value": "Відписатися"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe_sure",
+      "value": "Ви дійсно хочете відписатися від каналу {channel}?"
     },
     {
       "_": "types.LangPackString",
@@ -30906,6 +31124,14 @@
       "value": "Прикріпити"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Прикріпити {count} повідомлення?",
+      "key": "lng_pinned_pin_many_sure",
+      "many_value": "Прикріпити {count} повідомлень?",
+      "one_value": "Прикріпити {count} повідомлення?",
+      "other_value": "Прикріпити {count} повідомлень?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_pinned_pin_old_sure",
       "value": "Ви хочете залишити прикріпленим попереднє повідомлення?"
@@ -32030,6 +32256,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_caption_formatting",
+      "value": "Посилання і форматування"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_download",
       "value": "Збереження історій "
     },
@@ -32045,8 +32276,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_longer_captions",
+      "value": "Довші описи"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_order",
       "value": "Пріоритетний показ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_period",
+      "value": "Вибір тривалості показу"
     },
     {
       "_": "types.LangPackString",
@@ -37767,6 +38008,14 @@
       "value": "Застосувати"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Архівувати {count} вибрані набори?",
+      "key": "lng_settings_archive_packs_sure",
+      "many_value": "Архівувати {count} вибраних наборів?",
+      "one_value": "Архівувати {count} вибраний набір?",
+      "other_value": "Архівувати {count} вибраних наборів?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_archive_title",
       "value": "Налаштування архіву"
@@ -38198,6 +38447,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_clear_payment_info",
       "value": "Видалити дані платежів і доставок"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers",
+      "value": "Очистити недавні"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers_sure",
+      "value": "Очистити недавні наліпки?"
     },
     {
       "_": "types.LangPackString",
@@ -38714,6 +38973,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order",
+      "value": "Динамічний порядок наборів"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_about",
+      "value": "Переміщувати недавно використані набори наліпок на початок панелі."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_off",
+      "value": "Динамічний порядок наборів вимкнено"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_edit",
       "value": "Змінити"
     },
@@ -38741,6 +39015,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_edit_ip_confirm_about",
       "value": "Показувати підтвердження при відкритті файлів, які можуть розкрити вашу IP-адресу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_installed",
+      "value": "Мої набори емоджі"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_packs",
+      "value": "Набори емоджі"
     },
     {
       "_": "types.LangPackString",
@@ -39110,6 +39394,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_notify_active_only",
+      "value": "Лише поточного акаунта"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_notify_all",
       "value": "Усіх акаунтів"
     },
@@ -39132,6 +39421,14 @@
       "_": "types.LangPackString",
       "key": "lng_settings_open_system_settings",
       "value": "Відкрити «Налаштування»"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Вибрано {count} набори",
+      "key": "lng_settings_packs_selected",
+      "many_value": "Вибрано {count} наборів",
+      "one_value": "Вибрано {count} набір",
+      "other_value": "Вибрано {count} наборів"
     },
     {
       "_": "types.LangPackString",
@@ -39524,6 +39821,14 @@
       "value": "Вихід з програми"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Вилучити {count} вибрані набори?",
+      "key": "lng_settings_remove_packs_sure",
+      "many_value": "Вилучити {count} вибраних наборів?",
+      "one_value": "Вилучити {count} вибраний набір?",
+      "other_value": "Вилучити {count} вибраних наборів?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_rename_device",
       "value": "Перейменувати"
@@ -39775,8 +40080,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_sticker_packs_empty",
+      "value": "Тут поки немає наборів."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions",
+      "value": "Пропонувати наліпки за емоджі"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_all",
+      "value": "Усі набори"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_my",
+      "value": "Мої набори"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_none",
+      "value": "Вимкнено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_created",
+      "value": "Створені вами"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_stickers_emoji",
       "value": "Наліпки та емоджі"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_installed",
+      "value": "Мої набори наліпок"
     },
     {
       "_": "types.LangPackString",
@@ -39852,6 +40192,11 @@
       "_": "types.LangPackString",
       "key": "lng_settings_suggestion_phone_number_title",
       "value": "{phone} — ваш номер?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_switch_notify_active_only",
+      "value": "Не сповіщати з інших акаунтів"
     },
     {
       "_": "types.LangPackString",
@@ -40434,6 +40779,11 @@
       "_": "types.LangPackString",
       "key": "lng_shortcuts_folder_previous",
       "value": "Попередня папка"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_shortcuts_highlighted_message_menu",
+      "value": "Меню виділеного повідомлення"
     },
     {
       "_": "types.LangPackString",
@@ -42786,6 +43136,76 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_sticker_cover_change",
+      "value": "Змінити обкладинку набору"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_updated",
+      "value": "Обкладинку набору оновлено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_use",
+      "value": "Зробити обкладинкою набору"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create",
+      "value": "Створити набір наліпок"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create_emoji",
+      "value": "Створити набір емоджі"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_created",
+      "value": "Ваш набір готовий — ним можна поділитися."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_discard",
+      "value": "Відхилити чернетку набору?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_link",
+      "value": "Коротке посилання (необовʼязково)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_name",
+      "value": "Назва набору"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_preparing",
+      "value": "Підготовка набору…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish",
+      "value": "Опублікувати набір"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish_failed",
+      "value": "Не вдалося опублікувати набір. Чернетку збережено, спробуйте ще раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publishing",
+      "value": "Публікація набору…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_uploading",
+      "value": "Завантаження {index} з {total} · {percent}%"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_sticker_premium_text",
       "value": "Цей набір містить наліпки Premium, зокрема цю."
     },
@@ -43470,6 +43890,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_stories_profile_add_post",
+      "value": "Додати публікацію"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_archive_button",
+      "value": "Архів публікацій"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_recent_button",
+      "value": "Публікації"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_stories_reaction_as_message",
       "value": "Надіслати реакцію в особистий чат"
     },
@@ -43620,6 +44055,11 @@
       "_": "types.LangPackString",
       "key": "lng_story_boosts_required",
       "value": "Каналу не вистачає зарядів, щоб публікувати історії."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_story_boosts_required_group",
+      "value": "Групі не вистачає зарядів, щоб публікувати історії."
     },
     {
       "_": "types.LangPackString",
@@ -48840,5 +49280,5 @@
       "other_value": "Ви заплатили {count} зірок."
     }
   ],
-  "version": 6420386
+  "version": 6425624
 }

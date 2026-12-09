@@ -60,8 +60,96 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Access",
+      "value": "Доступ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Delete",
+      "value": "Видалити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Groups",
+      "value": "ГРУПИ"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d учасники",
+      "key": "AIAgent.ProfileController.Members",
+      "many_value": "%1$d учасників",
+      "one_value": "%1$d учасник",
+      "other_value": "%1$d учасників"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Message",
+      "value": "Повідомлення"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Routines",
+      "value": "АВТОМАТИЗАЦІЇ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Saving",
+      "value": "Збереження…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Settings",
+      "value": "НАЛАШТУВАННЯ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Speed",
+      "value": "Швидкість"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.SpeedAuto",
+      "value": "Авто"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.SpeedDeep",
+      "value": "Глибоко"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAgent.ProfileController.SpeedFast",
-      "value": "Швидкий"
+      "value": "Швидко"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Title",
+      "value": "Агент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.TurnOff",
+      "value": "Вимкнути"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.TurnOn",
+      "value": "Увімкнути"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.APIKey",
+      "value": "КЛЮЧ API"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ChatGPTPlanInfo",
+      "value": "Використовує вашу підписку на ChatGPT Plus або Pro замість кредитів API. Для цього відкриється браузер: увійдіть у ChatGPT і дозвольте Dictator. Дані авторизації зберігаються у Вʼязці вашого Mac і ніколи не передаються на сервери Telegram. Ви можете обмежити витрати в [ChatGPT → Налаштування → Використання](%1$@)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.PasteAPIKey",
+      "value": "Новий ключ API"
     },
     {
       "_": "types.LangPackString",
@@ -1164,8 +1252,133 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.PickerController.ActiveProviderChanged",
+      "value": "Активний провайдер змінився. Відкрийте ці налаштування з профілю агента."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ChooseModel",
+      "value": "Виберіть модель"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Expert",
+      "value": "Експертний"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Fast",
+      "value": "Швидкий"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadFailed",
+      "value": "Не вдалося завантажити моделі."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadMoreFailed",
+      "value": "Не вдалося завантажити більше моделей."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadMoreModels",
+      "value": "Завантажити більше"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadingModels",
+      "value": "Завантаження моделей…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Medium",
+      "value": "Середній"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ModelUnavailable",
+      "value": "Ця модель більше недоступна. Виберіть іншу модель."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Models",
+      "value": "МОДЕЛІ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.NoModels",
+      "value": "Немає доступних моделей."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.NoSearchResults",
+      "value": "Моделей за вашим запитом не знайдено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ProviderNoResponse",
+      "value": "Цей провайдер не відповідає. Спробуйте ще раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ProviderUnavailable",
+      "value": "Цей провайдер більше недоступний. Виберіть інший у профілі агента."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Reasoning",
+      "value": "Рівень зусиль"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.PickerController.ReasoningEffort",
       "value": "Рівень зусиль"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReasoningUnavailable",
+      "value": "Поточна модель більше не підтримує вибір рівня зусиль."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReasoningUnsupported",
+      "value": "Поточна модель не підтримує вибір рівня зусиль."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReconnectProvider",
+      "value": "Перепідʼєднайте ключ API в профілі агента."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.SaveFailed",
+      "value": "Не вдалося зберегти ваш вибір. Спробуйте ще раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Saving",
+      "value": "Збереження…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.SearchModels",
+      "value": "Пошук моделей"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.TryAgain",
+      "value": "Повторити"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Ultra",
+      "value": "Ультра"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.AddAPIKey",
+      "value": "Додайте свій ключ API для ШІ"
     },
     {
       "_": "types.LangPackString",
@@ -1176,6 +1389,46 @@
       "_": "types.LangPackString",
       "key": "Agent.ProfileRow.ReasoningEffort",
       "value": "Рівень зусиль"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.APIKey",
+      "value": "Ключ API"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.APIKeyHeader",
+      "value": "КЛЮЧ API"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ConnectAPIKey",
+      "value": "Підʼєднати ключ API"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.EnterAPIKey",
+      "value": "Введіть ключ API."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.GetAPIKey",
+      "value": "Отримайте ключ API в [консолі %1$@](%2$@)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.GetAPIKeySettings",
+      "value": "Отримайте ключ API або токен API в налаштуваннях провайдера ШІ."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.InvalidAPIKey",
+      "value": "Недійсний ключ API"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.PasteAPIKey",
+      "value": "Новий ключ API %1$@"
     },
     {
       "_": "types.LangPackString",
@@ -23972,7 +24225,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.New.Password.Info",
-      "value": "У вас увімкнено двоетапну перевірку. Ваш акаунт захищений додатковим паролем."
+      "value": "У вас увімкнено двоетапну перевірку.\nАкаунт захищений додатковим паролем."
     },
     {
       "_": "types.LangPackString",
@@ -26546,7 +26799,7 @@
     {
       "_": "types.LangPackString",
       "key": "NotificationSettings.AllAccounts",
-      "value": "Усіх акаунтів"
+      "value": "З усіх акаунтів"
     },
     {
       "_": "types.LangPackString",
@@ -26834,12 +27087,12 @@
     {
       "_": "types.LangPackString",
       "key": "NotificationSettings.ShowNotificationsFrom",
-      "value": "ПОКАЗУВАТИ СПОВІЩЕННЯ З"
+      "value": "ПОКАЗУВАТИ СПОВІЩЕННЯ"
     },
     {
       "_": "types.LangPackString",
       "key": "NotificationSettings.ShowNotificationsFrom.Off",
-      "value": "Якщо увімкнено, ви будете отримувати сповіщення з усіх своїх акаунтів, а не лише з поточного."
+      "value": "Увімкніть, якщо хочете отримувати сповіщення з усіх акаунтів, які ви додали до застосунку."
     },
     {
       "_": "types.LangPackString",
@@ -44402,6 +44655,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "UserInfo.Entries.AddAPIKey",
+      "value": "Додайте свій ключ API для ШІ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UserInfo.Entries.ChatbotSetup",
+      "value": "Використовуйте ключ API для провайдера ШІ, послуги якого ви вже оплачуєте, щоб налаштувати власного чатбота."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "UserInfo.Entries.InvitedBy",
       "value": "Запрошено: "
     },
@@ -51468,5 +51731,5 @@
       "value": "Показувати заміни"
     }
   ],
-  "version": 2530440
+  "version": 2531703
 }

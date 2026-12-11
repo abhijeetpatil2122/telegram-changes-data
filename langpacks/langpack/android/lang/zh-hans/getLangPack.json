@@ -15590,6 +15590,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CreateGroupWith",
+      "value": "与 %1$s 建立群组"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CreateLink",
       "value": "创建链接"
     },
@@ -20670,6 +20675,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsInfo",
+      "value": "你已阅读此处所有的聊天。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContact",
       "value": "非联系人"
     },
@@ -20769,9 +20779,19 @@
       "value": "创建邀请链接"
     },
     {
+      "_": "types.LangPackString",
+      "key": "FilterShowAllChats",
+      "value": "显示所有聊天"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "FilterShowMoreChats",
       "other_value": "显示其他 %1$d 个聊天"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowUnread",
+      "value": "显示未读"
     },
     {
       "_": "types.LangPackString",
@@ -25070,8 +25090,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBought",
+      "value": " %s 已存入你的钱包！"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "已购买。%s 将于稍后出现在您的钱包中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySentTo",
+      "value": "已购买。%1$s 将于稍后转入 %2$s。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyText",
+      "value": "要在 Fragment 上以 **%2$s** 购买 **%1$s** 吗？付款将从您的钱包中扣除，礼物将保留在您的钱包中，并显示在您的个人资料上。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainBuyTitle",
       "value": "购买 %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainChangePriceButton",
+      "value": "更改为 %s Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainChangePriceConfirmText",
+      "value": "要将 **%1$s** 的价格更改为 **%2$s** 吗？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainChangePriceSent",
+      "value": "正在更改 %s 的价格…"
     },
     {
       "_": "types.LangPackString",
@@ -25107,6 +25162,31 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainErrorSelfPurchase",
       "value": "您不可在 Fragment 上购买您自己的礼物。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainFailed",
+      "value": "交易 %s 失败。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainListed",
+      "value": "%s 现已上架至 Fragment！"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainListedFixed",
+      "value": "%s 现已上架!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainNotEnoughForFee",
+      "value": "您的钱包中至少需要 %s，才能支付此操作的网络费用。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainNotEnoughToBuy",
+      "value": "您至少需要钱包里有 %s 才能购买此礼物。"
     },
     {
       "_": "types.LangPackString",
@@ -25195,6 +25275,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainPriceChanged",
+      "value": "%1$s 现正以 %2$s 的价格出售。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainRowNewPrice",
       "value": "新价格"
     },
@@ -25205,13 +25290,93 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainSellButton",
+      "value": "上架"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainSellFixed",
       "value": "以固定价格出售"
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainSellFixedConfirmText",
+      "value": "要以固定价格 **%2$s** 上架 **%1$s** 吗？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellHint",
+      "value": "买家将在 Fragment 上支付此价格，收益将直接进入您的钱包。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellHintBuyerPays",
+      "value": "买家将支付此价格，收益将直接进入您的钱包。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainSellMenu",
       "value": "出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellNoteFixed",
+      "value": "买家将支付此价格，收益将直接进入您的钱包。待销售合约收到付款后，礼物即会上架出售。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellPriceButton",
+      "value": "以 %s Gram 上架"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellPriceHeader",
+      "value": "价格 （Gram）"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellPriceHigh",
+      "value": "价格过高。最高价格为 **%s Gram**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellPriceLow",
+      "value": "价格过低。 最低价格为 **%s Gram**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellReceive",
+      "value": "扣除 %2$s 手续费后，您将收到 **%1$s Gram**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellReceiveNoFee",
+      "value": "你将收到 **%1$s Gram**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellSent",
+      "value": "正在上架 %s 至 Fragment…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellSentFixed",
+      "value": "正在上架 %s…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellText",
+      "value": "要在 Fragment 上以 **%2$s** 的价格上架 **%1$s** 吗？开始销售将从您的钱包中扣除 **%3$s** 作为合约费用。所得收益将直接进入您的钱包。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellTitle",
+      "value": "在 Fragment 上出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainTransferUnlistFirst",
+      "value": "此礼物目前正在出售中。请先将此礼物下架，再进行转让。"
     },
     {
       "_": "types.LangPackString",
@@ -29762,6 +29927,26 @@
       "_": "types.LangPackString",
       "key": "MakeAdmin",
       "value": "设定为管理员"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MakeChannelPrivateText",
+      "value": "您频道的公开链接 **%1$s** 将被移除，且该用户名将开放给任何人使用。是否继续？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MakeChannelPrivateTitle",
+      "value": "设为私人频道？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MakeGroupPrivateText",
+      "value": "您群组的公开链接 **%1$s** 将被移除，且该用户名将开放给任何人使用。是否继续？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MakeGroupPrivateTitle",
+      "value": "设为私人群组?"
     },
     {
       "_": "types.LangPackString",
@@ -46740,8 +46925,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextDeleteModels",
+      "value": "删除所有模型"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDeleteTranscriptions",
+      "value": "删除所有本地转录"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDetecting",
+      "value": "正在检测…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownload",
+      "value": "下载"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextDownloadProgress",
       "value": "%1$d / %2$d MB"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownloadingModel",
+      "value": "正在下载模型…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownloadingModels",
+      "value": "正在下载模型… %1$d / %2$d MB"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMore",
+      "value": "**了解更多** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextListening",
+      "value": "正在聆听…"
     },
     {
       "_": "types.LangPackString",
@@ -46755,8 +46980,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextOnDeviceInfo",
+      "value": "语音消息会在此设备上转录。私密性极佳：所有信息都不会外泄。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyCompactText",
+      "value": "每种语言约有 30 MB。请只保留您需要的语言。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyFullyText",
+      "value": "没有任何数据会离开本设备。转录均在本地完成。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyNothingLeaves",
+      "value": "没有任何数据会离开此设备"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyNothingLeavesText",
+      "value": "您的语音及其文本均不会因此而被发送到服务器中。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextPrivacyOnPhone",
       "value": "在你的设备上进行识别"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextSendAsText",
+      "value": "以文本发送"
     },
     {
       "_": "types.LangPackString",
@@ -46772,6 +47027,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextTitle",
       "value": "语音转文本"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextUpdate",
+      "value": "更新"
     },
     {
       "_": "types.LangPackString",
@@ -57655,6 +57915,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletOnchainGiftOfferCancelled",
+      "value": "报价已取消"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletOnchainGiftOfferDeclined",
       "value": "报价被拒绝"
     },
@@ -57942,6 +58207,21 @@
       "_": "types.LangPackString",
       "key": "WalletSigningDataCopied",
       "value": "数据已复制到剪贴板"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorMismatch",
+      "value": "金额已更改。请确认后再试一次。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorWalletUnavailable",
+      "value": "您的钱包目前不可用。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWaitTransfer",
+      "value": "请等待前一次转账确认完成。"
     },
     {
       "_": "types.LangPackString",
@@ -59299,5 +59579,5 @@
       "value": "Telegram 通行证"
     }
   ],
-  "version": 62524057
+  "version": 62867263
 }

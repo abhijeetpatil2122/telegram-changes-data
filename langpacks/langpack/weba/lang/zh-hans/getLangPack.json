@@ -160,6 +160,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInviteUnknown",
+      "value": "您已受邀请使用该机器人"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionChangeCreator",
       "value": "{from} 已将此群组的所有权转让给 {user}。"
     },
@@ -1617,6 +1622,21 @@
       "_": "types.LangPackString",
       "key": "BotInfoTitle",
       "value": "它能做什么？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteButton",
+      "value": "邀请"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteSentMany",
+      "value": "邀请已发送。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteToBot",
+      "value": "邀请使用机器人"
     },
     {
       "_": "types.LangPackString",
@@ -4150,6 +4170,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChats",
+      "value": "没有未读聊天"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContacts",
       "value": "非联系人"
     },
@@ -4755,8 +4780,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageMakeMessagePublic",
+      "value": "公开消息"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "输入消息 (可选)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePreviewInChat",
+      "value": "在聊天中预览"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageSendNow",
+      "value": "立即发送"
     },
     {
       "_": "types.LangPackString",
@@ -4772,6 +4812,51 @@
       "_": "types.LangPackString",
       "key": "GiftOfferRejectTitle",
       "value": "拒绝出价"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDecline",
+      "value": "拒绝"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineTitle",
+      "value": "拒绝报价"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferReview",
+      "value": "查看"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYourOffer",
+      "value": "你的报价"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpired",
+      "value": "该报价已过期。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusWithdrawn",
+      "value": "该报价已被提现。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdraw",
+      "value": "提现"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFor",
+      "value": "支付 {amount} 撤回"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawTitle",
+      "value": "撤回出价？"
     },
     {
       "_": "types.LangPackString",
@@ -4807,6 +4892,16 @@
       "_": "types.LangPackString",
       "key": "GiftRarityUncommon",
       "value": "罕见"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterForStars",
+      "value": "以星星出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterFromFragment",
+      "value": "来自 Fragment"
     },
     {
       "_": "types.LangPackString",
@@ -8840,6 +8935,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShareYouLocationUnable",
+      "value": "应用无法确认您当前的位置信息"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShareYouPhoneNumberTitle",
       "value": "是否分享您的手机号码？"
     },
@@ -9599,9 +9699,89 @@
       "value": "从收藏中移除"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryAlbumsCount",
+      "other_value": "{count} 个相册"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAllowScreenshots",
+      "value": "允许截图"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistCount",
+      "value": "{link}将永远看不到您的动态。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmpty",
+      "value": "{link}，让他们永远看不到您的动态。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmptyLink",
+      "value": "选择用户"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistTitle",
+      "value": "对谁隐藏我的动态"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBoostsRequired",
+      "value": "此频道需要更多助推才能发布动态。"
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryContextRemoveFromProfile",
       "value": "从个人资料页移除"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDeleteDraft",
+      "value": "删除草稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftFailed",
+      "value": "无法保存草稿。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftLost",
+      "value": "无法加载草稿中的媒体。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftSaved",
+      "value": "草稿已保存"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftsEmpty",
+      "value": "暂无草稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdit",
+      "value": "编辑动态"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditPrivacy",
+      "value": "编辑隐私"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdited",
+      "value": "动态已更新。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEntitiesPremium",
+      "value": "只有 Telegram 高级版订阅者才能在动态说明中使用格式。"
     },
     {
       "_": "types.LangPackString",
@@ -9617,6 +9797,21 @@
       "_": "types.LangPackString",
       "key": "StoryKeep",
       "value": "发布至我的个人资料页"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepChannel",
+      "value": "在频道资料页上发布"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepDraft",
+      "value": "保留草稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepGroup",
+      "value": "发布到群组页面"
     },
     {
       "_": "types.LangPackString",
@@ -9640,6 +9835,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "已有一条直播动态正在进行中。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryMenuOpenStealth",
       "value": "匿名查看"
     },
@@ -9647,6 +9847,26 @@
       "_": "types.LangPackString",
       "key": "StoryNotFound",
       "value": "此动态已无法访问"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPeriodHint",
+      "value": "选择动态的可见时长。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPostAs",
+      "value": "以哪个身份发布动态"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPosted",
+      "value": "动态已发布。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPreparingVideo",
+      "value": "正在准备视频…"
     },
     {
       "_": "types.LangPackString",
@@ -9672,6 +9892,11 @@
       "_": "types.LangPackString",
       "key": "StoryPrivacyButtonSave",
       "value": "保存设置"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPrivacyHeader",
+      "value": "谁可以查看您的动态"
     },
     {
       "_": "types.LangPackString",
@@ -9715,8 +9940,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryRepost",
+      "value": "转发到动态"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StorySave",
       "value": "发布至个人资料页"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveDraft",
+      "value": "保存草稿"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFile",
+      "value": "保存为文件"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileDone",
+      "value": "动态已保存为文件。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileFailed",
+      "value": "动态保存失败。"
     },
     {
       "_": "types.LangPackString",
@@ -9755,8 +10005,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryUploadFailed",
+      "value": "动态上传失败。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadRetry",
+      "value": "重试"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "未找到浏览记录"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWeatherFailed",
+      "value": "无法加载天气。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLink",
+      "value": "链接"
     },
     {
       "_": "types.LangPackString",
@@ -11339,5 +11609,5 @@
       "value": "您的姓名"
     }
   ],
-  "version": 412829
+  "version": 414582
 }

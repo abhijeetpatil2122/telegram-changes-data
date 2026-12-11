@@ -3336,7 +3336,7 @@
     {
       "_": "types.LangPackString",
       "key": "AgentAddAnotherProvider",
-      "value": "Thêm bên cung cấp khác"
+      "value": "Thêm nhà cung cấp khác"
     },
     {
       "_": "types.LangPackString",
@@ -3355,6 +3355,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AgentApiKeyHint",
+      "value": "Lấy API key hoặc API token ở **cài đặt của nhà cung cấp AI**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AgentApiKeyInvalid",
       "value": "Khóa API không đúng"
     },
@@ -3366,7 +3371,7 @@
     {
       "_": "types.LangPackString",
       "key": "AgentChooseProvider",
-      "value": "Chọn bên cung cấp AI"
+      "value": "Chọn nhà cung cấp AI"
     },
     {
       "_": "types.LangPackString",
@@ -3430,6 +3435,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AgentModelsAll",
+      "value": "Tất cả mô hình"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AgentModelsEmpty",
       "value": "Không thấy mô hình."
     },
@@ -3437,6 +3447,11 @@
       "_": "types.LangPackString",
       "key": "AgentModelsRecent",
       "value": "Gần đây"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentNotAvailable",
+      "value": "AI agent chưa có sẵn."
     },
     {
       "_": "types.LangPackString",
@@ -3451,12 +3466,27 @@
     {
       "_": "types.LangPackString",
       "key": "AgentProviderHeader",
-      "value": "Bên cung cấp"
+      "value": "Nhà cung cấp"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentProviderInfo",
+      "value": "Chọn nhà cung cấp AI mà bạn có tài khoản."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentProviderUnavailable",
+      "value": "Nhà cung cấp AI không phản hồi. Hãy thử lại sau."
     },
     {
       "_": "types.LangPackString",
       "key": "AgentStart",
       "value": "Bắt đầu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentSubscriptionInfo",
+      "value": "Chatbot này chỉ chạy được nếu bạn có gói đăng ký dịch vụ AI đang hoạt động."
     },
     {
       "_": "types.LangPackString",
@@ -5372,6 +5402,11 @@
       "_": "types.LangPackString",
       "key": "AudioRecorderGeneral",
       "value": "Máy ghi âm"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AudioRecorderGeneralInfo",
+      "value": "RNNoise khử tiếng ồn nền và có thể làm ảnh hưởng đến nhạc, hội thoại rất nhỏ."
     },
     {
       "_": "types.LangPackString",
@@ -12230,6 +12265,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelDoNotNotifyBulletin",
+      "value": "Đã tắt thông báo cho **%1$s**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelEdit",
       "value": "Sửa"
     },
@@ -12637,6 +12677,11 @@
       "_": "types.LangPackString",
       "key": "ChannelNotify",
       "value": "Thông báo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelNotifyBulletin",
+      "value": "Đã bật thông báo cho **%1$s**."
     },
     {
       "_": "types.LangPackString",
@@ -20785,6 +20830,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterUnreadOnlyShown",
+      "value": "chỉ hiện chat chưa đọc"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterUserAddedToExisting",
       "value": "**%1$s** thêm vào **%2$s**"
     },
@@ -21262,6 +21312,11 @@
       "_": "types.LangPackString",
       "key": "ForwardGroupMediaMessage",
       "value": "Bạn muốn chuyển tiếp..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ForwardHideSenderNamePremium",
+      "value": "Đăng ký **Telegram Premium** để chuyển tiếp tin nhắn có định dạng mà ẩn tên người gửi."
     },
     {
       "_": "types.LangPackString",
@@ -24680,6 +24735,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftErrorAlreadyTransferred",
+      "value": "Quà này đã được chuyển đi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftLocked",
       "value": "Đã khóa Quà"
     },
@@ -24981,7 +25041,7 @@
     {
       "_": "types.LangPackString",
       "key": "GiftOfferTONToOfferInfo",
-      "value": "Nhập số Gram bạn muốn dùng để đề nghị mua lại **%s**."
+      "value": "Nhập số Gram bạn muốn dùng để đề nghị mua **%s**."
     },
     {
       "_": "types.LangPackString",
@@ -25040,6 +25100,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmText",
+      "value": "Mua **%1$s** với **%2$s**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTextFixed",
+      "value": "Mua **%1$s** với **%2$s**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTitle",
+      "value": "Xác nhận thanh toán"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "Đã gửi thanh toán. %s sẽ sớm xuất hiện trong ví bạn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySentTo",
+      "value": "Đã gửi thanh toán. %1$s sẽ sớm đến %2$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyText",
+      "value": "Mua **%1$s** ở Fragment với **%2$s**? Tiền sẽ được trả từ ví của bạn, và quà sẽ ở trong ví cũng như xuất hiện trên trang cá nhân."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainBuyTitle",
       "value": "Mua %s"
     },
@@ -25060,6 +25150,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainChangePriceText",
+      "value": "Để thay đổi giá, hãy hủy rao bán trước rồi rao bán lại với mức giá mới."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainErrorBuyForSelfOnly",
       "value": "Quà rao bán ở Fragment chỉ có thể được mua cho chính bạn."
     },
@@ -25070,8 +25165,138 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotForSale",
+      "value": "Quà này không còn được rao bán ở Fragment."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotForSaleFixed",
+      "value": "Quà này không còn được rao bán."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotMinted",
+      "value": "Chỉ có quà được ghi trên blockchain mới có thể bán ở Fragment."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotMintedFixed",
+      "value": "Chỉ có quà được ghi trên blockchain mới có thể bán với giá cố định."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotOwner",
+      "value": "Quà này không ở trong ví của bạn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotOwnerFixed",
+      "value": "Việc rao bán đã được thực hiện ở ví khác."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorOfferNotActive",
+      "value": "Đề nghị này không còn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "Giá của quà này ở Fragment đã thay đổi. Hãy kiểm tra giá mới và thử lại."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChangedFixed",
+      "value": "Giá của quà này đã thay đổi. Hãy kiểm tra giá mới và thử lại."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceInvalid",
+      "value": "Mức giá này nằm ngoài khoảng cho phép."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceInvalidRange",
+      "value": "Mức giá phải nằm giữa %1$s và %2$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSaleActive",
+      "value": "Quà này đã được rao bán ở Fragment."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSaleActiveFixed",
+      "value": "Quà này đã được rao bán."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSaleDisabled",
+      "value": "Rao bán ở Fragment hiện tại không có sẵn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSaleDisabledFixed",
+      "value": "Rao bán giá cố định hiện tại không có sẵn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSaleInactive",
+      "value": "Quà này chưa được rao bán ở Fragment."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSelfPurchase",
+      "value": "Không thể tự mua quà của mình ở Fragment."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSelfPurchaseFixed",
+      "value": "Không thể tự mua quà của mình."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSendFailed",
+      "value": "Giao dịch chưa được gửi. Hãy thử lại sau."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainErrorTitle",
       "value": "Fragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorTitleFixed",
+      "value": "Bán giá cố định"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorTransactionFailed",
+      "value": "Không thể chuẩn bị cho giao dịch. Hãy thử lại sau."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorUnsupported",
+      "value": "Giao dịch này không thể ký bằng phiên bản Telegram này. Hãy nâng cấp ứng dụng."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorWalletCreating",
+      "value": "Ví của bạn vẫn đang được tạo. Hãy thử lại sau."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorWalletUnavailable",
+      "value": "Quà ở Fragment được mua và bán bằng ví của bạn. Hãy thiết lập ví để tiếp tục."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorWalletUnavailableFixed",
+      "value": "Quà trên blockchain được mua và bán bằng ví của bạn. Hãy thiết lập ví để tiếp tục."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainFailed",
+      "value": "Giao dịch cho %s đã thất bại."
     },
     {
       "_": "types.LangPackString",
@@ -25092,6 +25317,16 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainNetworkFee",
       "value": "Phí mạng: %s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainNotEnoughForFee",
+      "value": "Bạn cần ít nhất %s trong ví để trả phí mạng cho thao tác này."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainNotEnoughToBuy",
+      "value": "Bạn cần ít nhất %s trong ví để mua quà này."
     },
     {
       "_": "types.LangPackString",
@@ -25120,6 +25355,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "Bạn có muốn thực hiện đề nghị cho **%1$s**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmTextUser",
+      "value": "Bạn có muốn thực hiện đề nghị cho **%1$s** với **%2$s**?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferConfirmTitle",
       "value": "Xác nhận đề nghị"
     },
@@ -25145,6 +25390,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationInfo",
+      "value": "Chọn thời gian chờ chủ sở hữu chấp nhận đề nghị của bạn. Khi hết hạn, Gram của bạn sẽ được tự động hoàn lại."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferErrorAlreadyActive",
       "value": "Bạn đã có một đề nghị còn hạn cho quà này. Để thay đổi, hãy rút nó về trước."
     },
@@ -25165,6 +25415,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferGramsInfo",
+      "value": "Nhập số Gram bạn muốn dùng để đề nghị mua **%s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferGramsToOffer",
+      "value": "Số Gram đề nghị"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferInsufficient",
+      "value": "Số dư không đủ. Hãy nạp thêm >"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferNoteFine",
       "value": "Phí rút về sớm là **%s**"
     },
@@ -25175,6 +25440,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOwnerReceivesNoFee",
+      "value": "Chủ sở hữu sẽ nhận **%1$s Gram**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferReview",
       "value": "Xem thử"
     },
@@ -25182,6 +25452,26 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferRibbonSold",
       "value": "đã bán"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowExpires",
+      "value": "Đề nghị hết hạn"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowPlatformFee",
+      "value": "Phí nền tảng"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYouPay",
+      "value": "Bạn trả"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYourOffer",
+      "value": "Đề nghị của bạn"
     },
     {
       "_": "types.LangPackString",
@@ -25207,6 +25497,16 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferSellTitle",
       "value": "Xác nhận bán"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentText",
+      "value": "Tạm giữ **%1$s** đến %2$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentTitle",
+      "value": "Đã gửi đề nghị"
     },
     {
       "_": "types.LangPackString",
@@ -25350,8 +25650,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainSellConfirmText",
+      "value": "Rao bán **%1$s** ở Fragment với **%2$s**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellFixed",
+      "value": "Bán với giá cố định"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellFixedConfirmText",
+      "value": "Rao bán **%1$s** với giá cố định là **%2$s**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellHint",
+      "value": "Người mua trả mức giá này ở Fragment, tiền thu sẽ chuyển thẳng vào ví của bạn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellHintBuyerPays",
+      "value": "Người mua trả mức giá này, tiền thu sẽ chuyển thẳng vào ví của bạn."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainSellMenu",
       "value": "Bán"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellNoteFixed",
+      "value": "Người mua trả mức giá này, tiền thu sẽ chuyển thẳng vào ví của bạn. Quà sẽ được rao bán ngay khi được hợp đồng tiếp nhận."
     },
     {
       "_": "types.LangPackString",
@@ -25375,13 +25705,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainSellReceive",
+      "value": "Bạn sẽ nhận **%1$s Gram** sau phí %2$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellReceiveNoFee",
+      "value": "Bạn sẽ nhận **%1$s Gram**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainSellSent",
       "value": "Đang rao %s ở Fragment…"
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainSellSentFixed",
+      "value": "Đang rao bán %s…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainSellText",
+      "value": "Rao bán **%1$s** ở Fragment với **%2$s**? Chi phí hợp đồng rao bán sẽ tốn **%3$s** và được lấy từ ví của bạn. Tiền thu được sau khi bán sẽ chuyển thẳng vào ví."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainSellTitle",
       "value": "Bán trên Fragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainTransferUnlistFirst",
+      "value": "Quà này đang được rao bán. Hãy hủy bán nó trước khi chuyển đi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainUnlistConfirmText",
+      "value": "Quà sẽ được hủy rao bán khỏi Fragment và ở lại trong ví của bạn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainUnlistConfirmTextFixed",
+      "value": "Quà sẽ được hủy rao bán và ở lại trong ví của bạn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainUnlistSent",
+      "value": "Đang hủy rao bán %s…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainUnlistText",
+      "value": "Hủy rao bán quà này ở Fragment? Quà sẽ ở lại trong ví của bạn. Việc hủy sẽ tốn phí hợp đồng **%s** được lấy từ ví của bạn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainUnlisted",
+      "value": "%s không còn được rao bán."
     },
     {
       "_": "types.LangPackString",
@@ -26177,6 +26557,11 @@
       "_": "types.LangPackString",
       "key": "GramEarningsWithdrawOnlyTon",
       "value": "Chỉ có thể rút Gram về ví của bạn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GramEarningsWithdrawSent",
+      "value": "Đã gửi %s"
     },
     {
       "_": "types.LangPackString",
@@ -27687,6 +28072,11 @@
       "_": "types.LangPackString",
       "key": "InternalFolderInfo",
       "value": "Xem bộ nhớ hệ thống"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InternalNotificationsSystemSetting",
+      "value": "Thông báo trong app"
     },
     {
       "_": "types.LangPackString",
@@ -30005,8 +30395,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MakeChannelPrivateText",
+      "value": "Link công khai của kênh là **%1$s** sẽ bị xóa, và tên link này sẽ có sẵn cho mọi người được chọn. Tiếp tục chứ?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MakeChannelPrivateTitle",
       "value": "Đặt thành kênh riêng tư?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MakeGroupPrivateText",
+      "value": "Link công khai của nhóm là **%1$s** sẽ bị xóa, và tên link này sẽ có sẵn cho mọi người được chọn. Tiếp tục chứ?"
     },
     {
       "_": "types.LangPackString",
@@ -32035,8 +32435,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsCaughtUpSubtitle",
+      "value": "Hãy đi tận hưởng cuộc sống đi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsCaughtUpSubtitleHeadlines",
       "value": "Não của bạn xứng đáng có kỳ nghỉ ngắn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpSubtitleScroll",
+      "value": "Hãy tạo tin tức của riêng mình."
     },
     {
       "_": "types.LangPackString",
@@ -43235,6 +43645,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RoundVideoGeneralInfo",
+      "value": "60 FPS chỉ dùng được khi cả camera trước và camera sau hỗ trợ. Còn không thì chỉ ghi hình được ở 30 FPS."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RoundVideoOutputResolution",
       "value": "Độ phân giải"
     },
@@ -47005,6 +47420,46 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextDeleteModels",
+      "value": "Xóa tất cả mô hình"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDetecting",
+      "value": "Đang xác định…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownload",
+      "value": "Tải về"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownloadProgress",
+      "value": "%1$d / %2$d MB"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownloadingModel",
+      "value": "Đang tải mô hình về…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownloadingModels",
+      "value": "Đang tải mô hình về… %1$d / %2$d MB"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextEnhance",
+      "value": "Cải thiện"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextEnhancing",
+      "value": "Đang cải thiện…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextInformerPrivateTitle",
       "value": "100% Riêng tư"
     },
@@ -47020,6 +47475,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextLanguages",
+      "value": "Ngôn ngữ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextLearnMore",
       "value": "**Tìm hiểu thêm** >"
     },
@@ -47027,6 +47487,36 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextLearnMoreLink",
       "value": "**Tìm hiểu thêm** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMorePlain",
+      "value": "Tìm hiểu thêm"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextListening",
+      "value": "Đang nghe…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveCaptionsOff",
+      "value": "Tắt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveCaptionsOn",
+      "value": "Bật"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextOnDeviceInfo",
+      "value": "Tin nhắn thoại được chuyển thành chữ một cách riêng tư và ngay trên máy."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyTitle",
+      "value": "Riêng tư từ thiết kế"
     },
     {
       "_": "types.LangPackString",
@@ -47042,6 +47532,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextSettings",
       "value": "Cài đặt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextUpdate",
+      "value": "Cập nhật"
     },
     {
       "_": "types.LangPackString",
@@ -49652,6 +50147,11 @@
       "_": "types.LangPackString",
       "key": "StoryEditCoverMenu",
       "value": "Sửa ảnh bìa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditWaitUpload",
+      "value": "Hãy chờ tới khi tải lên hoàn thành"
     },
     {
       "_": "types.LangPackString",
@@ -54156,7 +54656,7 @@
     {
       "_": "types.LangPackString",
       "key": "UseProxySocks5",
-      "value": "SOCKS5 Proxy"
+      "value": "Proxy SOCKS5"
     },
     {
       "_": "types.LangPackString",
@@ -54171,7 +54671,7 @@
     {
       "_": "types.LangPackString",
       "key": "UseProxyTelegram",
-      "value": "MTProto Proxy"
+      "value": "Proxy MTProto"
     },
     {
       "_": "types.LangPackString",
@@ -54201,7 +54701,12 @@
     {
       "_": "types.LangPackString",
       "key": "UseProxyWeb",
-      "value": "WEB Proxy"
+      "value": "Proxy WEB"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UseProxyWebInfo",
+      "value": "Proxy WEB sử dụng một trang HTTPS trong WebView riêng tư. Nhập hostname không gồm scheme hay path cùng mã bí mật MTProxy 16 byte. Mô hình thử nghiệm này cần Android System WebView mới nhất và được thiết kế để kiểm thử ở foreground."
     },
     {
       "_": "types.LangPackString",
@@ -57175,6 +57680,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletAddressLinkedToUser",
+      "value": "Địa chỉ blockchain TON này liên kết với **%1$s** trên Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletAddressNoLinkedAccount",
       "value": "Địa chỉ này không gắn với\ntài khoản Telegram."
     },
@@ -57327,6 +57837,11 @@
       "_": "types.LangPackString",
       "key": "WalletConnectPermissionInfo",
       "value": "App sẽ không thể chuyển tiền nếu không có sự cho phép."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectProofInfo",
+      "value": "Ứng dụng này sẽ có thể nhìn thấy địa chỉ TON, số dư và hoạt động của bạn, và yêu cầu chữ ký để đăng nhập. Đây không phải là giao dịch."
     },
     {
       "_": "types.LangPackString",
@@ -57837,6 +58352,11 @@
       "_": "types.LangPackString",
       "key": "WalletOnchainGiftStatusRemovedFromSale",
       "value": "Đã bỏ khỏi rao bán"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletOnchainGiftStatusSold",
+      "value": "Đã bán"
     },
     {
       "_": "types.LangPackString",
@@ -59434,5 +59954,5 @@
       "value": "Hộ chiếu Telegram"
     }
   ],
-  "version": 62834944
+  "version": 62883423
 }

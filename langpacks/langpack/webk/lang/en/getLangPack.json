@@ -725,6 +725,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AddAdminNotMemberConfirm",
+      "value": "**%1$s** is not a member of this group. Add them to the group and promote them to admin?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AddAdminNotSubscriberConfirm",
+      "value": "**%1$s** is not a subscriber of this channel. Add them to the channel and promote them to admin?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AddAnExplanationInfo",
       "value": "Users will see this text after choosing the wrong answer, good for educational purposes."
     },
@@ -771,7 +781,7 @@
     {
       "_": "types.LangPackString",
       "key": "AddEmojiNotFound",
-      "value": "Emoji pack not found."
+      "value": "Emoji set not found."
     },
     {
       "_": "types.LangPackString",
@@ -891,7 +901,7 @@
     {
       "_": "types.LangPackString",
       "key": "AdminLog.ChangeEmojiStickerSet",
-      "value": "%s changed the emoji pack"
+      "value": "%s changed the emoji set"
     },
     {
       "_": "types.LangPackString",
@@ -1276,7 +1286,7 @@
     {
       "_": "types.LangPackString",
       "key": "AdminRecentActionMessage.ChangeEmojiStickerSet",
-      "value": "Changed emoji pack"
+      "value": "Changed emoji set"
     },
     {
       "_": "types.LangPackString",
@@ -4226,6 +4236,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotAuthLoggedInSuccess",
+      "value": "You're now logged in to %1$s."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotCantAddToAttachMenu",
       "value": "This bot can't be added to the attachment menu."
     },
@@ -4278,6 +4293,11 @@
       "_": "types.LangPackString",
       "key": "BotOpenPageTitle",
       "value": "Open page"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotPermissionGameAlert",
+      "value": "Allow %1$s to pass your Telegram name and id (not your phone number) to pages you open with this bot?"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -4647,6 +4667,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BusinessLinkInvalid",
+      "value": "Invalid link to chat"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BusinessLinkNewTitle",
       "value": "New Link"
     },
@@ -4911,6 +4936,21 @@
       "_": "types.LangPackString",
       "key": "Call.Decline",
       "value": "Decline"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Call.EncryptedAlertText",
+      "value": "If the emoji on %1$@'s screen are the same, this call is 100% secure."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Call.EncryptedAlertTitle",
+      "value": "This call is end-to-end encrypted"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Call.EncryptionKeyTooltip",
+      "value": "Encryption key of this call"
     },
     {
       "_": "types.LangPackString",
@@ -9587,6 +9627,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ConferenceCall.Invite.Limit",
+      "value": "This is currently the maximum allowed number of participants."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Invite.NotConnected",
+      "value": "You can add more people once you're connected."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ConferenceCall.Invite.Title",
       "value": "Add People"
     },
@@ -9705,6 +9755,11 @@
       "_": "types.LangPackString",
       "key": "ConferenceEncryptedInfo",
       "value": "These four emojis represent the call's encryption key. They must match for all participants and change when someone joins or leaves."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceEncryptedShort",
+      "value": "Encrypted"
     },
     {
       "_": "types.LangPackString",
@@ -11274,8 +11329,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "EmojiPackCount",
-      "one_value": "%1$d Emoji Pack",
-      "other_value": "%1$d Emoji Packs"
+      "one_value": "%1$d Emoji Set",
+      "other_value": "%1$d Emoji Sets"
     },
     {
       "_": "types.LangPackString",
@@ -11544,6 +11599,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.A11y.RestartOff",
+      "value": "Restart Telegram to turn off keyboard and screen reader support? Every Telegram tab of this site reloads."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.A11y.RestartOn",
+      "value": "Restart Telegram to turn on keyboard and screen reader support? Every Telegram tab of this site reloads."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.A11y.Subtitle",
       "value": "Keyboard navigation, focus rings and screen reader support"
     },
@@ -11611,6 +11676,16 @@
       "_": "types.LangPackString",
       "key": "Experimental.Info",
       "value": "Tools for testing and debugging. They can make Telegram slower or less stable, so change them only if you know what they do."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InstantChatList",
+      "value": "Instant Chat List"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InstantChatList.Subtitle",
+      "value": "Shows the chat list from the last session while the app loads"
     },
     {
       "_": "types.LangPackString",
@@ -11711,6 +11786,21 @@
       "_": "types.LangPackString",
       "key": "Experimental.OnNotice",
       "value": "Experimental settings are on"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OpenHint",
+      "value": "Experimental settings"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OpusDred",
+      "value": "Lost Speech Recovery"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OpusDred.Subtitle",
+      "value": "Calls carry what lets speech a bad network lost be rebuilt (Opus DRED)"
     },
     {
       "_": "types.LangPackString",
@@ -12437,7 +12527,7 @@
     {
       "_": "types.LangPackString",
       "key": "ForwardsRestrictedInfoGroup",
-      "value": "Copying and forwarding is not allowed in this group."
+      "value": "Copying and forwarding is not allowed from this group."
     },
     {
       "_": "types.LangPackString",
@@ -13149,7 +13239,7 @@
     {
       "_": "types.LangPackString",
       "key": "GroupEmojiPack.BoostDescription",
-      "value": "Your group needs to reach **Level %d** to add emoji set."
+      "value": "Your group needs to reach **Level %d** to add a group emoji set."
     },
     {
       "_": "types.LangPackString",
@@ -13526,8 +13616,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ImportedInfo",
+      "value": "This message was imported from another app. It may not be real."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ImportedMessage",
+      "value": "imported"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "InAppBrowser.Minimize",
       "value": "Minimize"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfImageLeftOut",
+      "value": "An image in this file is too large to show here. Download the file to see it whole."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfPageOf",
+      "value": "Page %1$d of %2$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfPartLeftOut",
+      "value": "Part of this file could not be shown here. Download the file to see it whole."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfTabGone",
+      "value": "This file is no longer open here. Open it again from its chat in Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -16217,18 +16337,18 @@
     {
       "_": "types.LangPackString",
       "key": "MessageContainsEmojiPack",
-      "value": "This message contains emoji from %s pack."
+      "value": "This message contains emoji from %s set."
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "MessageContainsEmojiPacks",
       "one_value": "",
-      "other_value": "This message contains emoji from **%d Packs**."
+      "other_value": "This message contains emoji from **%d Sets**."
     },
     {
       "_": "types.LangPackString",
       "key": "MessageContainsReactionPack",
-      "value": "This reaction is an emoji from %s pack."
+      "value": "This reaction is an emoji from %s set."
     },
     {
       "_": "types.LangPackString",
@@ -17431,7 +17551,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "PaidMessages.FailedToPayForMessage",
-      "one_value": "You failed to pay **%2$s** to send a message",
+      "one_value": "You failed to pay **%2$s** to send a message.",
       "other_value": "You failed to pay **%2$s** to send %1$d messages."
     },
     {
@@ -18708,8 +18828,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Popup.Attach.FileActions",
+      "value": "File actions"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Popup.Attach.GroupMedia",
       "value": "Group all media"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.ItemPosition",
+      "value": "%1$s, %2$d of %3$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.MoveEarlier",
+      "value": "Move earlier"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.MoveLater",
+      "value": "Move later"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.Moved",
+      "value": "Moved to %1$d of %2$d"
     },
     {
       "_": "types.LangPackString",
@@ -18775,7 +18920,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "PostsSearch.FreeSearches",
-      "one_value": "%d free search remaining today",
+      "one_value": "%d free search remaining today.",
       "other_value": "%d free searches remaining today."
     },
     {
@@ -18896,7 +19041,7 @@
     {
       "_": "types.LangPackString",
       "key": "Premium.Boarding.Emoji.Info",
-      "value": "Include animated emoji from different packs in any message you send."
+      "value": "Include animated emoji from different sets in any message you send."
     },
     {
       "_": "types.LangPackString",
@@ -20456,7 +20601,7 @@
     {
       "_": "types.LangPackString",
       "key": "Reaction.Tag.From",
-      "value": "This tag is from **%s pack**."
+      "value": "This tag is from **%s set**."
     },
     {
       "_": "types.LangPackString",
@@ -21718,6 +21863,11 @@
       "_": "types.LangPackString",
       "key": "Schedule.SendWhenOnline",
       "value": "Send When Online"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Schedule.TimeInPast",
+      "value": "This time has already passed. Choose a time in the future."
     },
     {
       "_": "types.LangPackString",
@@ -25932,6 +26082,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SuggestedPosts.AcceptOfferDescription.ForSubscriberPaid",
+      "value": "Do you want to allow publishing this post to **%s**?\nYou will pay **%s** for publishing **%s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.AcceptOfferDescription.ForSubscriberPaidNow",
+      "value": "Do you want to allow publishing this post to **%s**?\nYou will pay **%s** for publishing right now."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SuggestedPosts.AgreementReached",
       "value": "%s Agreement Reached!"
     },
@@ -27632,7 +27792,7 @@
     {
       "_": "types.LangPackString",
       "key": "ViewPackPreview",
-      "value": "View Pack"
+      "value": "View Set"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -27724,6 +27884,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.DiscardInvite",
+      "value": "Discard invite"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.DiscussionGroup",
       "value": "discussion group"
     },
@@ -27754,6 +27919,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.AddToGroup.All",
+      "value": "Those users aren't members of «%1$@». Add them to the group?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.AddToGroup.One",
+      "value": "%1$@ isn't a member of «%2$@». Add them to the group?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.AddToGroup.Some",
+      "value": "Some of those users aren't members of «%1$@». Add them to the group?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.Invite.Button",
       "value": "Invite"
     },
@@ -27767,6 +27947,31 @@
       "_": "types.LangPackString",
       "key": "VoiceChat.Invite.InviteMembers",
       "value": "Invite members"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.Members",
+      "value": "Group members"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.SearchResults",
+      "value": "Search results"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.InviteLink.CanSpeak",
+      "value": "Users with this link can speak"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.InviteLink.CopyListenerLink",
+      "value": "Copy Listener Link"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.InviteLink.CopySpeakerLink",
+      "value": "Copy Speaker Link"
     },
     {
       "_": "types.LangPackString",
@@ -27865,8 +28070,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.Status.Calling",
+      "value": "calling..."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.Status.Connecting",
       "value": "Connecting..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Status.Invited",
+      "value": "invited"
     },
     {
       "_": "types.LangPackString",
@@ -27903,6 +28118,11 @@
       "_": "types.LangPackString",
       "key": "VoiceChat.Status.You",
       "value": "This is you"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.StopCalling",
+      "value": "Stop calling"
     },
     {
       "_": "types.LangPackString",
@@ -29107,6 +29327,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Wallet.Send.DepositFunds",
+      "value": "Deposit funds >"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Wallet.Send.NetworkFee",
       "value": "Network fee:"
     },
@@ -29787,6 +30012,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletOpenMyMoney",
+      "value": "Open My Money"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletOpenMyWallet",
       "value": "Open My Money"
     },
@@ -29838,8 +30068,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletProfileOwnsGrams",
+      "value": "%1$s owns %2$s on the TON Blockchain."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletProfileOwnsNoGrams",
+      "value": "%1$s doesn't own any Grams yet."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletProtectAccount",
       "value": "Protect your account"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPublicBalanceNote",
+      "value": "Your balance is public due to\nblockchain transparency."
     },
     {
       "_": "types.LangPackString",
@@ -30436,5 +30681,5 @@
       "other_value": "%1$d messages"
     }
   ],
-  "version": 398483
+  "version": 404410
 }

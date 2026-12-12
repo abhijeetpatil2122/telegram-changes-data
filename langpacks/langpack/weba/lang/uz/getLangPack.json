@@ -149,6 +149,12 @@
       "value": "Siz ushbu bot uni biriktirmalar menyusiga qoʻshganingizda sizga xabar yuborishiga ruxsat berdingiz."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "ActionBoostApply",
+      "one_value": "{from} guruhga ovoz berdi",
+      "other_value": "{from} guruhga {count} marta ovoz berdi"
+    },
+    {
       "_": "types.LangPackString",
       "key": "ActionBotAllowedFromApp",
       "value": "{app} ilovasini ochganingizda bu bot sizga xabar yuborishiga ruxsat berdingiz."
@@ -247,6 +253,16 @@
       "other_value": "{amount} yulduz"
     },
     {
+      "_": "types.LangPackString",
+      "key": "ActionGiftUniqueReceived",
+      "value": "{user} sizga unikal kolleksion hadya yubordi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGiftUniqueSent",
+      "value": "Siz unikal kolleksion hadya yubordingiz"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "ActionGiveawayResultStarsText",
       "one_value": "Siz {channel} tashkil qilgan yutuqli oʻyinda sovrin yutib oldingiz.\n\nSovriningiz – **{amount} yulduz**.",
@@ -256,6 +272,22 @@
       "_": "types.LangPackString",
       "key": "ActionGiveawayResultTitle",
       "value": "Tabriklaymiz!"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "ActionGiveawayResults",
+      "one_value": "Yutuqli oʻyinning {count} ta gʻolibi Telegram tomonidan tasodifiy tarzda tanlandi va unga shaxsiy xabarda hadya havolasi yuborildi.",
+      "other_value": "Yutuqli oʻyinning {count} ta gʻolibi Telegram tomonidan tasodifiy tarzda tanlandi va ularga shaxsiy xabarlarda hadya havolasi yuborildi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGiveawayResultsNone",
+      "value": "Yutuqli oʻyin gʻoliblarini tanlab boʻlmadi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGiveawayResultsSome",
+      "value": "Yutuqli oʻyinning ayrim gʻoliblari Telegram tomonidan tasodifiy tarzda tanlandi va ularga shaxsiy xabarlarda hadya havolasi yuborildi."
     },
     {
       "_": "types.LangPackString",
@@ -2643,13 +2675,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddToChats",
+      "value": "Chatlarga qoʻshish"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAddToGroup",
       "value": "Guruhga qoʻshish"
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddToNews",
+      "value": "Yangiliklarga qoʻshish"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAddUsers",
       "value": "Foydalanuvchilar qoʻshish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelAddedToChats",
+      "value": "Chatlarga qoʻshilgan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelAddedToNews",
+      "value": "Yangiliklarga qoʻshildi"
     },
     {
       "_": "types.LangPackString",
@@ -2703,6 +2755,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelDoNotNotify",
+      "value": "Bildirishnoma yuborilmasin"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelEarnAbout",
       "value": "Telegram kanalingizdan namoyish qilingan reklamalardan tushgan daromadning 50% qismini boʻlishadi. {link}"
     },
@@ -2725,6 +2782,11 @@
       "_": "types.LangPackString",
       "key": "ChannelEarnLearnCoinAbout",
       "value": "TON – bu yuqori tezlik va tranzaksiyalardagi past komissiyalar uchun Telegram foydalanadigan blokcheyn platformasi va kriptovalyutadir. {link}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelEarnLearnInAbout",
+      "value": "Telegram kanalingizda reklamalarni koʻrsatishi mumkin."
     },
     {
       "_": "types.LangPackString",
@@ -2833,6 +2895,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelNotify",
+      "value": "Bildirishnoma yuborish"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelPermissionDeniedSendMessagesUntil",
       "value": "Bu guruh adminlari {date} gacha xabar yozishingizni taqiqlagan."
     },
@@ -2890,6 +2957,16 @@
       "_": "types.LangPackString",
       "key": "ChannelReactionsMaxCountInfo",
       "value": "Postga, jumladan, allaqachon nashr qilinganlariga bildirish mumkin boʻlgan turli xil reaksiyalar sonini cheklang."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemoveFromChats",
+      "value": "Chatlardan olib tashlash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemoveFromNews",
+      "value": "Yangiliklardan olib tashlash"
     },
     {
       "_": "types.LangPackString",
@@ -8062,6 +8139,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MessagesPrivacyPremiumAbout",
+      "value": "Bu sozlamani oʻzgartirish va Telegram Premiumning boshqa ekskluziv funksiyalaridan foydalanish uchun hoziroq obuna boʻling."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MiniAppsDisclaimerButton",
       "value": "Men {link}ga rozilik bildiraman"
     },
@@ -8323,6 +8405,96 @@
       "_": "types.LangPackString",
       "key": "NewTopic",
       "value": "Yangi mavzu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsAdded",
+      "value": "Qoʻshilganlar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpSubtitle",
+      "value": "Dunyo kutib turadi. Biroz oʻzingizga vaqt ajrating."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpSubtitleHeadlines",
+      "value": "Miyangiz biroz dam olishga loyiq."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpSubtitleScroll",
+      "value": "Endi oʻzingiz yangilik yarating."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpTitle",
+      "value": "Hammasini koʻrib chiqdingiz!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpTitleHeadlines",
+      "value": "Boshqa sarlavhalar qolmadi!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpTitleScroll",
+      "value": "Varaqlashga boshqa hech narsa qolmadi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsDisplayCompact",
+      "value": "Ixcham"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsDisplayExpanded",
+      "value": "Yoyildi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsForYou",
+      "value": "Siz uchun"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInteresting",
+      "value": "Qiziqarli"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInterests",
+      "value": "Sizni nimalar qiziqtiradi?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInterestsError",
+      "value": "Qiziqishlaringiz saqlanmadi. Qayta urining."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInterestsSaved",
+      "value": "Qiziqishlar saqlandi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsNotInterested",
+      "value": "Qiziq emas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsRefresh",
+      "value": "Yangilash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSaveInterests",
+      "value": "Qiziqishlarni saqlash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTitle",
+      "value": "Yangiliklar"
     },
     {
       "_": "types.LangPackString",
@@ -9624,6 +9796,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PremiumStoriesAboutMobile",
+      "value": "* iOS va Android uchun Telegram ilovalaridan hikoya joylashda mavjud."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PremiumStoriesCaptionDescription",
       "value": "Hikoyalaringizga 10 marta uzunroq izohlar qoʻshing – 2048 ta belgigacha."
     },
@@ -10039,6 +10216,11 @@
       "_": "types.LangPackString",
       "key": "ProfileOpenAppAbout",
       "value": "Bu mini ilovani ishga tushirish orqali {terms}ga rozilik bildirasiz."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileOpenAppTerms",
+      "value": "mini ilovalar uchun foydalanish shartlari"
     },
     {
       "_": "types.LangPackString",
@@ -11557,6 +11739,11 @@
       "_": "types.LangPackString",
       "key": "Sharpen",
       "value": "Oʻtkirlik"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortNow",
+      "value": "hozir"
     },
     {
       "_": "types.LangPackString",
@@ -14649,6 +14836,96 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeAll",
+      "value": "Hammasini steyk qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeTitle",
+      "value": "Gramlarni steyk qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroButton",
+      "value": "Gramlarni steyk qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroEarn",
+      "value": "Ishlab olish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdraw",
+      "value": "Yechib olish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRate",
+      "value": "Stavka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReason",
+      "value": "Sabab"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRemainingLink",
+      "value": "Qolgan Gramlaringizni steykingga qoʻying"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReturningSoon",
+      "value": "Tez orada qaytadi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStakeMore",
+      "value": "Yana steyk qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStakedLabel",
+      "value": "Steykingda"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatus",
+      "value": "Holat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusCompleted",
+      "value": "Bajarilgan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnstake",
+      "value": "Steykdan chiqarish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUpdating",
+      "value": "Steykingiz yangilanmoqda…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWaitTransfer",
+      "value": "Avvalgi oʻtkazmangiz tasdiqlanishini kuting."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawAnyTime",
+      "value": "Istalgan vaqtda yechib olish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingYourStake",
+      "value": "Steykingiz"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStickerAddToCard",
       "value": "Kartaga qoʻshish"
     },
@@ -14825,6 +15102,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeAll",
+      "value": "Hammasini steykdan chiqarish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantTitle",
+      "value": "Darhol qaytariladi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTitle",
+      "value": "Gramlarni steykdan chiqarish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTwoPartsTitle",
+      "value": "2 qismda qaytariladi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUpdatePhrase",
       "value": "Maxfiy jumlani yangilash"
     },
@@ -14986,5 +15283,5 @@
       "value": "Ismingiz"
     }
   ],
-  "version": 413245
+  "version": 459589
 }

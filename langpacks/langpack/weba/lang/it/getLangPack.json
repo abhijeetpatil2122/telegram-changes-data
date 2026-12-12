@@ -24229,9 +24229,30 @@
       "value": "Questo importo è troppo piccolo per lo staking."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakeBalance",
+      "one_value": "Saldo: {amount} Gram",
+      "other_value": "Saldo: {amount} Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeButton",
+      "value": "Metti in staking {amount}"
+    },
+    {
       "_": "types.LangPackString",
       "key": "WalletStakeFailedTitle",
       "value": "Staking fallito"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeMax",
+      "value": "Puoi mettere in staking fino a {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeNeedsBalance",
+      "value": "Lo staking richiede un saldo di almeno {amount}."
     },
     {
       "_": "types.LangPackString",
@@ -24245,13 +24266,39 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeYearlyText",
+      "value": "che guadagnerai all'anno a ~{percent}. Preleva in ogni momento."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakeYearlyTitle",
+      "one_value": "~{amount} Gram",
+      "other_value": "~{amount} Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingCompletesIn",
+      "value": "Completamento di {amount} tra {time}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingDepositsClosed",
       "value": "I depositi staking sono in pausa. Riprova più tardi."
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingDepositsClosedNotice",
+      "value": "I nuovi depositi sono in pausa. Puoi comunque ritirare."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingDisabled",
       "value": "Lo staking non è disponibile."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingEarn",
+      "value": "Guadagna ~{percent} all'anno"
     },
     {
       "_": "types.LangPackString",
@@ -24265,6 +24312,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingHaltedNotice",
+      "value": "Lo staking è in pausa. I tuoi Gram restano in staking finché non riprende."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingIntroButton",
       "value": "Metti Gram in staking"
     },
@@ -24274,9 +24326,30 @@
       "value": "Guadagna"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakingIntroEarnText",
+      "one_value": "Ottieni ~{percent} all'anno sui Gram in staking. Le ricompense arrivano ogni {count} ora.",
+      "other_value": "Ottieni ~{percent} all'anno sui Gram in staking. Le ricompense arrivano ogni {count} ore."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroTitle",
+      "value": "Staking di Gram"
+    },
+    {
       "_": "types.LangPackString",
       "key": "WalletStakingIntroWithdraw",
       "value": "Preleva"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdrawText",
+      "value": "Ritira in qualsiasi momento. I Gram tornano all'istante o, al più tardi, al termine del turno."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingMinimum",
+      "value": "Minimo: {amount}"
     },
     {
       "_": "types.LangPackString",
@@ -24285,13 +24358,29 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingProcessing",
+      "value": "Elaborazione di {amount} in corso"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRate",
       "value": "Tasso"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingRateValue",
+      "value": "~{percent} all'anno"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingReason",
       "value": "Motivo"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakingRemaining",
+      "one_value": "{link} e guadagna {amount} Gram all'anno.",
+      "other_value": "{link} e guadagna {amount} Gram all'anno."
     },
     {
       "_": "types.LangPackString",
@@ -24314,6 +24403,12 @@
       "value": "Aumenta staking"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakingStaked",
+      "one_value": "{amount} Gram in staking",
+      "other_value": "{amount} Gram in staking"
+    },
+    {
       "_": "types.LangPackString",
       "key": "WalletStakingStakedLabel",
       "value": "In staking"
@@ -24327,6 +24422,41 @@
       "_": "types.LangPackString",
       "key": "WalletStakingStatusCompleted",
       "value": "Completato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusCompletesIn",
+      "value": "Si completa tra {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusCompleting",
+      "value": "In completamento…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusUnlocking",
+      "value": "Sblocco in corso…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusUnlocksIn",
+      "value": "Si sblocca tra {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingTitle",
+      "value": "Staking"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocking",
+      "value": "Sblocco di {amount} in corso"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocksIn",
+      "value": "Sblocco di {amount} tra {time}"
     },
     {
       "_": "types.LangPackString",
@@ -24352,6 +24482,12 @@
       "_": "types.LangPackString",
       "key": "WalletStakingWithdrawAnyTime",
       "value": "Preleva in ogni momento"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakingYearly",
+      "one_value": "~{percent} (+{amount} Gram) all'anno",
+      "other_value": "~{percent} (+{amount} Gram) all'anno"
     },
     {
       "_": "types.LangPackString",
@@ -24661,8 +24797,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeButton",
+      "value": "Ritira {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeDelayedNoInstant",
+      "value": "I Gram arrivano al termine del turno attuale."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeDelayedSoonTitle",
+      "value": "Restituiti al termine del turno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeDelayedTitle",
+      "value": "Restituiti tra {time}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakeFailedTitle",
       "value": "Ritiro dallo staking fallito"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantText",
+      "value": "I Gram arrivano nel tuo wallet subito dopo la richiesta."
     },
     {
       "_": "types.LangPackString",
@@ -24671,8 +24832,44 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeMax",
+      "value": "Puoi ritirare fino a {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeNeedsFee",
+      "value": "Il ritiro dallo staking richiede circa {amount} nel wallet per i costi di rete."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartLater",
+      "value": "{amount} tra {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartNow",
+      "value": "{amount} ora"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartRoundEnd",
+      "value": "{amount} al termine del turno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRestMinimum",
+      "value": "Lascia almeno {amount} in staking, oppure ritira tutto."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakeSent",
       "value": "Rimuovo {amount} dallo staking…"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletUnstakeStaked",
+      "one_value": "In staking: {amount} Gram",
+      "other_value": "In staking: {amount} Gram"
     },
     {
       "_": "types.LangPackString",
@@ -24917,5 +25114,5 @@
       "value": "Il tuo nome"
     }
   ],
-  "version": 459537
+  "version": 459580
 }

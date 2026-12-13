@@ -2953,6 +2953,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Channel.Toast.NotificationsOff",
+      "value": "Bildirishnomalar **oʻchirildi**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Channel.Toast.NotificationsOn",
+      "value": "Bildirishnomalar **yoqildi**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Channel.UsernameAboutChannel",
       "value": "Odamlar ushbu havolani boshqalarga ulashishi va Telegram qidiruvdan foydalanib kanalingizni topishi mumkin."
     },
@@ -4115,6 +4125,11 @@
       "_": "types.LangPackString",
       "key": "Chat.Service.PeerRequest.Confirm.Ok",
       "value": "Yuborish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.PeerRequest.Confirm.Permission",
+      "value": "Haqiqatan ham %1$@ni %2$@ga yubormoqchimisiz? Shuningdek, %3$@ %4$@ga quyidagi huquqlar bilan qoʻshiladi: %5$@"
     },
     {
       "_": "types.LangPackString",
@@ -5659,6 +5674,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CreateBot.Create",
+      "value": "Yaratish"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CreateBot.Title",
       "value": "Bot yaratish"
     },
@@ -6862,8 +6882,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.A11y",
+      "value": "Klaviatura va ekrandan oʻqish vositalari"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.A11y.Subtitle",
+      "value": "Klaviatura orqali navigatsiya, fokus halqalari va ekrandan oʻqish vositalarini qoʻllab-quvvatlash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Connection",
+      "value": "Ulanish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Info",
+      "value": "Sinov va nosozliklarni tuzatish vositalari. Ular Telegramni sekinlashtirishi yoki uning barqarorligini pasaytirishi mumkin, shu bois ularni faqat nima qilishini bilsangizgina oʻzgartiring."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Interface",
+      "value": "Interfeys"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Logs",
+      "value": "Nosozliklarni tuzatish jurnallari"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.Logs.Clear",
       "value": "Jurnallarni tozalash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Logs.Collect",
+      "value": "Jurnallarni yigʻish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Logs.Collect.Subtitle",
+      "value": "Telegram bajaradigan amallar bu qurilma xotirasida saqlanadi"
     },
     {
       "_": "types.LangPackString",
@@ -6872,13 +6932,108 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.Logs.Info",
+      "value": "Jurnallar faqat ularni yuborganingizda bu qurilmadan chiqadi. Ularda chat nomlari va xabarlarning bir qismi boʻlishi mumkin, shu bois ularni faqat ishonchli kishilarga yuboring."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Logs.Send",
+      "value": "Jurnallarni chatga yuborish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Logs.Share",
+      "value": "Jurnallarni ulashish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OffscreenCanvas",
+      "value": "Fonda stikerlar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Pfs.Subtitle",
+      "value": "Har 24 soatda almashtiriladigan vaqtinchalik shifrlash kalitlari"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.RTL",
+      "value": "Oʻngdan chapga joylashuv"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.RTL.Subtitle",
+      "value": "Ilovani istalgan tilda oʻngdan chapga joylashtiradi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.SharedWorker",
+      "value": "Umumiy ulanish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.SharedWorker.Subtitle",
+      "value": "Barcha varaqlar bitta ulanish va bitta keshdan foydalanadi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.ShowPeerIds",
+      "value": "ID raqamlarini koʻrsatish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.ShowPeerIds.Subtitle",
+      "value": "Foydalanuvchilar, botlar, guruhlar va kanallarning ID raqami va data-markazi ularning profillarida"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.TestServer",
+      "value": "Test server"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.TestServer.Subtitle",
+      "value": "Oʻz hisoblariga ega Telegram test serverlari. Faqat shu varaqda"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Title",
+      "value": "Tajribaviy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Transport",
+      "value": "Transport"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.Transport.Auto",
       "value": "Avtomatik"
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.Transport.Auto.Subtitle",
+      "value": "WebSocket va HTTP oʻrtasida qaysi biri ishlasa, shunga oʻtadi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.Transport.HTTP",
       "value": "Faqat HTTP"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Transport.WebSocket",
+      "value": "Faqat WebSocket"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Worker",
+      "value": "Fonda tarmoq"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Worker.Subtitle",
+      "value": "Oʻchiq boʻlsa, nosozliklarni tuzatish uchun ulanish varaqning oʻzida ishlaydi"
     },
     {
       "_": "types.LangPackString",
@@ -7470,6 +7625,11 @@
       "other_value": "%1$d kun"
     },
     {
+      "_": "types.LangPackString",
+      "key": "GiftLink.UseSuccess",
+      "value": "Hadya havolasi muvaffaqiyatli faollashtirildi."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "GiftMonths",
       "one_value": "%1$d oy",
@@ -7606,6 +7766,11 @@
       "key": "Giveaway.ToBeSelected",
       "one_value": "%s da %d ta gʻolib aniqlanadi",
       "other_value": "%s da %d ta gʻolib aniqlanadi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Giveaway.Type.Specific.Modal.SelectUsers",
+      "value": "Foydalanuvchilarni tanlash"
     },
     {
       "_": "types.LangPackString",
@@ -7919,6 +8084,16 @@
       "_": "types.LangPackString",
       "key": "Info",
       "value": "Maʼlumot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Input.Quote.Collapsed",
+      "value": "Iqtibos matni qisqartiriladi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Input.Quote.Expanded",
+      "value": "Iqtibos matni toʻliq koʻrinadi"
     },
     {
       "_": "types.LangPackString",
@@ -8554,6 +8729,11 @@
       "_": "types.LangPackString",
       "key": "LiteMode.EnableText",
       "value": "Quvvat tejash rejimi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LiteMode.Info",
+      "value": "Barcha quvvat talab qiladigan animatsiyalarni kamaytirib, unumdorlikni oshiring."
     },
     {
       "_": "types.LangPackString",
@@ -9504,6 +9684,41 @@
       "_": "types.LangPackString",
       "key": "NewTopic",
       "value": "Yangi mavzu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News",
+      "value": "Yangiliklar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Interests.Title",
+      "value": "Nimalarga qiziqasiz?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Refresh",
+      "value": "Yangilash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.ReloadFeed",
+      "value": "Tasmani qayta yuklash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Settings.Saved",
+      "value": "Sozlamalar saqlandi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.ShowMore",
+      "value": "Yana koʻrsatish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Now",
+      "value": "hozir"
     },
     {
       "_": "types.LangPackString",
@@ -11144,6 +11359,11 @@
       "_": "types.LangPackString",
       "key": "Premium.Boarding.Peer.Gift.You.Info",
       "value": "U endi qoʻshimcha funksiyalardan foydalanish ruxsatiga ega."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Premium.Boarding.Peer.Gift.You.Title",
+      "value": "Siz [%1$@](profile) foydalanuvchisiga %2$@ oylik Telegram Premium obunasini hadya qildingiz"
     },
     {
       "_": "types.LangPackString",
@@ -13674,6 +13894,36 @@
       "_": "types.LangPackString",
       "key": "SoundOn",
       "value": "Tovushni yoqish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.AutoDetect",
+      "value": "Avtomatik aniqlash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.FeatureDictationText",
+      "value": "Ovozli xabarni ayting va uni matn sifatida yuboring."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.FeatureDictationTitle",
+      "value": "Diktovka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.FeaturePrivateText",
+      "value": "Hammasi shu qurilmada qayta ishlanadi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.FeaturePrivateTitle",
+      "value": "100% maxfiy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Title",
+      "value": "Matnga aylantirish"
     },
     {
       "_": "types.LangPackString",
@@ -16770,6 +17020,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.Status.Calling",
+      "value": "chaqirilmoqda..."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.Status.Connecting",
       "value": "Ulanmoqda..."
     },
@@ -18459,5 +18714,5 @@
       "other_value": "%1$d ta xabar"
     }
   ],
-  "version": 404658
+  "version": 405003
 }

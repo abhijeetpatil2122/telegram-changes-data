@@ -10,6 +10,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAutoRewriteOnHint",
+      "value": "**자동으로 다시 쓰기가 켜져 있습니다**\n끄려면 길게 누르세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAutoRewriteTurnOff",
+      "value": "자동으로 다시 쓰기 끄기"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIEditor",
       "value": "AI 편집기"
     },
@@ -262,6 +272,11 @@
       "_": "types.LangPackStringPluralized",
       "key": "AIEditorUsedBy",
       "other_value": "%d명이 사용 중입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIRewriteWithAI",
+      "value": "AI로 다시 쓰기"
     },
     {
       "_": "types.LangPackString",
@@ -22675,6 +22690,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2BalanceGrams",
+      "value": "그램"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2BalanceStars",
+      "value": "스타"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2BrowseCollectiblesInfo",
       "value": "프로필에 선물을 표시하세요. 한정판 선물을 거래 가능한 수집품으로 업그레이드할 수 있습니다."
     },
@@ -23440,6 +23465,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2NewRibbon",
+      "value": "신규"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2NoUpgradeChannelForcedInfo",
       "value": "%s에서는 한정 선물만 받을 수 있습니다."
     },
@@ -23730,6 +23760,16 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleCollectionsLimit",
+      "other_value": "한 번에 최대 %d개의 컬렉션을 검색할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleCollectionsTitle",
+      "other_value": "컬렉션 %d개"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "Gift2ResaleCount",
       "other_value": "판매 목록 %d개"
     },
@@ -23752,6 +23792,16 @@
       "_": "types.LangPackStringPluralized",
       "key": "Gift2ResaleFilterBackdrops",
       "other_value": "배경 %d개"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleFilterCollection",
+      "value": "컬렉션"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleFilterCollections",
+      "other_value": "컬렉션 %d개"
     },
     {
       "_": "types.LangPackString",
@@ -23782,6 +23832,11 @@
       "_": "types.LangPackString",
       "key": "Gift2ResaleFiltersClear",
       "value": "필터 초기화"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleFiltersCollectionEmpty",
+      "value": "컬렉션을 찾을 수 없습니다."
     },
     {
       "_": "types.LangPackString",
@@ -23817,6 +23872,11 @@
       "_": "types.LangPackString",
       "key": "Gift2ResaleNoCount",
       "value": "결과 없음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleSearchHint",
+      "value": "컬렉션 및 속성"
     },
     {
       "_": "types.LangPackString",
@@ -25435,6 +25495,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainErrorSendUncertain",
+      "value": "이미 거래가 전송되었을 수 있습니다. 다시 시도하기 전에 지갑의 거래 내역을 확인하세요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainErrorTitle",
       "value": "Fragment"
     },
@@ -26325,8 +26390,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmText",
+      "value": "지갑에서 **%3$s**을(를) 결제해 **%1$s**을(를) **%2$s**에 구매하시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotConfirmTitle",
+      "value": "그램으로 결제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisabled",
+      "value": "아직 회원님의 계정에서는 그램으로 선물을 결제할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorDisallowed",
+      "value": "%s님은 선물을 받지 않습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorGone",
+      "value": "이 선물은 더 이상 판매 중이 아닙니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorInProgress",
+      "value": "방금 이 선물의 결제 요청을 보냈습니다. 결제가 완료될 때까지 기다린 후 다시 결제하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorMessage",
+      "value": "이 메시지는 선물과 함께 보낼 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorPriceChanged",
+      "value": "그램 결제 금액이 변경되었습니다. 새 금액을 확인하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotErrorRecipient",
+      "value": "이 수신자에게 줄 선물로는 구매할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftStarsLotNote",
       "value": "결제 금액은 %1$s로 충전되어 바로 선물 구매에 사용됩니다. 다른 사람이 먼저 구매하면 스타는 잔액에 남습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPaid",
+      "value": "결제가 확인되었습니다. 결제 금액으로 충전된 스타로 %s 구매를 진행하고 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotPayButton",
+      "value": "%s 결제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotRowPay",
+      "value": "지불할 금액"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftStarsLotSent",
+      "value": "결제 요청을 보냈습니다. 네트워크에서 확인되면 %s 구매가 진행됩니다."
     },
     {
       "_": "types.LangPackString",
@@ -33797,6 +33927,16 @@
       "_": "types.LangPackString",
       "key": "NotSpamMovedText",
       "value": "대화를 기본 목록으로 옮겼습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedTitle",
+      "value": "반영했습니다!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamNoCaps",
+      "value": "스팸 아님"
     },
     {
       "_": "types.LangPackString",
@@ -47885,6 +48025,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamAutoMarkedHint",
+      "value": "이 메시지는 자동으로 스팸으로 분류되었습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "스팸"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Speaking",
       "value": "말하는 중"
     },
@@ -47920,8 +48070,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextAllStyles",
+      "value": "모든 스타일"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextApplyingStyle",
+      "value": "%1$s…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAutoDetect",
+      "value": "자동 감지"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextCaptionsPlateTitle",
       "value": "자막"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDeleteModels",
+      "value": "모든 음성 인식 모델 삭제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDeleteTranscriptions",
+      "value": "기기에 저장된 변환 텍스트 모두 삭제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDetecting",
+      "value": "감지 중…"
     },
     {
       "_": "types.LangPackString",
@@ -47932,6 +48112,46 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextDictationRowSubtitle",
       "value": "받아쓰기 및 자막"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownload",
+      "value": "다운로드"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownloadProgress",
+      "value": "%1$d / %2$d MB"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownloadingModel",
+      "value": "모델 다운로드 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDownloadingModels",
+      "value": "모델 다운로드 중… %1$d / %2$d MB"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextEnhance",
+      "value": "다듬기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextEnhancing",
+      "value": "다듬는 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextGoogleFallback",
+      "value": "Google 음성 인식으로 대체"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextGoogleFallbackInfo",
+      "value": "다른 언어의 경우 시스템 음성 인식 기능을 사용할 수 있습니다. 이때 음성 데이터가 Google 또는 다른 제공업체의 서버로 전송될 수 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -47965,6 +48185,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextLanguages",
+      "value": "언어"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMore",
+      "value": "**더 알아보기** >"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextLearnMoreLink",
       "value": "**더 알아보기** >"
     },
@@ -47972,6 +48202,26 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextLearnMorePlain",
       "value": "더 알아보기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextListening",
+      "value": "듣는 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveCaptions",
+      "value": "실시간 자막"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveCaptionsOff",
+      "value": "끔"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveCaptionsOn",
+      "value": "켬"
     },
     {
       "_": "types.LangPackString",
@@ -47990,8 +48240,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextOnDevice",
+      "value": "기기 내 음성 텍스트 변환"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextOnDevice2",
       "value": "기기에서 음성 텍스트 변환"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextOnDeviceInfo",
+      "value": "음성 메시지는 이 기기에서만 텍스트로 변환되며, 외부로 전송되는 데이터는 없습니다."
     },
     {
       "_": "types.LangPackString",
@@ -48012,6 +48272,21 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextPlateTitle",
       "value": "받아쓰기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyCompact",
+      "value": "용량이 작은 언어 모델"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyCompactText",
+      "value": "언어당 약 30 MB입니다. 필요한 언어만 남겨 두세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyDemo",
+      "value": "안녕! 10분 늦을 것 같아. 역 근처 카페에서 보자"
     },
     {
       "_": "types.LangPackString",
@@ -48045,8 +48320,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyNothingLeaves",
+      "value": "기기 외부로 데이터를 전송하지 않음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyNothingLeavesText",
+      "value": "음성과 변환된 텍스트는 어떤 서버로도 전송되지 않습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyOnPhone",
+      "value": "기기에서 음성 인식"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyOnPhoneText",
+      "value": "오프라인에서도 이 기기에서 바로 음성을 텍스트로 변환합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacySubtitle",
+      "value": "음성 메시지를 이 기기에서 바로\n텍스트로 변환합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyTitle",
+      "value": "개인정보 보호를 고려한 설계"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextSelect",
       "value": "선택"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextSendAsText",
+      "value": "텍스트로 보내기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextSettings",
+      "value": "설정"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextSettingsSubtitle",
+      "value": "음성 메시지 변환 및 받아쓰기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTitle",
+      "value": "음성 텍스트 변환"
     },
     {
       "_": "types.LangPackString",
@@ -48072,6 +48397,16 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextTranscriptionOnDevice",
       "value": "기기에서 처리"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "SpeechToTextTranscriptionsDeleted",
+      "other_value": "기기에 저장된 변환 텍스트 %1$d개를 삭제했습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextUpdate",
+      "value": "업데이트"
     },
     {
       "_": "types.LangPackString",
@@ -50545,6 +50880,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryCaptionsDownloading",
+      "value": "%s 모델 다운로드 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCaptionsDownloadingSize",
+      "value": "%1$s / %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCaptionsFailed",
+      "value": "이 동영상의 자막을 만들 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryChannelDisableKeep",
       "value": "만료 후 스토리가 사라지게 됩니다."
     },
@@ -51607,6 +51957,11 @@
       "_": "types.LangPackString",
       "key": "StoryWidgetAudio",
       "value": "오디오"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetCaptions",
+      "value": "자막"
     },
     {
       "_": "types.LangPackString",
@@ -61024,5 +61379,5 @@
       "value": "텔레그램 패스포트"
     }
   ],
-  "version": 62903645
+  "version": 62911225
 }

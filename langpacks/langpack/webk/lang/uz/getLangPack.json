@@ -31,6 +31,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.CallSignalStrength",
+      "value": "Signal kuchi: %1$d / %2$d"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.ChangeTopicColor",
       "value": "Mavzu rangini oʻzgartirish"
     },
@@ -111,6 +116,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.MicrophoneLevel",
+      "value": "Mikrofon darajasi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.Minutes",
       "value": "Daqiqa"
     },
@@ -148,6 +158,11 @@
       "_": "types.LangPackString",
       "key": "AccDescr.ResumeRecording",
       "value": "Yozib olishni davom ettirish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescr.RevealMedia",
+      "value": "Berkitilgan mediani ochish"
     },
     {
       "_": "types.LangPackString",
@@ -917,6 +932,11 @@
       "_": "types.LangPackString",
       "key": "AgentChat.Effort.Max",
       "value": "Maksimal"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentChat.Effort.Medium",
+      "value": "Oʻrtacha"
     },
     {
       "_": "types.LangPackString",
@@ -3278,6 +3298,11 @@
       "_": "types.LangPackString",
       "key": "Call.End",
       "value": "Yakunlash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Call.Fullscreen.Enter",
+      "value": "Butun ekranga oʻtish"
     },
     {
       "_": "types.LangPackString",
@@ -6304,6 +6329,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatTips.Appearance.Dark",
+      "value": "Tungi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTips.Appearance.Light",
+      "value": "Kunduzgi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatTips.Appearance.System",
       "value": "Tizim"
     },
@@ -7066,6 +7101,16 @@
       "_": "types.LangPackString",
       "key": "Community.WhoCanAddChats",
       "value": "Kimlar chatlar qoʻsha oladi?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Controls.EnterFullscreen",
+      "value": "Butun ekranga oʻtish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Controls.ExitFullscreen",
+      "value": "Butun ekrandan chiqish"
     },
     {
       "_": "types.LangPackString",
@@ -12219,6 +12264,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MultiAccount.Switched",
+      "value": "%s hisobiga almashildi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MusicSearch.Global",
       "value": "Global qidiruv"
     },
@@ -15578,7 +15628,7 @@
     {
       "_": "types.LangPackString",
       "key": "QRCode.PremiumGiftsToast",
-      "value": "QR kodingizda hadyalardan foydalanish uchun\nPremium obunasini oling."
+      "value": "QR kodingizda hadyalardan foydalanish uchun\nPremiumga obuna boʻling."
     },
     {
       "_": "types.LangPackString",
@@ -17182,6 +17232,12 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "SimilarBots.Unlock",
+      "one_value": "**%1$d** tagacha oʻxshash botni ochish uchun **[Telegram Premiumga]()** obuna boʻling.",
+      "other_value": "**%1$d** tagacha oʻxshash botni ochish uchun **[Telegram Premiumga]()** obuna boʻling."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "SimilarBotsCount",
       "one_value": "%d ta oʻxshash bot",
       "other_value": "%d ta oʻxshash bot"
@@ -17190,6 +17246,12 @@
       "_": "types.LangPackString",
       "key": "SimilarChannels",
       "value": "Oʻxshash kanallar"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "SimilarChannels.Unlock",
+      "one_value": "**%1$d** tagacha oʻxshash kanalni ochish uchun **[Telegram Premiumga]()** obuna boʻling.",
+      "other_value": "**%1$d** tagacha oʻxshash kanalni ochish uchun **[Telegram Premiumga]()** obuna boʻling."
     },
     {
       "_": "types.LangPackString",
@@ -17430,6 +17492,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToText.Title.SearchKeywords",
       "value": "nutqni matnga aylantirish, diktovka, diktovka qilish, ovoz, ovozli xabarlar, transkripsiya, nutqni tanish, mikrofon, ovoz bilan yozish, til modeli, qurilmada, maxfiy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.TranscriptionCloudPremium",
+      "value": "Bulutli transkripsiyani ochish uchun **Telegram Premiumga** obuna boʻling."
     },
     {
       "_": "types.LangPackString",
@@ -19236,10 +19303,30 @@
       "value": "Profilga joylash"
     },
     {
+      "_": "types.LangPackString",
+      "key": "Story.AddedToAlbum",
+      "value": "Bu hikoya **%s** albomiga qoʻshildi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.BoostToUnrestrict",
+      "value": "Xabar yuborish cheklovlarini olib tashlash uchun %1$s guruhiga ovoz bering. Ovozlaringiz **%2$sga** yangi funksiyalarni ochishga yordam beradi."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "Story.BoostToUnrestrict.Times",
       "one_value": "**%d** marta",
       "other_value": "**%d** marta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.CommentPlaceholder",
+      "value": "Hikoyaga izoh qoldirish..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.CommentsRestricted",
+      "value": "Izohlar cheklangan"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -19248,10 +19335,20 @@
       "other_value": "Bu hikoyada **%d ta toʻplamdagi** emojilar bor."
     },
     {
+      "_": "types.LangPackString",
+      "key": "Story.ContainsEmojiFrom",
+      "value": "Bu hikoyada **%s** toʻplamidan emojilar bor."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "Story.ContainsStickers",
       "one_value": "Bu hikoyada **%d ta toʻplamdan** stikerlar mavjud.",
       "other_value": "Bu hikoyada **%d ta toʻplamdan** stikerlar mavjud."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.ContainsStickersFrom",
+      "value": "Bu hikoyada **%s** toʻplamidan stikerlar bor."
     },
     {
       "_": "types.LangPackString",
@@ -19267,6 +19364,11 @@
       "_": "types.LangPackString",
       "key": "Story.ExpiredToast",
       "value": "Bu hikoya endi mavjud emas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.HideTranslation",
+      "value": "Tarjimani berkitish"
     },
     {
       "_": "types.LangPackString",
@@ -19287,6 +19389,21 @@
       "_": "types.LangPackString",
       "key": "Story.Notification.ReactedHiddenSender",
       "value": "Hikoya reaksiyasi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.PlaybackSpeed",
+      "value": "Ijro tezligi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.ReactionsHint.LongTap",
+      "value": "Koʻproq reaksiya uchun bosib turing"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.ReactionsHint.RightClick",
+      "value": "Koʻproq reaksiya uchun sichqonchaning oʻng tugmasini bosing"
     },
     {
       "_": "types.LangPackString",
@@ -19320,6 +19437,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Story.StealthModeConfirm.Text",
+      "value": "Javob yoki reaksiya yuborsangiz, hikoya muallifi sizni koʻrganlar roʻyxatida ham koʻradi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.StealthModeConfirm.Title",
+      "value": "Endi Koʻrinmaslik rejimidasiz"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Story.ToastQualityHD.Text",
       "value": "Tezroq yuklab olish uchun sifatni keyinroq tushirishingiz mumkin."
     },
@@ -19347,6 +19474,16 @@
       "_": "types.LangPackString",
       "key": "Story.Tooltip.MessageSent",
       "value": "Xabar yuborildi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Tooltip.ReactionSent",
+      "value": "Reaksiya yuborildi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Unsupported",
+      "value": "Bu hikoya hozircha Telegram Web versiyasida qoʻllab-quvvatlanmaydi. Uni boshqa Telegram ilovasida ochib koʻring."
     },
     {
       "_": "types.LangPackString",
@@ -19640,6 +19777,11 @@
       "_": "types.LangPackString",
       "key": "StoryViewLocation",
       "value": "Joylashuvni koʻrish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryViewsPremiumHint",
+      "value": "Eskirgan va saqlangan hikoyalarda koʻrganlar roʻyxatini ochish uchun **Telegram Premiumga obuna boʻling.**"
     },
     {
       "_": "types.LangPackString",
@@ -21064,6 +21206,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.Participants.Hide",
+      "value": "Ishtirokchilarni berkitish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Participants.Show",
+      "value": "Ishtirokchilarni koʻrsatish"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.PinScreencast",
       "value": "Ekran translatsiyasini qadash"
     },
@@ -21678,6 +21830,11 @@
       "_": "types.LangPackString",
       "key": "Wallet.Conflict.Bar",
       "value": "Bu qurilmada eski hamyoningiz ham bor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Conflict.Switch",
+      "value": "Hozir almashtirish"
     },
     {
       "_": "types.LangPackString",
@@ -23484,5 +23641,5 @@
       "other_value": "%1$d ta xabar"
     }
   ],
-  "version": 406355
+  "version": 406381
 }

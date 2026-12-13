@@ -5,6 +5,11 @@
   "strings": [
     {
       "_": "types.LangPackString",
+      "key": "AIAutoRewriteOffHint",
+      "value": "**자동으로 다시 쓰기가 꺼져 있습니다**\n켜려면 길게 누르세요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIEditor",
       "value": "AI 편집기"
     },
@@ -642,6 +647,11 @@
       "_": "types.LangPackString",
       "key": "AccDescrHideAccounts",
       "value": "계정 가리기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescrHoldToDictate",
+      "value": "길게 눌러 받아쓰기"
     },
     {
       "_": "types.LangPackString",
@@ -2706,12 +2716,12 @@
     {
       "_": "types.LangPackString",
       "key": "AddEmojiInstalledInfo",
-      "value": "내 이모지 묶음에 %1$s 추가되었습니다."
+      "value": "내 이모지 묶음에 %1$s을(를) 추가했습니다."
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "AddEmojiMultipleInstalledInfo",
-      "other_value": "%1$d 묶음이 내 이모지에 추가되었습니다."
+      "other_value": "내 이모지에 묶음 %1$d개를 추가했습니다."
     },
     {
       "_": "types.LangPackString",
@@ -2766,7 +2776,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "AddManyEmojiPacksCount",
-      "other_value": "%1$d개의 이모지 묶음 추가"
+      "other_value": "이모지 묶음 %1$d개 추가"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -3082,6 +3092,46 @@
       "_": "types.LangPackString",
       "key": "AdminWillBeRemoved",
       "value": "%1$s님을 제한하시면 이 사용자가 관리자에서 제명됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactButton",
+      "value": "광고 시작하기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactLaunchText",
+      "value": "적은 예산으로도 누구나 광고를 시작할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactLaunchTitle",
+      "value": "간편한 광고 시작"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPowerfulText",
+      "value": "채널 주제와 공개 검색어를 바탕으로 관심 있는 사용자에게 광고를 보여 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPowerfulTitle",
+      "value": "정교한 타기팅"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPrivateText",
+      "value": "메시지와 연락처 목록은 광고에 절대 사용되지 않습니다. **개인정보 처리방침**을 확인하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactPrivateTitle",
+      "value": "개인정보 보호"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdsInfoCompactTitle",
+      "value": "텔레그램 광고"
     },
     {
       "_": "types.LangPackString",
@@ -4281,7 +4331,7 @@
     {
       "_": "types.LangPackString",
       "key": "ArchivedEmojiInfo",
-      "value": "이모지 묶음 200개까지 추가할 수 있습니다.\n사용되지 않은 묶음은 더 추가시 보관됩니다."
+      "value": "이모지 묶음을 최대 200개까지 추가할 수 있습니다.\n더 추가하면 사용하지 않는 묶음은 보관됩니다."
     },
     {
       "_": "types.LangPackString",
@@ -4291,7 +4341,7 @@
     {
       "_": "types.LangPackString",
       "key": "ArchivedEmojiPacksEmpty",
-      "value": "보관한 이모지 묶음이 없습니다"
+      "value": "보관한 이모지 묶음 없음"
     },
     {
       "_": "types.LangPackString",
@@ -7196,7 +7246,7 @@
     {
       "_": "types.LangPackString",
       "key": "BoostingEnableGroupEmojiPack",
-      "value": "그룹 이모지 묶음 잠금해제"
+      "value": "그룹 이모지 묶음 잠금 해제"
     },
     {
       "_": "types.LangPackString",
@@ -11725,6 +11775,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddedToChatsToast",
+      "value": "채널을 **대화**에 추가했습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAddedToNews",
       "value": "소식에 추가됨"
     },
@@ -11732,6 +11787,11 @@
       "_": "types.LangPackString",
       "key": "ChannelAddedToNewsBulletin",
       "value": "**%1$s**을(를) **소식**에 추가했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelAddedToNewsToast",
+      "value": "채널을 **소식**에 추가했습니다."
     },
     {
       "_": "types.LangPackString",
@@ -12810,8 +12870,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelRemovedFromChatsToast",
+      "value": "채널을 **대화**에서 제거했습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelRemovedFromNewsBulletin",
       "value": "**%1$s**을(를) **소식**에서 제거했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemovedFromNewsToast",
+      "value": "채널을 **소식**에서 제거했습니다."
     },
     {
       "_": "types.LangPackString",
@@ -13701,7 +13771,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChooseEmojiPackMy",
-      "value": "@stickers 봇을 이용하여 맞춤 이모지 묶음을 생성할 수 있습니다."
+      "value": "@stickers 봇으로 나만의 맞춤 이모지 묶음을 만들 수 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -18406,7 +18476,7 @@
     {
       "_": "types.LangPackString",
       "key": "EmojiBotInfo",
-      "value": "아티스트에게는 @stickers 봇을 이용하여 자신만의 이모지 묶음을 추가할 수 있는 기회가 언제나 열려있습니다."
+      "value": "아티스트는 @stickers 봇으로 직접 만든 이모지 묶음을 추가할 수 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -18456,7 +18526,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "EmojiRemovedMultipleInfo",
-      "other_value": "이모지 묶음 %1$d개가 더 이상 내 이모지에 없습니다."
+      "other_value": "내 이모지에서 묶음 %1$d개를 제거했습니다."
     },
     {
       "_": "types.LangPackString",
@@ -26255,6 +26325,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftStarsLotNote",
+      "value": "결제 금액은 %1$s로 충전되어 바로 선물 구매에 사용됩니다. 다른 사람이 먼저 구매하면 스타는 잔액에 남습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftStarsSubtitle",
       "value": "스타를 사용하면 **%s**님이 텔레그램에서 콘텐츠와 서비스를 잠금 해제할 수 있습니다."
     },
@@ -26691,7 +26766,7 @@
     {
       "_": "types.LangPackString",
       "key": "GramEarningsTextWallet",
-      "value": "선물과 광고로 얻은 그램입니다."
+      "value": "선물과 광고로 받은 그램입니다."
     },
     {
       "_": "types.LangPackString",
@@ -27071,12 +27146,12 @@
     {
       "_": "types.LangPackString",
       "key": "GroupEmojiPackHint",
-      "value": "그룹 내 모든 참가자가 %s 묶음을 사용할 수 있습니다."
+      "value": "그룹의 모든 참가자가 %s 묶음을 사용할 수 있습니다."
     },
     {
       "_": "types.LangPackString",
       "key": "GroupEmojiPackInfo",
-      "value": "그룹 내 모든 참가자들에게 제공될 이모지 묶음을 선택해주세요."
+      "value": "그룹의 모든 참가자가 사용할 이모지 묶음을 선택하세요."
     },
     {
       "_": "types.LangPackString",
@@ -27211,7 +27286,7 @@
     {
       "_": "types.LangPackString",
       "key": "GroupNeedBoostsForCustomEmojiPackDescription",
-      "value": "내 그룹 이모지 묶음을 설정하려면 **레벨 %d**에 도달해야 합니다. **프리미엄** 참가자에게 이 링크를 사용하여 그룹에 부스트를 할 수 있습니다:"
+      "value": "그룹 이모지 묶음을 추가하려면 그룹이 **레벨 %d**에 도달해야 합니다. **프리미엄** 사용자는 이 링크로 그룹을 부스트할 수 있습니다:"
     },
     {
       "_": "types.LangPackString",
@@ -27421,7 +27496,7 @@
     {
       "_": "types.LangPackString",
       "key": "GroupsEmojiPackUpdated",
-      "value": "그룹 이모지 묶음이 업데이트 되었습니다"
+      "value": "그룹 이모지 묶음을 변경했습니다"
     },
     {
       "_": "types.LangPackString",
@@ -28910,6 +28985,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LanguageHiDeva",
+      "value": "데바나가리 문자만 사용"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LanguageMrDeva",
+      "value": "데바나가리 문자만 사용"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LanguageName",
       "value": "한국어"
     },
@@ -28952,6 +29037,11 @@
       "_": "types.LangPackString",
       "key": "LanguageUnsupportedError",
       "value": "해당 언어가 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LanguageUzLatinRussian",
+      "value": "혼합"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -31096,7 +31186,7 @@
     {
       "_": "types.LangPackString",
       "key": "MessageContainsEmojiPack",
-      "value": "이 메시지에 %s 묶음의 이모지가 들어있습니다."
+      "value": "이 메시지에는 %s 묶음의 이모지가 포함되어 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -31106,22 +31196,22 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "MessageContainsEmojiPacks",
-      "other_value": "이 메시지에는 **%d묶음**의 이모지가 들어 있습니다."
+      "other_value": "이 메시지에는 **묶음 %d개**의 이모지가 포함되어 있습니다."
     },
     {
       "_": "types.LangPackString",
       "key": "MessageContainsReactionPack",
-      "value": "이 반응은 %s 이모지 묶음입니다."
+      "value": "이 반응은 %s 이모지 묶음에 포함되어 있습니다."
     },
     {
       "_": "types.LangPackString",
       "key": "MessageContainsReactionsPack",
-      "value": "%s 이모지 묶음이 반응으로 사용되었습니다."
+      "value": "%s 묶음의 이모지가 반응으로 사용되었습니다."
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "MessageContainsReactionsPacks",
-      "other_value": "**%d개의 이모지 묶음**이 반응으로 사용되었습니다."
+      "other_value": "**묶음 %d개**의 이모지가 반응으로 사용되었습니다."
     },
     {
       "_": "types.LangPackString",
@@ -32695,6 +32785,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsHiddenChannelsLimit",
+      "value": "최대 1000개의 채널을 숨길 수 있습니다. 더 숨기려면 소식 설정에서 일부 채널의 숨기기를 해제하세요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsInteresting",
       "value": "관심 있음"
     },
@@ -32720,6 +32815,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsNewPosts",
+      "value": "새 게시물"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsNewPostsCount",
+      "value": "새 게시물 %1$d개"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsNotInterested",
       "value": "관심 없음"
     },
@@ -32727,6 +32832,16 @@
       "_": "types.LangPackString",
       "key": "NewsNotInterestedDone",
       "value": "이와 비슷한 게시물이 더 적게 표시됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsPinchInHint",
+      "value": "두 손가락을 모아 목록 접기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsPinchOutHint",
+      "value": "두 손가락을 벌려 목록 펼치기"
     },
     {
       "_": "types.LangPackString",
@@ -32740,8 +32855,183 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsSettings",
+      "value": "소식 설정"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFolders",
+      "value": "폴더의 채널"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFoldersInfo",
+      "value": "소식에 표시할 채널이 들어 있는 폴더를 선택하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHidden",
+      "value": "숨긴 채널"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenEmpty",
+      "value": "숨긴 채널 없음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenInfo",
+      "value": "관심 없음으로 표시한 채널입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchive",
+      "value": "보관한 채널 포함"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchiveInfo",
+      "value": "보관한 채널의 게시물을 표시합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterests",
+      "value": "관심사"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterestsInfo",
+      "value": "이 주제의 게시물이 추천 탭에 표시됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSaved",
+      "value": "설정을 저장했습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSavedText",
+      "value": "여기에서 언제든지 변경할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsShowInNews",
+      "value": "숨기기 해제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSources",
+      "value": "출처"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslatePosts",
+      "value": "게시물 번역"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslateTo",
+      "value": "게시물 번역 언어"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslation",
+      "value": "번역"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsUnhidden",
+      "value": "**%1$s** 채널이 추천 탭에 다시 표시됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsShowTranslation",
+      "value": "번역 보기"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "NewsSourcesArchive",
+      "other_value": "보관한 채널 %1$d개를 여기에 포함할까요?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesFolders",
+      "value": "다음 폴더의 채널 표시:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesFoldersSave",
+      "value": "저장"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesNo",
+      "value": "아니요"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesYes",
+      "value": "예"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsTitle",
       "value": "소식"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateMore",
+      "value": "더 보기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateNotNow",
+      "value": "지금 안 함"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatePrompt",
+      "value": "다른 언어로 작성된 게시물을 %1$s(으)로 번역할까요?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSave",
+      "value": "저장"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSkip",
+      "value": "번역하지 않을 게시물 언어"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateYes",
+      "value": "번역"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslated",
+      "value": "번역했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatedFrom",
+      "value": "%1$s에서 번역했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatedFromOther",
+      "value": "%1$s에서 번역했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslating",
+      "value": "번역 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslatingShort",
+      "value": "번역 중"
     },
     {
       "_": "types.LangPackString",
@@ -33502,6 +33792,11 @@
       "_": "types.LangPackString",
       "key": "NotMounted",
       "value": "스토리지가 마운트되지 않음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedText",
+      "value": "대화를 기본 목록으로 옮겼습니다."
     },
     {
       "_": "types.LangPackString",
@@ -39001,12 +39296,12 @@
     {
       "_": "types.LangPackString",
       "key": "PremiumPreviewEmojiDescription",
-      "value": "보내는 메시지마다 다양한 묶음의 움직이는 이모지를 넣어 보세요."
+      "value": "다양한 묶음의 움직이는 이모지를 모든 메시지에 넣어 보세요."
     },
     {
       "_": "types.LangPackString",
       "key": "PremiumPreviewEmojiPack",
-      "value": "이 이모지 묶음은 **텔레그램 프리미엄**에 구독자들에게만 제공됩니다."
+      "value": "이 이모지 묶음은 **텔레그램 프리미엄** 구독자만 사용할 수 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -39296,7 +39591,7 @@
     {
       "_": "types.LangPackString",
       "key": "PremiumStickerToolteip",
-      "value": "이 묶음은 이와 같은 프리미엄 스티커를 포함하고 있습니다."
+      "value": "이 묶음에는 이와 같은 프리미엄 스티커가 포함되어 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -41906,7 +42201,7 @@
     {
       "_": "types.LangPackString",
       "key": "ReactionAddEmojiFromAnyPack",
-      "value": "원하는 이모지 묶음에서 이모지를 추가하여 반응으로 사용할 수 있습니다."
+      "value": "어떤 이모지 묶음의 이모지든 반응으로 추가할 수 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -42437,6 +42732,16 @@
       "_": "types.LangPackString",
       "key": "Rename",
       "value": "이름변경"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReorderDiscardText",
+      "value": "변경한 순서는 저장되지 않습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReorderDiscardTitle",
+      "value": "변경 사항을 폐기할까요?"
     },
     {
       "_": "types.LangPackString",
@@ -43082,6 +43387,11 @@
       "_": "types.LangPackStringPluralized",
       "key": "ResellGiftBuyEq",
       "other_value": "⭐️%d 상당"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ResellGiftBuyOrTON",
+      "value": "또는 ⭐️%s그램"
     },
     {
       "_": "types.LangPackString",
@@ -45891,7 +46201,7 @@
     {
       "_": "types.LangPackString",
       "key": "SetAsGroupEmojiPackSet",
-      "value": "그룹 이모지 묶음으로 설정"
+      "value": "그룹 이모지 묶음으로 추가"
     },
     {
       "_": "types.LangPackString",
@@ -47582,6 +47892,186 @@
       "_": "types.LangPackString",
       "key": "SpeakingWithVolume",
       "value": "%1$d%%로 말하는 중"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccDownloaded",
+      "value": "%1$s 다운로드 완료"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccDownloading",
+      "value": "다운로드 중, %1$d%%"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccNotDownloaded",
+      "value": "다운로드되지 않음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccUpdateAvailable",
+      "value": "업데이트 있음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccVariants",
+      "value": "언어 변형 선택"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextCaptionsPlateTitle",
+      "value": "자막"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDictationHeader",
+      "value": "받아쓰기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDictationRowSubtitle",
+      "value": "받아쓰기 및 자막"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerCaptionsText",
+      "value": "통화, 스토리, 동영상에 자막을 자동으로 표시합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerDictationText",
+      "value": "음성 메시지를 녹음하고 텍스트로 보내세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerPrivateText",
+      "value": "모든 처리가 이 기기에서 이루어집니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextInformerPrivateTitle",
+      "value": "개인정보 100% 보호"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLangDownloaded",
+      "value": "다운로드 완료"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLangDownloading",
+      "value": "다운로드 중… %1$d%%"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMoreLink",
+      "value": "**더 알아보기** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMorePlain",
+      "value": "더 알아보기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveText",
+      "value": "녹음 중 텍스트로 변환"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveTextInfo",
+      "value": "음성 메시지 대신 텍스트를 보낼 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextNoText",
+      "value": "음성이 감지되지 않았습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextOnDevice2",
+      "value": "기기에서 음성 텍스트 변환"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPageTitle",
+      "value": "텍스트 변환"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphs",
+      "value": "문단 나누기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphsInfo",
+      "value": "읽기 쉽도록 300자가 넘는 변환 텍스트를 문단으로 나눕니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPlateTitle",
+      "value": "받아쓰기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyFully",
+      "value": "완벽한 개인정보 보호"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyFullyText",
+      "value": "데이터가 기기 외부로 전송되지 않습니다. 텍스트 변환은 기기에서 이루어집니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyLanguages",
+      "value": "용량이 작은 언어 모델"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyLanguagesText",
+      "value": "언어 그룹당 30 MB만 차지합니다. 필요한 언어만 남겨 두세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyModels",
+      "value": "텔레그램이 개발한 모델"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextPrivacyModelsText",
+      "value": "텔레그램이 직접 학습시킨 음성 텍스트 변환 전용 AI 모델입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextSelect",
+      "value": "선택"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionCloud",
+      "value": "클라우드 기반"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionCloudPremium",
+      "value": "클라우드 기반 텍스트 변환을 사용하려면 **텔레그램 프리미엄**을 구독하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionHeader",
+      "value": "음성 메시지 텍스트 변환"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionInfo",
+      "value": "클라우드 기반 텍스트 변환은 더 정확하고 더 많은 언어를 지원합니다. 프리미엄 구독자만 사용할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextTranscriptionOnDevice",
+      "value": "기기에서 처리"
     },
     {
       "_": "types.LangPackString",
@@ -50091,7 +50581,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "StoryContainsEmoji",
-      "other_value": "이 스토리는 **%d 묶음**의 이모지가 포함되어져 있습니다."
+      "other_value": "이 스토리에는 **묶음 %d개**의 이모지가 포함되어 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -50106,12 +50596,12 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "StoryContainsStickers",
-      "other_value": "이 스토리는 **%d 묶음**의 스티커가 포함되어져 있습니다."
+      "other_value": "이 스토리에는 **묶음 %d개**의 스티커가 포함되어 있습니다."
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "StoryContainsStickersEmoji",
-      "other_value": "이 스토리는 **%d 묶음**의 이모지 및 스티커가 포함되어져 있습니다."
+      "other_value": "이 스토리에는 **묶음 %d개**의 이모지와 스티커가 포함되어 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -55745,6 +56235,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptions",
+      "value": "실시간 자막"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptionsOff",
+      "value": "끔"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VideoPlayerLiveCaptionsOn",
+      "value": "켬"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VideoPlayerLoop",
       "value": "반복"
     },
@@ -58150,6 +58655,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletErrorUnlockFailed",
+      "value": "지갑 잠금을 해제할 수 없습니다. 다시 시도해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletFailed",
       "value": "실패"
     },
@@ -58810,6 +59320,301 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeAll",
+      "value": "모두 스테이킹"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeAmountButton",
+      "value": "%1$s 스테이킹"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnEmptyInfo",
+      "value": "스테이킹한 그램에 적용됩니다. 언제든지 출금할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnEmptyTitle",
+      "value": "연간 최대 약 %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnInfo",
+      "value": "수익률 %1$s 기준 연간 예상 수익입니다. 언제든지 출금할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeEarnTitle",
+      "value": "약 %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeMinimum",
+      "value": "최소 금액: %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeNeedReserve",
+      "value": "스테이킹하려면 가스비 예비금으로 %1$s이(가) 더 필요합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeTitle",
+      "value": "그램 스테이킹"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakedAmount",
+      "value": "스테이킹 금액: %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingAprPerYear",
+      "value": "연 +%1$s (%2$s)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingCardEarn",
+      "value": "연 %1$s 수익"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingCardWithdrawAnyTime",
+      "value": "언제든지 출금 가능"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingDeposit",
+      "value": "스테이킹 예치"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingDepositsClosed",
+      "value": "현재 이 풀은 신규 예치를 받지 않습니다. 스테이킹 해제는 가능합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorBalanceLow",
+      "value": "잔액이 부족해 이 작업에 필요한 그램과 수수료를 지불할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorDepositsClosed",
+      "value": "현재 이 풀은 신규 예치를 받지 않습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorDisabled",
+      "value": "스테이킹을 사용할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorHalted",
+      "value": "풀이 일시 중지되었습니다. 나중에 다시 시도해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorMismatch",
+      "value": "금액이 변경되었습니다. 확인 후 다시 시도해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorNothing",
+      "value": "스테이킹한 그램이 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorTooSmall",
+      "value": "스테이킹하기에는 금액이 너무 적습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorUnreachable",
+      "value": "지금은 풀에 연결할 수 없습니다. 1분 후에 다시 시도해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorWalletUnavailable",
+      "value": "지금은 지갑을 사용할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingFooterMore",
+      "value": "**남은 그램을 스테이킹**하고 연 %1$s의 수익을 받으세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingHalted",
+      "value": "풀이 일시 중지되었습니다. 기존 스테이킹은 유지되며, 지금은 스테이킹하거나 해제할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingInTime",
+      "value": "%1$s 후"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroButton",
+      "value": "그램 스테이킹"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroEarn",
+      "value": "수익"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroEarnInfo",
+      "value": "스테이킹한 그램에 대해 연 %1$s의 수익을 받으세요. 보상은 18시간마다 지급됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdraw",
+      "value": "출금"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdrawInfo",
+      "value": "언제든지 스테이킹을 해제할 수 있습니다. 그램은 즉시 또는 늦어도 라운드가 끝날 때 반환됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRatePerYear",
+      "value": "연 %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReasonDeposit",
+      "value": "스테이킹 예치"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReasonWithdrawal",
+      "value": "스테이킹 출금"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReasonWithdrawalRequest",
+      "value": "스테이킹 출금 요청"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReturningIn",
+      "value": "%1$s 후 반환 예정"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReturningSoon",
+      "value": "곧 반환 예정"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowRate",
+      "value": "수익률"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowReason",
+      "value": "사유"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowRequested",
+      "value": "출금 요청됨"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowStaked",
+      "value": "스테이킹 금액"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowStatus",
+      "value": "상태"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingRowTitle",
+      "value": "그램 스테이킹"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingSent",
+      "value": "%1$s 스테이킹 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingSoon",
+      "value": "곧"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStakeMore",
+      "value": "추가 스테이킹"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStaked",
+      "value": "%1$s 스테이킹 중"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusUnlocksIn",
+      "value": "%1$s 후 출금 가능"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStatusUnlocksSoon",
+      "value": "곧 출금 가능"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingTitle",
+      "value": "그램 스테이킹"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocks",
+      "value": "%2$s 후 %1$s 출금 가능"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocksSoon",
+      "value": "곧 %1$s 출금 가능"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnstake",
+      "value": "스테이킹 해제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUpdating",
+      "value": "스테이킹 내역 업데이트 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWaitTransfer",
+      "value": "이전 전송이 확인될 때까지 기다려 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawal",
+      "value": "스테이킹 출금"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWithdrawalRequested",
+      "value": "출금 요청됨"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingYourStake",
+      "value": "내 스테이킹"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStore",
       "value": "보관"
     },
@@ -59002,6 +59807,66 @@
       "_": "types.LangPackString",
       "key": "WalletUnlock",
       "value": "지갑 잠금 해제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeAll",
+      "value": "모두 해제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeAmountButton",
+      "value": "%1$s 스테이킹 해제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantInfo",
+      "value": "전송 직후 그램이 지갑으로 반환됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantTitle",
+      "value": "즉시 반환"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeNeedFee",
+      "value": "스테이킹을 해제하려면 잔액이 약 %1$s 이상이어야 합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartNow",
+      "value": "지금 %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRoundTitle",
+      "value": "라운드 종료 후 반환"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTitle",
+      "value": "그램 스테이킹 해제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTwoPartsTitle",
+      "value": "2회에 걸쳐 반환"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingAllSent",
+      "value": "모든 그램의 스테이킹 해제 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingErrorTooSmall",
+      "value": "스테이킹을 해제하기에는 금액이 너무 적습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakingSent",
+      "value": "%1$s 스테이킹 해제 중…"
     },
     {
       "_": "types.LangPackString",
@@ -60159,5 +61024,5 @@
       "value": "텔레그램 패스포트"
     }
   ],
-  "version": 62060881
+  "version": 62903645
 }

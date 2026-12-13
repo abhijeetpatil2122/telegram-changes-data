@@ -720,6 +720,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AddAdminNotMemberConfirm",
+      "value": "**%1$s**님은 이 그룹의 참가자가 아닙니다. 그룹에 추가하고 관리자로 지정할까요?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AddAdminNotSubscriberConfirm",
+      "value": "**%1$s**님은 이 채널의 구독자가 아닙니다. 채널에 추가하고 관리자로 지정할까요?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AddAnExplanationInfo",
       "value": "사용자가 틀린 답을 선택하면 이 설명이 나타납니다. 교육용으로 활용하기 좋습니다."
     },
@@ -886,7 +896,7 @@
     {
       "_": "types.LangPackString",
       "key": "AdminLog.ChangeEmojiStickerSet",
-      "value": "%s님이 이모지 팩을 변경했습니다."
+      "value": "%s님이 이모지 묶음을 변경했습니다"
     },
     {
       "_": "types.LangPackString",
@@ -981,7 +991,7 @@
     {
       "_": "types.LangPackString",
       "key": "AdminLog.DiscardGroupCall",
-      "value": "%s님이 음성 대화를 종료했습니다."
+      "value": "%s님이 영상 대화를 종료했습니다"
     },
     {
       "_": "types.LangPackString",
@@ -1106,7 +1116,7 @@
     {
       "_": "types.LangPackString",
       "key": "AdminLog.StartGroupCall",
-      "value": "%s님이 음성 대화를 시작했습니다."
+      "value": "%s님이 영상 대화를 시작했습니다"
     },
     {
       "_": "types.LangPackString",
@@ -1271,7 +1281,7 @@
     {
       "_": "types.LangPackString",
       "key": "AdminRecentActionMessage.ChangeEmojiStickerSet",
-      "value": "변경된 이모지 팩"
+      "value": "이모지 묶음을 변경했습니다"
     },
     {
       "_": "types.LangPackString",
@@ -4175,6 +4185,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotAuthLoggedInSuccess",
+      "value": "%1$s에 로그인했습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotCantAddToAttachMenu",
       "value": "이 봇은 첨부파일 메뉴에 추가 될 수 없습니다."
     },
@@ -4227,6 +4242,11 @@
       "_": "types.LangPackString",
       "key": "BotOpenPageTitle",
       "value": "페이지 열기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotPermissionGameAlert",
+      "value": "%1$s에 앞으로 여실 페이지로 회원님의 텔레그램 이름과 아이디(전화번호 아님)를 전달하도록 허용할까요?"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -4590,6 +4610,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BusinessLinkInvalid",
+      "value": "올바르지 않은 대화 연결"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BusinessLinkNewTitle",
       "value": "새 링크"
     },
@@ -4852,6 +4877,21 @@
       "_": "types.LangPackString",
       "key": "Call.Decline",
       "value": "거절"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Call.EncryptedAlertText",
+      "value": "%1$@님의 화면에 표시된 이모지와 같다면 이 통화는 100% 안전합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Call.EncryptedAlertTitle",
+      "value": "이 통화는 단대단으로 암호화됨"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Call.EncryptionKeyTooltip",
+      "value": "이 통화의 암호화 키"
     },
     {
       "_": "types.LangPackString",
@@ -9485,6 +9525,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ConferenceCall.Invite.Limit",
+      "value": "현재 허용되는 최대 참가자 수입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Invite.NotConnected",
+      "value": "연결된 후에 더 많은 사람을 추가할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ConferenceCall.Invite.Title",
       "value": "사람 추가"
     },
@@ -9602,6 +9652,11 @@
       "_": "types.LangPackString",
       "key": "ConferenceEncryptedInfo",
       "value": "이 이모지 네 개는 통화의 암호화 키를 나타냅니다. 모든 참여자에게 동일하게 표시되어야 하며, 누군가 참여하거나 나가면 변경됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceEncryptedShort",
+      "value": "암호화됨"
     },
     {
       "_": "types.LangPackString",
@@ -10716,7 +10771,7 @@
     {
       "_": "types.LangPackString",
       "key": "DynamicPackOrderInfo",
-      "value": "최근에 사용한 스티커 팩을 패널 전면에 자동으로 배치합니다."
+      "value": "최근 사용한 스티커 묶음을 자동으로 패널 맨 앞에 표시합니다."
     },
     {
       "_": "types.LangPackString",
@@ -11430,6 +11485,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.A11y.RestartOff",
+      "value": "키보드와 화면 읽기 프로그램 지원을 끄기 위해 텔레그램을 다시 시작할까요? 이 사이트의 텔레그램 탭이 모두 새로고침됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.A11y.RestartOn",
+      "value": "키보드와 화면 읽기 프로그램 지원을 켜기 위해 텔레그램을 다시 시작할까요? 이 사이트의 텔레그램 탭이 모두 새로고침됩니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.A11y.Subtitle",
       "value": "키보드 탐색, 포커스 테두리 및 스크린 리더 지원"
     },
@@ -11497,6 +11562,16 @@
       "_": "types.LangPackString",
       "key": "Experimental.Info",
       "value": "테스트 및 디버깅을 위한 도구입니다. 텔레그램이 느려지거나 불안정해질 수 있으므로 기능을 이해하는 경우에만 변경하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InstantChatList",
+      "value": "대화 목록 바로 표시"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InstantChatList.Subtitle",
+      "value": "앱을 불러오는 동안 지난번에 사용한 대화 목록을 표시합니다"
     },
     {
       "_": "types.LangPackString",
@@ -11597,6 +11672,21 @@
       "_": "types.LangPackString",
       "key": "Experimental.OnNotice",
       "value": "실험실 설정이 켜져 있습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OpenHint",
+      "value": "실험실 설정"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OpusDred",
+      "value": "손실된 음성 복구"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OpusDred.Subtitle",
+      "value": "네트워크 상태가 나빠 유실된 음성을 복구할 수 있도록 통화 중에 복구 데이터를 함께 전송합니다(Opus DRED)"
     },
     {
       "_": "types.LangPackString",
@@ -12306,7 +12396,7 @@
     {
       "_": "types.LangPackString",
       "key": "ForwardsRestrictedInfoGroup",
-      "value": "이 그룹에서는 복사하거나 전달할 수 없습니다."
+      "value": "이 그룹에서는 복사 및 전달이 허용되지 않습니다."
     },
     {
       "_": "types.LangPackString",
@@ -12996,22 +13086,22 @@
     {
       "_": "types.LangPackString",
       "key": "GroupEmojiPack.BoostDescription",
-      "value": "이모지 묶음을 설정하려면 그룹이 **레벨 %d**에 도달해야 합니다."
+      "value": "그룹 이모지 묶음을 추가하려면 그룹이 **레벨 %d**에 도달해야 합니다."
     },
     {
       "_": "types.LangPackString",
       "key": "GroupEmojiPack.BoostTitle",
-      "value": "이모지 묶음 활성화"
+      "value": "이모지 묶음 사용"
     },
     {
       "_": "types.LangPackString",
       "key": "GroupEmojiPack.CreateInfo",
-      "value": "[@stickers]() 봇을 사용해 회원님만의 맞춤 이모지 묶음을 만들 수 있습니다."
+      "value": "[@stickers]() 봇으로 나만의 맞춤 이모지 묶음을 만들 수 있습니다."
     },
     {
       "_": "types.LangPackString",
       "key": "GroupEmojiPack.LevelMin",
-      "value": "그룹 이모지 묶음을 설정하려면 그룹이 레벨 %d에 도달해야 합니다. [그룹 부스트]()."
+      "value": "그룹 이모지 묶음을 추가하려면 그룹이 레벨 %d에 도달해야 합니다. [그룹 부스트하기]()."
     },
     {
       "_": "types.LangPackString",
@@ -13036,12 +13126,12 @@
     {
       "_": "types.LangPackString",
       "key": "GroupEmojiPack.Removed",
-      "value": "그룹 이모지 묶음이 제거되었습니다"
+      "value": "그룹 이모지 묶음을 제거했습니다"
     },
     {
       "_": "types.LangPackString",
       "key": "GroupEmojiPack.Updated",
-      "value": "그룹 이모지 묶음이 업데이트되었습니다"
+      "value": "그룹 이모지 묶음을 변경했습니다"
     },
     {
       "_": "types.LangPackString",
@@ -13370,8 +13460,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ImportedInfo",
+      "value": "이 메시지는 다른 앱에서 가져왔습니다. 진위 여부는 알 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ImportedMessage",
+      "value": "가져옴"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "InAppBrowser.Minimize",
       "value": "최소화"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfImageLeftOut",
+      "value": "파일에 포함된 이미지가 너무 커서 여기에 표시할 수 없습니다. 전체 이미지를 보려면 파일을 다운로드하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfPageOf",
+      "value": "총 %2$d페이지 중 %1$d페이지"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfPartLeftOut",
+      "value": "이 파일의 일부를 여기에 표시할 수 없습니다. 전체 내용을 보려면 파일을 다운로드하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfTabGone",
+      "value": "이 파일은 더 이상 여기에서 열려 있지 않습니다. 텔레그램 대화에서 다시 여세요."
     },
     {
       "_": "types.LangPackString",
@@ -16046,17 +16166,17 @@
     {
       "_": "types.LangPackString",
       "key": "MessageContainsEmojiPack",
-      "value": "이 메시지에 %s 묶음의 이모지가 들어있습니다."
+      "value": "이 메시지에는 %s 묶음의 이모지가 포함되어 있습니다."
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "MessageContainsEmojiPacks",
-      "other_value": "이 메시지에는 **%d묶음**의 이모지가 들어 있습니다."
+      "other_value": "이 메시지에는 **묶음 %d개**의 이모지가 포함되어 있습니다."
     },
     {
       "_": "types.LangPackString",
       "key": "MessageContainsReactionPack",
-      "value": "이 반응은 %s묶음의 이모지입니다."
+      "value": "이 반응은 %s 묶음의 이모지입니다."
     },
     {
       "_": "types.LangPackString",
@@ -17246,7 +17366,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "PaidMessages.FailedToPayForMessage",
-      "other_value": "메시지 %1$d개를 보내기 위해 **%2$s**를 결제하지 못했습니다."
+      "other_value": "메시지 %1$d개를 보내기 위한 **%2$s** 결제에 실패했습니다."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -18500,8 +18620,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Popup.Attach.FileActions",
+      "value": "파일 작업"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Popup.Attach.GroupMedia",
       "value": "모든 미디어 그룹화"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.ItemPosition",
+      "value": "%1$s, 총 %3$d개 중 %2$d번째"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.MoveEarlier",
+      "value": "앞으로 이동"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.MoveLater",
+      "value": "뒤로 이동"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.Moved",
+      "value": "총 %2$d개 중 %1$d번째로 이동했습니다"
     },
     {
       "_": "types.LangPackString",
@@ -18686,7 +18831,7 @@
     {
       "_": "types.LangPackString",
       "key": "Premium.Boarding.Emoji.Info",
-      "value": "보내는 메시지마다 다양한 팩의 움직이는 이모지를 넣어 보세요."
+      "value": "다양한 묶음의 움직이는 이모지를 모든 메시지에 넣어 보세요."
     },
     {
       "_": "types.LangPackString",
@@ -20236,12 +20381,12 @@
     {
       "_": "types.LangPackString",
       "key": "Reaction.Tag.From",
-      "value": "이 태그는 **%s 팩**에서 가져온 것입니다."
+      "value": "이 태그는 **%s 묶음**에 포함되어 있습니다."
     },
     {
       "_": "types.LangPackString",
       "key": "ReactionAddEmojiFromAnyPack",
-      "value": "원하는 이모지 묶음에서 이모지를 추가하여 반응으로 사용할 수 있습니다."
+      "value": "어떤 이모지 묶음의 이모지든 반응으로 추가할 수 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -21487,6 +21632,11 @@
       "_": "types.LangPackString",
       "key": "Schedule.SendWhenOnline",
       "value": "온라인일 때 보냄"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Schedule.TimeInPast",
+      "value": "이미 지난 시간입니다. 이후 시간을 선택하세요."
     },
     {
       "_": "types.LangPackString",
@@ -25640,6 +25790,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SuggestedPosts.AcceptOfferDescription.ForSubscriberPaidNow",
+      "value": "이 게시물을 **%s**에 게시하도록 허용할까요?\n**%s**을(를) 지불하고 지금 바로 게시합니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SuggestedPosts.AgreementReached",
       "value": "%s 합의에 도달했습니다!"
     },
@@ -27420,6 +27575,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.DiscardInvite",
+      "value": "초대 취소"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.DiscussionGroup",
       "value": "토론 그룹"
     },
@@ -27450,6 +27610,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.AddToGroup.All",
+      "value": "해당 사용자들은 «%1$@»의 참가자가 아닙니다. 그룹에 추가할까요?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.AddToGroup.One",
+      "value": "%1$@님은 «%2$@»의 참가자가 아닙니다. 그룹에 추가할까요?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.AddToGroup.Some",
+      "value": "일부 사용자는 «%1$@»의 참가자가 아닙니다. 그룹에 추가할까요?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.Invite.Button",
       "value": "초대"
     },
@@ -27462,6 +27637,31 @@
       "_": "types.LangPackString",
       "key": "VoiceChat.Invite.InviteMembers",
       "value": "참가자 초대"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.Members",
+      "value": "그룹 참가자"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.SearchResults",
+      "value": "검색 결과"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.InviteLink.CanSpeak",
+      "value": "이 링크로 참여한 사용자는 발언할 수 있음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.InviteLink.CopyListenerLink",
+      "value": "청취자 링크 복사"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.InviteLink.CopySpeakerLink",
+      "value": "발언자 링크 복사"
     },
     {
       "_": "types.LangPackString",
@@ -27560,8 +27760,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.Status.Calling",
+      "value": "전화 거는 중..."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.Status.Connecting",
       "value": "연결 중..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Status.Invited",
+      "value": "초대됨"
     },
     {
       "_": "types.LangPackString",
@@ -27597,6 +27807,11 @@
       "_": "types.LangPackString",
       "key": "VoiceChat.Status.You",
       "value": "회원님입니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.StopCalling",
+      "value": "발신 중지"
     },
     {
       "_": "types.LangPackString",
@@ -28780,6 +28995,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Wallet.Send.DepositFunds",
+      "value": "자금 입금 >"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Wallet.Send.NetworkFee",
       "value": "네트워크 수수료:"
     },
@@ -29455,6 +29675,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletOpenMyMoney",
+      "value": "내 자산 열기"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletOpenMyWallet",
       "value": "내 자산 열기"
     },
@@ -29505,8 +29730,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletProfileOwnsGrams",
+      "value": "%1$s의 TON 블록체인 보유 잔액은 %2$s입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletProfileOwnsNoGrams",
+      "value": "%1$s님은 아직 그램을 보유하고 있지 않습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletProtectAccount",
       "value": "계정 보호"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletPublicBalanceNote",
+      "value": "블록체인의 투명성으로 인해\n회원님의 잔액은 공개됩니다."
     },
     {
       "_": "types.LangPackString",
@@ -30094,5 +30334,5 @@
       "other_value": "메시지 %1$d개"
     }
   ],
-  "version": 390207
+  "version": 404659
 }

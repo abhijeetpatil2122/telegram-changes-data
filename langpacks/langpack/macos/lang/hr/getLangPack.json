@@ -1515,6 +1515,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.RemoveFromChat",
+      "value": "Ukloni iz Razgovora"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIConversation.ProfileController.Rename",
       "value": "Naziv"
     },
@@ -10461,12 +10466,12 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.InputStateContainers.AddToChats",
-      "value": "Dodaj u razgovore"
+      "value": "Dodaj u Razgovore"
     },
     {
       "_": "types.LangPackString",
       "key": "Chat.InputStateContainers.AddToNews",
-      "value": "Dodaj u novosti"
+      "value": "Dodaj u Novosti"
     },
     {
       "_": "types.LangPackString",
@@ -10476,12 +10481,12 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.InputStateContainers.AddedToNews",
-      "value": "Dodano u novosti"
+      "value": "Dodano u Novosti"
     },
     {
       "_": "types.LangPackString",
       "key": "Chat.InputStateContainers.AddedToNewsConfirmation",
-      "value": "Kanal %1$@ je dodan u novosti."
+      "value": "Kanal %1$@ je dodan u karticu Novosti."
     },
     {
       "_": "types.LangPackString",
@@ -10495,18 +10500,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.InputStateContainers.RemoveFromChats",
+      "value": "Ukloni iz Razgovora"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.InputStateContainers.RemoveFromNews",
-      "value": "Ukloni iz novosti"
+      "value": "Ukloni iz Novosti"
     },
     {
       "_": "types.LangPackString",
       "key": "Chat.InputStateContainers.RemovedFromChatsConfirmation",
-      "value": "Kanal %1$@ je uklonjen iz **razgovora**."
+      "value": "Kanal %1$@ je uklonjen iz **Razgovora**."
     },
     {
       "_": "types.LangPackString",
       "key": "Chat.InputStateContainers.RemovedFromNewsConfirmation",
-      "value": "Kanal %1$@ je uklonjen iz novosti."
+      "value": "Kanal %1$@ je uklonjen iz Novosti."
     },
     {
       "_": "types.LangPackString",
@@ -25368,8 +25378,73 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Lockdown.Confirmation.SlideToConfirm",
+      "value": "Povucite za potvrdu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.Confirmation.SliderAccessibilityHelp",
+      "value": "Tipkama sa strelicama pomaknite klizač, a zatim pritisnite Return za potvrdu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.FileActions.DownloadRiskyFileInfo",
+      "value": "%1$@ može sadržavati kod ili drugi nesiguran sadržaj. Telegram će datoteku smjestiti u privremenu mapu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.FileActions.DownloadRiskyFileTitle",
+      "value": "Preuzeti rizičnu datoteku?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ConfirmNonContactChats",
+      "value": "Potvrda razgovora izvan kontakata"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ConfirmNonContactChatsInfo",
+      "value": "Traži potvrdu prije otvaranja privatnog razgovora s osobom koja nije među vašim kontaktima dok je uključen način izolacije."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsManual",
+      "value": "Ove su postavke već bile ograničene prije načina izolacije. U odjeljku Privatnost i sigurnost promijenite tko vas može zvati, pozivati u grupe i slati vam poruke."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsOption",
+      "value": "Dopusti i pozive, pozivanje u grupe i poruke samo od mojih kontakata"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsText",
+      "value": "Samo vas kontakti mogu zvati ili dodavati u grupe, a za nove razgovore od drugih potreban je Premium. Isključivanjem se vraćaju prethodne postavke."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsTitle",
+      "value": "Pozivi i poruke od kontakata"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.DisableInfo",
+      "value": "Mediji, linkovi, datoteke i AI agent vraćaju se na vaše uobičajene postavke. Postavke privatnosti koje ste promijenili ostaju nepromijenjene. Rijetki formati slika vraćaju se pri sljedećem otvaranju Telegrama."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.DisableOk",
+      "value": "Isključi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.DisableTitle",
       "value": "Isključiti način izolacije?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.EnableInfo",
+      "value": "Poruke i mediji: automatski se preuzimaju samo slike od kontakata i slike koje ste vi poslali. Otvaranje razgovora s osobama izvan vaših kontakata prema zadanim postavkama zahtijeva potvrdu.\n\nLinkovi i web: bez pregleda linkova i učitavanja Instant View sadržaja iz dolaznih poruka, widgeti ostaju skriveni dok ih ne potvrdite, a web-stranice, mini aplikacije i Instant View rade u WebKitovu načinu izolacije. Mini aplikacije svaki put traže dopuštenje, a stranice za plaćanje su blokirane.\n\nDatoteke: rizične datoteke zahtijevaju potvrdu prije preuzimanja i ponovno prije otvaranja. Telegram datoteke smješta u privremenu mapu. Izvršne i prikrivene datoteke mogu se samo prikazati u Finderu. Slike su ograničene na JPEG, PNG, WebP, HEIC i GIF.\n\nPozivi i privatnost: neobavezno, u nastavku.\n\nAI agent: može samo čitati, za svaku radnju najprije pita vas, ne pokreće ga ništa što ne dolazi od vas, njegovo računalo prelazi u izvanmrežni način, a odgovori su običan tekst."
     },
     {
       "_": "types.LangPackString",
@@ -25385,6 +25460,11 @@
       "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.FilesText",
       "value": "Za rizične datoteke Telegram traži potvrdu prije preuzimanja i ponovno prije otvaranja. Aplikacije i zlonamjerne datoteke prikazuju se samo u Finderu, a otvaraju se samo JPEG, PNG, WebP, HEIC i GIF datoteke."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.FilesTitle",
+      "value": "Oprez s datotekama"
     },
     {
       "_": "types.LangPackString",
@@ -25413,13 +25493,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.MediaText",
+      "value": "Automatski se preuzimaju samo slike od vaših kontakata. Sve ostalo čeka vaš klik, a prije otvaranja razgovora s osobom izvan vaših kontakata traži se potvrda."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.MediaTitle",
+      "value": "Mediji od nepoznatih osoba čekaju"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.WebText",
+      "value": "Bez pretpregleda i Instant Viewa za dolazne linkove, a widgeti čekaju vas. Web stranice i mini aplikacije otvaraju se u zaključanom pregledniku, a stranice za plaćanje su blokirane."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.WebTitle",
+      "value": "Sigurniji linkovi i web"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Lockdown.StickerPlaceholderView.HiddenAccessibility",
       "value": "Način izolacije je sakrio naljepnicu, %1$@. Dodirnite za prikaz"
     },
     {
       "_": "types.LangPackString",
+      "key": "Lockdown.StickerPlaceholderView.TapToShow",
+      "value": "Dodirnite za prikaz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.WidgetRowItem.ClickToLoadIt",
+      "value": "Kliknite za pokretanje widgeta"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Lockdown.WidgetRowItem.HiddenAccessibility",
       "value": "Način izolacije je sakrio widget. Kliknite za pokretanje widgeta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.WidgetRowItem.LoadWidget",
+      "value": "Učitaj widget"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.WidgetRowItem.LoadWidgetInfo",
+      "value": "Učitavanjem ovog widgeta pokreće se sadržaj njegova pošiljatelja."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.WidgetRowItem.LoadWidgetTitle",
+      "value": "Učitati widget?"
     },
     {
       "_": "types.LangPackString",
@@ -26123,6 +26248,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MacLocationActions.LocationTimedOut",
+      "value": "macOS nije na vrijeme dao lokaciju; usluge lokacije možda su isključene za Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MacLocationActions.LocationUnavailable",
+      "value": "lokacija ovog Maca ovdje nije dostupna"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MacLocationActions.ShareLocationConfirmation",
+      "value": "Agent želi znati gdje se ovaj Mac trenutačno nalazi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MacLocationActions.ShareYourLocationWithTheAgentQuestion",
+      "value": "Podijeliti svoju lokaciju s agentom?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MainViewController.AIAssistant",
       "value": "AI pomoćnik"
     },
@@ -26277,6 +26422,71 @@
       "_": "types.LangPackString",
       "key": "MediaSender.DiscardChanges.Text",
       "value": "Želite li odbaciti sve promjene?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.AdminRequired",
+      "value": "Za označavanje članova u „%1$@“ potrebne su ovlasti administratora."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.ChangeDisallowed",
+      "value": "Telegram ne dopušta promjenu oznake korisnika %1$@ u „%2$@“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.ChangeFailed",
+      "value": "Oznaka nije promijenjena."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.ChangeUnavailable",
+      "value": "Oznake članova ovdje se ne mogu mijenjati."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.NotGroup",
+      "value": "„%1$@“ nije grupa."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.NotMember",
+      "value": "%1$@ nije član grupe „%2$@“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.OwnerRequired",
+      "value": "Samo vlasnik grupe „%1$@“ može promijeniti ovu oznaku."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.RemoveTagConfirmation",
+      "value": "Agent želi ukloniti oznaku korisnika %1$@ u „%2$@“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.RemoveTagQuestion",
+      "value": "Ukloniti oznaku?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.RequestFailed",
+      "value": "Telegram nije odgovorio. Pokušajte ponovno."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.SetTag",
+      "value": "Postavi oznaku"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.SetTagConfirmation",
+      "value": "Agent želi korisniku %1$@ dodijeliti oznaku „%2$@“ u „%3$@“. Svi u grupi vidjet će je pokraj njegova imena."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.SetTagQuestion",
+      "value": "Postaviti oznaku?"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -26758,6 +26968,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MessagesActions.AgentRequest",
+      "value": "Zahtjev agenta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.Clear",
+      "value": "Očisti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.ClearDraftConfirmation",
+      "value": "Agent želi očistiti skicu u „%1$@“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.DayBehindUnsent",
+      "value": "Najnovije poruke ovog razgovora još se šalju ili nisu poslane, pa čitanje nije stiglo do tog dana. Pročitajte ponovno s većim ograničenjem."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.DayNotFound",
+      "value": "Telegram nije pronašao gdje u ovom razgovoru završava taj dan. To ne znači da poruka nije bilo: pokušajte ponovno."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.DayTooFar",
+      "value": "Telegram nije mogao skočiti na taj dan u ovom razgovoru, a on je dalje od pročitanog. To ne znači da poruka nije bilo: pokušajte ponovno ili pročitajte starije stranice pomoću before."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.Delete",
+      "value": "Izbriši"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Agent želi izbrisati %1$d poruke u „%2$@“%3$@.",
+      "key": "MessagesActions.DeleteConfirmation",
+      "one_value": "Agent želi izbrisati %1$d poruku u „%2$@“%3$@.",
+      "other_value": "Agent želi izbrisati %1$d poruka u „%2$@“%3$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.DeleteMessagesQuestion",
+      "value": "Izbrisati poruke?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.EditConfirmation",
+      "value": "Agent želi vašu poruku u „%1$@“ promijeniti u:\n\n%2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.EditYourMessageQuestion",
+      "value": "Urediti svoju poruku?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MessagesActions.ForEveryone",
       "value": "za sve"
     },
@@ -26765,6 +27032,97 @@
       "_": "types.LangPackString",
       "key": "MessagesActions.ForYou",
       "value": "za vas"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Agent želi proslijediti %1$d poruke iz „%2$@“ u „%3$@“%4$@.",
+      "key": "MessagesActions.ForwardConfirmation",
+      "one_value": "Agent želi proslijediti %1$d poruku iz „%2$@“ u „%3$@“%4$@.",
+      "other_value": "Agent želi proslijediti %1$d poruka iz „%2$@“ u „%3$@“%4$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.ForwardMessagesQuestion",
+      "value": "Proslijediti poruke?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.Pin",
+      "value": "prikvačiti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.PinConfirmation",
+      "value": "%1$@ poruku u „%2$@“"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.ReactToAMessageIn",
+      "value": "reagirati s %1$@ na poruku u „%2$@“"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "pročitati prve %1$d poruke u „%2$@“",
+      "key": "MessagesActions.ReadTheFirstMessagesIn",
+      "one_value": "pročitati prvu %1$d poruku u „%2$@“",
+      "other_value": "pročitati prvih %1$d poruka u „%2$@“"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "pročitati zadnje %1$d poruke u „%2$@“",
+      "key": "MessagesActions.ReadTheLastMessagesIn",
+      "one_value": "pročitati zadnju %1$d poruku u „%2$@“",
+      "other_value": "pročitati zadnjih %1$d poruka u „%2$@“"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.RemoveYourReactionIn",
+      "value": "ukloniti vašu reakciju u „%1$@“"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.ScheduleAsYouQuestion",
+      "value": "Zakazati u vaše ime?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.SearchYourMessages",
+      "value": "pretražiti vaše poruke"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.SearchYourMessagesFor",
+      "value": "pretražiti vaše poruke za pojam „%1$@“"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.Send",
+      "value": "Pošalji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.SendAsYouQuestion",
+      "value": "Poslati u vaše ime?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.SendConfirmation",
+      "value": "Agent želi poslati ovu poruku u „%1$@“%2$@:\n\n%3$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.SetDraftConfirmation",
+      "value": "Agent želi staviti skicu u „%1$@“:\n\n%2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.Unpin",
+      "value": "otkvačiti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.WhenIsNextOnline",
+      "value": " kada %1$@ sljedeći put bude na mreži"
     },
     {
       "_": "types.LangPackString",
@@ -26810,6 +27168,66 @@
       "_": "types.LangPackString",
       "key": "MessagesPrivacy.Controller.PriceForEachMessage",
       "value": "Cijena za svaku poruku"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.AndSubmitIt",
+      "value": " i potvrditi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.ClickConfirmation",
+      "value": "Agent želi kliknuti na %1$@ u „%2$@“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.ClickInMiniAppQuestion",
+      "value": "Kliknuti u mini-aplikaciji?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.CloseConfirmation",
+      "value": "Agent želi zatvoriti „%1$@“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.CloseMiniAppQuestion",
+      "value": "Zatvoriti mini-aplikaciju?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.CloseUnavailable",
+      "value": "„%1$@“ trenutačno se ne može zatvoriti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.ClosedOrLoading",
+      "value": "Mini-aplikacija „%1$@“ zatvorena je ili se još učitava."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.ControlUnavailable",
+      "value": "Ova verzija Telegrama ne može upravljati mini-aplikacijama."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.InstantViewReadOnly",
+      "value": "„%1$@“ je stranica Brzog pregleda: može se samo čitati pomoću mini_app_read."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.NoControlButton",
+      "value": "„%1$@“ trenutačno nema gumb %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.NoMainButton",
+      "value": "„%1$@“ trenutačno ne prikazuje glavni gumb."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppActions.NoSecondaryButton",
+      "value": "„%1$@“ trenutačno ne prikazuje sporedni gumb."
     },
     {
       "_": "types.LangPackString",
@@ -28183,6 +28601,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.Controller.AddedToNews",
+      "value": "Kanal %1$@ je dodan u Novosti."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.Controller.ChannelsEmpty",
       "value": "Ovdje se pojavljuju objave s vaših kanala"
     },
@@ -28246,12 +28669,12 @@
     {
       "_": "types.LangPackString",
       "key": "News.Controller.ReloadFeed",
-      "value": "Ponovno učitaj novosti"
+      "value": "Osvježi sadržaj"
     },
     {
       "_": "types.LangPackString",
       "key": "News.Controller.RemovedFromNews",
-      "value": "Kanal %1$@ je uklonjen iz novosti."
+      "value": "Kanal %1$@ je uklonjen iz Novosti."
     },
     {
       "_": "types.LangPackString",
@@ -28291,7 +28714,7 @@
     {
       "_": "types.LangPackString",
       "key": "News.PostRowItem.AddToNews",
-      "value": "Dodaj u novosti"
+      "value": "Dodaj u Novosti"
     },
     {
       "_": "types.LangPackString",
@@ -28342,7 +28765,7 @@
     {
       "_": "types.LangPackString",
       "key": "News.PostRowItem.RemoveFromNews",
-      "value": "Ukloni iz novosti"
+      "value": "Ukloni iz Novosti"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -28374,7 +28797,7 @@
     {
       "_": "types.LangPackString",
       "key": "NewsActions.NewsSearchTimedOut",
-      "value": "Pretraživanje novosti nije odgovorilo: Telegram nije odgovorio na vrijeme. Pokušajte ponovno."
+      "value": "Pretraživanje novosti nije uspjelo: Telegram nije odgovorio na vrijeme. Pokušajte ponovno."
     },
     {
       "_": "types.LangPackString",
@@ -28414,7 +28837,7 @@
     {
       "_": "types.LangPackString",
       "key": "NewsFeedbackActions.ChangeNewsTopicsQuestion",
-      "value": "Promijeniti teme u novostima?"
+      "value": "Promijeniti teme u Novostima?"
     },
     {
       "_": "types.LangPackString",
@@ -28424,7 +28847,7 @@
     {
       "_": "types.LangPackString",
       "key": "NewsFeedbackActions.ClearTopicsConfirmation",
-      "value": "Agent želi očistiti vaše teme u novostima."
+      "value": "Agent želi očistiti vaše teme u Novostima."
     },
     {
       "_": "types.LangPackString",
@@ -28439,7 +28862,7 @@
     {
       "_": "types.LangPackString",
       "key": "NewsFeedbackActions.SeeYourNewsTopics",
-      "value": "vidjeti vaše teme u novostima"
+      "value": "vidjeti vaše teme u Novostima"
     },
     {
       "_": "types.LangPackString",
@@ -28454,12 +28877,12 @@
     {
       "_": "types.LangPackString",
       "key": "NewsFeedbackActions.ShowYouFewerPostsLikeThisOne",
-      "value": "prikazivati vam manje ovakvih objava od „%1$@“ u novostima"
+      "value": "prikazivati vam manje ovakvih objava od „%1$@“ u Novostima"
     },
     {
       "_": "types.LangPackString",
       "key": "NewsFeedbackActions.ShowYouMorePostsLikeThisOne",
-      "value": "prikazivati vam više ovakvih objava od „%1$@“ u novostima"
+      "value": "prikazivati vam više ovakvih objava od „%1$@“ u Novostima"
     },
     {
       "_": "types.LangPackString",
@@ -56613,5 +57036,5 @@
       "value": "Prikaži zamjene"
     }
   ],
-  "version": 3030424
+  "version": 3030642
 }

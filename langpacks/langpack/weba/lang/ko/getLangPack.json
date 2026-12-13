@@ -215,6 +215,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionBotInviteUnknown",
+      "value": "이 봇에 초대되었습니다"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionChangeCreator",
       "value": "{from}님이 그룹 소유권을 {user}님에게 이전했습니다."
     },
@@ -3685,6 +3690,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInviteButton",
+      "value": "초대"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotInviteDone",
       "value": "**{user}**님을 **{bot}**에 초대했습니다."
     },
@@ -3725,8 +3735,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInviteSentMany",
+      "value": "초대를 보냈습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotInviteTitle",
       "value": "{bot}에 초대"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteToBot",
+      "value": "봇에 초대"
     },
     {
       "_": "types.LangPackString",
@@ -8220,6 +8240,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChats",
+      "value": "읽지 않은 대화가 없습니다"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNoUnreadChatsText",
       "value": "새 메시지가 있는 대화가 여기에 표시됩니다."
     },
@@ -8242,6 +8267,16 @@
       "_": "types.LangPackString",
       "key": "FilterShare",
       "value": "공유"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowAllChats",
+      "value": "모든 대화 보기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterShowUnread",
+      "value": "읽지 않은 대화 보기"
     },
     {
       "_": "types.LangPackString",
@@ -9690,13 +9725,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageMakeMessagePublic",
+      "value": "메시지 공개"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "메시지 입력(선택 사항)"
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessagePreviewInChat",
+      "value": "대화에서 미리 보기"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePublicHint",
       "value": "회원님의 이름과 메시지가 받는 사람의 프로필에 표시됩니다. 받는 사람은 대화에서 항상 이름과 메시지를 볼 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageSendNow",
+      "value": "지금 보내기"
     },
     {
       "_": "types.LangPackString",
@@ -9790,6 +9840,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmButton",
+      "value": "구매"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainBuyConfirmText",
       "value": "Fragment에서 **{gift}**을(를) **{amount}**에 구매하시겠습니까?"
     },
@@ -9797,6 +9852,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainBuyConfirmTextFixed",
       "value": "**{gift}**을(를) **{amount}**에 구매하시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuyConfirmTitle",
+      "value": "구매 확인"
     },
     {
       "_": "types.LangPackString",
@@ -9865,8 +9925,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmTitle",
+      "value": "제안 확인"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDecline",
+      "value": "거절"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferDeclineText",
       "value": "**{gift}**에 대한 **{amount}**의 구매 제안을 거절하시겠습니까? 그램은 구매자에게 반환됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineTitle",
+      "value": "제안 거절"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclined",
+      "value": "제안을 거절했습니다."
     },
     {
       "_": "types.LangPackString",
@@ -9980,8 +10060,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferReview",
+      "value": "검토"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowExpires",
+      "value": "제안 만료"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferRowFee",
       "value": "플랫폼 수수료"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYouPay",
+      "value": "지불할 금액"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowYourOffer",
+      "value": "회원님의 제안"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellButton",
+      "value": "판매"
     },
     {
       "_": "types.LangPackString",
@@ -9995,13 +10100,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellTitle",
+      "value": "판매 확인"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferSentText",
       "value": "{date}까지 {amount}이(가) 예치됩니다."
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentTitle",
+      "value": "제안을 보냈습니다"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferSoldOwner",
       "value": "{gift}을(를) {amount}에 판매했습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusCancelling",
+      "value": "제안 철회 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpired",
+      "value": "제안이 만료되었습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusExpiring",
+      "value": "제안 만료 처리 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusSettled",
+      "value": "판매 마무리 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferStatusWithdrawn",
+      "value": "제안이 철회되었습니다."
     },
     {
       "_": "types.LangPackString",
@@ -10020,6 +10160,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdraw",
+      "value": "철회"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdrawFailed",
       "value": "거래가 실패하여 {gift}에 대한 제안을 철회하지 못했습니다."
     },
@@ -10030,8 +10175,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFor",
+      "value": "{amount}에 철회"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdrawRefund",
       "value": "약 **{amount}**이(가) 회원님에게 반환됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawTitle",
+      "value": "제안을 철회할까요?"
     },
     {
       "_": "types.LangPackString",
@@ -10185,8 +10340,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftResaleFilterForStars",
+      "value": "스타로 구매"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftResaleFilterForTon",
       "value": "그램으로 구매"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftResaleFilterFromFragment",
+      "value": "Fragment 상품"
     },
     {
       "_": "types.LangPackString",
@@ -12950,6 +13115,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsCaughtUpSubtitle",
+      "value": "세상 소식은 잠시 뒤로하고 일상을 즐겨 보세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpSubtitleHeadlines",
+      "value": "머리도 잠시 쉬어 갈 시간이 필요해요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpSubtitleScroll",
+      "value": "이제 나만의 이야기를 만들어 보세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpTitle",
+      "value": "모두 확인했어요!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpTitleHeadlines",
+      "value": "새로운 소식을 모두 확인했어요!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpTitleScroll",
+      "value": "더 볼 내용이 없어요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsDisplayCompact",
       "value": "간략히 보기"
     },
@@ -12960,8 +13155,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsForYou",
+      "value": "추천"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsInteresting",
       "value": "관심 있음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInterests",
+      "value": "어떤 주제에 관심이 있으신가요?"
     },
     {
       "_": "types.LangPackString",
@@ -13002,6 +13207,11 @@
       "_": "types.LangPackString",
       "key": "NewsSaveInterests",
       "value": "관심사 저장"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTitle",
+      "value": "소식"
     },
     {
       "_": "types.LangPackString",
@@ -20044,6 +20254,41 @@
       "value": "모든 스토리"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryAlbumsCount",
+      "other_value": "앨범 {count}개"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryAllowScreenshots",
+      "value": "스크린샷 허용"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistCount",
+      "value": "{link}은 내 스토리를 볼 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmpty",
+      "value": "내 스토리를 볼 수 없게 할 {link}하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistEmptyLink",
+      "value": "사용자를 선택"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBlocklistTitle",
+      "value": "내 스토리를 숨길 사용자"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryBoostsRequired",
+      "value": "이 채널은 스토리 게시에 부스트가 더 필요합니다."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryCanceledMaybePosted",
       "value": "취소한 스토리가 게시되었을 수 있습니다. 내 스토리를 확인하세요."
@@ -20070,6 +20315,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryDraftFailed",
+      "value": "초안을 저장할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryDraftLost",
+      "value": "초안 미디어를 불러올 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryDraftSaved",
       "value": "초안을 저장했습니다"
     },
@@ -20080,13 +20335,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryDraftsEmpty",
+      "value": "아직 초안이 없습니다"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryDraftsMenu",
       "value": "스토리 초안"
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryEdit",
+      "value": "스토리 수정"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryEditLoadFailed",
       "value": "수정할 스토리를 불러올 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEditPrivacy",
+      "value": "공개 범위 수정"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEdited",
+      "value": "스토리를 수정했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryEntitiesPremium",
+      "value": "텔레그램 프리미엄 구독자만 스토리 설명에 서식을 사용할 수 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -20119,6 +20399,11 @@
       "value": "내 프로필에 게시"
     },
     {
+      "_": "types.LangPackString",
+      "key": "StoryKeepChannel",
+      "value": "채널 페이지에 게시"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "StoryKeepChannelInfo",
       "other_value": "이 스토리가 {count}시간 후에 만료되어도 채널 페이지에 유지합니다."
@@ -20127,6 +20412,11 @@
       "_": "types.LangPackString",
       "key": "StoryKeepDraft",
       "value": "초안 유지"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryKeepGroup",
+      "value": "그룹 페이지에 게시"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -20172,6 +20462,11 @@
       "_": "types.LangPackString",
       "key": "StoryListSavedEmptyStateTitle",
       "value": "게시한 스토리 없음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryLiveAlready",
+      "value": "이미 라이브 스토리를 방송 중입니다."
     },
     {
       "_": "types.LangPackString",
@@ -20284,6 +20579,11 @@
       "value": "이 스토리는 더 이상 제공되지 않음"
     },
     {
+      "_": "types.LangPackString",
+      "key": "StoryPeriodHint",
+      "value": "스토리가 표시될 기간을 선택하세요."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "StoryPeriodPremium",
       "other_value": "**텔레그램 프리미엄**을 구독하면 스토리가 {count}시간 후에 사라지도록 설정할 수 있습니다."
@@ -20297,6 +20597,11 @@
       "_": "types.LangPackString",
       "key": "StoryPostAs",
       "value": "게시할 계정 선택"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPosted",
+      "value": "스토리를 게시했습니다."
     },
     {
       "_": "types.LangPackString",
@@ -20327,6 +20632,11 @@
       "_": "types.LangPackString",
       "key": "StoryPrivacyButtonSave",
       "value": "설정 저장"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPrivacyHeader",
+      "value": "내 스토리를 볼 수 있는 사람"
     },
     {
       "_": "types.LangPackString",
@@ -20420,6 +20730,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StorySaveFile",
+      "value": "파일로 저장"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileDone",
+      "value": "스토리를 파일로 저장했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StorySaveFileFailed",
+      "value": "스토리를 저장하지 못했습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StorySelectedContactsHint",
       "value": "**{user}**님이 선택한 일부 연락처만 이 스토리를 볼 수 있습니다."
     },
@@ -20490,8 +20815,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryUploadFailed",
+      "value": "스토리를 업로드하지 못했습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryUploadFailedWithReason",
       "value": "스토리를 업로드하지 못했습니다. ({error})"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryUploadRetry",
+      "value": "다시 시도"
     },
     {
       "_": "types.LangPackString",
@@ -20515,6 +20850,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryWeatherFailed",
+      "value": "날씨를 불러올 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryWidgetChangeReaction",
       "value": "반응 변경"
     },
@@ -20522,6 +20862,11 @@
       "_": "types.LangPackString",
       "key": "StoryWidgetFlip",
       "value": "뒤집기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryWidgetLink",
+      "value": "링크"
     },
     {
       "_": "types.LangPackString",
@@ -24484,5 +24829,5 @@
       "value": "성명"
     }
   ],
-  "version": 460657
+  "version": 460658
 }

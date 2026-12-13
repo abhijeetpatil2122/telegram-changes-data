@@ -4260,8 +4260,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddToChats",
+      "value": "대화에 추가"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAddToGroup",
       "value": "그룹에 추가"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelAddToNews",
+      "value": "소식에 추가"
     },
     {
       "_": "types.LangPackString",
@@ -4270,8 +4280,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddedToChats",
+      "value": "대화에 추가됨"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAddedToChatsBulletin",
       "value": "**{title}**을(를) **대화**에 추가했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelAddedToNews",
+      "value": "소식에 추가됨"
     },
     {
       "_": "types.LangPackString",
@@ -4357,6 +4377,11 @@
       "_": "types.LangPackString",
       "key": "ChannelDiscussionGroupLinkGroup",
       "value": "그룹 잇기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelDoNotNotify",
+      "value": "알림 끄기"
     },
     {
       "_": "types.LangPackString",
@@ -4500,6 +4525,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelNotify",
+      "value": "알림 켜기"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelNotifyBulletin",
       "value": "**{title}**의 알림을 켰습니다."
     },
@@ -4562,6 +4592,16 @@
       "_": "types.LangPackString",
       "key": "ChannelReactionsMaxCountInfo",
       "value": "이미 게시된 게시물을 포함해 게시물에 추가할 수 있는 서로 다른 반응의 수를 제한하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemoveFromChats",
+      "value": "대화에서 제거"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemoveFromNews",
+      "value": "소식에서 제거"
     },
     {
       "_": "types.LangPackString",
@@ -7805,8 +7845,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainDisabled",
+      "value": "현재 고정 가격으로 판매할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainInactive",
+      "value": "이 선물은 판매 중이 아닙니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainNotForSale",
+      "value": "이 선물은 더 이상 판매 중이 아닙니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorStarGiftOnchainNotOwner",
       "value": "이 선물은 회원님의 지갑에 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainPrice",
+      "value": "허용 범위를 벗어난 가격입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSaleActive",
+      "value": "이 선물은 이미 판매 중입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorStarGiftOnchainSelfBuy",
+      "value": "자신의 선물은 구매할 수 없습니다."
     },
     {
       "_": "types.LangPackString",
@@ -9610,8 +9680,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftMessageAddHint",
+      "value": "메시지 추가…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessageHint",
+      "value": "내 메시지…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftMessagePlaceholder",
       "value": "메시지 입력(선택 사항)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftMessagePublicHint",
+      "value": "회원님의 이름과 메시지가 받는 사람의 프로필에 표시됩니다. 받는 사람은 대화에서 항상 이름과 메시지를 볼 수 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -9700,6 +9785,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBought",
+      "value": "{gift}을(를) 구매했습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainBuyConfirmText",
       "value": "Fragment에서 **{gift}**을(를) **{amount}**에 구매하시겠습니까?"
     },
@@ -9707,6 +9797,256 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainBuyConfirmTextFixed",
       "value": "**{gift}**을(를) **{amount}**에 구매하시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "{gift} 구매 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorNotGiftable",
+      "value": "이 선물은 현재 Fragment에서 판매 중이므로 더 이상 다른 사용자를 위해 구매할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainErrorPriceChanged",
+      "value": "선물 가격이 변경되었습니다. 새 가격을 확인하고 다시 승인하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptPending",
+      "value": "이 제안을 수락했습니다. 판매를 마무리하고 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedBuyer",
+      "value": "{gift}에 대한 회원님의 {amount} 구매 제안이 수락되었습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptedOwner",
+      "value": "제안을 수락했습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAccepting",
+      "value": "{gift} 판매 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "**{gift}**에 제안할 그램 수량을 입력하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountLabel",
+      "value": "제안할 그램"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferBalance",
+      "value": "잔액: {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButton",
+      "value": "{amount} 제안"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButtonEmpty",
+      "value": "제안"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "**{gift}**에 대해 이 구매 제안을 보내시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineText",
+      "value": "**{gift}**에 대한 **{amount}**의 구매 제안을 거절하시겠습니까? 그램은 구매자에게 반환됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedBuyer",
+      "value": "{gift}에 대한 회원님의 {amount} 구매 제안이 거절되었습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclinedOwner",
+      "value": "제안을 거절했습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeposit",
+      "value": "입금"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDuration",
+      "value": "제안 기간"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "소유자가 제안을 수락할 수 있는 기간을 선택하세요. 제안이 만료되면 그램이 자동으로 환불됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorActive",
+      "value": "이 선물에 대해 이미 유효한 제안이 있습니다. 변경하려면 먼저 기존 제안을 철회하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorInactive",
+      "value": "이 제안은 더 이상 유효하지 않습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorIntent",
+      "value": "제안을 준비하지 못했습니다. 다시 시도해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferErrorOnSale",
+      "value": "이 선물은 판매 중입니다. 제안을 수락하려면 먼저 판매를 중단하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredBuyer",
+      "value": "{gift}에 대한 회원님의 {amount} 구매 제안이 만료되었습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiredOwner",
+      "value": "{gift}에 대한 {amount}의 구매 제안이 만료되었습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferExpiresIn",
+      "value": "제안 만료까지 {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFailed",
+      "value": "거래가 실패하여 {gift}에 대한 제안을 보내지 못했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFined",
+      "value": "조기 철회 수수료는 {amount}였습니다"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GiftOnchainOfferHours",
+      "other_value": "{count}시간"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncoming",
+      "value": "{gift}의 구매 가격으로 {amount}을(를) 제안받았습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncomingFiat",
+      "value": "{gift}의 구매 가격으로 {amount} ({fiat})을(를) 제안받았습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferMenu",
+      "value": "구매 제안"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoFunds",
+      "value": "잔액이 부족합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOutgoing",
+      "value": "{gift}의 구매 가격으로 {amount}을(를) 제안했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "판매자가 제안을 거절하거나 제안이 만료되면 그램은 회원님에게 자동으로 반환됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefunded",
+      "value": "{amount}이(가) 회원님의 지갑으로 반환되었습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowFee",
+      "value": "플랫폼 수수료"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellFailed",
+      "value": "거래가 실패하여 {gift}을(를) 판매하지 못했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellText",
+      "value": "**{gift}**을(를) **{amount}**에 판매할까요?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentText",
+      "value": "{date}까지 {amount}이(가) 예치됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSoldOwner",
+      "value": "{gift}을(를) {amount}에 판매했습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTitle",
+      "value": "구매 제안"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "제안 금액이 너무 높습니다. **{gift}**의 최대 제안 금액은 **{amount}**입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "제안 금액이 너무 낮습니다. **{gift}**의 최소 제안 금액은 **{amount}**입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "거래가 실패하여 {gift}에 대한 제안을 철회하지 못했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "조기에 철회하면 약 **{fine}**의 수수료가 부과됩니다.\n\n약 **{amount}**이(가) 회원님에게 반환됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "약 **{amount}**이(가) 회원님에게 반환됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "제안 철회 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnBuyer",
+      "value": "{gift}에 대한 {amount}의 구매 제안을 철회했습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawnOwner",
+      "value": "{gift}에 대한 {amount}의 구매 제안이 철회되었습니다"
     },
     {
       "_": "types.LangPackString",
@@ -9845,6 +10185,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftResaleFilterForTon",
+      "value": "그램으로 구매"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftResaleStarsOnly",
       "value": "스타 판매 목록만 표시"
     },
@@ -9867,6 +10212,11 @@
       "_": "types.LangPackString",
       "key": "GiftRibbonSale",
       "value": "판매"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftRibbonSold",
+      "value": "판매됨"
     },
     {
       "_": "types.LangPackString",
@@ -10100,6 +10450,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "이 선물을 구매하려면 지갑에 최소 {amount}이(가) 있어야 합니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletChangePriceText",
       "value": "**{gift}**의 가격을 **{amount}**(으)로 변경하시겠습니까?"
     },
@@ -10115,13 +10470,78 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletChangeTo",
+      "value": "{amount}(으)로 변경"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletContractFee",
       "value": "계약 수수료"
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletEarningsArrived",
+      "value": "그램 수익이 지갑에 입금되었습니다. 이제 선물을 구매할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsMoving",
+      "value": "그램 수익에서 지갑으로 그램을 옮기는 중…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsPending",
+      "value": "그램 수익을 지갑으로 옮기고 있습니다. 입금되면 선물을 구매하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsProceed",
+      "value": "진행하기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsText",
+      "value": "그램 수익에서 **{amount}**을(를) 잔액으로 옮겨 이 선물을 구매하는 데 사용합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsTitle",
+      "value": "그램 수익을 사용할까요?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFeeHint",
+      "value": "이 작업의 네트워크 수수료를 지불하려면 지갑에 최소 {amount}이(가) 있어야 합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedHint",
+      "value": "구매자는 이 가격에 수수료 2%를 더해 지불하며, 판매 가격 전액이 회원님의 지갑으로 바로 입금됩니다. 선물이 판매용 스마트 계약에 도착하면 판매가 시작됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedPrice",
+      "value": "고정 가격으로 판매"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragment",
+      "value": "Fragment에서 판매"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "구매자는 Fragment에서 이 가격을 지불하며, 판매 대금은 회원님의 지갑으로 바로 입금됩니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletListFixedText",
       "value": "**{gift}**을(를) 고정 가격 **{amount}**에 판매 등록하시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFor",
+      "value": "{amount}에 판매 등록"
     },
     {
       "_": "types.LangPackString",
@@ -10145,6 +10565,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletNotEnoughTitle",
+      "value": "그램이 부족합니다"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletRepricing",
       "value": "{gift}의 가격 변경 중…"
     },
@@ -10157,6 +10582,16 @@
       "_": "types.LangPackString",
       "key": "GiftWalletSaleFailed",
       "value": "{gift} 거래가 실패했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTopUp",
+      "value": "충전"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferHint",
+      "value": "선물을 전송하려면 최소 {amount}이(가) 필요합니다."
     },
     {
       "_": "types.LangPackString",
@@ -12510,6 +12945,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsAdded",
+      "value": "추가됨"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsDisplayCompact",
       "value": "간략히 보기"
     },
@@ -12517,6 +12957,21 @@
       "_": "types.LangPackString",
       "key": "NewsDisplayExpanded",
       "value": "펼쳐 보기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInteresting",
+      "value": "관심 있음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInterestsError",
+      "value": "관심사를 저장하지 못했습니다. 다시 시도해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInterestsSaved",
+      "value": "관심사를 저장했습니다"
     },
     {
       "_": "types.LangPackString",
@@ -12530,8 +12985,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsNotInterested",
+      "value": "관심 없음"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsPostRated",
       "value": "의견을 보내 주셔서 감사합니다!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsRefresh",
+      "value": "새로 고침"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSaveInterests",
+      "value": "관심사 저장"
     },
     {
       "_": "types.LangPackString",
@@ -17842,6 +18312,11 @@
       "_": "types.LangPackStringPluralized",
       "key": "ShortMinutesAgo",
       "other_value": "{count}분"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortNow",
+      "value": "지금"
     },
     {
       "_": "types.LangPackString",
@@ -23265,6 +23740,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingRate",
+      "value": "수익률"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRateValue",
       "value": "연 약 {percent}"
     },
@@ -23294,9 +23774,19 @@
       "value": "곧 반환 예정"
     },
     {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStakeMore",
+      "value": "추가 스테이킹"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "WalletStakingStaked",
       "other_value": "{amount}그램 스테이킹 중"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingStakedLabel",
+      "value": "스테이킹 금액"
     },
     {
       "_": "types.LangPackString",
@@ -23350,6 +23840,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingUnstake",
+      "value": "스테이킹 해제"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingUpdating",
       "value": "스테이킹 내역 업데이트 중…"
     },
@@ -23367,6 +23862,11 @@
       "_": "types.LangPackStringPluralized",
       "key": "WalletStakingYearly",
       "other_value": "연 약 {percent} (+{amount}그램)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingYourStake",
+      "value": "내 스테이킹"
     },
     {
       "_": "types.LangPackString",
@@ -23984,5 +24484,5 @@
       "value": "성명"
     }
   ],
-  "version": 460656
+  "version": 460657
 }

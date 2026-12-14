@@ -60,6 +60,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAgent.EditController.Avatar",
+      "value": "АВАТАР"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.EditController.Color",
+      "value": "Цвет %1$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.EditController.InstructionsHeader",
+      "value": "ИНСТРУКЦИИ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.EditController.InstructionsPlaceholder",
+      "value": "Что делает, как отвечает, что знает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.EditController.Name",
+      "value": "ИМЯ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.EditController.NamePlaceholder",
+      "value": "Например, Переводчик"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAgent.EditController.Save",
       "value": "Сохранить"
     },
@@ -70,8 +100,71 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAgent.EditController.Shape",
+      "value": "Форма %1$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.EditController.Title",
+      "value": "Изменить агента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Access",
+      "value": "Доступ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.AddRoutine",
+      "value": "Добавить задачу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.AgentAccess",
+      "value": "Доступ агента"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAgent.ProfileController.And",
       "value": " и "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.DailyScheduleDraft",
+      "value": "Каждый день в 9:00, "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Delete",
+      "value": "Удалить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.DeleteAgent",
+      "value": "Удалить агента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.DeleteHook",
+      "value": "Удалить триггер"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.DeleteRoutine",
+      "value": "Удалить задачу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Edit",
+      "value": "Изменить"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": " Группы, оставшиеся без участников, удаляются.",
+      "key": "AIAgent.ProfileController.EmptyGroupsDeleted",
+      "many_value": " Группы, оставшиеся без участников, удаляются.",
+      "one_value": " Группа, оставшаяся без участников, удаляется.",
+      "other_value": " Группы, оставшиеся без участников, удаляются."
     },
     {
       "_": "types.LangPackString",
@@ -82,6 +175,118 @@
       "_": "types.LangPackString",
       "key": "AIAgent.ProfileController.HideFromChatList",
       "value": "Скрыть из списка чатов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Instructions",
+      "value": "Инструкции"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.InstructionsHeader",
+      "value": "ИНСТРУКЦИИ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.InstructionsPlaceholder",
+      "value": "Что делает, как отвечает, что знает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.LeadMembers",
+      "value": "Ведущий · %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.LeaveGroup",
+      "value": "Агент покинет %1$@."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Агент покинет %1$d группы.",
+      "key": "AIAgent.ProfileController.LeaveGroups",
+      "many_value": "Агент покинет %1$d групп.",
+      "one_value": "Агент покинет %1$d группу.",
+      "other_value": "Агент покинет %1$d группы."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d участника",
+      "key": "AIAgent.ProfileController.Members",
+      "many_value": "%1$d участников",
+      "one_value": "%1$d участник",
+      "other_value": "%1$d участника"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Message",
+      "value": "Сообщение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.More",
+      "value": "Ещё"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Name",
+      "value": "ИМЯ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.NamePlaceholder",
+      "value": "Например, Переводчик"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.NoRoutines",
+      "value": "У %1$@ пока нет задач. В чате с агентом можно попросить его делать что-то по расписанию, следить за чатом или реагировать на события в Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.NotSet",
+      "value": "Не задано"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.RemovalConfirmation",
+      "value": "Удалить «%1$@», его чат и память?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d триггера",
+      "key": "AIAgent.ProfileController.RemovedHooks",
+      "many_value": "%1$d триггеров",
+      "one_value": "%1$d триггер",
+      "other_value": "%1$d триггера"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.RemovedItems",
+      "value": "Также будут удалены его %1$@."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d задачи",
+      "key": "AIAgent.ProfileController.RemovedRoutines",
+      "many_value": "%1$d задач",
+      "one_value": "%1$d задача",
+      "other_value": "%1$d задачи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.RoutineStops",
+      "value": "Задача «%1$@» перестанет выполняться."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Routines",
+      "value": "ЗАДАЧИ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.RoutinesInfo",
+      "value": "Задачи выполняются сами. Чтобы приостановить задачу, выключите её, чтобы удалить — нажмите на неё правой кнопкой."
     },
     {
       "_": "types.LangPackString",
@@ -100,8 +305,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.ShowInChatList",
+      "value": "Показывать в списке чатов"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAgent.ProfileController.Speed",
       "value": "Скорость"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.SpeedAuto",
+      "value": "Авто"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.SpeedDeep",
+      "value": "Глубокий"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.SpeedFast",
+      "value": "Быстрый"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.Title",
+      "value": "Агент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.TurnOff",
+      "value": "Выключить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAgent.ProfileController.TurnOn",
+      "value": "Включить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.DidNotFinish",
+      "value": "Не завершено"
     },
     {
       "_": "types.LangPackString",
@@ -115,8 +360,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.WorkingNow",
+      "value": "Выполняется"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityWidget.DidNotFinish",
+      "value": "Не завершено"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ActivityWidget.Done",
       "value": "Готово"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityWidget.GoalPrefix",
+      "value": "◎ Цель · "
     },
     {
       "_": "types.LangPackString",
@@ -125,8 +385,87 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityWidget.Thinking",
+      "value": "Думает…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.Automation",
+      "value": "Автоматизация"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.Delete",
+      "value": "Удалить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.DeleteAutomation",
+      "value": "Удалить автоматизацию"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.AutomationController.Done",
       "value": "Готово"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.EveryDay",
+      "value": "Каждый день"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Каждые %1$d дня",
+      "key": "AIAssistant.AutomationController.EveryDays",
+      "many_value": "Каждые %1$d дней",
+      "one_value": "Каждый %1$d день",
+      "other_value": "Каждые %1$d дня"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.EveryHour",
+      "value": "Каждый час"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Каждые %1$d часа",
+      "key": "AIAssistant.AutomationController.EveryHours",
+      "many_value": "Каждые %1$d часов",
+      "one_value": "Каждый %1$d час",
+      "other_value": "Каждые %1$d часа"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Раз в %1$d мин.",
+      "key": "AIAssistant.AutomationController.EveryMinutes",
+      "many_value": "Раз в %1$d мин.",
+      "one_value": "Раз в %1$d мин.",
+      "other_value": "Раз в %1$d мин."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.Instructions",
+      "value": "ИНСТРУКЦИИ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.LastRun",
+      "value": "ПОСЛЕДНИЙ ЗАПУСК"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.NextRun",
+      "value": "Следующий запуск"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.NextRunDate",
+      "value": "Следующий запуск %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.Once",
+      "value": "Однократно"
     },
     {
       "_": "types.LangPackString",
@@ -135,13 +474,407 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.Paused",
+      "value": "Приостановлено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.Repeats",
+      "value": "Повтор"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.Resume",
+      "value": "Возобновить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.Schedule",
+      "value": "РАСПИСАНИЕ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.StopRunning",
+      "value": "«%1$@» перестанет выполняться."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.Watch",
+      "value": "Отслеживание"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.AutomationController.WatchTitle",
+      "value": "Отслеживание: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.CallNotes",
+      "value": "Заметки о звонке"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.CallWith",
+      "value": "Звонок: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.CallListener.CouldNotListen",
       "value": "🎙 Не удалось прослушать **%1$@**: %2$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "📞 **%1$@** завершён · %2$d мин. Не удалось расшифровать: %3$@",
+      "key": "AIAssistant.CallListener.EndedWithFailure",
+      "many_value": "📞 **%1$@** завершён · %2$d мин. Не удалось расшифровать: %3$@",
+      "one_value": "📞 **%1$@** завершён · %2$d мин. Не удалось расшифровать: %3$@",
+      "other_value": "📞 **%1$@** завершён · %2$d мин. Не удалось расшифровать: %3$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "📞 **%1$@** — завершено · %2$d мин. Речь не распознана, пересказывать нечего.",
+      "key": "AIAssistant.CallListener.EndedWithoutSpeech",
+      "many_value": "📞 **%1$@** — завершено · %2$d мин. Речь не распознана, пересказывать нечего.",
+      "one_value": "📞 **%1$@** — завершено · %2$d мин. Речь не распознана, пересказывать нечего.",
+      "other_value": "📞 **%1$@** — завершено · %2$d мин. Речь не распознана, пересказывать нечего."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.InterruptedWithTranscript",
+      "value": "📞 **%1$@**: запись прервана — Telegram завершил работу во время звонка. Составляю заметки по услышанному…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.InterruptedWithoutTranscript",
+      "value": "📞 **%1$@**: запись прервана — Telegram завершил работу во время звонка, до начала расшифровки."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.TakingNotes",
+      "value": "🎙 Веду заметки: **%1$@**. Отключить можно в настройках агента."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "📞 **%1$@** — завершено · %2$d мин. Составляю заметки…",
+      "key": "AIAssistant.CallListener.WritingNotes",
+      "many_value": "📞 **%1$@** — завершено · %2$d мин. Составляю заметки…",
+      "one_value": "📞 **%1$@** — завершено · %2$d мин. Составляю заметки…",
+      "other_value": "📞 **%1$@** — завершено · %2$d мин. Составляю заметки…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.You",
+      "value": "Вы"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Agent",
+      "value": "Агент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AgentOffline",
+      "value": "Агент не в сети · ожидание подключения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AgentRemoved",
+      "value": "%1$@ исключён(а) из «%2$@»."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d агента",
+      "key": "AIAssistant.ChatContents.Agents",
+      "many_value": "%1$d агентов",
+      "one_value": "%1$d агент",
+      "other_value": "%1$d агента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AnswerInterrupted",
+      "value": "Ответ прерван: виртуальная машина агента остановилась или перезапустилась во время работы. Отправьте запрос снова."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AskAbout",
+      "value": "Спросить о «%1$@»…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AskIn",
+      "value": "Спросить в «%1$@»…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Assistant",
+      "value": "ИИ-ассистент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AssistantCompacting",
+      "value": "ассистент сжимает контекст…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AttachmentClosed",
+      "value": "%1$@ — закрыто, привязка снята."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AttachmentLimit",
+      "value": "Не более 40 МБ вложений на сообщение."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$@ думают",
+      "key": "AIAssistant.ChatContents.AuthorsThinking",
+      "many_value": "%1$@ думают",
+      "one_value": "%1$@ думает",
+      "other_value": "%1$@ думают"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.BackgroundTask",
+      "value": "Фоновая задача"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Checking",
+      "value": "Проверка"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Checklist",
+      "value": "Список задач"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CompactCommand",
+      "value": "Сжать беседу, чтобы уменьшить контекст"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Compacting",
+      "value": "сжатие…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CompactingLocked",
+      "value": "Идёт сжатие беседы. Подождите немного и отправьте снова."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CompactionInterrupted",
+      "value": "Прервано. Чтобы повторить, отправьте /compact."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CouldNotLoadAttachment",
+      "value": "Не удалось загрузить %1$@, ассистент его не получил. Попробуйте прикрепить ещё раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CouldNotPackFolder",
+      "value": "Не удалось упаковать папку %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CouldNotReadFile",
+      "value": "Не удалось прочитать %1$@, файл не отправлен."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CouldNotSaveFile",
+      "value": "Не удалось сохранить %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CouldNotSend",
+      "value": "Не удалось отправить в «%1$@»."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CouldNotSendWithError",
+      "value": "Не удалось отправить в «%1$@»: %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.DailyLimit",
+      "value": "Dictator исчерпал дневной лимит запросов к ИИ. Лимит можно увеличить в Dictator → Модель или дождаться его сброса в полночь."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.DictatorUnavailable",
+      "value": "Dictator не запущен. Откройте его на этом Mac и попробуйте снова."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.DoNotSend",
+      "value": "Не отправлять"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Edit",
+      "value": "Изменить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.EditBeforeSending",
+      "value": "Изменить перед отправкой"
     },
     {
       "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.Expired",
       "value": "Истекла"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Не более %1$d файлов и 40 МБ на сообщение.",
+      "key": "AIAssistant.ChatContents.FileLimit",
+      "many_value": "Не более %1$d файлов и 40 МБ на сообщение.",
+      "one_value": "Не более %1$d файла и 40 МБ на сообщение.",
+      "other_value": "Не более %1$d файла и 40 МБ на сообщение."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.FirstName",
+      "value": "ИИ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Forward",
+      "value": "Переслать"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Help",
+      "value": "**Команды**\n/compact: сжать беседу — агент сохранит суть при меньшем контексте\n/new или /reset: начать новую беседу\n/retry: повторить последний неудавшийся запрос\n/commands: команды статуса, модели, плагинов, задач, автоматизаций и памяти — работают, даже когда модель ИИ недоступна\n\n**Всё остальное — просто попросите.** Например:\n- «Подключи MCP-сервер Playwright» или «Установи плагин Fly.io»\n- «Вот файл плагина, установи его» (прикрепите плагин .md)\n- «Установи дневной лимит 2000» или «Переключи модель на более быструю»\n- «Сделай Алису администратором Team и включи медленный режим»\n- «Следи за Design Team и сообщи, если упомянут релиз»\n- «Создай агента, который пишет заметки о выпуске» и «Спроси его о вчерашнем звонке»\n\nВсё, что ослабляет защиту или увеличивает расходы, требует подтверждения на Mac."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.HelpCommand",
+      "value": "Команды и примеры"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.InChat",
+      "value": "В чате"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.LastName",
+      "value": "Ассистент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.LiveTranscript",
+      "value": "Расшифровка в реальном времени"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Location",
+      "value": "Геопозиция"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": " (+%1$d ещё)",
+      "key": "AIAssistant.ChatContents.MoreReplies",
+      "many_value": " (+%1$d ещё)",
+      "one_value": " (+%1$d ещё)",
+      "other_value": " (+%1$d ещё)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.MultiReply",
+      "value": "Мультиответ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.NewCommand",
+      "value": "Начать новую беседу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.NewConversation",
+      "value": "Начата новая беседа."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.NotEnoughToCompact",
+      "value": "Беседа пока слишком короткая для сжатия."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.NotSent",
+      "value": "Не отправлено"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "в сети · %1$d агента",
+      "key": "AIAssistant.ChatContents.OnlineAgents",
+      "many_value": "в сети · %1$d агентов",
+      "one_value": "в сети · %1$d агент",
+      "other_value": "в сети · %1$d агента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.OpenDictator",
+      "value": "Открыть Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.OpenInChat",
+      "value": "Открыть в чате"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Opening",
+      "value": "Открытие"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.PausedPrefix",
+      "value": "На паузе · "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Plan",
+      "value": "План"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.PlanCommand",
+      "value": "Сначала план, запуск после одобрения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Queued",
+      "value": "Ожидание завершения текущей задачи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Recover",
+      "value": "Восстановить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RecoverRequestInfo",
+      "value": "Запрос сохранён более старой версией без данных об аккаунте. Восстановить его в аккаунте Telegram «%1$@» для проверки перед отправкой?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RecoverRequestTitle",
+      "value": "Восстановить сохранённый запрос"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Remove",
+      "value": "Удалить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RemoveAgentInfo",
+      "value": "%1$@ перестанет следить за чатом %2$@ и не будет отвечать в нём. Другие чаты агента останутся без изменений."
     },
     {
       "_": "types.LangPackString",
@@ -150,8 +883,61 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RequestKept",
+      "value": "Запрос сохранён. Когда агент снова сможет отвечать, отправьте «retry», и я его выполню."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.Retry",
       "value": "Повторить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RetryCommand",
+      "value": "Повторить последний неудавшийся запрос"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RetryNow",
+      "value": "Повторить сейчас"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Retrying",
+      "value": "Повтор"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RunPlan",
+      "value": "Выполнить план"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RunPlanPrefix",
+      "value": "Выполнить план: "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Scheduled",
+      "value": "Запланировано"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d выбранных сообщения",
+      "key": "AIAssistant.ChatContents.SelectedMessages",
+      "many_value": "%1$d выбранных сообщений",
+      "one_value": "%1$d выбранное сообщение",
+      "other_value": "%1$d выбранного сообщения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Send",
+      "value": "Отправить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.SendNowTo",
+      "value": "Отправить сейчас: %1$@"
     },
     {
       "_": "types.LangPackString",
@@ -165,8 +951,246 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Stop",
+      "value": "Остановить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.StopAgent",
+      "value": "Остановить %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.StopLoop",
+      "value": "Остановить цикл"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.TemporaryChat",
+      "value": "Временный чат"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.TemporaryChatInfo",
+      "value": "Чат не сохраняется, и агент его не запомнит. Он исчезнет, когда Вы выйдете."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.TemporaryStatus",
+      "value": "временный чат · не сохраняется"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Thinking",
+      "value": "Думает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordBrewingIdeas",
+      "value": "вынашивает идеи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordCogitating",
+      "value": "размышляет"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordConjuring",
+      "value": "колдует"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordConnectingTheDots",
+      "value": "сопоставляет факты"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordContemplating",
+      "value": "созерцает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordCrunching",
+      "value": "перемалывает данные"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordDeliberating",
+      "value": "взвешивает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordDistilling",
+      "value": "выделяет суть"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordMullingItOver",
+      "value": "обдумывает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordMusing",
+      "value": "раздумывает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordNoodling",
+      "value": "прикидывает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordPercolating",
+      "value": "настаивается"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordPiecingItTogether",
+      "value": "собирает картину"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordPondering",
+      "value": "соображает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordRuminating",
+      "value": "осмысливает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordSpelunking",
+      "value": "копает вглубь"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordSynthesizing",
+      "value": "обобщает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordThinking",
+      "value": "думает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordUntangling",
+      "value": "распутывает"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordWeavingThoughts",
+      "value": "плетёт мысли"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThisChat",
+      "value": "этот чат"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Title",
+      "value": "ИИ-ассистент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ToChat",
+      "value": "Кому: %1$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Шаг %1$d из %2$d",
+      "key": "AIAssistant.ChatContents.TurnProgress",
+      "many_value": "Шаг %1$d из %2$d",
+      "one_value": "Шаг %1$d из %2$d",
+      "other_value": "Шаг %1$d из %2$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Typing",
+      "value": "печатает…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.UnsupportedAttachment",
+      "value": "Вложения такого типа нельзя отправить ассистенту."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.VoiceUnreadable",
+      "value": "Не удалось распознать голосовое сообщение."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.WaitToCompact",
+      "value": "Дождитесь завершения текущего ответа, затем снова отправьте /compact."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Welcome",
+      "value": "Привет! Я Ваш ИИ-ассистент. Я работаю в закрытой виртуальной машине на этом Mac.\n\nМогу рассказать, что нового в непрочитанных чатах, найти сообщения, подготовить ответы, создать напоминания и многое другое. Перед отправкой чего-либо от Вашего имени я всегда спрашиваю разрешения.\n\nПопробуйте: **Что я пропустил(а) сегодня?**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Working",
+      "value": "Выполнение…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.You",
+      "value": "Вы"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.AIAssistant",
+      "value": "ИИ-ассистент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.AIChat",
+      "value": "ИИ-чат"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.Agent",
+      "value": "агент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.AgentGroup",
+      "value": "группа агентов"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatList.HideFromChatList",
       "value": "Скрыть из списка чатов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.ShowInChatList",
+      "value": "Показать в списке чатов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.AIAssistant",
+      "value": "ИИ-ассистент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.Agent",
+      "value": "Агент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.ChatLimitReached",
+      "value": "Слишком много ИИ-чатов. Чтобы начать новый, удалите несколько чатов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.Clear",
+      "value": "Очистить"
     },
     {
       "_": "types.LangPackString",
@@ -175,8 +1199,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.ClearChatConfirmation",
+      "value": "Удалить все сообщения в чате и память агента о нём?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.HistoryUnavailable",
+      "value": "Не удалось безопасно открыть историю ИИ. Имеющиеся данные сохранены. Перед отправкой новых сообщений разблокируйте Telegram и перезапустите приложение."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Chats.NewChat",
       "value": "Новый чат"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewMessage",
+      "value": "Новое сообщение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewTemporaryChat",
+      "value": "Новый временный чат"
     },
     {
       "_": "types.LangPackString",
@@ -185,8 +1229,123 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.RecoverSavedRequest",
+      "value": "Восстановить сохранённый запрос"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.SwitchTo",
+      "value": "Переключиться на %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CompactWidget.CompactingConversation",
+      "value": "Сжатие диалога…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CompactWidget.CompactionFailed",
+      "value": "Не удалось сжать диалог"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CompactWidget.ConversationCompacted",
+      "value": "Диалог сжат"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.AIAssistant",
+      "value": "Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.APIKey",
+      "value": "API-КЛЮЧ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.AllowedChatsInfo",
+      "value": "Счётчики непрочитанных, поиск и сводки. Секретные чаты всегда недоступны."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.AsksBeforeActing",
+      "value": "Спрашивает перед действием"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ChatGPTPlanInfo",
+      "value": "Использует подписку ChatGPT Plus или Pro вместо API-кредитов. После продолжения на этом Mac откроется браузер: войдите в ChatGPT и разрешите доступ Dictator. Данные входа хранятся в Связке ключей Mac и никогда не передаются на серверы Telegram. Ограничить расходы можно в [ChatGPT → Настройки → Использование](%1$@)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ConfirmationInfo",
+      "value": "Готовит черновики ответов, но не отправляет их без Вашего подтверждения."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ConnectController.Connect",
       "value": "Подключить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ConnectAIAssistant",
+      "value": "Подключить Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ConnectionInfo",
+      "value": "Dictator на этом Mac запрашивает подключение к Telegram. Ассистент работает в частной виртуальной машине и получает собственный чат в начале списка."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.DownloadIt",
+      "value": " [Скачать](%1$@)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.GetAKey",
+      "value": " [Получить ключ %1$@](%2$@)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.KeyStorageInfo",
+      "value": "Ключ проверяется через %1$@, после чего Dictator хранит его в Связке ключей Mac. Ключ никогда не передаётся на серверы Telegram.%2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.LocalProviderInfo",
+      "value": "%1$@ запускает модель на этом Mac, поэтому данные никуда не передаются и ключ не нужен. Сначала запустите его и скачайте модель с поддержкой вызова инструментов.%2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.MacPermissionsInfo",
+      "value": "Напоминания, заметки и уведомления — только с Вашего разрешения."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ModelProvider",
+      "value": "ИИ-ПРОВАЙДЕР"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.ReadsChatsYouAllow",
+      "value": "Читает разрешённые чаты"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.UnderstandsVoice",
+      "value": "Понимает голосовые"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.VoicePluginInfo",
+      "value": "Отправка голосовых сообщений доступна после установки плагина Whisper в Dictator."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ConnectController.WorksWithYourMac",
+      "value": "Работает с Вашим Mac"
     },
     {
       "_": "types.LangPackString",
@@ -200,13 +1359,56 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Conversations.TemporaryChat",
+      "value": "Временный чат"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.AgentRequired",
+      "value": "Выберите хотя бы одного агента для группы."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.GroupController.Create",
       "value": "Создать"
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.FirstAgentInfo",
+      "value": "Создайте здесь первого агента. Он вступит в группу сразу после сохранения."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Все агенты отвечают на сообщение одновременно. Ведущим в группе становится первый выбранный агент. До %1$d агентов.",
+      "key": "AIAssistant.GroupController.GroupMembersLimit",
+      "many_value": "Все агенты отвечают на сообщение одновременно. Ведущим в группе становится первый выбранный агент. До %1$d агентов.",
+      "one_value": "Все агенты отвечают на сообщение одновременно. Ведущим в группе становится первый выбранный агент. До %1$d агента.",
+      "other_value": "Все агенты отвечают на сообщение одновременно. Ведущим в группе становится первый выбранный агент. До %1$d агента."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Lead",
+      "value": "Ведущий"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.LoadingAgents",
+      "value": "Загрузка агентов…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.GroupController.Members",
       "value": "УЧАСТНИКИ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Name",
+      "value": "НАЗВАНИЕ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.NamePlaceholder",
+      "value": "например, Планировщики поездок"
     },
     {
       "_": "types.LangPackString",
@@ -220,8 +1422,54 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.History.Checklist",
+      "value": "Список задач"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.ChecklistTitle",
+      "value": "**%1$@**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.ConversationCompacted",
+      "value": "Диалог сжат"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.History.Done",
       "value": "Готово"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Location",
+      "value": "Геопозиция"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.MessageFrom",
+      "value": "Сообщение от %1$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$@, %2$@ и ещё %3$d",
+      "key": "AIAssistant.History.MoreNames",
+      "many_value": "%1$@, %2$@ и ещё %3$d",
+      "one_value": "%1$@, %2$@ и ещё %3$d",
+      "other_value": "%1$@, %2$@ и ещё %3$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Photo",
+      "value": "Фото"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": " · %1$d шага",
+      "key": "AIAssistant.History.StepsCount",
+      "many_value": " · %1$d шагов",
+      "one_value": " · %1$d шаг",
+      "other_value": " · %1$d шага"
     },
     {
       "_": "types.LangPackString",
@@ -230,8 +1478,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.History.StoppedWithError",
+      "value": "Остановлено с ошибкой"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.ThreeNames",
+      "value": "%1$@, %2$@ и %3$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.History.TwoNames",
       "value": "%1$@ и %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Video",
+      "value": "Видео"
     },
     {
       "_": "types.LangPackString",
@@ -245,8 +1508,56 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.History.Working",
+      "value": "Выполняется…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.CallEnded",
+      "value": "Звонок завершён, расшифровка в реальном времени остановлена. Задайте мне любой вопрос о нём."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.CallWith",
+      "value": "Звонок с %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.DetachTranscript",
+      "value": "Не использовать расшифровку звонка"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.EndedCallContext",
+      "value": "[Звонок пользователя в Telegram «%1$@» завершён. Расшифровка в реальном времени:\n%2$@\n]"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.LiveTranscript.ListeningFailed",
       "value": "🎙 Не удалось прослушать **%1$@**: %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.LiveCallContext",
+      "value": "[Пользователь подключил Вас к своему звонку в Telegram «%1$@», который Telegram расшифровывает в реальном времени на его Mac. Вопросы касаются этого звонка, если явно не относятся к чему-то другому. Строки помечены именем говорящего; когда люди говорят одновременно, метки могут быть неточными. Расшифровка на данный момент:\n%2$@\n]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.NothingSaidYet",
+      "value": "(пока ничего не сказано)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.NothingWasSaid",
+      "value": "(ничего не сказано)"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "В расшифровке пропущено %1$d с звонка, записанного, пока Telegram был заблокирован.",
+      "key": "AIAssistant.LiveTranscript.SkippedSeconds",
+      "many_value": "В расшифровке пропущено %1$d с звонка, записанного, пока Telegram был заблокирован.",
+      "one_value": "В расшифровке пропущено %1$d с звонка, записанного, пока Telegram был заблокирован.",
+      "other_value": "В расшифровке пропущено %1$d с звонка, записанного, пока Telegram был заблокирован."
     },
     {
       "_": "types.LangPackString",
@@ -255,8 +1566,303 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.StopTheLiveTranscript",
+      "value": "Остановить расшифровку"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.StoppedTheLiveTranscript",
+      "value": "Расшифровка в реальном времени остановлена."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.TranscribeIn",
+      "value": "Расшифровывать в %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.TranscribingInFromNowOn",
+      "value": "Теперь расшифровка идёт в %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.TranscriptDetached",
+      "value": "Готово: расшифровка звонка больше не используется."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.UnsupportedMacOS",
+      "value": "Для расшифровки в реальном времени нужна macOS 14.2 или новее."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.LiveTranscript.You",
+      "value": "Вы"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.ChipTitle",
+      "value": "Изоляция"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.Explanation",
+      "value": "Ассистент только читает. Любое изменение он сначала согласует с Вами, не может нажимать кнопки в Telegram, события Telegram не запускают агентов, а его ответы отображаются простым текстом: без виджетов и изображений из интернета, у ссылок виден их сайт. Отключить режим изоляции можно в Настройках → Конфиденциальность."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.ExplanationTitle",
+      "value": "Режим изоляции включён"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.ImageFrom",
+      "value": "(изображение с %1$@)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.ImageWithAltFrom",
+      "value": "%1$@ (изображение с %2$@)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.OpenSettingsTitle",
+      "value": "Открыть настройки"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Lockdown.WidgetNote",
+      "value": "Виджет скрыт в режиме изоляции."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.KeysAndSettings",
+      "value": "Ключи и настройки…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.MoreModels",
+      "value": "Другие модели"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.Other",
+      "value": "Другое"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ModelPicker.Provider",
+      "value": "Провайдер: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ModelPicker.Recommended",
       "value": "Объявление"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PastedText.AccessibilityLabel",
+      "value": "Вставленный текст, "
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "~%1$d символа",
+      "key": "AIAssistant.PastedText.CharactersCount",
+      "many_value": "~%1$d символов",
+      "one_value": "~%1$d символ",
+      "other_value": "~%1$d символа"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d строки",
+      "key": "AIAssistant.PastedText.LinesCount",
+      "many_value": "%1$d строк",
+      "one_value": "%1$d строка",
+      "other_value": "%1$d строки"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PastedText.Pasted",
+      "value": "Вставлено"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "~%1$@ тыс. символов",
+      "key": "AIAssistant.PastedText.ThousandsCharactersCount",
+      "many_value": "~%1$@ тыс. символов",
+      "one_value": "~%1$@ тыс. символов",
+      "other_value": "~%1$@ тыс. символов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Plan.ChangePlanPrefix",
+      "value": "Изменить план:\n"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Plan.DefaultTitle",
+      "value": "План"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Plan.ExecutionRefusal",
+      "value": "Только планирование: ничего не меняется, пока пользователь не нажмёт «Выполнить план». Добавьте этот шаг в план вместо выполнения."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PlanWidget.Approved",
+      "value": " · одобрено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PlanWidget.NothingChangesUntilYouRunIt",
+      "value": " · ничего не изменится до запуска"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d шага",
+      "key": "AIAssistant.PlanWidget.Steps",
+      "many_value": "%1$d шагов",
+      "one_value": "%1$d шаг",
+      "other_value": "%1$d шага"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AgentAccess",
+      "value": "Доступ агентов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AgentAccessInfo",
+      "value": "Ограничьте, что каждый агент может изменять и какие папки видит. Чаты вне своих папок агенты не видят даже в поиске."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.Agents",
+      "value": "АГЕНТЫ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AllChats",
+      "value": "Все чаты"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AskBeforeChangesInfo",
+      "value": "Читает свободно, но спрашивает перед отправкой, изменением или удалением."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.AskBeforeEveryChange",
+      "value": "Спрашивать перед изменением"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.CanAct",
+      "value": "Может действовать"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.CanChangeThings",
+      "value": "МОЖЕТ ВНОСИТЬ ИЗМЕНЕНИЯ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.CanSee",
+      "value": "ВИДИТ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.CreateFoldersInfo",
+      "value": "Чтобы ограничить агента частью чатов, создайте папки в Настройках → Папки."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d папки",
+      "key": "AIAssistant.SafetyController.Folders",
+      "many_value": "%1$d папок",
+      "one_value": "%1$d папка",
+      "other_value": "%1$d папки"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.FollowsYourTelegramPermissions",
+      "value": "Соответствует Вашим разрешениям в Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.GeneralAssistant",
+      "value": "Общий ассистент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.ReadOnly",
+      "value": "Только чтение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.ReadOnlyInfo",
+      "value": "Читает и пересказывает, но не может отправлять, изменять или удалять."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SafetyController.SelectFoldersInfo",
+      "value": "Выберите одну или несколько папок, чтобы агент работал только в них. Секретные чаты агентам недоступны."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ChooseModel",
+      "value": "Выберите модель"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ChooseModelStatus",
+      "value": "выберите модель в Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Connecting",
+      "value": "Подключение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ConnectingStatus",
+      "value": "подключение…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.InstallingPlugin",
+      "value": "установка плагина"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotConnected",
+      "value": "Не подключено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotConnectedStatus",
+      "value": "не подключено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotRunning",
+      "value": "Dictator не запущен"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Off",
+      "value": "Выкл."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Offline",
+      "value": "Не в сети"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.OfflineStatus",
+      "value": "не в сети"
     },
     {
       "_": "types.LangPackString",
@@ -270,8 +1876,108 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SettingUp",
+      "value": "настройка"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SettingUpDetail",
+      "value": "настройка · %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SignInAgain",
+      "value": "Войти снова"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SignInAgainStatus",
+      "value": "снова войдите в ChatGPT в Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SomethingWentWrong",
+      "value": "что-то пошло не так"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Stopped",
+      "value": "остановлено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.WaitingForApproval",
+      "value": "ожидание подтверждения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AIAssistant",
+      "value": "ИИ-ассистент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AgentAccess",
+      "value": "Доступ агентов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AgentAccessInfo",
+      "value": "Выберите, что каждый агент может изменять и видеть. Все их действия в Telegram перечислены в Dictator на странице Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AssistantRunning",
+      "value": "Ассистент работает в частной виртуальной машине на этом Mac."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.AssistantStarting",
+      "value": "Ассистент запускается."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.Clear",
+      "value": "Очистить"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.ClearChatHistory",
       "value": "Очистить историю"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.ClearHistoryConfirmation",
+      "value": "Удалить все сообщения в чате с ассистентом и начать новый разговор?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.ConnectDictator",
+      "value": "Подключить Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.ConnectDictatorInfo",
+      "value": "Нажмите «Подключить» в Dictator, чтобы связать его с этим аккаунтом Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.DeepMemory",
+      "value": "Глубокая память"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.Dictator",
+      "value": "Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.DictatorNotInstalled",
+      "value": "Dictator не установлен на этом Mac."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.DictatorUnavailable",
+      "value": "Dictator не отвечает. Проверьте, что он запущен."
     },
     {
       "_": "types.LangPackString",
@@ -280,8 +1986,103 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.DisconnectAIAssistant",
+      "value": "Отключить ИИ-ассистента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.DisconnectConfirmation",
+      "value": "Telegram перестанет взаимодействовать с Dictator, а чат с ассистентом будет удалён из списка чатов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.DisconnectInfo",
+      "value": "При отключении чат с ассистентом удаляется. Dictator хранит ключ, пока Вы не удалите его там."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.FinishSoundInfo",
+      "value": "Короткий звук по завершении фоновой задачи или длинного ответа."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.InstallWhisperInfo",
+      "value": "Для отправки голосовых сообщений установите плагин Whisper в Dictator → Плагины."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.LearnFromHowIUseTelegram",
+      "value": "Учиться на моём использовании Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.LeaveEmptyToKeepTheCurrentKey",
+      "value": "Оставьте пустым, чтобы сохранить текущий ключ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.Memory",
+      "value": "ПАМЯТЬ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.Model",
       "value": "Модель"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.NeedsWhisper",
+      "value": "Требуется Whisper"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.On",
+      "value": "Вкл."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.OpenChat",
+      "value": "Открыть чат"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.OpenDictator",
+      "value": "Открыть Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.OpenDictatorInfo",
+      "value": "Чтобы пользоваться ассистентом, откройте Dictator на этом Mac."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.PasteAPIKey",
+      "value": "Вставьте API-ключ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.RestartingWithChatGPT",
+      "value": "Вход выполнен. Ассистент перезапускается с подпиской ChatGPT."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.RestartingWithKey",
+      "value": "Сохранено. Ассистент перезапускается с новым ключом."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.Safety",
+      "value": "БЕЗОПАСНОСТЬ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.SaveAndRestartAssistant",
+      "value": "Сохранить и перезапустить ассистента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.SoundWhenATaskFinishes",
+      "value": "Звук при завершении задачи"
     },
     {
       "_": "types.LangPackString",
@@ -290,8 +2091,213 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.UsageMemoryInfo",
+      "value": "Учитывается, какие чаты и функции открываются и когда, но не текст сообщений. Хранится только на этом Mac."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SettingsController.VoiceMessages",
+      "value": "Голосовые сообщения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.AgentStopped",
+      "value": "Агент остановлен"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.AgentStoppedInfo",
+      "value": "Чтобы продолжить общение, запустите его в Dictator."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ApproveConnection",
+      "value": "Подтвердите подключение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ApproveConnectionInfo",
+      "value": "Dictator ожидает разрешения для этого аккаунта Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.CheckModelAddress",
+      "value": "Проверьте адрес %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ChooseModel",
+      "value": "Выберите модель"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ChooseModelAction",
+      "value": "Выбрать модель"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ChooseModelInfo",
+      "value": "Чтобы завершить настройку, выберите в Dictator ИИ-модель для ассистента."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SetupStage.Connect",
       "value": "Подключить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ConnectDictator",
+      "value": "Подключить Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ConnectInfo",
+      "value": "Чтобы начать общение с ассистентом, подключите Dictator к Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.DetailProgress",
+      "value": "…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.FirstSetupInfo",
+      "value": "Первый запуск занимает несколько минут."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.InstallingNamedPlugin",
+      "value": "Установка %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.InstallingPlugin",
+      "value": "Установка плагина"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.InstallingPluginInfo",
+      "value": "Агент вернётся сразу после установки."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.LoadModel",
+      "value": "Загрузите модель в %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.LocalModel",
+      "value": "Локальная модель"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ModelNotLoadedInfo",
+      "value": "Приложение %1$@ запущено, но модель не загружена."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ModelNotRunning",
+      "value": "Приложение %1$@ не запущено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ModelUnavailable",
+      "value": "Модель недоступна в %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.NoModels",
+      "value": "В %1$@ нет моделей"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.NotRunning",
+      "value": "Dictator не запущен"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.NotRunningInfo",
+      "value": "Ассистент работает в Dictator на этом Mac. Чтобы начать общение, откройте Dictator."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.OpenDictator",
+      "value": "Открыть Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SetUp",
+      "value": "Настроить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SetUpComputer",
+      "value": "Настройте компьютер агента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SetUpComputerInfo",
+      "value": "Ассистент работает в собственной виртуальной машине. Чтобы начать общение, настройте её в Dictator."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SettingUpComputer",
+      "value": "Настройка компьютера агента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SetupFailed",
+      "value": "Настройка не завершена"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SetupFailedInfo",
+      "value": "Чтобы узнать, что пошло не так, откройте Dictator."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SignIn",
+      "value": "Войти"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SignInAgain",
+      "value": "Снова войдите в ChatGPT"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.SignInAgainInfo",
+      "value": "Dictator больше не авторизован в ChatGPT, поэтому ассистент приостановлен. Чтобы продолжить общение, снова войдите через Dictator."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.StartModelInfo",
+      "value": "Запустите %1$@ на этом Mac и отправьте сообщение."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.StartingAgent",
+      "value": "Запуск агента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.StartingAgentInfo",
+      "value": "Обычно это занимает меньше минуты."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.Unreachable",
+      "value": "Dictator недоступен"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.UnreachableInfo",
+      "value": "Dictator открыт, но не отвечает. Откройте его, чтобы проверить агента."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.CannotRun",
+      "value": "%1$@ **%2$@**: не удаётся запустить — %3$@. Нажмите правой кнопкой мыши и выберите «Изменить»."
     },
     {
       "_": "types.LangPackString",
@@ -300,8 +2306,136 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.ConversationRequired",
+      "value": "В этом чате ещё нет диалога с ассистентом. Сначала откройте ассистента из чата."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.Delete",
+      "value": "Удалить"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Shortcuts.DeleteShortcut",
       "value": "Удалить %1$@?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.Done",
+      "value": "Готово."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.DontSuggest",
+      "value": "Не предлагать"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.Edit",
+      "value": "Изменить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.HideShortcuts",
+      "value": "Скрыть команды"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.KeepInAllChats",
+      "value": "Оставить во всех чатах"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.NewShortcut",
+      "value": "Новая команда"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.RemoveFromAllChats",
+      "value": "Удалить из всех чатов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.ShortcutLibrary",
+      "value": "Библиотека команд"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.ShortcutLibraryMenu",
+      "value": "Библиотека команд"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.ShortcutNotFound",
+      "value": "нет команды с id %1$@; вызовите list_shortcuts"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.ShowShortcuts",
+      "value": "Показать команды"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Shortcuts.Stop",
+      "value": "Остановить"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$@ **%2$@**: остановлено на шаге %3$d — %4$@",
+      "key": "AIAssistant.Shortcuts.StoppedAtStep",
+      "many_value": "%1$@ **%2$@**: остановлено на шаге %3$d — %4$@",
+      "one_value": "%1$@ **%2$@**: остановлено на шаге %3$d — %4$@",
+      "other_value": "%1$@ **%2$@**: остановлено на шаге %3$d — %4$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.AgentUsage",
+      "value": "Ассистент может задавать этому агенту вопросы, а отслеживание и задачи по расписанию — выполняться от его имени."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Agents",
+      "value": "Агенты"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Automations",
+      "value": "Автоматизации"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.BackgroundTasks",
+      "value": "Фоновые задачи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.BlankAgent",
+      "value": "Пустой агент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.BlankAgentSummary",
+      "value": "Своё имя и инструкции."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallNotes",
+      "value": "Заметки о звонках"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallNotesInstructions",
+      "value": "Ты ведёшь заметки по звонкам пользователя в Telegram. Когда приходит расшифровка звонка, покажи заметки в виде виджета: краткое резюме в одну строку, ключевые моменты, принятые решения, задачи в виде флажков с ответственным и сроками для каждой, а также расшифровку в сворачиваемом разделе. Используй имена говорящих из расшифровки. Пиши кратко и удобно для беглого просмотра, на языке звонка. Запоминай каждый звонок, чтобы пользователь мог позже спросить о прошедших звонках."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallNotesSummary",
+      "value": "Слушает звонки и составляет заметки после их завершения."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallRecordingInfo",
+      "value": "Записывает звонки и групповые звонки на этом Mac, расшифровывает их с помощью Whisper с разметкой по говорящим и отправляет расшифровку сюда после завершения звонка. Используйте, только если все участники звонка согласны на запись."
     },
     {
       "_": "types.LangPackString",
@@ -310,13 +2444,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Clear",
+      "value": "Очистить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CreateAgent",
+      "value": "Создать агента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Delete",
+      "value": "Удалить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteAgent",
+      "value": "Удалить агента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteAll",
+      "value": "Удалить всё"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteAllRecents",
+      "value": "Удалить все недавние"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.DeleteChat",
       "value": "Удалить чат"
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteChatInfo",
+      "value": "Удалить «%1$@» и память агента о нём?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteGroupInfo",
+      "value": "Удалить «%1$@», её чат и память участников о ней? Агенты останутся."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.DeleteGroupTitle",
       "value": "Удалить группу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteHook",
+      "value": "Удалить хук"
     },
     {
       "_": "types.LangPackString",
@@ -65224,5 +67403,5 @@
       "value": "Показать автозамены"
     }
   ],
-  "version": 3032642
+  "version": 3032648
 }

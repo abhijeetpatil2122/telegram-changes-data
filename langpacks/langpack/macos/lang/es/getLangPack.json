@@ -50408,8 +50408,24 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.PinRefused",
+      "value": "Telegram lo rechazó; puede que no tengas permiso para fijar en este chat"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "TelegramAgent.Environment.PinnedChatLimit",
+      "one_value": "se puede fijar %1$d chat como máximo; desfija uno primero",
+      "other_value": "se pueden fijar %1$d chats como máximo; desfija uno primero"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.SavedMessages",
       "value": "Mensajes guardados"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.SearchNotAnswered",
+      "value": "Telegram no respondió a la búsqueda a tiempo. Nada indica que no haya coincidencias: reinténtalo."
     },
     {
       "_": "types.LangPackString",
@@ -50575,6 +50591,16 @@
       "_": "types.LangPackString",
       "key": "TextUtils.ManagedBotCreated",
       "value": "%1$@ creó %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TextUtils.OnchainGiftOffer",
+      "value": "Oferta de regalo on-chain · %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TextUtils.OnchainGiftOfferDetails",
+      "value": "Oferta de regalo on-chain · %1$@ #%2$d · %3$@"
     },
     {
       "_": "types.LangPackString",
@@ -52183,6 +52209,26 @@
       "_": "types.LangPackString",
       "key": "UIControl.Actions.ActionInScreen",
       "value": "%1$@ en %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControl.Actions.SeeControls",
+      "value": "ver los controles en tu pantalla de Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.AnotherRequestIsWaitingForTheUserSAnswerOn",
+      "value": "Otra solicitud espera la respuesta del usuario; las acciones en pantalla esperarán hasta que responda."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.ChangedOnScreenBeforeItCouldBeUsedTakeA",
+      "value": "%1$@ cambió en pantalla antes de poder usarse. Toma un nuevo ui_snapshot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UIControlActions.IdsLookLikeS3e12AndOnlyWorkUntilTheNext",
+      "value": "Los id tienen la forma s3e12 y sólo funcionan hasta el siguiente ui_snapshot o acción ui_*. {press}, {set_value}, {scroll} y {action: name} indican lo que admite cada elemento; {blocked: …} significa que debes usar una acción específica."
     },
     {
       "_": "types.LangPackString",
@@ -60010,5 +60056,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3032698
+  "version": 3032705
 }

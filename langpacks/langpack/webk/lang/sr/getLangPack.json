@@ -5465,6 +5465,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Channel.Toast.AddedToChats",
+      "value": "Канал **%s** додат у **Ћаскања**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Channel.Toast.AddedToNews",
+      "value": "Канал **%s** додат у **Новости**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Channel.Toast.Archived",
+      "value": "Канал **%s** архивиран."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Channel.Toast.NotificationsOff",
       "value": "Обавештења **искључена**."
     },
@@ -5472,6 +5487,21 @@
       "_": "types.LangPackString",
       "key": "Channel.Toast.NotificationsOn",
       "value": "Обавештења **укључена**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Channel.Toast.RemovedFromChats",
+      "value": "Канал **%s** уклоњен из **Ћаскања**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Channel.Toast.RemovedFromNews",
+      "value": "Канал **%s** уклоњен из **Новости**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Channel.Toast.Unarchived",
+      "value": "Канал **%s** враћен из архиве."
     },
     {
       "_": "types.LangPackString",
@@ -17022,8 +17052,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.AddToChats",
+      "value": "Додај у Ћаскања"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.AddToNews",
+      "value": "ДОДАЈ У НОВОСТИ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.Added",
       "value": "Додато"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.AddedToChats",
+      "value": "Додато у Ћаскања"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.AddedToNews",
+      "value": "Додато у Новости"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.DoNotNotify",
+      "value": "Не обавештавај"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Empty.ForYou",
+      "value": "Још нема објава за вас."
     },
     {
       "_": "types.LangPackString",
@@ -17072,13 +17132,50 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.Interests.Error",
+      "value": "Чување интересовања није успело. Покушајте поново."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.Interests.Title",
       "value": "Шта вас занима?"
     },
     {
       "_": "types.LangPackString",
+      "key": "News.LoadFailed",
+      "value": "Учитавање објава није успело."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.NewPosts",
+      "value": "Нове објаве"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%d нове објаве",
+      "key": "News.NewPostsCount",
+      "one_value": "%d нова објава",
+      "other_value": "%d нових објава"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.NotInterested",
       "value": "Не занима ме"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.NotNow",
+      "value": "Касније"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.NothingFound",
+      "value": "Није пронађена ниједна објава."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Notify",
+      "value": "Обавештавај"
     },
     {
       "_": "types.LangPackString",
@@ -17092,8 +17189,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.RemoveFromChats",
+      "value": "Уклони из Ћаскања"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.RemoveFromNews",
+      "value": "Уклони из Новости"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Retry",
+      "value": "Покушај поново"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.Search",
       "value": "Недавне новости"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Settings",
+      "value": "Подешавања за Новости"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Settings.Hidden",
+      "value": "Скривени канали"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Settings.Hidden.Caption",
+      "value": "Канали које сте означили као незанимљиве."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Settings.Interests",
+      "value": "Интересовања"
     },
     {
       "_": "types.LangPackString",
@@ -17102,13 +17234,78 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.Settings.Saved.Text",
+      "value": "Овде их можете променити у било ком тренутку."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Settings.Translate",
+      "value": "Преводи објаве"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Settings.TranslateTo",
+      "value": "Преведи на"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Settings.Unhide",
+      "value": "Прикажи"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.ShowMore",
       "value": "Прикажи више"
     },
     {
       "_": "types.LangPackString",
+      "key": "News.Time.Days",
+      "value": "%dд"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Hours",
+      "value": "%dч"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Minutes",
+      "value": "%dм"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Months",
+      "value": "%dмес."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.Time.Now",
       "value": "сада"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Weeks",
+      "value": "%dн"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Years",
+      "value": "%dг"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Translated",
+      "value": "Преведено са %1$s на %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Translation.Ask",
+      "value": "Преводити објаве на другим језицима на %s?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Translation.DoNotTranslate",
+      "value": "Не преводити објаве на језицима"
     },
     {
       "_": "types.LangPackString",
@@ -31068,5 +31265,5 @@
       "other_value": "%1$d порука"
     }
   ],
-  "version": 406656
+  "version": 406745
 }

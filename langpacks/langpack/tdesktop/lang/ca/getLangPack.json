@@ -45735,6 +45735,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_backup_about_unavailable",
+      "value": "La còpia de seguretat xifrada no es troba disponible per a carteres importades des d'una frase secreta."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_backup_cancel_text",
       "value": "La clau secreta no s'actualitzarà."
     },
@@ -45785,6 +45790,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_backup_error",
+      "value": "No s'ha pogut canviar la configuració de la còpia de seguretat."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_backup_new_phrase_text",
       "value": "S'ha generat una frase secreta nova per a la cartera. Apunteu-la i manteniu-la secreta."
     },
@@ -45792,6 +45802,21 @@
       "_": "types.LangPackString",
       "key": "lng_wallet_backup_new_phrase_title",
       "value": "Frase secreta nova"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_backup_rotate_failed_text",
+      "value": "{reason} La frase secreta no s'ha canviat: continueu usant l'actual. Les paraules noves que heu escrit no es troben en ús."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_backup_rotate_failed_title",
+      "value": "L'acció ha fallat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_backup_rotate_reason_failed",
+      "value": "L'actualització no s'ha pogut completar."
     },
     {
       "_": "types.LangPackString",
@@ -45967,6 +45992,11 @@
       "_": "types.LangPackString",
       "key": "lng_wallet_conflict_existing",
       "value": "També teniu {amount} en carteres antigues"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_conflict_switch",
+      "value": "Canvia ara"
     },
     {
       "_": "types.LangPackString",
@@ -46543,6 +46573,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_passcode_forgot_done",
+      "value": "S'han eliminat del dispositiu les claus de la cartera i el codi d'accés."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_passcode_forgot_failed",
+      "value": "No s'han pogut eliminar les claus de la cartera."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_passcode_remember",
       "value": "No el demanes per 15 minuts"
     },
@@ -46635,6 +46675,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_protection_hardware_absent",
+      "value": "La clau de la cartera en aquest dispositiu estava protegida per {provider}, però la clau ja no es pot usar al dispositiu. Restabliu la cartera des de la còpia de seguretat xifrada de Telegram o amb la frase secreta per a emmagatzemar la clau de nou."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_protection_hardware_failed",
+      "value": "{provider} no ha confirmat la vostra identitat. Res no ha canviat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_protection_hardware_unavailable",
+      "value": "La clau de la cartera en aquest dispositiu està protegida per {provider}, però no es pot utilitzar ara mateix. Reinicieu el Telegram per a tornar a provar-ho, o restabliu la cartera des de la còpia de seguretat xifrada de Telegram o amb la frase secreta per a protegir-la d'altra manera."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_protection_hello_about",
       "value": "Confirmeu les despeses amb el PIN de Windows."
     },
@@ -46700,6 +46755,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_protection_retained",
+      "value": "El Telegram no tornarà a demanar per {provider} en els pròxims 15 minuts. {link}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_protection_retained_ask",
+      "value": "Demana-ho la pròxima vegada"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_protection_title",
       "value": "Codi d'accés"
     },
@@ -46707,6 +46772,11 @@
       "_": "types.LangPackString",
       "key": "lng_wallet_protection_touchid_about",
       "value": "Confirmeu totes les despeses amb la vostra empremta o contrasenya del Mac."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_protection_touchid_label",
+      "value": "Touch ID"
     },
     {
       "_": "types.LangPackString",
@@ -46752,6 +46822,11 @@
       "_": "types.LangPackString",
       "key": "lng_wallet_restore_outdated_text",
       "value": "Aquestes paraules són una frase secreta antiga d'aquesta cartera.\n\nIntroduïu la frase nova que vau obtenir quan vau desactivar la còpia de seguretat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_restore_title",
+      "value": "Restabliu la cartera"
     },
     {
       "_": "types.LangPackString",
@@ -46953,6 +47028,11 @@
       "_": "types.LangPackString",
       "key": "lng_wallet_send_invalid_address",
       "value": "Adreça no vàlida"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_send_key_changed_text",
+      "value": "La clau d'aquesta cartera s'ha canviat en altra aplicació, i per tant la clau d'aquest dispositiu ja no funciona.\n\nRestabliu la cartera amb la seva frase secreta actual per a poder tornar a usar-la en aquest dispositiu."
     },
     {
       "_": "types.LangPackString",
@@ -47422,5 +47502,5 @@
       "other_value": "Heu pagat {count} estrelles."
     }
   ],
-  "version": 6455845
+  "version": 6455862
 }

@@ -332,6 +332,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Action.YouSuggestedProfilePhoto",
+      "value": "Siz un1 uchun bu profil rasmini taklif qildingiz"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionAddUser",
       "value": "un1 un2ʼni qoʻshdi"
     },
@@ -2932,9 +2937,25 @@
       "value": "Translatsiya guruhiga aylantirish"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "BroadcastGroupConvertDone",
+      "one_value": "Endi guruhingizda %1$d nafardan ortiq aʼzo boʻlishi mumkin.",
+      "other_value": "Endi guruhingizda %1$d nafardan ortiq aʼzo boʻlishi mumkin."
+    },
+    {
       "_": "types.LangPackString",
       "key": "BroadcastGroupConvertInfo",
       "value": "Translatsiya guruhlari 200 00 dan ortiq aʼzoga ega boʻlishi mumkin, lekin ularga faqat administratorlar xabarlar yuborishi mumkin."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BroadcastGroupConvertWarning",
+      "value": "Guruhning oddiy aʼzolari (admin emaslar) guruhda xabarlar yuborish huquqini **butunlay** yoʻqotadi.\n\nKeyin bu amalni bekor qilish **imkonsiz**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BroadcastGroupConvertWarningTitle",
+      "value": "Ishonchingiz komilmi?"
     },
     {
       "_": "types.LangPackString",
@@ -3538,6 +3559,16 @@
       "_": "types.LangPackString",
       "key": "CallSettings.DeviceDefault",
       "value": "Birlamchi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallSettings.EndCall",
+      "value": "Chaqiruvni tugatish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallSettings.EndVideoChat",
+      "value": "Videochatni yakunlash"
     },
     {
       "_": "types.LangPackString",
@@ -10214,6 +10245,28 @@
       "value": "%1$s fut uzoqlikda"
     },
     {
+      "_": "types.LangPackString",
+      "key": "FormattedDate.CopyDate",
+      "value": "Sanani nusxalash"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FormattedDate.DateCopied",
+      "value": "Sana vaqtinchalik xotiraga nusxalandi"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "FormattedDate.DaysAgo",
+      "one_value": "%1$d kun oldin",
+      "other_value": "%1$d kun oldin"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "FormattedDate.HoursAgo",
+      "one_value": "%1$d soat oldin",
+      "other_value": "%1$d soat oldin"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "FormattedDate.InDays",
       "one_value": "%1$d kundan keyin",
@@ -10233,15 +10286,62 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "FormattedDate.InMonths",
+      "one_value": "%1$d oydan keyin",
+      "other_value": "%1$d oydan keyin"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "FormattedDate.InSeconds",
+      "one_value": "%1$d soniyadan keyin",
+      "other_value": "%1$d soniyadan keyin"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "FormattedDate.InWeeks",
+      "one_value": "%1$d haftadan keyin",
+      "other_value": "%1$d haftadan keyin"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "FormattedDate.InYears",
+      "one_value": "%1$d yildan keyin",
+      "other_value": "%1$d yildan keyin"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FormattedDate.JustNow",
+      "value": "hozirgina"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "FormattedDate.MinutesAgo",
       "one_value": "%1$d daqiqa oldin",
       "other_value": "%1$d daqiqa oldin"
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "FormattedDate.MonthsAgo",
+      "one_value": "%1$d oy oldin",
+      "other_value": "%1$d oy oldin"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "FormattedDate.SecondsAgo",
       "one_value": "%1$d soniya oldin",
       "other_value": "%1$d soniya oldin"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "FormattedDate.WeeksAgo",
+      "one_value": "%1$d hafta oldin",
+      "other_value": "%1$d hafta oldin"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "FormattedDate.YearsAgo",
+      "one_value": "%1$d yil oldin",
+      "other_value": "%1$d yil oldin"
     },
     {
       "_": "types.LangPackString",
@@ -10376,8 +10476,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FwdMessageTo",
+      "value": "Xabar %sga uzatildi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FwdMessageToSavedMessages",
       "value": "Xabar “Saqlangan xabarlar” jildiga uzatildi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FwdMessagesTo",
+      "value": "Xabarlar %sga uzatildi."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -13182,6 +13292,12 @@
       "_": "types.LangPackString",
       "key": "NewPoll.OptionsAddOption",
       "value": "Variant qoʻshish"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "NewPoll.OptionsLeft",
+      "one_value": "Yana %d ta variant qoʻshishingiz mumkin",
+      "other_value": "Yana %d ta variant qoʻshishingiz mumkin"
     },
     {
       "_": "types.LangPackString",
@@ -17572,13 +17688,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SelfDestructingOnMobile.Photo",
+      "value": "%s sizga oʻchib ketadigan rasm yubordi. Uni telefoningizda koʻring."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SelfDestructingOnMobile.Photo.Expired",
+      "value": "Muddati tugagan rasm"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SelfDestructingOnMobile.Photo.You",
       "value": "Siz oʻchib ketadigan rasm yubordingiz"
     },
     {
       "_": "types.LangPackString",
+      "key": "SelfDestructingOnMobile.Round",
+      "value": "%s sizga oʻchib ketadigan videoxabar yubordi. Uni telefoningizda koʻring."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SelfDestructingOnMobile.Round.Expired",
+      "value": "Muddati tugagan videoxabar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SelfDestructingOnMobile.Round.You",
+      "value": "Siz oʻchib ketadigan videoxabar yubordingiz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SelfDestructingOnMobile.Video",
+      "value": "%s sizga oʻchib ketadigan video yubordi. Uni telefoningizda koʻring."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SelfDestructingOnMobile.Video.Expired",
+      "value": "Muddati tugagan video"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SelfDestructingOnMobile.Video.You",
       "value": "Siz oʻchib ketadigan video yubordingiz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SelfDestructingOnMobile.Voice",
+      "value": "%s sizga oʻchib ketadigan ovozli xabar yubordi. Uni telefoningizda koʻring."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SelfDestructingOnMobile.Voice.Expired",
+      "value": "Muddati tugagan ovozli xabar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SelfDestructingOnMobile.Voice.You",
+      "value": "Siz oʻchib ketadigan ovozli xabar yubordingiz"
     },
     {
       "_": "types.LangPackString",
@@ -20426,6 +20592,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryArchivedFromGroup",
+      "value": "Bu hikoya guruh profilidan berkitildi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryArchivedFromProfile",
       "value": "Bu hikoya profilingizdan berkitildi."
     },
@@ -20508,6 +20679,16 @@
       "_": "types.LangPackString",
       "key": "StoryMentionYou",
       "value": "Siz hikoyada %sni belgiladingiz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPinnedToChannel",
+      "value": "Hikoya kanal profiliga joylandi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryPinnedToGroup",
+      "value": "Hikoya guruh profiliga joylandi."
     },
     {
       "_": "types.LangPackString",
@@ -24549,5 +24730,5 @@
       "other_value": "%1$d ta xabar"
     }
   ],
-  "version": 409179
+  "version": 409211
 }

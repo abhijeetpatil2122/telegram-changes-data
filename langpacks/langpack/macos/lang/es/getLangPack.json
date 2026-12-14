@@ -50307,9 +50307,31 @@
       "value": "Sesión iniciada con Telegram"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "TelegramAgent.Environment.FolderChatLimit",
+      "one_value": "Una carpeta puede contener como máximo %1$d chat.",
+      "other_value": "Una carpeta puede contener como máximo %1$d chats."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "TelegramAgent.Environment.FolderLimit",
+      "one_value": "El usuario ya tiene el máximo de %1$d carpeta.",
+      "other_value": "El usuario ya tiene el máximo de %1$d carpetas."
+    },
+    {
       "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.FoldersNotLoaded",
       "value": "No se cargaron las carpetas. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.HistoryNotLoaded",
+      "value": "Telegram no cargó a tiempo los mensajes de este chat. Nada indica que el chat esté vacío: reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.JoinRefused",
+      "value": "Telegram rechazó la unión a este chat"
     },
     {
       "_": "types.LangPackString",
@@ -50405,6 +50427,32 @@
       "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.MediaVoice",
       "value": "[mensaje de voz]"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MessageNotFound",
+      "value": "no se encontró el mensaje %1$d en este chat; usa un id de un resultado anterior"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.NewerNotLoaded",
+      "value": "Telegram no cargó a tiempo los mensajes más recientes de este chat, así que puede que no lleguen hasta el último. Vuelve a leer en un momento, desde next_after si se indica; si vuelve lo mismo, Telegram está sin conexión o no puede cargarlos ahora."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.OlderNotLoaded",
+      "value": "Telegram no cargó a tiempo los mensajes anteriores de este chat, así que puede que no estén todos. Vuelve a leer en un momento para obtener el resto; si vuelve lo mismo, Telegram está sin conexión o no puede cargarlos ahora."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.OlderNotLoadedChats",
+      "value": "Los chats marcados con older_not_loaded tienen mensajes anteriores que Telegram no cargó a tiempo: read_messages los lee."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "TelegramAgent.Environment.PaidMessages",
+      "one_value": "“%1$@” cobra %2$d estrella por cada mensaje y nunca pagas por el usuario, así que no se envió nada. Dile al usuario que puede enviarlo él mismo desde el chat.",
+      "other_value": "“%1$@” cobra %2$d estrellas por cada mensaje y nunca pagas por el usuario, así que no se envió nada. Dile al usuario que puede enviarlo él mismo desde el chat."
     },
     {
       "_": "types.LangPackString",
@@ -60056,5 +60104,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3032705
+  "version": 3032711
 }

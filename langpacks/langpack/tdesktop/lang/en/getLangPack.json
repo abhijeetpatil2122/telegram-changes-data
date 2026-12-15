@@ -4146,6 +4146,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off",
+      "value": "Auto-Rewrite is OFF"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_off_about",
+      "value": "Right-click to turn it on."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_auto_rewrite_turn_off",
+      "value": "Turn Off Auto-Rewrite"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_before",
       "value": "Before"
     },
@@ -4158,6 +4173,36 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_bind_use_hotkey",
       "value": "Apply with {keys}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_about",
+      "value": "Every message you send in this chat will be rewritten with these settings."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_option",
+      "value": "{style}, {option}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_proofread",
+      "value": "proofread"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_subtitle",
+      "value": "→ {style}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_title",
+      "value": "Always use in this chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_chat_style_tone_language",
+      "value": "{tone} {language}"
     },
     {
       "_": "types.LangPackString",
@@ -4238,6 +4283,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_result",
       "value": "Result"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_rewrite_with_ai",
+      "value": "Rewrite with AI"
     },
     {
       "_": "types.LangPackString",
@@ -6514,8 +6564,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "lng_boost_group_needs_level_emoji",
-      "one_value": "Your group needs to reach **Level {count}** to add emoji set.",
-      "other_value": "Your group needs to reach **Level {count}** to add emoji set."
+      "one_value": "Your group needs to reach **Level {count}** to add a group emoji set.",
+      "other_value": "Your group needs to reach **Level {count}** to add a group emoji set."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -7909,6 +7959,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_bot_webview_vulnerable_text",
+      "value": "The WebKitGTK library on your system is outdated and is known to be **vulnerable**.\n\nContinue only if you **fully trust** {bot}. Otherwise it may **take control of your computer**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_bot_webview_vulnerable_title",
+      "value": "Security warning"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_bot_will_be_added",
       "value": "{bot} shortcuts will be added to the attachment menu and the main menu."
     },
@@ -8736,8 +8796,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_channel_added_to_chats_toast",
+      "value": "Channel added to **Chats**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_channel_added_to_news",
       "value": "Added to News"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_added_to_news_toast",
+      "value": "Channel added to **News**."
     },
     {
       "_": "types.LangPackString",
@@ -9137,6 +9207,16 @@
       "_": "types.LangPackString",
       "key": "lng_channel_remove_from_news_sure",
       "value": "Removing this private channel from News will make you lose access to its posts."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_chats_toast",
+      "value": "Channel removed from **Chats**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_channel_removed_from_news_toast",
+      "value": "Channel removed from **News**."
     },
     {
       "_": "types.LangPackString",
@@ -12007,6 +12087,11 @@
       "_": "types.LangPackString",
       "key": "lng_context_pin_msg",
       "value": "Pin"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_context_pin_selected",
+      "value": "Pin Selected"
     },
     {
       "_": "types.LangPackString",
@@ -18094,6 +18179,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_move_pending",
+      "value": "The gift will appear in My Gifts once the transfer is confirmed. If the transfer fails, it will stay in {path}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_network_fee",
+      "value": "Network fee"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_network_fee_approx",
+      "value": "Network fee: ~{amount} Grams"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_gift_buy_onchain_not_for_sale",
       "value": "This gift is no longer for sale."
     },
@@ -18151,6 +18251,31 @@
       "_": "types.LangPackString",
       "key": "lng_gift_buy_resale_title",
       "value": "Buy {name}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done",
+      "value": "You will receive {gift} once the payment is confirmed. If the purchase fails, the Stars will stay on your balance."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_done_recipient",
+      "value": "{user} will receive {gift} once the payment is confirmed. If the purchase fails, the Stars will stay on your balance."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_link",
+      "value": "Buy with Grams from My Wallet {arrow}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_repriced",
+      "value": "The price in Grams has changed. Check the new amount and press Buy again."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_wallet_warnings",
+      "value": "• Pay the exact amount in one transfer. Partial or split payments are lost.\n• Paying more buys no extra Stars: exactly the listing's price is credited.\n• The same payment is never credited twice.\n• If the purchase fails, the Stars stay on your balance, even if the gift was for someone else."
     },
     {
       "_": "types.LangPackString",
@@ -18395,6 +18520,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_gift_craft_confirming_about",
+      "value": "You can craft once it's done."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_craft_confirming_title",
+      "value": "Confirming purchase…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_gift_craft_failed",
       "value": "Crafting failed. Gifts consumed :("
     },
@@ -18448,6 +18583,11 @@
       "_": "types.LangPackString",
       "key": "lng_gift_craft_progress_fails",
       "value": "If crafting fails, these\ngifts will be lost."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_craft_purchasing",
+      "value": "Purchase in progress..."
     },
     {
       "_": "types.LangPackString",
@@ -24779,6 +24919,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_mac_touchbar_picture_in_picture",
+      "value": "Picture in Picture"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_mac_touchbar_rotate",
+      "value": "Rotate left"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_mac_touchbar_seek_bar",
+      "value": "Seek bar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_mac_touchbar_track_position",
+      "value": "Playback position"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_main_menu",
       "value": "Main menu"
     },
@@ -27217,6 +27377,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels",
+      "value": "Hidden Channels"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_about",
+      "value": "Channels you marked as not interesting."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_limit",
+      "value": "You can't hide more channels. Unhide a channel in News Settings first."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_hidden_channels_unhide",
+      "value": "Unhide"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_hidden_fewer",
       "value": "You'll see fewer posts like this"
     },
@@ -27302,8 +27482,114 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_news_settings_archive",
+      "value": "Include archived channels"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_archive_about",
+      "value": "Show posts from your archived channels."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded",
+      "value": "Expanded View"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_expanded_about",
+      "value": "Show larger posts and media in the feed."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders",
+      "value": "Channels from folders"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_folders_about",
+      "value": "Select folders to see their channels in News."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_interests_about",
+      "value": "Posts on these topics appear in For You."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_saved",
+      "value": "**Settings saved**\nYou can change them here anytime."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_title",
+      "value": "News Settings"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate",
+      "value": "Translate Posts"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_skip",
+      "value": "Don't translate posts in"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_settings_translate_to",
+      "value": "Translate posts to {language}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_news_sources_archive",
+      "one_value": "Include {count} archived channel here?",
+      "other_value": "Include {count} archived channels here?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_sources_folders",
+      "value": "Show channels from these folders:"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_news_title",
       "value": "News"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer",
+      "value": "Translate posts in other languages into {language}?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translate_offer_error",
+      "value": "Couldn't save translation settings."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated",
+      "value": "Translated"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translated_from",
+      "value": "Translated from {language}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_translating",
+      "value": "Translating..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe",
+      "value": "Unsubscribe"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_news_unsubscribe_sure",
+      "value": "Are you sure you want to unsubscribe from {channel}?"
     },
     {
       "_": "types.LangPackString",
@@ -30033,6 +30319,12 @@
       "value": "Pin"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_pinned_pin_many_sure",
+      "one_value": "Would you like to pin {count} message?",
+      "other_value": "Would you like to pin {count} messages?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_pinned_pin_old_sure",
       "value": "Do you want to pin an older message while leaving a more recent one pinned?"
@@ -31095,6 +31387,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_caption_formatting",
+      "value": "Links and Formatting"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_download",
       "value": "Download Stories"
     },
@@ -31110,8 +31407,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_longer_captions",
+      "value": "Longer Captions"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_premium_stories_subtitle_order",
       "value": "Priority Order"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_premium_stories_subtitle_period",
+      "value": "Expiration Options"
     },
     {
       "_": "types.LangPackString",
@@ -36660,6 +36967,12 @@
       "value": "Apply"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_archive_packs_sure",
+      "one_value": "Archive {count} selected set?",
+      "other_value": "Archive {count} selected sets?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_archive_title",
       "value": "Archive Settings"
@@ -37089,6 +37402,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_clear_payment_info",
       "value": "Clear Payment and Shipping Info"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers",
+      "value": "Clear recent stickers"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_clear_recent_stickers_sure",
+      "value": "Clear your recently used stickers?"
     },
     {
       "_": "types.LangPackString",
@@ -37603,6 +37926,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order",
+      "value": "Dynamic pack order"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_about",
+      "value": "Move recently used sticker sets to the front of the panel."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_dynamic_pack_order_off",
+      "value": "Dynamic pack order turned off"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_edit",
       "value": "Edit"
     },
@@ -37630,6 +37968,16 @@
       "_": "types.LangPackString",
       "key": "lng_settings_edit_ip_confirm_about",
       "value": "Show confirmation when opening files that may reveal your IP address."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_installed",
+      "value": "My emoji sets"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_emoji_packs",
+      "value": "Emoji sets"
     },
     {
       "_": "types.LangPackString",
@@ -37995,6 +38343,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_notify_active_only",
+      "value": "Active account only"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_notify_all",
       "value": "All accounts"
     },
@@ -38017,6 +38370,12 @@
       "_": "types.LangPackString",
       "key": "lng_settings_open_system_settings",
       "value": "Open Settings"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_packs_selected",
+      "one_value": "{count} set selected",
+      "other_value": "{count} sets selected"
     },
     {
       "_": "types.LangPackString",
@@ -38409,6 +38768,12 @@
       "value": "Quit the application"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_settings_remove_packs_sure",
+      "one_value": "Remove {count} selected set?",
+      "other_value": "Remove {count} selected sets?"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_settings_rename_device",
       "value": "Rename"
@@ -38660,8 +39025,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_sticker_packs_empty",
+      "value": "No sets here yet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions",
+      "value": "Suggest stickers by emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_all",
+      "value": "All sets"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_my",
+      "value": "My sets"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_sticker_suggestions_none",
+      "value": "None"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_created",
+      "value": "Created by You"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_stickers_emoji",
       "value": "Stickers and emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_stickers_installed",
+      "value": "My sticker sets"
     },
     {
       "_": "types.LangPackString",
@@ -38737,6 +39137,11 @@
       "_": "types.LangPackString",
       "key": "lng_settings_suggestion_phone_number_title",
       "value": "Is {phone} still your number?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_switch_notify_active_only",
+      "value": "Notify from active account only"
     },
     {
       "_": "types.LangPackString",
@@ -39301,6 +39706,11 @@
       "_": "types.LangPackString",
       "key": "lng_shortcuts_folder_previous",
       "value": "Previous folder"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_shortcuts_highlighted_message_menu",
+      "value": "Open highlighted message menu"
     },
     {
       "_": "types.LangPackString",
@@ -41597,6 +42007,76 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_sticker_cover_change",
+      "value": "Change Set Cover"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_updated",
+      "value": "Set cover updated"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_cover_use",
+      "value": "Use as Set Cover"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create",
+      "value": "Create Sticker Set"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_create_emoji",
+      "value": "Create Emoji Set"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_created",
+      "value": "Your set is ready to share."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_discard",
+      "value": "Discard this set draft?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_link",
+      "value": "Short link name (optional)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_name",
+      "value": "Set name"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_preparing",
+      "value": "Preparing set…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish",
+      "value": "Publish Set"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publish_failed",
+      "value": "Could not publish your set. Your draft is ready to retry."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_publishing",
+      "value": "Publishing set…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_sticker_pack_uploading",
+      "value": "Uploading {index} of {total} · {percent}%"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_sticker_premium_text",
       "value": "This set contains premium stickers like this one."
     },
@@ -42265,6 +42745,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_stories_profile_add_post",
+      "value": "Add a post"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_archive_button",
+      "value": "Archived Posts"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_profile_recent_button",
+      "value": "Posts"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_stories_reaction_as_message",
       "value": "Send reaction as a private message"
     },
@@ -42403,6 +42898,11 @@
       "_": "types.LangPackString",
       "key": "lng_story_boosts_required",
       "value": "This channel needs more boosts to post stories."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_story_boosts_required_group",
+      "value": "This group needs more boosts to post stories."
     },
     {
       "_": "types.LangPackString",
@@ -45888,6 +46388,11 @@
       "value": "Preview"
     },
     {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_connect_request_preview_about",
+      "value": "This preview is an estimate. Incoming transfers are not guaranteed."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "lng_wallet_connect_request_recipients",
       "one_value": "{count} recipient",
@@ -47491,5 +47996,5 @@
       "other_value": "You paid {count} Stars."
     }
   ],
-  "version": 6367015
+  "version": 6550767
 }

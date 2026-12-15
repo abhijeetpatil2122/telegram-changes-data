@@ -5,13 +5,39 @@
   "strings": [
     {
       "_": "types.LangPackString",
+      "key": "cloud_lng_about_psa_covid",
+      "value": "Ang mensaheng ito ay nagbibigay sa iyo ng anunsyo ng serbisyo publiko kaugnay ng patuloy na pandemya ng COVID-19. Para alisin ito sa iyong listahan ng chat, i-right click ito at piliin ang **I-hide**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "cloud_lng_about_psa_psa",
+      "value": "Isa itong opisyal na mensahe mula sa CEO ng Telegram tungkol sa nagpapatuloy na tunggalian."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "cloud_lng_age_verify_about_gb",
+      "one_value": "Para ma-access ang ganitong content, kailangan mong kumpirmahin na ikaw ay hindi bababa sa **18** taong gulang, ayon sa hinihingi ng batas ng UK.",
+      "other_value": "Para ma-access ang ganitong content, kailangan mong kumpirmahin na ikaw ay hindi bababa sa **18** taong gulang, ayon sa hinihingi ng batas ng UK."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "cloud_lng_badge_psa_covid",
       "value": "COVID-19"
     },
     {
       "_": "types.LangPackString",
+      "key": "cloud_lng_badge_psa_psa",
+      "value": "Anunsyo"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "cloud_lng_forwarded_psa_covid",
       "value": "Abiso sa COVID-19 mula sa {channel}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "cloud_lng_forwarded_psa_psa",
+      "value": "Anunsyo"
     },
     {
       "_": "types.LangPackString",
@@ -222,6 +248,11 @@
       "_": "types.LangPackString",
       "key": "cloud_lng_language_it",
       "value": "Italian"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "cloud_lng_language_iw",
+      "value": "Hebrew (Lumang code)"
     },
     {
       "_": "types.LangPackString",
@@ -790,6 +821,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "cloud_lng_tooltip_psa_covid",
+      "value": "Ang mensaheng ito ay nagbibigay sa iyo ng anunsyo ng serbisyo publiko kaugnay ng patuloy na pandemya ng COVID-19. Alamin pa ang tungkol sa inisyatibang ito sa https://telegram.org/blog/coronavirus"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "cloud_lng_tooltip_psa_psa",
+      "value": "Isa itong opisyal na mensahe mula sa CEO ng Telegram tungkol sa nagpapatuloy na tunggalian."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "cloud_lng_topup_purpose_subs",
       "value": "Bumili ng **Stars** para mapanatili ang iyong mga suskripsyon sa channel."
     },
@@ -1123,6 +1164,12 @@
       "_": "types.LangPackString",
       "key": "lng_action_attach_menu_bot_allowed",
       "value": "Pinayagan mong i-message ka ng bot na ito noong in-add mo ito sa attachment menu."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_action_boost_apply",
+      "one_value": "Na-boost ni {from} ang grupo",
+      "other_value": "Na-boost ni {from} ang grupo nang {count} beses"
     },
     {
       "_": "types.LangPackString",
@@ -2455,6 +2502,12 @@
       "_": "types.LangPackString",
       "key": "lng_action_todo_tasks_and_one",
       "value": "{tasks}, {task}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_action_todo_tasks_fallback",
+      "one_value": "gawain",
+      "other_value": "{count} na gawain"
     },
     {
       "_": "types.LangPackString",
@@ -7719,6 +7772,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_bot_webview_vulnerable_text",
+      "value": "Luma na ang WebKitGTK library sa iyong system at kilalang **vulnerable** ito.\n\nMagpatuloy lang kung **lubos mong pinagkakatiwalaan** ang {bot}. Kung hindi, maaari nitong **kontrolin ang iyong computer**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_bot_webview_vulnerable_title",
+      "value": "Babala sa seguridad"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_bot_will_be_added",
       "value": "Idadagdag ang mga shortcut ng {bot} sa attachment menu at sa pangunahing menu."
     },
@@ -10457,6 +10520,12 @@
       "value": "I-add"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_community_request_added_toast",
+      "one_value": "Na-add ang chat sa community.",
+      "other_value": "Na-add ang {count} na chat sa community."
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_community_request_added_toast_undo",
       "value": "Inaprubahan mo ang request na i-add ang {chat} sa community."
@@ -10465,6 +10534,12 @@
       "_": "types.LangPackString",
       "key": "lng_community_request_decline",
       "value": "Tanggihan"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_community_request_declined_toast",
+      "one_value": "Tinanggihan ang request na i-add ang chat.",
+      "other_value": "Tinanggihan ang {count} na request na i-add ang mga chat."
     },
     {
       "_": "types.LangPackString",
@@ -17687,8 +17762,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_move_pending",
+      "value": "Lalabas ang gift sa Aking mga Regalo kapag nakumpirma na ang paglipat. Kapag nabigo ang paglipat, mananatili ito sa {path}."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_gift_buy_onchain_network_fee",
       "value": "Bayad sa network"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_buy_onchain_network_fee_approx",
+      "value": "Bayad sa network: ~{amount} Gram"
     },
     {
       "_": "types.LangPackString",
@@ -18017,6 +18102,16 @@
       "value": "Palakihin ang Tsansa"
     },
     {
+      "_": "types.LangPackString",
+      "key": "lng_gift_craft_confirming_about",
+      "value": "Makakapag-craft ka kapag tapos na ito."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_craft_confirming_title",
+      "value": "Kinukumpirma ang pagbili…"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "lng_gift_craft_failed_about",
       "one_value": "Hindi nagtagumpay ang pag-craft na ito.\n**{count}** gift ang nawala.",
@@ -18066,6 +18161,11 @@
       "_": "types.LangPackString",
       "key": "lng_gift_craft_progress_fails",
       "value": "Kapag nabigo ang pag-craft,\nmawawala ang mga gift na ito."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_gift_craft_purchasing",
+      "value": "Isinasagawa ang pagbili…"
     },
     {
       "_": "types.LangPackString",
@@ -24298,6 +24398,26 @@
       "_": "types.LangPackString",
       "key": "lng_mac_touchbar_favorite_stickers",
       "value": "Mga paboritong sticker"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_mac_touchbar_picture_in_picture",
+      "value": "Picture in Picture"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_mac_touchbar_rotate",
+      "value": "I-rotate pakaliwa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_mac_touchbar_seek_bar",
+      "value": "Seek bar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_mac_touchbar_track_position",
+      "value": "Posisyon ng playback"
     },
     {
       "_": "types.LangPackString",
@@ -45346,6 +45466,11 @@
       "value": "Preview"
     },
     {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_connect_request_preview_about",
+      "value": "Tantiya lamang ang preview na ito. Hindi garantisado ang mga papasok na transfer."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "lng_wallet_connect_request_recipients",
       "one_value": "{count} tatanggap",
@@ -46949,5 +47074,5 @@
       "other_value": "Nagbayad ka ng {count} Star."
     }
   ],
-  "version": 6425591
+  "version": 6550784
 }

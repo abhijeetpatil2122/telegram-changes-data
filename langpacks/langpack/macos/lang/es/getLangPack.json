@@ -38168,6 +38168,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PrivacyExceptionsActions.SaveFailed",
+      "value": "Telegram no guardó las excepciones de privacidad."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PrivacyPhoneNumberSettings.CustomDisabledHelp",
       "value": "Los usuarios que añadan tu número a sus contactos lo verán en Telegram sólo si son tus contactos."
     },
@@ -38875,6 +38880,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.AntiSpamReportFailed",
+      "value": "Telegram no lo aceptó; pasa el id de un mensaje que el antispam eliminó, del registro de acciones recientes."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ProfileExtrasActions.BirthdaysLoadFailed",
       "value": "No se cargaron los cumpleaños. Reinténtalo."
     },
@@ -38890,8 +38900,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.NoEarnings",
+      "value": "%1$@ aún no tiene ganancias."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.OfficialFactCheckersOnly",
+      "value": "Sólo los verificadores de datos oficiales de Telegram pueden añadir verificaciones de datos."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ProfileExtrasActions.ProfileLoadFailed",
       "value": "No se cargó el perfil. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.SuggestionFailed",
+      "value": "Telegram no envió la sugerencia."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.UnknownTab",
+      "value": "No existe una pestaña %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.WithdrawalsNote",
+      "value": "Los retiros se quedan en la app por seguridad."
     },
     {
       "_": "types.LangPackString",
@@ -38922,6 +38957,11 @@
       "_": "types.LangPackString",
       "key": "ProfileMusic.Actions.RemoveMusicInfo",
       "value": "El agente quiere quitar un audio de tu perfil."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileMusicActions.AddTrackFailed",
+      "value": "Telegram no añadió el audio; puede que el perfil esté lleno."
     },
     {
       "_": "types.LangPackString",
@@ -38977,6 +39017,21 @@
       "_": "types.LangPackString",
       "key": "ProfilePhotos.Actions.YourCurrentOne",
       "value": ", la que tienes ahora"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfilePhotosActions.ChangeTimedOut",
+      "value": "Se agotó el tiempo para cambiar la foto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfilePhotosActions.DeleteTimedOut",
+      "value": "Se agotó el tiempo para eliminar la foto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfilePhotosActions.PhotoGone",
+      "value": "Esa foto ya no existe."
     },
     {
       "_": "types.LangPackString",
@@ -39525,6 +39580,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "QuickReactionActions.ChangeTimedOut",
+      "value": "Se agotó el tiempo para cambiar la reacción rápida."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "QuickReactionActions.ReactionsLoadFailed",
       "value": "No se cargaron las reacciones. Reinténtalo."
     },
@@ -39675,6 +39735,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ReactionNotificationsActions.ChangeTimedOut",
+      "value": "se agotó el tiempo para cambiar las notificaciones de reacciones"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Reactions.Popular",
       "value": "Populares"
     },
@@ -39725,9 +39790,81 @@
       "value": "transcribir un mensaje de voz en “%1$@”"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "ReadingActions.ExportTimedOut",
+      "one_value": "El archivo se detiene en %1$d mensaje y faltan los más antiguos: Telegram no los cargó a tiempo. Exporta de nuevo para el resto.",
+      "other_value": "El archivo se detiene en %1$d mensajes y faltan los más antiguos: Telegram no los cargó a tiempo. Exporta de nuevo para el resto."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "ReadingActions.IncompleteExport",
+      "one_value": "El archivo se detiene en %1$d mensaje y faltan los más antiguos: %2$@ Exporta de nuevo para el resto.",
+      "other_value": "El archivo se detiene en %1$d mensajes y faltan los más antiguos: %2$@ Exporta de nuevo para el resto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.MessageNotFound",
+      "value": "No hay ningún mensaje %1$d en “%2$@”."
+    },
+    {
       "_": "types.LangPackString",
       "key": "ReadingActions.NoMessagesToExport",
       "value": "“%1$@” no tiene mensajes para exportar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.NoSimilarChannels",
+      "value": "Telegram no tiene canales similares a “%1$@” por ahora."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.NotVoiceOrVideo",
+      "value": "El mensaje %1$d no es un mensaje de voz ni de video."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.SaveFailed",
+      "value": "No se pudo guardar el archivo: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.SummaryEmpty",
+      "value": "Telegram no devolvió ningún resumen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.SummaryLimitExceeded",
+      "value": "Se agotó el límite de resúmenes de Telegram por ahora. Reinténtalo más tarde."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.SummaryTimedOut",
+      "value": "Se agotó el tiempo del resumen. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.SummaryUnavailable",
+      "value": "Telegram no puede resumir este mensaje. Los resúmenes funcionan con textos largos y requieren Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.TranscriptPending",
+      "value": "La transcripción aún no está lista. Reinténtalo en un minuto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.TranscriptionFailed",
+      "value": "Telegram no pudo transcribirlo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.TranscriptionTooLong",
+      "value": "El mensaje es demasiado largo para transcribirlo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.TranscriptionUnavailable",
+      "value": "Telegram no pudo transcribirlo. La transcripción requiere Telegram Premium o una prueba gratuita que puede estar agotada por esta semana."
     },
     {
       "_": "types.LangPackString",
@@ -61025,5 +61162,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3033251
+  "version": 3033259
 }

@@ -44356,6 +44356,34 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.MessageNotFound",
+      "value": "zpráva %1$d nebyla v této konverzaci nalezena; použijte id z dřívějšího výsledku"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.NewerNotLoaded",
+      "value": "Telegram nenačetl novější zprávy této konverzace včas, takže mohou končit před tou nejnovější. Za chvíli čtěte znovu, od next_after, pokud je uvedeno; pokud se vrátí totéž, Telegram je offline nebo je teď nemůže načíst."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.OlderNotLoaded",
+      "value": "Telegram nenačetl starší zprávy této konverzace včas, takže nemusí jít o všechny. Za chvíli čtěte znovu pro zbytek; pokud se vrátí totéž, Telegram je offline nebo je teď nemůže načíst."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.OlderNotLoadedChats",
+      "value": "Konverzace označené older_not_loaded mají dřívější zprávy, které Telegram nenačetl včas: načte je read_messages."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "\"%1$@\" si účtuje %2$d hvězdy za každou zprávu a za uživatele nikdy neplatíte, takže nic nebylo odesláno. Sdělte uživateli, že ji může odeslat přímo z konverzace.",
+      "key": "TelegramAgent.Environment.PaidMessages",
+      "many_value": "\"%1$@\" si účtuje %2$d hvězd za každou zprávu a za uživatele nikdy neplatíte, takže nic nebylo odesláno. Sdělte uživateli, že ji může odeslat přímo z konverzace.",
+      "one_value": "\"%1$@\" si účtuje %2$d hvězdu za každou zprávu a za uživatele nikdy neplatíte, takže nic nebylo odesláno. Sdělte uživateli, že ji může odeslat přímo z konverzace.",
+      "other_value": "\"%1$@\" si účtuje %2$d hvězd za každou zprávu a za uživatele nikdy neplatíte, takže nic nebylo odesláno. Sdělte uživateli, že ji může odeslat přímo z konverzace."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "TelegramAgent.Environment.PinRefused",
       "value": "Telegram odmítl; v této konverzaci možná nemáte právo připínat"
     },
@@ -46645,6 +46673,16 @@
       "_": "types.LangPackString",
       "key": "UsernamesActions.UsernamesDidnTLoadTryAgain",
       "value": "Uživatelská jména se nenačetla. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UsernamesActions.You",
+      "value": "vás"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UsernamesActions.Your",
+      "value": "vaše"
     },
     {
       "_": "types.LangPackString",
@@ -54082,5 +54120,5 @@
       "value": "Zobrazit záměny"
     }
   ],
-  "version": 3032190
+  "version": 3033167
 }

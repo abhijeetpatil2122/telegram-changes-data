@@ -24868,8 +24868,78 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.TelegramIsLockedUnlockTelegramAndMakeANew",
+      "value": "Telegram je uzamčen. Odemkněte Telegram a zadejte nový požadavek."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.TheUserBlockedTheAgentFrom",
+      "value": "Agent má od uživatele zakázáno %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.TheUserDeclinedThisRequest",
+      "value": "Tento požadavek byl uživatelem zamítnut."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.TheUserTurnedOffTelegramActionsForTheAgent",
+      "value": "Akce v Telegramu jsou pro agenta uživatelem vypnuty."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Actions.ThisNeedsTheUserSConfirmationAndThisRequest",
+      "value": "Vyžaduje to potvrzení uživatele, ale tento požadavek žádal, aby se nezobrazovalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Client.CouldNotReachTheLocalAgent",
+      "value": "Nelze se spojit s místním agentem: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Client.LocalAgentFailed",
+      "value": "Místní agent selhal: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Client.LocalAgentIsNotRunningOpenDictatorOn",
+      "value": "Místní agent neběží. Otevřete Dictator na tomto Macu a spusťte agenta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Client.Stopped",
+      "value": "Zastaveno."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Client.TheGroupTurnEndedBeforeEveryAgentFinished",
+      "value": "skupinový tah skončil dříve, než všichni agenti dokončili práci"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ALocation",
+      "value": "polohu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Call",
+      "value": "Zavolat?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Call2",
+      "value": "Zavolat"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.Change",
       "value": "Změnit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ChangeUsername",
+      "value": "Změnit uživatelské jméno?"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -24878,6 +24948,16 @@
       "many_value": "%1$d dnů",
       "one_value": "%1$d den",
       "other_value": "%1$d dnů"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.DidnTResolveToAChatItMayNotExist",
+      "value": "@%1$@ neodpovídá žádné konverzaci: možná neexistuje, nebo Telegram právě omezuje vyhledávání uživatelských jmen. Zkuste to znovu za pár minut, nebo předejte konverzaci podle id, pokud jde o jednu z konverzací uživatele."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.DidnTResolveToAChatOrBotItMay",
+      "value": "@%1$@ neodpovídá žádné konverzaci ani botovi: možná neexistuje, nebo Telegram momentálně omezuje vyhledávání uživatelských jmen. Nic nebylo otevřeno."
     },
     {
       "_": "types.LangPackString",
@@ -24893,12 +24973,47 @@
       "other_value": "%1$d hodin"
     },
     {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.MessageDidnTLoadFromTelegramTryAgain",
+      "value": "Zprávu %1$d se nepodařilo načíst z Telegramu. Zkuste to znovu."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "%1$d měsíce",
       "key": "LocalAgent.EngineActions.Months",
       "many_value": "%1$d měsíců",
       "one_value": "%1$d měsíc",
       "other_value": "%1$d měsíců"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.NoLinkPrivateChatsAndBasicGroupsHaveNoMessage",
+      "value": "bez odkazu: soukromé konverzace a základní skupiny nemají odkazy na zprávy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.NothingIsSentUntilYouTapSend",
+      "value": ". Nic se neodešle, dokud nekliknete na Odeslat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.OpenATelegramLink",
+      "value": "otevřít odkaz Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.PhotoAbove",
+      "value": "fotku výše"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Poll",
+      "value": "hlasování"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Quiz",
+      "value": "kvíz"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -24910,8 +25025,93 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Send",
+      "value": "Odeslat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SendALocation",
+      "value": "Poslat polohu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SendAPoll",
+      "value": "Poslat hlasování?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SendASticker",
+      "value": "Poslat samolepku?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SentToTelegramCurrentScreenShowsWhatOpened",
+      "value": "Odesláno do Telegramu; current_screen ukazuje, co se otevřelo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.SetTheUsernameOfTo",
+      "value": "Agent chce nastavit uživatelské jméno %1$@ na @%2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ShownAbove",
+      "value": "%1$@ (%2$@), viz výše,"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.StartACallWith",
+      "value": "Agent chce zahájit %1$@ hovor s %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TelegramCouldnTOpenTheLink",
+      "value": "Telegram nemohl otevřít odkaz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TelegramTookTheLinkButNothingNewAppearedOnScreen",
+      "value": "Telegram odkaz přijal, ale během několika sekund se na obrazovce nic nového neobjevilo: možná už byl otevřený, mohl se otevřít mimo Telegram, nebo ho Telegram nenašel. Než řeknete, že se otevřel, zkontrolujte current_screen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TheGroupsInCommonDidnTLoadTryAgain",
+      "value": "Společné skupiny se nepodařilo načíst. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TheMessagesDidnTLoadTryAgain",
+      "value": "Zprávy se nepodařilo načíst. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.ThoseMessagesHaveNoTextToTranslate",
+      "value": "Tyto zprávy neobsahují žádný text k překladu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TranslateAText",
+      "value": "přeložit text"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.TranslationDidnTAnswerTryAgain",
+      "value": "Překlad neodpověděl. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.Video",
       "value": "video"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.VideoCall",
+      "value": "Videohovor?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.Voice",
+      "value": "hlasový"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -24920,6 +25120,26 @@
       "many_value": "%1$d týdnů",
       "one_value": "%1$d týden",
       "other_value": "%1$d týdnů"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineActions.WithThisCaption",
+      "value": " s tímto popiskem:\n\n%1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.AddMemberRefused",
+      "value": "Telegram odmítl; uživatel možná nemá právo přidávat členy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.BotCannotJoin",
+      "value": "tohoto bota nelze přidat do skupin"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.EngineService.ChatFull",
+      "value": "konverzace je plná"
     },
     {
       "_": "types.LangPackString",
@@ -42155,8 +42375,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoriesAndStickers.Actions.ArchiveOperation",
+      "value": "archivovat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoriesAndStickers.Actions.ArchiveSetTitle",
+      "value": "Archivovat sadu samolepek?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoriesAndStickers.Actions.Archived",
+      "value": "archivované "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoriesAndStickers.Actions.ChangeSet",
+      "value": "Agent chce %1$@ sadu %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoriesAndStickers.Actions.CloseFriends",
+      "value": "vaše blízké přátele"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoriesAndStickers.Actions.Contacts",
+      "value": "vaše kontakty"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoriesAndStickers.Actions.Delete",
       "value": "Smazat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoriesAndStickers.Actions.DeleteStory",
+      "value": "Agent chce smazat váš příběh #%1$d."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoriesAndStickers.Actions.DeleteStoryTitle",
+      "value": "Smazat příběh?"
     },
     {
       "_": "types.LangPackString",
@@ -54840,5 +55100,5 @@
       "value": "Zobrazit záměny"
     }
   ],
-  "version": 3033183
+  "version": 3033185
 }

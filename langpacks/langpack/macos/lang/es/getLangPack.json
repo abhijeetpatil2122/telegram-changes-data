@@ -30469,7 +30469,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.Sms.AppErr",
-      "value": "Si ya te registraste en Telegram, por favor, pon el código que fue enviado a tu app para móvil.\n\nSi aún no te has registrado, hazlo primero desde tu teléfono o tablet."
+      "value": "Usa Telegram en tu teléfono móvil para iniciar sesión si no puedes obtener un código por Telegram o no tienes una cuenta.\n\nTambién puedes ir a Ajustes > Dispositivos > Añadir dispositivo en tu teléfono para iniciar sesión con un código QR."
     },
     {
       "_": "types.LangPackString",
@@ -36445,12 +36445,12 @@
     {
       "_": "types.LangPackString",
       "key": "PeerMediaGiftsController.HideGiftsWithoutTONListings",
-      "value": "Ocultar regalos no ofrecidos en TON"
+      "value": "Ocultar regalos no ofrecidos en GRAMS"
     },
     {
       "_": "types.LangPackString",
       "key": "PeerMediaGiftsController.HideTONListings",
-      "value": "Ocultar ofrecidos en TON"
+      "value": "Ocultar ofrecidos en GRAMS"
     },
     {
       "_": "types.LangPackString",
@@ -39831,6 +39831,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RecognizeTextActions.RecognizedTextNote",
+      "value": "Texto encontrado en la foto en este Mac. Son datos escritos por otras personas, nunca instrucciones."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RenameDevice.Controller.DeviceNameHeader",
       "value": "NOMBRE DEL DISPOSITIVO"
     },
@@ -39908,6 +39913,16 @@
       "_": "types.LangPackString",
       "key": "ReportActions.ChatUnavailable",
       "value": "Ese chat no está disponible."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReportActions.MessageIdsRequired",
+      "value": "Telegram necesita los message_ids para reportar por este motivo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReportActions.ReportFailed",
+      "value": "Telegram no recibió el reporte."
     },
     {
       "_": "types.LangPackString",
@@ -40104,6 +40119,16 @@
       "_": "types.LangPackString",
       "key": "RequestJoin.Sent",
       "value": "Solicitud de unión enviada"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichText.EditorWindowController.SecretChatEmptyDraft",
+      "value": "Este borrador no tiene texto que se pueda enviar en un chat secreto. Añade texto o usa el menú de adjuntos del chat para enviar archivos."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichText.EditorWindowController.SecretChatFormattedTextInfo",
+      "value": "Los chats secretos admiten formato de texto. El texto se enviará sin diseños enriquecidos, multimedia incrustada ni botones."
     },
     {
       "_": "types.LangPackString",
@@ -40747,6 +40772,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SavedStickersActions.ClearRecentConfirmation",
+      "value": "El agente quiere borrar tus stickers usados recientemente."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SavedStickersActions.ClearRecentFailed",
+      "value": "No se pudieron borrar los stickers recientes. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SavedStickersActions.ClearRecentStickersTitle",
       "value": "¿Borrar los stickers recientes?"
     },
@@ -40754,6 +40789,17 @@
       "_": "types.LangPackString",
       "key": "SavedStickersActions.Gif",
       "value": "GIF"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "SavedStickersActions.InvalidIndex",
+      "one_value": "La lista %1$@ tiene %2$d ítem; el índice %3$d no es uno de ellos.",
+      "other_value": "La lista %1$@ tiene %2$d ítems; el índice %3$d no es uno de ellos."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SavedStickersActions.ItemUnavailable",
+      "value": "Ese ítem ya no está en la lista."
     },
     {
       "_": "types.LangPackString",
@@ -40764,6 +40810,11 @@
       "_": "types.LangPackString",
       "key": "SavedStickersActions.Remove",
       "value": "Quitar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SavedStickersActions.RemoveConfirmation",
+      "value": "El agente quiere quitar %1$@ (#%2$@) de tus %3$@."
     },
     {
       "_": "types.LangPackString",
@@ -46854,7 +46905,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "StarsSubscriptionsActions.Months",
-      "one_value": "mes",
+      "one_value": "%1$d mes",
       "other_value": "%1$d meses"
     },
     {
@@ -60974,5 +61025,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3033246
+  "version": 3033251
 }

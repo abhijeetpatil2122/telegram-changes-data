@@ -3261,6 +3261,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AXAgent.Engine.InvalidElementId",
+      "value": "“%1$@” no es un ID de elemento; usa un ID como s3e12 del último ui_snapshot."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AXAgent.Engine.OutdatedSnapshot",
       "value": "%1$@ es de un ui_snapshot anterior y la pantalla puede haber cambiado. Toma un nuevo ui_snapshot y usa sus ID."
     },
@@ -5115,6 +5120,11 @@
       "_": "types.LangPackString",
       "key": "Appearance.YourNameColor",
       "value": "Tu color"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.CustomEmojiMissing",
+      "value": "No hay ningún emoji personalizado con el ID %1$d."
     },
     {
       "_": "types.LangPackString",
@@ -20182,6 +20192,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CommunityRequestsActions.ReviewRequestsNote",
+      "value": "aprueba o rechaza con el ID del chat."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CommunityView.AddChatToCommunity",
       "value": "Añadir un chat a la comunidad"
     },
@@ -29431,13 +29446,13 @@
     {
       "_": "types.LangPackString",
       "key": "LocalAgent.EngineActions.MissingMessage",
-      "value": "El mensaje %1$d no está en “%2$@”: fue eliminado o el id es incorrecto."
+      "value": "El mensaje %1$d no está en “%2$@”: fue eliminado o el ID es incorrecto."
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "LocalAgent.EngineActions.MissingMessages",
-      "one_value": "Este mensaje no está en “%1$@”: fue eliminado o el id es incorrecto.",
-      "other_value": "Ninguno de estos mensajes está en “%1$@”: fueron eliminados o sus id son incorrectos."
+      "one_value": "Este mensaje no está en “%1$@”: fue eliminado o el ID es incorrecto.",
+      "other_value": "Ninguno de estos mensajes está en “%1$@”: fueron eliminados o sus ID son incorrectos."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -32209,6 +32224,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NameColorActions.PremiumColorsChangeFailed",
+      "value": "Telegram no cambió los colores; los colores después de los primeros 7 y los colores del perfil requieren Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NameColorActions.PremiumColorsNote",
+      "value": "Los colores después de los primeros 7 y los del perfil requieren Premium."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Navigation.Add",
       "value": "Añadir"
     },
@@ -32246,6 +32271,41 @@
       "_": "types.LangPackString",
       "key": "NavigationActions.ArchivedChats",
       "value": "Chats archivados"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NavigationActions.ChatListUnavailable",
+      "value": "La lista de chats no se puede cambiar en este momento."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NavigationActions.ChatSearchUnavailable",
+      "value": "La búsqueda en el chat no se puede abrir en este momento."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NavigationActions.OpenSearch",
+      "value": "abrir la búsqueda de Telegram para “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NavigationActions.SearchForOnYourScreen",
+      "value": "buscar “%2$@” en “%1$@” en tu pantalla"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NavigationActions.SearchUnavailable",
+      "value": "La búsqueda no se puede abrir en este momento."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NavigationActions.SeeWhichTelegramVersionIsRunning",
+      "value": "ver qué versión de Telegram se está ejecutando"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NavigationActions.ShowTheFolder",
+      "value": "mostrar la carpeta “%1$@”"
     },
     {
       "_": "types.LangPackString",
@@ -32361,6 +32421,21 @@
       "_": "types.LangPackString",
       "key": "NetworkUsageActions.Reset",
       "value": "Restablecer"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NetworkUsageActions.ResetCountersConfirmation",
+      "value": "El agente quiere restablecer a cero los contadores de uso de red de Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NetworkUsageActions.ResetNetworkUsageQuestion",
+      "value": "¿Restablecer el uso de red?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NetworkUsageActions.ResetTimedOut",
+      "value": "Telegram no restableció los contadores a tiempo."
     },
     {
       "_": "types.LangPackString",
@@ -32999,6 +33074,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.InterestsRowItem.Acknowledged",
+      "value": "¡Entendido! Verás más de esto en Para ti"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.InterestsRowItem.Interests",
       "value": "¿Qué te interesa?"
     },
@@ -33113,8 +33193,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsActions.ChannelNewsLoadFailed",
+      "value": "No se cargaron las noticias de los canales del usuario. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsActions.FreeSearchesExhausted",
+      "value": "Se agotaron las búsquedas de posts gratis de hoy. Las búsquedas de pago no están disponibles para el agente; el usuario puede buscar en Telegram o reintentarlo mañana."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsActions.NewsSearchTimedOut",
+      "value": "La búsqueda de Noticias no respondió: Telegram no contestó a tiempo. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsActions.PostSearchTimedOut",
+      "value": "La búsqueda de posts no respondió. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsActions.ReadYourNewsFeed",
       "value": "leer tu feed de Noticias"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsActions.SearchFallbackNote",
+      "value": " La búsqueda de Noticias no está disponible en esta cuenta, así que estos son posts coincidentes de los canales del usuario; search_posts busca en posts públicos."
     },
     {
       "_": "types.LangPackString",
@@ -33140,6 +33245,11 @@
       "_": "types.LangPackString",
       "key": "NewsFeedbackActions.ChangeNewsTopicsQuestion",
       "value": "¿Cambiar los temas de Noticias?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsFeedbackActions.ChooseTopicsNote",
+      "value": "establece con ID o títulos para elegir los temas que Para ti recomienda."
     },
     {
       "_": "types.LangPackString",
@@ -44376,12 +44486,12 @@
     {
       "_": "types.LangPackString",
       "key": "ShortcutsActions.IdRequired",
-      "value": "id requerido"
+      "value": "ID requerido"
     },
     {
       "_": "types.LangPackString",
       "key": "ShortcutsActions.IdRequiredList",
-      "value": "id requerido; llama a list_shortcuts"
+      "value": "ID requerido; llama a list_shortcuts"
     },
     {
       "_": "types.LangPackString",
@@ -44412,7 +44522,7 @@
     {
       "_": "types.LangPackString",
       "key": "ShortcutsActions.SavedShortcutNotFound",
-      "value": "no hay ningún atajo guardado con el id %1$@; llama a list_shortcuts"
+      "value": "no hay ningún atajo guardado con el ID %1$@; llama a list_shortcuts"
     },
     {
       "_": "types.LangPackString",
@@ -61557,5 +61667,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3033947
+  "version": 3033950
 }

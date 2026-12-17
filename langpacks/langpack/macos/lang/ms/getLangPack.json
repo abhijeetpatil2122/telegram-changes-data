@@ -900,6 +900,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Stop",
+      "value": "Henti"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.StopAgent",
       "value": "Henti %1$@"
     },
@@ -977,6 +982,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.ThinkingWordMusing",
       "value": "renungan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.ThinkingWordNoodling",
+      "value": "mengemi"
     },
     {
       "_": "types.LangPackString",
@@ -1065,6 +1075,76 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Welcome",
+      "value": "Helo! Saya pembantu AI anda. Saya beroperasi di mesin maya privat Mac ini.\n\nSaya boleh maklum anda tentang bual belum dibaca, cari mesej anda, rangka balasan, set peringatan, dan lagi. Saya akan minta kebenaran sebelum hantar bagi pihak anda.\n\nCuba: **Apa saya terlepas hari ini?**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Working",
+      "value": "Memproses…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.You",
+      "value": "Anda"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.AIAssistant",
+      "value": "Pembantu AI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.AIChat",
+      "value": "Bual AI "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.Agent",
+      "value": "ejen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.AgentGroup",
+      "value": "grup ejen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.HideFromChatList",
+      "value": "Sorok dari Senarai Bual"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatList.ShowInChatList",
+      "value": "Tunjuk di Senarai Bual"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.AIAssistant",
+      "value": "Pembantu AI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.Agent",
+      "value": "Ejen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.ChatLimitReached",
+      "value": "Terlalu banyak bual AI. Hapus beberapa bual untuk mula yang baru."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.Clear",
+      "value": "Padam"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.ClearChat",
+      "value": "Padam Bual"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Chats.ClearChatConfirmation",
       "value": "Hapus semua mesej di bual ini dan memori ejennya?"
     },
@@ -1072,6 +1152,36 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.Chats.HistoryUnavailable",
       "value": "Sejarah AI anda tak dapat dibuka dengan selamat. Data sedia ada telah disimpan. Buka kunci Telegram dan buka semula apl sebelum kirim mesej baru."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewChat",
+      "value": "Bual Baru"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewMessage",
+      "value": "Mesej baru"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.NewTemporaryChat",
+      "value": "Bual Baru Sementara"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.RecentChats",
+      "value": "Bual terbaru"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.RecoverSavedRequest",
+      "value": "Pulih permintaan disimpan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Chats.SwitchTo",
+      "value": "Tukar ke %1$@"
     },
     {
       "_": "types.LangPackString",
@@ -1199,9 +1309,59 @@
       "value": "Bual Sementara"
     },
     {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.AgentRequired",
+      "value": "Pilih minimum satu ejen untuk grup"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Create",
+      "value": "Cipta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.FirstAgentInfo",
+      "value": "Cipta ejen pertama di sini. Ia sertai grup sebaik anda simpannya."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "AIAssistant.GroupController.GroupMembersLimit",
       "other_value": "Semua jawab mesej anda serentak. Ejen pertama yang anda pilih ketuai grup. Hingga %1$d ejen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Lead",
+      "value": "Dahului"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.LoadingAgents",
+      "value": "Memuat ejen…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Members",
+      "value": "AHLI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.Name",
+      "value": "NAMA"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.NamePlaceholder",
+      "value": "cth. Perancang trip"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.NewAgent",
+      "value": "Ejen baru"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.GroupController.NewGroup",
+      "value": "Grup Baru"
     },
     {
       "_": "types.LangPackString",
@@ -1689,6 +1849,11 @@
       "value": "tiada pintasan dengan id %1$@; panggil list_shortcuts"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.Shortcuts.StoppedAtStep",
+      "other_value": "%1$@ **%2$@** henti di langkah %3$d: %4$@"
+    },
+    {
       "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.AgentUsage",
       "value": "Pembantu anda boleh tanya ejen ini soalan, dan pemantauan atau jadual boleh dijalankan sebagai ejen ini."
@@ -1700,13 +1865,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallNotesSummary",
+      "value": "Dengar panggilan anda dan tulis nota bila mereka tamat."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.CallRecordingInfo",
       "value": "Rakam panggilan dan panggilan grup anda di Mac ini, transkrip dengan Whisper berlabel mengikut penutur, dan kirim transkrip ke sini bila panggilan tamat. Guna hanya bila semua dalam panggilan setuju untuk dirakam."
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteAll",
+      "value": "Hapus Semua"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteAllRecents",
+      "value": "Hapus Semua Terbaru"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteChat",
+      "value": "Hapus Bual"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteChatInfo",
+      "value": "Hapus \"%1$@\" dan memori ejen?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.DeleteGroupInfo",
       "value": "Hapus \"%1$@\", bualnya dan memori ahli tentangnya? Ejen kekal."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteGroupTitle",
+      "value": "Hapus Grup"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteHook",
+      "value": "Hapus Cangkuk"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteHookInfo",
+      "value": "\"%1$@\" akan henti beroperasi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteProject",
+      "value": "Hapus Projek"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -1715,8 +1925,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DoneDuration",
+      "value": "Siap · %1$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.SidebarController.DurationMinutes",
+      "other_value": "%1$dm"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.SidebarController.DurationSeconds",
+      "other_value": "%1$ds"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Edit",
+      "value": "Sunting"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.EditAgentTitle",
+      "value": "Sunting Ejen"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.EditorInstructions",
       "value": "Sunting teks yang pengguna kirim: betulkan tatabahasa dan ejaan, jadikan jelas dan ringkas, serta kekalkan gaya dan bahasa mereka. Balas dengan teks disunting dahulu, kemudian paling banyak tiga nota ringkas tentang apa yang anda ubah."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.RenameChat",
+      "value": "Nama semula bual"
     },
     {
       "_": "types.LangPackString",
@@ -62909,5 +63149,5 @@
       "value": "Tunjuk Penggantian"
     }
   ],
-  "version": 3034916
+  "version": 3034919
 }

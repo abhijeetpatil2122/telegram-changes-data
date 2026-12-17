@@ -28772,6 +28772,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Opmize.DatabaseView.KeepOpen",
+      "value": "Nechte Telegram otevřený, dokud to nebude hotové."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PASSWORD_HASH_INVALID",
       "value": "Nesprávné heslo"
     },
@@ -28860,6 +28865,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Passcode.Controllers.RecoveryRequired",
+      "value": "Znovu otevřete Telegram a dokončete obnovení aktualizace přístupového kódu. Pokud jste kód změnil/a, zkuste nejdřív nový, potom předchozí. Vaše stávající data zůstala zachována."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.Controllers.WalletDifferentPasscode",
+      "value": "Tento přístupový kód odemyká Telegram, ale vaše peněženka je chráněna jiným přístupovým kódem, takže tuto změnu nelze provést. "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.Controllers.WalletEarlierPasscode",
+      "value": "Vaše peněženka je stále chráněna dřívějším přístupovým kódem, který Telegram už pro vaše data nepoužívá, takže nový přístupový kód nelze nastavit. "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.Controllers.WalletResetAcknowledgement",
+      "value": "Mám obnovovací fráze svých peněženek, nebo žádné peněženky nemám"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.Controllers.WalletResetConfirm",
+      "value": "Obnovit ochranu peněženky a pokračovat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.Controllers.WalletResetConsequence",
+      "value": "Obnovení smaže klíče všech peněženek na tomto Macu. Pro opětovné použití těchto peněženek budete potřebovat jejich obnovovací fráze."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.Controllers.WalletResetHeader",
+      "value": "Ochrana peněženky není synchronizována"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Passcode.EnterCurrentPlaceholder",
       "value": "Zadejte současný přístupový kód"
     },
@@ -28872,6 +28912,51 @@
       "_": "types.LangPackString",
       "key": "Passcode.EnterPasscodePlaceholder",
       "value": "Zadejte přístupový kód"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.CheckingPasscode",
+      "value": "Ověřování přístupového kódu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.EncryptionKeyDamaged",
+      "value": "Místní šifrovací klíč Telegramu je poškozený a nelze jej otevřít. Zkuste to znovu, nebo se odhlaste a nastavte Telegram znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.EraseConfirmation",
+      "value": "Tímto se odhlásíte ze všech účtů a smažete zprávy, média a další místní data Telegramu na tomto Macu. Telegram se poté restartuje."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.EraseFailed",
+      "value": "Telegram nemohl začít mazat místní data. Ujistěte se, že je na disku volné místo, a zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.KeyDamaged",
+      "value": "Klíč, který chrání data Telegramu na tomto Macu, je poškozený, takže zde uložená data nelze otevřít. Odhlaste se a nastavte Telegram znovu; konverzace v cloudu se vrátí po přihlášení."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.KeyMismatch",
+      "value": "Data Telegramu zde byla chráněna klíčem z jiného Macu nebo z dřívějšího nastavení, takže je na tomto Macu nelze otevřít. Odhlaste se a nastavte Telegram znovu; konverzace v cloudu se vrátí po přihlášení."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.KeyMissing",
+      "value": "Klíč, který chrání data Telegramu na tomto Macu, chybí, takže zde uložená data nelze otevřít. Pokud jste přešel/a na tento Mac nebo jej obnovil/a, obnovení předchozí přihlašovací klíčenky klíč vrátí. Jinak se odhlaste a nastavte Telegram znovu; konverzace v cloudu se vrátí po přihlášení."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.KeyUnavailable",
+      "value": "Telegram teď nemá přístup ke klíči, který chrání jeho data na tomto Macu. Ujistěte se, že jste přihlášeni ke svému Macu, a zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.LockController.LogOutAndErase",
+      "value": "Odhlásit a vymazat"
     },
     {
       "_": "types.LangPackString",
@@ -28925,8 +29010,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Passcode.Strength.Title",
+      "value": "Síla přístupového kódu"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Passcode.StrengthEstimate.Normal",
       "value": "Normální"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.StrengthEstimate.Strong",
+      "value": "Silný"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Passcode.StrengthEstimate.Weak",
+      "value": "Slabý"
     },
     {
       "_": "types.LangPackString",
@@ -29335,6 +29435,11 @@
       "_": "types.LangPackString",
       "key": "Passport.ResetPassword.Confirm.Text",
       "value": "Veškeré dokumenty, nahrané na váš Telegram Passport budou ztraceny. Budete je moci znovu nahrát."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentWeb.InteractionController.LockdownBlocked",
+      "value": "Platební stránky jsou v režimu blokování zablokovány. Chcete-li zde zaplatit, vypněte ho v Nastavení › Soukromí a zabezpečení."
     },
     {
       "_": "types.LangPackString",
@@ -29856,6 +29961,16 @@
       "_": "types.LangPackString",
       "key": "PeerCall.Screen.E2E.Info",
       "value": "Jestliže jsou emoji na displeji uživatele **%1$@** stejné, je tento hovor %2$@ zabezpečený."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PeerHistory.Alerts.ClearHistoryForEveryone",
+      "value": "Tímto se historie smaže všem."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PeerHistory.Alerts.ClearHistoryForMe",
+      "value": "Tímto smažete svou kopii historie."
     },
     {
       "_": "types.LangPackString",
@@ -30623,6 +30738,11 @@
       "_": "types.LangPackString",
       "key": "PeerInfo.GroupsInCommon",
       "value": "Společné skupiny"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PeerInfo.HeadItem.AI",
+      "value": "AI"
     },
     {
       "_": "types.LangPackString",
@@ -31451,6 +31571,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PeerMediaGiftsController.HideGiftsWithoutTONListings",
+      "value": "Skrýt dárky bez nabídek za GRAM"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PeerMediaGiftsController.HideTONListings",
+      "value": "Skrýt nabídky za GRAM"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PeerRating.Preview.Negative",
       "value": "Negativní hodnocení"
     },
@@ -31466,6 +31596,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PersonalChannel.Actions.Remove",
+      "value": "Odebrat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PersonalChannel.Actions.RemoveThePersonalChannel",
+      "value": "Odebrat osobní kanál?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PersonalChannel.Actions.Show",
       "value": "Zobrazit"
     },
@@ -31473,6 +31613,11 @@
       "_": "types.LangPackString",
       "key": "PersonalChannel.Actions.ShowAChannelOnYourProfile",
       "value": "Zobrazit kanál na profilu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PersonalChannel.Actions.ShowChannelInfo",
+      "value": "Agent chce na vašem profilu zobrazit „%1$@“."
     },
     {
       "_": "types.LangPackString",
@@ -33879,6 +34024,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.AddFactCheckInfo",
+      "value": "Agent chce ke zprávě #%1$d v „%2$@“ přidat toto ověřování faktů, které uvidí všichni:\n%3$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ProfileExtras.Actions.Change",
       "value": "Změnit"
     },
@@ -33904,8 +34054,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.RemoveFactCheckInfo",
+      "value": "Agent chce odebrat ověřování faktů ze zprávy #%1$d v „%2$@“."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ProfileExtras.Actions.Report",
       "value": "Nahlásit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.ReportAntiSpamInfo",
+      "value": "Agent chce Telegramu oznámit, že anti-spam omylem smazal zprávu #%1$d v „%2$@“."
     },
     {
       "_": "types.LangPackString",
@@ -33999,6 +34159,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ProfileMusic.Actions.AddMusicInfo",
+      "value": "Agent chce přidat skladbu z „%1$@“ na začátek vašeho profilu."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ProfileMusic.Actions.AddMusicToYourProfile",
       "value": "Přidat hudbu na profil?"
     },
@@ -34041,6 +34206,11 @@
       "_": "types.LangPackString",
       "key": "ProfileOpen.Actions.Open",
       "value": "Otevřít"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileOpen.Actions.OpenProfileInfo",
+      "value": "Agent chce otevřít profil „%1$@“."
     },
     {
       "_": "types.LangPackString",
@@ -34421,6 +34591,11 @@
       "_": "types.LangPackString",
       "key": "QRCode.Actions.SendAQRCode",
       "value": "Odeslat QR kód?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "QRCode.Actions.SendQRCodeInfo",
+      "value": "Agent chce odeslat výše uvedený QR kód pro %1$@ do „%2$@“%3$@"
     },
     {
       "_": "types.LangPackString",
@@ -34824,6 +34999,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Reading.Actions.FindChannelsSimilarTo",
+      "value": "najít kanály podobné „%1$@“"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Reading.Actions.SummarizeAMessageInWithTelegram",
+      "value": "shrnout zprávu v „%1$@“ pomocí Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Reading.Actions.TranscribeAVoiceMessageIn",
+      "value": "převést hlasovou zprávu v „%1$@“ na text"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.MessageNotFound",
+      "value": "V „%2$@“ není zpráva %1$d."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.NoMessagesToExport",
+      "value": "„%1$@“ nemá žádné zprávy k exportu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReadingActions.NoSimilarChannels",
+      "value": "Telegram teď pro „%1$@“ nemá žádné podobné kanály."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ReadingActions.NotVoiceOrVideo",
       "value": "Zpráva %1$d není hlasová ani video zpráva."
     },
@@ -34961,6 +35166,11 @@
       "_": "types.LangPackString",
       "key": "RecentSessions.TTL.Text",
       "value": "Při neaktivitě po"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RecognizeText.Actions.ReadTheTextInAPhotoFrom",
+      "value": "přečíst text na fotce z „%1$@“"
     },
     {
       "_": "types.LangPackString",
@@ -36022,13 +36232,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ScreenActions.ChatNotFound",
+      "value": "„%1$@“ nebylo nalezeno."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ScreenActions.ControlsGuide",
       "value": "ui_snapshot vypíše tlačítka, přepínače, karty, pole a seznamy této obrazovky s id pro ui_press, ui_set_value a ui_scroll, pro obrazovky, které nepokrývá žádná vyhrazená akce."
     },
     {
       "_": "types.LangPackString",
+      "key": "ScreenActions.NoProfilePhoto",
+      "value": "„%1$@“ nemá profilovou fotku."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ScreenActions.PhotoDownloadFailed",
       "value": "Profilová fotka se nestáhla. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ScreenActions.ViewProfilePhoto",
+      "value": "zobrazit profilovou fotku „%1$@“"
     },
     {
       "_": "types.LangPackString",
@@ -39029,6 +39254,11 @@
       "_": "types.LangPackString",
       "key": "ShortcutsActions.CurrentScreenNote",
       "value": "current_screen přečte, co se zobrazuje."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutsActions.DeleteShortcut",
+      "value": "smazat zkratku \"%1$@\""
     },
     {
       "_": "types.LangPackString",
@@ -56510,5 +56740,5 @@
       "value": "Zobrazit záměny"
     }
   ],
-  "version": 3034427
+  "version": 3034433
 }

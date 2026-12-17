@@ -60,6 +60,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAgent.EditController.Avatar",
+      "value": "AVATAR"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAgent.ProfileController.NoRoutines",
       "value": "%1$@ belum ada rutin. Minta di bualnya untuk buat sesuatu ikut jadual, pantau bual, atau bertindak bila sesuatu berlaku di Telegram."
     },
@@ -67,6 +72,26 @@
       "_": "types.LangPackString",
       "key": "AIAgent.ProfileController.SpeedFast",
       "value": "Laju"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.DidNotFinish",
+      "value": "Tak habis"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.Done",
+      "value": "Siap"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.Stopped",
+      "value": "Dihenti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ActivityRuns.WorkingNow",
+      "value": "Beroperasi sekarang"
     },
     {
       "_": "types.LangPackString",
@@ -229,9 +254,109 @@
       "value": "Beroperasi dengan Mac anda"
     },
     {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Conversations.General",
+      "value": "Umum"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Conversations.NewChat",
+      "value": "Bual baru"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Conversations.TemporaryChat",
+      "value": "Bual Sementara"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "AIAssistant.GroupController.GroupMembersLimit",
       "other_value": "Semua jawab mesej anda serentak. Ejen pertama yang anda pilih ketuai grup. Hingga %1$d ejen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Checklist",
+      "value": "Senaraisemak"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.ChecklistTitle",
+      "value": "**%1$@**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.ConversationCompacted",
+      "value": "Perbualan diringkaskan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Done",
+      "value": "Siap"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Location",
+      "value": "Lokasi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.MessageFrom",
+      "value": "Mesej dari %1$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.History.MoreNames",
+      "other_value": "%1$@, %2$@ dan %3$d lagi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Photo",
+      "value": "Foto"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.History.StepsCount",
+      "other_value": " · %1$d langkah"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Stopped",
+      "value": "Dihenti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.StoppedWithError",
+      "value": "Dihenti dengan ralat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.ThreeNames",
+      "value": "%1$@, %2$@ dan %3$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.TwoNames",
+      "value": "%1$@ dan %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Video",
+      "value": "Video"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.VoiceMessage",
+      "value": "Mesej suara"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Widget",
+      "value": "Wijet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.History.Working",
+      "value": "Memproses…"
     },
     {
       "_": "types.LangPackString",
@@ -247,6 +372,41 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.Lockdown.Explanation",
       "value": "Pembantu hanya membaca. Semua yang ia ingin ubah akan tanya anda dahulu, ia tak boleh tekan butang dalam Telegram, peristiwa Telegram tak mulakan ejen, dan balasannya dipapar sebagai teks biasa: tiada wijet, tiada imej dari web, dan link papar lamannya. Matikan Mod Penutupan di Tetapan → Privasi dan Sekuriti."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PastedText.AccessibilityLabel",
+      "value": "Teks ditampal, "
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PastedText.CharactersCount",
+      "other_value": "~%1$d aksara"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PastedText.LinesCount",
+      "other_value": "%1$d baris"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.PastedText.Pasted",
+      "value": "Ditampal"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.PastedText.ThousandsCharactersCount",
+      "other_value": "~%1$@K aksara"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Plan.ChangePlanPrefix",
+      "value": "Tukar pelan ini:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Plan.DefaultTitle",
+      "value": "Pelan"
     },
     {
       "_": "types.LangPackString",
@@ -267,6 +427,106 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SafetyController.SelectFoldersInfo",
       "value": "Pilih satu atau lebih folder untuk kekalkan ejen ini di dalamnya. Bual rahsia tak akan tersedia kepada ejen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ChooseModel",
+      "value": "Pilih Model"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ChooseModelStatus",
+      "value": "pilih model di Diktator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Connecting",
+      "value": "Menyambung"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.ConnectingStatus",
+      "value": "menyambung…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.InstallingPlugin",
+      "value": "memasang plugin"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotConnected",
+      "value": "Tak disambung"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotConnectedStatus",
+      "value": "tak disambung"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.NotRunning",
+      "value": "Diktator tak beroperasi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Off",
+      "value": "OF"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Offline",
+      "value": "Tak di talian"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.OfflineStatus",
+      "value": "tak di talian"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Online",
+      "value": "Di talian"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.OnlineStatus",
+      "value": "di talian"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SettingUp",
+      "value": "mengeset"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SettingUpDetail",
+      "value": "mengeset · %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SignInAgain",
+      "value": "Log Masuk Lagi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SignInAgainStatus",
+      "value": "log masuk ke ChatGPT lagi di Diktator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.SomethingWentWrong",
+      "value": "sesuatu tak betul"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.Stopped",
+      "value": "dihenti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Service.WaitingForApproval",
+      "value": "menunggu kelulusan"
     },
     {
       "_": "types.LangPackString",
@@ -292,6 +552,81 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.SettingsController.UsageMemoryInfo",
       "value": "Guna bual dan ciri yang anda buka serta bila, tak pernah teks mesej. Kekal di Mac ini."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.AgentStopped",
+      "value": "Ejen dihenti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.AgentStoppedInfo",
+      "value": "Mula di Diktator untuk terus berbual."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ApproveConnection",
+      "value": "Lulus sambungan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ApproveConnectionInfo",
+      "value": "Diktator tunggu anda untuk benarkan akaun Telegram ini."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.CheckModelAddress",
+      "value": "Semak alamat %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ChooseModel",
+      "value": "Pilih model"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ChooseModelAction",
+      "value": "Pilih Model"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ChooseModelInfo",
+      "value": "Pilih model AI yang diguna oleh pembantu anda di Diktator untuk lengkapkan tetapan."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.Connect",
+      "value": "Sambung"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ConnectDictator",
+      "value": "Sambung Diktator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.ConnectInfo",
+      "value": "Sambung Diktator ke Telegram untuk mula bual dengan pembantu anda."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.DetailProgress",
+      "value": "…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.FirstSetupInfo",
+      "value": "Ini ambil beberapa minit untuk kali pertama."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.InstallingNamedPlugin",
+      "value": "Memasang %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SetupStage.InstallingPlugin",
+      "value": "Memasang plugin"
     },
     {
       "_": "types.LangPackString",
@@ -875,8 +1210,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.Pinned",
+      "value": "Disemat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.Project",
+      "value": "Projek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.Remove",
+      "value": "Keluarkan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.RemoveAgent",
+      "value": "Keluarkan %1$@?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIConversation.ProfileController.RemoveAgentInfo",
       "value": "%1$@ henti menonton %2$@ dan tak akan jawab di sini. Bual yang satu lagi berada seperti sedia kala."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIConversation.ProfileController.Title",
+      "value": "Tajuk"
     },
     {
       "_": "types.LangPackString",
@@ -2757,6 +3117,11 @@
       "_": "types.LangPackString",
       "key": "Affiliate.Actions.SeeSuggested",
       "value": "lihat program gabungan bot %1$@ boleh sertai"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.SuggestedProgramsNote",
+      "value": "Sertai dengan aksi sertai dan bot; Telegram sedia link memberi anda sebahagian dari apa orang anda masukkan belanja di bot."
     },
     {
       "_": "types.LangPackString",
@@ -5452,6 +5817,36 @@
       "_": "types.LangPackString",
       "key": "BotInfo.OpenApp",
       "value": "Buka Apl"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.InviteToBot",
+      "value": "Jemput ke Bot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.OpenChat",
+      "value": "Buka Bual"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.PrivacyPolicy",
+      "value": "Polisi Privasi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.Search",
+      "value": "Cari"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.StopBot",
+      "value": "Henti Bot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.ViewWidget",
+      "value": "Lihat Wijet"
     },
     {
       "_": "types.LangPackString",
@@ -22635,6 +23030,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EditImage.CanvasController.SaveFailed",
+      "value": "Tak boleh sunting imej. Suntingan anda masih di sini. Cuba lagi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EditImage.CanvasController.ShapeArrow",
       "value": "Anak Panah"
     },
@@ -22657,6 +23057,21 @@
       "_": "types.LangPackString",
       "key": "EditImage.CanvasController.ShapeStar",
       "value": "Star"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditImage.CanvasController.WeatherLoadFailed",
+      "value": "Telegram tak boleh muat cuaca. Cuba lagi kejap lagi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditImage.CanvasController.WeatherLocationRequired",
+      "value": "Cuaca perlu lokasi semasa anda. Semak Servis Lokasi dan cuba lagi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditImage.CanvasController.WeatherStickerLimit",
+      "value": "Anda boleh tambah satu stiker cuaca per stori."
     },
     {
       "_": "types.LangPackString",
@@ -45855,6 +46270,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Star.ListScreen.WithdrawalConfirmationInfo",
+      "value": "Anda boleh ikut kepastian di sejarah transkasi anda."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Star.ListScreen.WithdrawalDestinationInfo",
+      "value": "Keluarkan %1$@ ke Dompet Gram kendiri anda atau melalui Fragment."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Star.ListScreen.WithdrawalOptions",
       "value": "Keluarkan GRAM tersedia anda ke Dompet Gram atau melalui Fragment."
     },
@@ -61194,5 +61619,5 @@
       "value": "Tunjuk Penggantian"
     }
   ],
-  "version": 3034903
+  "version": 3034904
 }

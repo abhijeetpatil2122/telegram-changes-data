@@ -31471,6 +31471,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PersonalChannel.Actions.ShowAChannelOnYourProfile",
+      "value": "Zobrazit kanál na profilu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PersonalChannel.Actions.TheAgentWantsToRemoveTheChannelShownOn",
+      "value": "Agent chce odebrat kanál zobrazený na vašem profilu."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PersonalChannel.Empty",
       "value": "Nemáte veřejné kanály. [Vytvořit >]()"
     },
@@ -31493,6 +31503,21 @@
       "_": "types.LangPackString",
       "key": "PersonalChannel.Tooltip.Updated",
       "value": "Osobní kanál aktualizován"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PersonalChannelActions.ChannelUnavailable",
+      "value": "Tento kanál není dostupný."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PersonalChannelActions.ChannelsLoadFailed",
+      "value": "Vaše kanály se nenačetly. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PersonalChannelActions.RequestTimedOut",
+      "value": "Telegram neodpověděl včas."
     },
     {
       "_": "types.LangPackString",
@@ -31533,6 +31558,51 @@
       "_": "types.LangPackString",
       "key": "PlaybackSpeed.SetToDefault",
       "value": "Nastavit výchozí"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Player.Actions.ControlPlayer",
+      "value": "ovládat hlasový a hudební přehrávač Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Player.Actions.SeePlayback",
+      "value": "vidět, co hraje přehrávač Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PlayerActions.HiddenChatNote",
+      "value": "Přehrává se z konverzace, kterou agent nevidí."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PlayerActions.NoNextTrack",
+      "value": "Ve frontě není žádná další skladba."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PlayerActions.NoPreviousTrack",
+      "value": "Ve frontě není žádná předchozí skladba."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PlayerActions.NothingPlaying",
+      "value": "V přehrávači Telegramu nic nehraje."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PlayerActions.PlayerClosed",
+      "value": "Přehrávač byl zavřen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PlayerActions.StartPlaybackFirst",
+      "value": "V přehrávači Telegramu nic nehraje. Nejprve v konverzaci spusťte hlasovou zprávu nebo skladbu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PlayerActions.TrackLengthUnknown",
+      "value": "Délka této skladby zatím není známa, takže v ní nelze přetáčet. Zkuste to za chvíli znovu."
     },
     {
       "_": "types.LangPackString",
@@ -33073,13 +33143,98 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PrivacyAndSecurity.ViewController.LockdownHeader",
+      "value": "REŽIM BLOKOVÁNÍ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyAndSecurity.ViewController.LockdownMode",
+      "value": "Režim blokování"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PrivacyAndSecurity.WebAuthorizationHeader",
       "value": "PŘIPOJENÉ STRÁNKY"
     },
     {
       "_": "types.LangPackString",
+      "key": "PrivacyAndSecurityViewController.LockdownDescription",
+      "value": "Zvýšená ochrana při otevírání odkazů, aplikací a dalšího obsahu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptions.Actions.AlwaysLet",
+      "value": "vždy umožnit "
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PrivacyExceptions.Actions.Change",
       "value": "Změnit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptions.Actions.ChangeAudienceInfo",
+      "value": "Agent chce změnit, kdo může %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptions.Actions.ChangeExceptionsInfo",
+      "value": "Agent chce "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptions.Actions.ChangeExceptionsInfoChangeWhoCan",
+      "value": "Agent chce změnit, kdo může %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptions.Actions.ChangePrivacyExceptions",
+      "value": "Změnit výjimky soukromí?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptions.Actions.DropTheExceptionFor",
+      "value": "zrušit výjimku pro "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptions.Actions.NeverLet",
+      "value": "nikdy neumožnit "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptions.Actions.PrivacyAction",
+      "value": " %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptionsActions.EverybodyAlreadyAllowed",
+      "value": "Každý už může %1$@; always_allow funguje, jen když je nastavení contacts nebo nobody."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptionsActions.InvalidException",
+      "value": "%1$@ nemůže být výjimkou; výjimkami jsou lidé nebo skupiny"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptionsActions.NobodyAlreadyDenied",
+      "value": "Nikdo už nemůže %1$@; never_allow funguje, jen když je nastavení everybody nebo contacts."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptionsActions.PrivacyLoadFailed",
+      "value": "Nastavení soukromí se nenačetlo. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptionsActions.PrivacyUnavailable",
+      "value": "Nastavení soukromí se nenačetlo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyExceptionsActions.SaveFailed",
+      "value": "Telegram neuložil výjimky soukromí."
     },
     {
       "_": "types.LangPackString",
@@ -33714,13 +33869,173 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.Add",
+      "value": "Přidat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.AddFactCheck",
+      "value": "Přidat ověřování faktů?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ProfileExtras.Actions.Change",
       "value": "Změnit"
     },
     {
       "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.ChangeFirstTabInfo",
+      "value": "Agent chce pro %1$@ nastavit úvodní panel %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.ChangeTheFirstTab",
+      "value": "Změnit první panel?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.Remove",
+      "value": "Odebrat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.RemoveFactCheck",
+      "value": "Odebrat ověřování faktů?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.Report",
+      "value": "Nahlásit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.ReportAntiSpamMistake",
+      "value": "Nahlásit chybu anti-spamu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.SeeWhatEarned",
+      "value": "vidět, co vydělal/a %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.SeeYourContactsBirthdays",
+      "value": "vidět narozeniny vašich kontaktů"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ProfileExtras.Actions.Suggest",
       "value": "Navrhnout"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.SuggestABirthday",
+      "value": "Navrhnout narozeniny?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtras.Actions.SuggestBirthdayInfo",
+      "value": "Agent chce navrhnout %1$@ jako narozeniny uživatele %2$@. Návrh uvidí ve vaší konverzaci a může si ho přidat na svůj profil."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.AntiSpamReportFailed",
+      "value": "Telegram to nepřijal; předejte id zprávy, kterou smazal anti-spam, z protokolu Nedávné akce."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.BirthdaysLoadFailed",
+      "value": "Narozeniny se nenačetly. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.ChatUnavailable",
+      "value": "Tato konverzace není dostupná."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.EarningsLoadFailed",
+      "value": "Výdělky se nenačetly. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.NoEarnings",
+      "value": "%1$@ zatím nemá žádné výdělky."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.OfficialFactCheckersOnly",
+      "value": "Ověřování faktů mohou přidávat jen oficiální ověřovatelé faktů Telegramu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.ProfileLoadFailed",
+      "value": "Profil se nenačetl. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.RequestTimedOut",
+      "value": "Telegram neodpověděl včas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.SuggestionFailed",
+      "value": "Telegram návrh neodeslal."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.UnknownTab",
+      "value": "Panel %1$@ neexistuje."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileExtrasActions.WithdrawalsNote",
+      "value": "Výběry z bezpečnostních důvodů zůstávají v aplikaci."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileMusic.Actions.Add",
+      "value": "Přidat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileMusic.Actions.AddMusicToYourProfile",
+      "value": "Přidat hudbu na profil?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileMusic.Actions.Remove",
+      "value": "Odebrat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileMusic.Actions.RemoveMusicFromYourProfile",
+      "value": "Odebrat hudbu z profilu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileMusic.Actions.RemoveMusicInfo",
+      "value": "Agent chce z vašeho profilu odebrat skladbu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileMusicActions.AddTrackFailed",
+      "value": "Telegram skladbu nepřidal; profil může být plný."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileMusicActions.MusicLoadFailed",
+      "value": "Hudba vašeho profilu se nenačetla. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileMusicActions.RequestTimedOut",
+      "value": "Telegram neodpověděl včas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ProfileOpen.Actions.AgentRequest",
+      "value": "Požadavek agenta"
     },
     {
       "_": "types.LangPackString",
@@ -34671,6 +34986,11 @@
       "_": "types.LangPackString",
       "key": "RenameDevice.Controller.Title",
       "value": "Přejmenovat zařízení"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Report.Actions.Comment",
+      "value": "\nKomentář: %1$@"
     },
     {
       "_": "types.LangPackString",
@@ -37260,6 +37580,14 @@
       "value": "Konverzaci teď nelze otevřít."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "vybrat %1$d zprávy v „%2$@“ na vaší obrazovce",
+      "key": "SelectMessagesActions.SelectMessages",
+      "many_value": "vybrat %1$d zpráv v „%2$@“ na vaší obrazovce",
+      "one_value": "vybrat %1$d zprávu v „%2$@“ na vaší obrazovce",
+      "other_value": "vybrat %1$d zpráv v „%2$@“ na vaší obrazovce"
+    },
+    {
       "_": "types.LangPackString",
       "key": "SelectMessagesActions.SelectionNote",
       "value": "Uživatel je uvidí vybrané s vlastními tlačítky Telegramu pro přeposlání, smazání a kopírování; dokud nezasáhne, nic dalšího se nestane."
@@ -38718,6 +39046,14 @@
       "value": "show musí být library, editor nebo none"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Asistent už zobrazuje %1$d zkratky. Nejdřív jednu odeberte.",
+      "key": "ShortcutsActions.PinnedLimit",
+      "many_value": "Asistent už zobrazuje %1$d zkratek. Nejdřív jednu odeberte.",
+      "one_value": "Asistent už zobrazuje %1$d zkratku. Nejdřív jednu odeberte.",
+      "other_value": "Asistent už zobrazuje %1$d zkratek. Nejdřív jednu odeberte."
+    },
+    {
       "_": "types.LangPackString",
       "key": "ShortcutsActions.ResultNote",
       "value": "Výsledek je v konverzaci s asistentem pro danou konverzaci."
@@ -39019,6 +39355,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SoundsActions.AddSoundConfirmation",
+      "value": "Agent chce přidat %1$@ jako zvuk oznámení „%2$@“."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SoundsActions.Change",
       "value": "Změnit"
     },
@@ -39026,6 +39367,11 @@
       "_": "types.LangPackString",
       "key": "SoundsActions.ChangeContactPhotoTitle",
       "value": "Změnit fotku kontaktu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.ChangeSoundConfirmation",
+      "value": "Agent chce pro „%1$@“ nastavit zvuk oznámení „%2$@“."
     },
     {
       "_": "types.LangPackString",
@@ -39056,6 +39402,11 @@
       "_": "types.LangPackString",
       "key": "SoundsActions.DeleteNotificationSoundTitle",
       "value": "Smazat zvuk oznámení?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.DeleteSoundConfirmation",
+      "value": "Agent chce smazat zvuk oznámení „%1$@“. Konverzace, které ho používají, se vrátí k výchozímu zvuku."
     },
     {
       "_": "types.LangPackString",
@@ -39101,6 +39452,11 @@
       "_": "types.LangPackString",
       "key": "SoundsActions.SaveNotificationSoundTitle",
       "value": "Uložit zvuk oznámení?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SoundsActions.SaveSoundConfirmation",
+      "value": "Agent chce uložit audio ze zprávy #%1$@ v konverzaci „%2$@“ jako zvuk oznámení."
     },
     {
       "_": "types.LangPackString",
@@ -42530,6 +42886,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StickerSetActions.AddStickerConfirmation",
+      "value": "Agent chce přidat %1$@ do sady „%2$@“."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StickerSetActions.AddStickerTitle",
       "value": "Přidat samolepku?"
     },
@@ -42542,6 +42903,11 @@
       "_": "types.LangPackString",
       "key": "StickerSetActions.CreateFailed",
       "value": "Telegram sadu nevytvořil; krátký název může být obsazený."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StickerSetActions.CreateSetConfirmation",
+      "value": "Agent chce vytvořit veřejnou sadu „%2$@“ (%1$@) s obsahem: %3$@. Přidat si ji může kdokoli s odkazem."
     },
     {
       "_": "types.LangPackString",
@@ -42562,6 +42928,11 @@
       "_": "types.LangPackString",
       "key": "StickerSetActions.DeleteFailed",
       "value": "Telegram sadu nesmazal."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StickerSetActions.DeleteSetConfirmation",
+      "value": "Agent chce smazat vaši sadu „%1$@“ pro všechny, kdo si ji přidali."
     },
     {
       "_": "types.LangPackString",
@@ -56139,5 +56510,5 @@
       "value": "Zobrazit záměny"
     }
   ],
-  "version": 3034414
+  "version": 3034427
 }

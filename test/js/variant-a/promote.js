@@ -2649,9 +2649,9 @@ var NewAd = {
       placement: placement,
       device: device
     };
-    if (country_source &&
+    if (use_phone_country !== null &&
         target_type == 'users') {
-      params.country_source = country_source;
+      params.use_phone_country = use_phone_country ? 1 : 0;
     }
     if (Ads.isUserpicCostAllowed($form) &&
         $form.field('picture').prop('checked')) {
@@ -2777,9 +2777,9 @@ var NewAd = {
       placement: placement,
       device: device
     };
-    if (country_source &&
+    if (use_phone_country !== null &&
         target_type == 'users') {
-      params.country_source = country_source;
+      params.use_phone_country = use_phone_country ? 1 : 0;
     }
     if (Ads.isUserpicCostAllowed($form) &&
         $form.field('picture').prop('checked')) {

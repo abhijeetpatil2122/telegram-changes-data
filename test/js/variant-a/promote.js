@@ -2413,9 +2413,6 @@ var NewAd = {
           } else {
             user_targets.push(l('WEB_AD_TARGET_USER_LOCATIONS', lang_params));
           }
-        } else if (Aj.state.globalUserTargetAvailable) {
-          lang_params.locations = l('WEB_AD_TARGET_ALL_COUNTRIES');
-          user_targets.push(l('WEB_AD_TARGET_USER_LOCATIONS', lang_params));
         }
         if (use_phone_country &&
             len.countries &&

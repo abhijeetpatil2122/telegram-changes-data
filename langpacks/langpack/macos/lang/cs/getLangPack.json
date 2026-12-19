@@ -4627,6 +4627,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CallControlActions.ChangeTheCallInProgress",
+      "value": "změnit probíhající hovor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallControlActions.EndTheCallInProgress",
+      "value": "ukončit probíhající hovor"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CallControlActions.LeaveTheVoiceChat",
       "value": "opustit videohovor"
     },
@@ -4637,8 +4647,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CallControlActions.NoCall",
+      "value": "Neprobíhá žádný hovor."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CallControlActions.NoVoiceChat",
       "value": "Nejste ve videohovoru."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallControlActions.SeeTheCallInProgress",
+      "value": "zobrazit probíhající hovor"
     },
     {
       "_": "types.LangPackString",
@@ -4737,8 +4757,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CallHistoryActions.ClearCallHistory",
+      "value": "Vymazat historii hovorů?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.ClearFailed",
+      "value": "Telegram historii hovorů nevymazal. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.ClearTimedOut",
+      "value": "Vymazání historie hovorů trvalo příliš dlouho."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CallHistoryActions.Delete",
       "value": "Smazat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.DeleteForEveryone",
+      "value": "Agent chce smazat celou vaši historii hovorů, u vás i u lidí, kterým jste volal/a."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallHistoryActions.DeleteForYou",
+      "value": "Agent chce smazat celou vaši historii hovorů jen u vás. Lidé, kterým jste volal/a, si tu svou ponechají."
     },
     {
       "_": "types.LangPackString",
@@ -7289,13 +7334,133 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.AnswerFailed",
+      "value": "Telegram neodpověděl. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.AtTheChosenTime",
+      "value": " ve zvolený čas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.Boost",
+      "value": "Vylepšit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.BoostApplyFailed",
+      "value": "Telegram vylepšení neuplatnil."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.BoostUnavailable",
+      "value": "Do „%1$@“ teď nelze přidělit žádné vylepšení: ostatní už tam jsou nebo ještě čekají na obnovení."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.BoostsLoadFailed",
+      "value": "Vylepšení se nenačetla. Jsou součástí Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelMessagesActions.Change",
       "value": "Změnit"
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.ChangeDirectMessages",
+      "value": "Změnit přímé zprávy?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.ChannelUnavailable",
+      "value": "Tento kanál není dostupný."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.ChatUnavailable",
+      "value": "Tato konverzace není dostupná."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.Decline",
+      "value": "Odmítnout"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.DeclineSuggestedPost",
+      "value": "Odmítnout navrhovaný příspěvek?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.DeclineSuggestedPostConfirmation",
+      "value": "Agent chce odmítnout navrhovaný příspěvek od %1$@%2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.DirectMessagesReadFailed",
+      "value": "Nastavení přímých zpráv „%1$@“ nelze načíst. Mohou to jen jeho správci."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.DisableDirectMessages",
+      "value": "Agent chce v „%1$@“ vypnout přímé zprávy a navrhované příspěvky."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.EnableDirectMessages",
+      "value": "Agent chce lidem umožnit psát přímo do „%1$@“%2$@ a navrhovat příspěvky."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.ForFree",
+      "value": " zdarma"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.GiveBoosts",
+      "value": "Přidělit vylepšení?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.MovingThemFrom",
+      "value": ", přičemž se přesunou z %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.NoBoosts",
+      "value": "Nemáte žádná vylepšení. Jsou součástí Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.NoDirectMessages",
+      "value": "Tento kanál nemá přímé zprávy."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelMessagesActions.Publish",
       "value": "Zveřejnit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.PublishSuggestedPost",
+      "value": "Zveřejnit navrhovaný příspěvek?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.PublishSuggestedPostConfirmation",
+      "value": "Agent chce zveřejnit navrhovaný příspěvek od %1$@ v „%2$@“%3$@.%4$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.SettingSaveFailed",
+      "value": "Telegram nastavení neuložil."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelMessagesActions.SuggestedPostsUnavailable",
+      "value": "V „%1$@“ nejsou žádné navrhované příspěvky ke kontrole: musíte být jeho správcem a přímé zprávy musí být zapnuté (channel_direct_messages)."
     },
     {
       "_": "types.LangPackString",
@@ -7836,8 +8001,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.ActionChipsView.NewShortcut",
+      "value": "Nová zkratka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.AfterDuration",
+      "value": "po %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.AfterElapsed",
+      "value": "· po %1$@%2$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.ActivityRowItem.Details",
       "value": "Podrobnosti"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "+%1$d dřívější kroky",
+      "key": "Chat.ActivityRowItem.EarlierSteps",
+      "many_value": "+%1$d dřívějších kroků",
+      "one_value": "+%1$d dřívější krok",
+      "other_value": "+%1$d dřívějších kroků"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.HideDetails",
+      "value": "Skrýt podrobnosti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.HideEarlierMessages",
+      "value": "Skrýt dřívější zprávy"
     },
     {
       "_": "types.LangPackString",
@@ -7856,11 +8054,34 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d zprávy",
+      "key": "Chat.ActivityRowItem.MessageCount",
+      "many_value": "%1$d zpráv",
+      "one_value": "%1$d zpráva",
+      "other_value": "%1$d zpráv"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "few_value": "%1$d minuty",
       "key": "Chat.ActivityRowItem.MinuteCount",
       "many_value": "%1$d minut",
       "one_value": "%1$d minuta",
       "other_value": "%1$d minut"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.NothingChanged",
+      "value": "Nic se nezměnilo, můžete pokračovat v konverzaci."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.Output",
+      "value": "Výstup"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.Retry",
+      "value": "Opakovat"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -7871,6 +8092,14 @@
       "other_value": "%1$d sekund"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Zobrazit %1$d dřívější zprávy",
+      "key": "Chat.ActivityRowItem.ShowEarlierMessages",
+      "many_value": "Zobrazit %1$d dřívějších zpráv",
+      "one_value": "Zobrazit %1$d dřívější zprávu",
+      "other_value": "Zobrazit %1$d dřívějších zpráv"
+    },
+    {
       "_": "types.LangPackString",
       "key": "Chat.ActivityRowItem.ShowSteps",
       "value": "Zobrazit kroky"
@@ -7879,6 +8108,72 @@
       "_": "types.LangPackString",
       "key": "Chat.ActivityRowItem.ShowSummary",
       "value": "Zobrazit souhrn"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.ShowWhatThisStepDid",
+      "value": "Zobrazit, co tento krok udělal"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d kroky",
+      "key": "Chat.ActivityRowItem.StepCount",
+      "many_value": "%1$d kroků",
+      "one_value": "%1$d krok",
+      "other_value": "%1$d kroků"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": " · %1$d kroky",
+      "key": "Chat.ActivityRowItem.StepSuffix",
+      "many_value": " · %1$d kroků",
+      "one_value": " · %1$d krok",
+      "other_value": " · %1$d kroků"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.Stop",
+      "value": "Zastavit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.Summarized",
+      "value": "Shrnuto: %1$@ · %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.Summarizing",
+      "value": "Shrnování: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.SummarizingEarlierMessages",
+      "value": "Shrnování dřívějších zpráv"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.TapToHideSummary",
+      "value": "klikněte pro skrytí souhrnu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.TapToReadSummary",
+      "value": "klikněte pro přečtení souhrnu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.TookDuration",
+      "value": "trvalo %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.TookElapsed",
+      "value": "· trvalo %1$@%2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ActivityRowItem.Working",
+      "value": "Pracuji"
     },
     {
       "_": "types.LangPackString",
@@ -8745,6 +9040,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Controller.AIAssistant",
+      "value": "AI asistent"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Controller.AIRewriteFailed",
       "value": "AI se nepodařilo zprávu přepsat. Pro odeslání původní zprávy stiskněte znovu Odeslat."
     },
@@ -8760,8 +9060,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Controller.BlockBot",
+      "value": "Zablokovat bota"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Controller.CopyAddress",
       "value": "Kopírovat sdresu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Controller.DeleteForEveryone",
+      "value": "Vybrané zprávy se smažou u všech."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Controller.DeleteForMe",
+      "value": "Smaže se pouze vaše kopie vybraných zpráv."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Controller.InvitationReported",
+      "value": "Pozvánka nahlášena."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Controller.ReportThePersonWhoInvitedYouToThisBot",
+      "value": "Nahlásit osobu, která vás pozvala k tomuto botovi?"
     },
     {
       "_": "types.LangPackString",
@@ -9028,6 +9353,26 @@
       "_": "types.LangPackString",
       "key": "Chat.EmptyMessageError",
       "value": "Prázdnou zprávu nelze odeslat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.EmptyPeerItem.AssistantCapabilities",
+      "value": "Zjistěte, co je nového v konverzacích, odpovídejte lidem, hledejte cokoli, měňte nastavení nebo vytvořte widget – stačí se zeptat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.EmptyPeerItem.AssistantExamples",
+      "value": "Zkuste „Co mi uniklo?“, „Odpověz v této konverzaci“ nebo „Ztlum hlučné skupiny“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.EmptyPeerItem.AssistantPrivacy",
+      "value": "Běžím soukromě na tomto Macu a než cokoli odešlu vaším jménem, zeptám se."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.EmptyPeerItem.WhatCanIDoForYou",
+      "value": "Co pro vás mohu udělat?"
     },
     {
       "_": "types.LangPackString",
@@ -9602,6 +9947,24 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.HeaderController.BlockBot",
+      "value": "Zablokovat bota"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.HeaderController.RunningTask",
+      "value": "Probíhající úloha"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Úloha %2$d ze %1$d",
+      "key": "Chat.HeaderController.TaskPosition",
+      "many_value": "Úloha %2$d z %1$d",
+      "one_value": "Úloha %2$d z %1$d",
+      "other_value": "Úloha %2$d z %1$d"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.InlineRequest.Loading",
       "value": "Načítám..."
     },
@@ -9800,8 +10163,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.InputActionsView.HideShortcuts",
+      "value": "Skrýt zkratky"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.InputActionsView.Shortcuts",
       "value": "Zkratky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputActionsView.ShowShortcuts",
+      "value": "Zobrazit zkratky"
     },
     {
       "_": "types.LangPackString",
@@ -9817,6 +10190,19 @@
       "_": "types.LangPackString",
       "key": "Chat.InputStagedFilesView.File",
       "value": "Soubor"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d položky",
+      "key": "Chat.InputStagedFilesView.ItemCount",
+      "many_value": "%1$d položek",
+      "one_value": "%1$d položka",
+      "other_value": "%1$d položek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputStagedFilesView.Remove",
+      "value": "Odebrat"
     },
     {
       "_": "types.LangPackString",
@@ -9840,8 +10226,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.InputStateContainers.AddedToChatsConfirmation",
+      "value": "%1$@ přidán/a do konverzací."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.InputStateContainers.AddedToNews",
       "value": "Přídán/a do novinek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputStateContainers.AddedToNewsConfirmation",
+      "value": "%1$@ přidán/a do novinek."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputStateContainers.DoNotNotify",
+      "value": "Neupozorňovat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputStateContainers.Notify",
+      "value": "Upozornit"
     },
     {
       "_": "types.LangPackString",
@@ -9852,6 +10258,26 @@
       "_": "types.LangPackString",
       "key": "Chat.InputStateContainers.RemoveFromNews",
       "value": "Odebrat z novinek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputStateContainers.RemovedFromChatsConfirmation",
+      "value": "%1$@ odebrán/a z konverzací."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputStateContainers.RemovedFromNewsConfirmation",
+      "value": "%1$@ odebrán/a z novinek."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputView.CompactingConversation",
+      "value": "Zhušťování konverzace…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputView.MessageAIAssistant",
+      "value": "Zpráva pro AI asistenta"
     },
     {
       "_": "types.LangPackString",
@@ -10387,8 +10813,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.MessageMenuItems.NotSent",
+      "value": " · Neodesláno"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.MessageMenuItems.SendMoney",
       "value": "Poslat peníze"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.MessageMenuItems.Sending",
+      "value": " · Odesílání…"
     },
     {
       "_": "types.LangPackString",
@@ -10826,6 +11262,14 @@
       "_": "types.LangPackString",
       "key": "Chat.Right.Context.ScheduledMessages",
       "value": "Plánované zprávy"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d sdílení",
+      "key": "Chat.RowItem.SharesCount",
+      "many_value": "%1$d sdílení",
+      "one_value": "%1$d sdílení",
+      "other_value": "%1$d sdílení"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -12130,8 +12574,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.ServiceItem.Bought",
+      "value": "Koupeno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ServiceItem.BoughtItem",
+      "value": "Koupil/a jste tuto položku za **%1$@**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ServiceItem.BoughtViaProvider",
+      "value": "Koupil/a jste %1$@ přes %2$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.ServiceItem.EncryptedComment",
       "value": "Šifrovaný komentář"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ServiceItem.GiftUnavailable",
+      "value": "Dárek není dostupný"
     },
     {
       "_": "types.LangPackString",
@@ -12152,6 +12616,31 @@
       "_": "types.LangPackString",
       "key": "Chat.ServiceItem.GramTransferYou",
       "value": "Poslal/a jste %1$@ %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ServiceItem.OfferAccepted",
+      "value": "Vaše nabídka **%1$@** za\n**%2$@** byla přijata"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ServiceItem.Offered",
+      "value": "Bylo vám nabídnuto\n"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ServiceItem.OfferedAmount",
+      "value": "%1$@ za\n"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ServiceItem.OnChainGiftOffer",
+      "value": "Nabídka na dárek v blockchainu · %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ServiceItem.OnChainOffer",
+      "value": "Nabídka v blockchainu: **%1$@** za **%2$@**."
     },
     {
       "_": "types.LangPackString",
@@ -12207,6 +12696,11 @@
       "_": "types.LangPackString",
       "key": "Chat.ServiceItem.WalletUnavailable",
       "value": "Peněženka není momentálně k dispozici."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.ServiceItem.Withdraw",
+      "value": "Vybrat"
     },
     {
       "_": "types.LangPackString",
@@ -12958,8 +13452,93 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatCleanupActions.AList",
+      "value": "seznam"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.AnswerTimedOut",
+      "value": "Telegram neodpověděl včas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.ChangeFailed",
+      "value": "Telegram to nezměnil."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.ChangeTopics",
+      "value": "Změnit vlákna?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.ChangeTopicsLayout",
+      "value": "Agent chce zobrazit vlákna v „%1$@“ jako %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.ChatUnavailable",
+      "value": "Tato konverzace není dostupná."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.DisableTopics",
+      "value": "Agent chce v „%1$@“ vypnout vlákna. Všechna vlákna se pro všechny sloučí do jedné konverzace."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.EnableTopics",
+      "value": "Agent chce v „%1$@“ zapnout vlákna zobrazená jako %2$@. Zprávy se pro všechny seskupí do vláken."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.InactiveChatsNote",
+      "value": "Telegram zobrazuje neaktivní konverzace jen tehdy, když dosáhnete limitu skupin a kanálů, ke kterým se můžete připojit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.ListLoadFailed",
+      "value": "Seznam se nenačetl. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.OldestActivityNote",
+      "value": "Nejstarší aktivita první. leave_chat jednu opustí; Telegram navrhuje tyto opustit, když dosáhnete limitu konverzací, ke kterým se můžete připojit."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatCleanupActions.Save",
       "value": "Uložit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.SeeInactiveChats",
+      "value": "zobrazit skupiny a kanály, které jste dlouho nepoužil/a"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.Tabs",
+      "value": "karty"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.TopicsUnavailable",
+      "value": "„%1$@“ nemůže používat vlákna; mohou je mít jen skupiny, které vlastníte nebo smíte upravovat a které mají víc než pár členů."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.TurnOff",
+      "value": "Vypnout"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.TurnOffTopics",
+      "value": "Vypnout vlákna?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatCleanupActions.TurnOnTopics",
+      "value": "Zapnout vlákna?"
     },
     {
       "_": "types.LangPackString",
@@ -13218,6 +13797,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.ExportChatTitle",
+      "value": "Exportovat konverzaci?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.ExportHistory",
+      "value": "Agent chce exportovat historii „%1$@“ jako stránku HTML %2$@ do vaší složky Stažené soubory. Telegram zobrazí průběh a výsledek otevře ve Finderu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.ExportStartedNote",
+      "value": "Export probíhá v Telegramu s ukazatelem průběhu a po dokončení se otevře ve Finderu; pro text, který agent dokáže přečíst, použijte export_chat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.ExportUnavailable",
+      "value": "Export do HTML zde není dostupný."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.WithMedia",
+      "value": "s fotkami, videi, hlasovými zprávami a soubory do %1$d MB každý"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.WithoutMedia",
+      "value": "bez médií"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatFocusActions.NoMessagesAroundDate",
+      "value": "%1$@ nemá kolem tohoto data žádné zprávy."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatGift.Info.FromGiveAway",
       "value": "Vyhrál/a jste cenu v soutěži, kterou zorganizoval/a **%1$@**.\n\nVaše cena je předplatné **Telegram Premium** na %2$@ měsíce."
     },
@@ -13323,6 +13937,89 @@
       "_": "types.LangPackString",
       "key": "ChatHistory.DiceWonYou",
       "value": "Vyhrál/a jste 💎%1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.AdminRequired",
+      "value": "Pro import do „%1$@“ musíte být jeho správcem."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.AnswerTimedOut",
+      "value": "Telegram neodpověděl včas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.Blocked",
+      "value": "Zablokoval/a jste uživatele %1$@, nebo on/a vás."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ChatUnavailable",
+      "value": "Tato konverzace není dostupná."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportDenied",
+      "value": "Telegram import nepovolil."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportFailed",
+      "value": "Telegram konverzaci neimportoval."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportRateLimit",
+      "value": "Příliš mnoho importů v krátké době; zkuste to později."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportTimedOut",
+      "value": "Časový limit importu vypršel."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportUnavailable",
+      "value": "Telegram nemůže importovat do „%1$@“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.MutualContactsRequired",
+      "value": "Do konverzace s osobou můžete importovat, jen pokud jste vzájemné kontakty."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.StageExportFailed",
+      "value": "export se nepodařilo připravit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.UnrecognizedExport",
+      "value": "Telegram to nerozpoznal jako export konverzace; exportujte konverzaci z WhatsAppu, Line nebo KakaoTalku jako text"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImportActions.ExportedChat",
+      "value": "exportovanou konverzaci"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImportActions.ImportAction",
+      "value": "Importovat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImportActions.ImportChatTitle",
+      "value": "Importovat konverzaci?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Agent chce importovat %1$@ (asi %2$d řádky, bez médií) do „%3$@“. Importované zprávy uvidí všichni v konverzaci.",
+      "key": "ChatImportActions.ImportHistory",
+      "many_value": "Agent chce importovat %1$@ (asi %2$d řádků, bez médií) do „%3$@“. Importované zprávy uvidí všichni v konverzaci.",
+      "one_value": "Agent chce importovat %1$@ (asi %2$d řádek, bez médií) do „%3$@“. Importované zprávy uvidí všichni v konverzaci.",
+      "other_value": "Agent chce importovat %1$@ (asi %2$d řádků, bez médií) do „%3$@“. Importované zprávy uvidí všichni v konverzaci."
     },
     {
       "_": "types.LangPackString",
@@ -13461,6 +14158,11 @@
       "_": "types.LangPackString",
       "key": "ChatList.Add.TopSeparator",
       "value": "TYPY KONVERZACÍ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatList.AgentsFolder.Agents",
+      "value": "Agenti"
     },
     {
       "_": "types.LangPackString",
@@ -14821,6 +15523,11 @@
       "_": "types.LangPackString",
       "key": "ChatListApps.RecentUsed.Header",
       "value": "NEDÁVNO POUŽITÉ APLIKACE"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatListUI.HooksInstall.DictatorCrashReport",
+      "value": "Hlášení o selhání z Dictatoru %1$@ (%2$@, harness)"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -61603,5 +62310,5 @@
       "value": "Zobrazit záměny"
     }
   ],
-  "version": 3036989
+  "version": 3036996
 }

@@ -25153,6 +25153,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.Downloading",
+      "value": "Stahování %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.GroupCall",
+      "value": "Skupinový hovor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.GroupCallFallback",
+      "value": "skupinový hovor"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.Install",
       "value": "Instalovat"
     },
@@ -25168,13 +25183,98 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.LocationAwaitingPermission",
+      "value": "macOS žádá uživatele, aby Telegramu povolil přístup k poloze; zkuste to znovu, až uživatel odpoví"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.LocationDenied",
+      "value": "Telegram nemá povolený přístup k poloze tohoto Macu; uživatel ho může povolit v Nastavení systému → Soukromí a zabezpečení → Polohové služby"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.LocationDisabled",
+      "value": "Polohové služby jsou na tomto Macu vypnuté"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.LocationNeedsWifi",
+      "value": "tento Mac potřebuje k určení polohy zapnutou Wi-Fi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.MiniApp",
+      "value": "Miniaplikace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.MiniAppBot",
+      "value": "Miniaplikace · @%1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.Open",
+      "value": "Otevřít"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.Preparing",
       "value": "Příprava…"
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.Profile",
+      "value": "Profil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.ScriptThrew",
+      "value": "Skript vyvolal výjimku: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.SecretChat",
+      "value": "Tato tajná konverzace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.SwitchingAccounts",
+      "value": "Telegram přepíná účty; zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.TelegramWindow",
+      "value": "Okno Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.WebPage",
+      "value": "Webová stránka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.WidgetInvalidJSON",
+      "value": "Widget vrátil něco, co není JSON."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.WidgetNotLoaded",
+      "value": "Tento widget není načtený. Ověřte konverzaci a message_id pomocí widgets_list; open_chat widget obnoví, když je jeho konverzace otevřená poblíž."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.WidgetStopped",
+      "value": "Widget přestal běžet (posunut mimo obrazovku nebo vyčerpal čas CPU). Zavolejte widgets_list a zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.Window",
       "value": "Okno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.You",
+      "value": "Vy"
     },
     {
       "_": "types.LangPackString",
@@ -25188,8 +25288,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.Scripting.NoUnreadChats",
+      "value": "Žádné nepřečtené konverzace."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.Status.Default",
       "value": "Výchozí"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.ExtraHigh",
+      "value": "Velmi vysoké"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.High",
+      "value": "Vysoké"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.HighDescription",
+      "value": "Přemýšlí déle, pro náročné úlohy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Low",
+      "value": "Nízké"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.LowDescription",
+      "value": "Rychlé odpovědi, krátké přemýšlení"
     },
     {
       "_": "types.LangPackString",
@@ -25203,8 +25333,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.Status.MediumDescription",
+      "value": "Před odpovědí přemýšlí"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Minimal",
+      "value": "Minimální"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.None",
+      "value": "Žádné"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.UpdateAvailable",
+      "value": " · k dispozici aktualizace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.UpdateFailed",
+      "value": " · aktualizace selhala"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.UpdateReady",
+      "value": " · aktualizace připravena k instalaci"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Updating",
+      "value": " · aktualizuji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalWebWidget.Fallback",
+      "value": "Tento 3D widget vyžaduje novější Telegram pro macOS."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalWebWidget.Refusal",
+      "value": "3D widgety fungují jen zde na vašem Macu a nelze je odeslat."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Localization.Preview.Error.Generic",
       "value": "Litujeme, tento překlad neexistuje."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Location.ModalController.Location",
+      "value": "Poloha"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Location.ModalController.SearchPlaces",
+      "value": "Hledat místa"
     },
     {
       "_": "types.LangPackString",
@@ -25283,8 +25468,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Lockdown.ChatConfirmation.NonContactInfo",
+      "value": "%1$@ není ve vašich kontaktech."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Lockdown.ChatConfirmation.OpenChat",
       "value": "Otevřít konverzaci"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.ChatConfirmation.OpenNonContactChatTitle",
+      "value": "Otevřít konverzaci mimo kontakty?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.ChatConfirmation.ThisPerson",
+      "value": "Tato osoba"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.Confirmation.SlideToConfirm",
+      "value": "Posunutím potvrďte"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.Confirmation.SliderAccessibilityHelp",
+      "value": "Jezdec posuňte šipkami a poté potvrďte klávesou Return."
     },
     {
       "_": "types.LangPackString",
@@ -25293,8 +25503,108 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Lockdown.FileActions.DownloadRiskyFileInfo",
+      "value": "%1$@ může obsahovat kód nebo jiný nebezpečný obsah. Telegram soubor připraví v dočasné složce."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.FileActions.DownloadRiskyFileTitle",
+      "value": "Stáhnout rizikový soubor?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Lockdown.SettingsController.Cancel",
       "value": "Zrušit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ConfirmNonContactChats",
+      "value": "Potvrzovat konverzace mimo kontakty"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ConfirmNonContactChatsInfo",
+      "value": "Při zapnutém režimu blokování se ptát před otevřením soukromé konverzace s někým mimo vaše kontakty."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsManual",
+      "value": "Tato omezení platila už před režimem blokování. Kdo vám může volat, zvát vás do skupin a psát vám, změníte v Soukromí a zabezpečení."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsOption",
+      "value": "Povolit také hovory, pozvánky do skupin a zprávy jen od mých kontaktů"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsText",
+      "value": "Volat vám a přidávat vás do skupin mohou jen vaše kontakty a nové konverzace od ostatních vyžadují Premium. Vypnutím se obnoví předchozí nastavení."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.ContactsTitle",
+      "value": "Hovory a zprávy od kontaktů"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.DisableInfo",
+      "value": "Média, odkazy, soubory a AI agent se vrátí k běžnému nastavení. Změněná nastavení soukromí zůstanou beze změny. Vzácné formáty obrázků se vrátí při příštím otevření Telegramu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.DisableOk",
+      "value": "Vypnout"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.DisableTitle",
+      "value": "Vypnout režim blokování?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.EnableInfo",
+      "value": "Zprávy a média: Automaticky se mohou stahovat jen fotky od kontaktů a fotky, které jste poslal/a. Otevření konverzací s lidmi mimo vaše kontakty ve výchozím nastavení vyžaduje potvrzení.\n\nOdkazy a web: žádné náhledy odkazů ani načítání Instant View z příchozích zpráv, widgety zůstanou skryté, dokud je nepotvrdíte, a webové stránky, miniaplikace a Instant View běží v režimu blokování WebKitu. Miniaplikace se ptají pokaždé a platební stránky jsou zablokované.\n\nSoubory: Rizikové soubory vyžadují potvrzení před stažením i před otevřením. Telegram soubory připravuje v dočasné složce. Spustitelné a maskované soubory lze pouze zobrazit ve Finderu. Obrázky jsou omezeny na JPEG, PNG, WebP, HEIC a GIF.\n\nHovory a soukromí: volitelné, viz níže.\n\nAI agent: může jen číst, na každou akci se vás nejdřív zeptá, nespustí ho nic, co od vás nevidí, jeho počítač přejde do režimu offline a odpovídá jen prostým textem."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.EnableOk",
+      "value": "Zapnout režim blokování"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.EnableTitle",
+      "value": "Zapnout režim blokování?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.FilesText",
+      "value": "U rizikových souborů se aplikace zeptá před stažením i před otevřením. Aplikace a maskované soubory se zobrazí jen ve Finderu a otevřou se jen obrázky JPEG, PNG, WebP, HEIC a GIF."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.FilesTitle",
+      "value": "Opatrně se soubory"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.Footer",
+      "value": "Režim blokování je extrémní volitelná ochrana pro lidi, kteří by mohli být osobně cílem sofistikovaných digitálních útoků. Telegram se zeptá před otevřením odkazů, miniaplikací a dalšího rizikového obsahu a omezí automatické stahování médií."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.IntroFooter",
+      "value": "Projeví se okamžitě. Vzácné formáty obrázků zůstanou po vypnutí blokovány až do dalšího spuštění Telegramu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.IntroText",
+      "value": "Extrémní volitelná ochrana pro lidi, kteří by mohli být osobně cílem sofistikovaných digitálních útoků."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lockdown.SettingsController.IntroTitle",
+      "value": "Režim blokování"
     },
     {
       "_": "types.LangPackString",
@@ -57648,5 +57958,5 @@
       "value": "Zobrazit záměny"
     }
   ],
-  "version": 3034454
+  "version": 3036900
 }

@@ -18921,6 +18921,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EditImage.CanvasController.WeatherStickerLimit",
+      "value": "Do příběhu můžete přidat jednu samolepku počasí."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EditImage.CanvasControls.ClearAll",
       "value": "Vyčistit vše"
     },
@@ -19003,6 +19008,16 @@
       "_": "types.LangPackString",
       "key": "EditImage.CutoutController.RemoveOutline",
       "value": "Odebrat obrys"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditImage.ModalController.EditsChanged",
+      "value": "Během ukládání obrázku se vaše úpravy změnily. Zkuste to znovu a uložte nejnovější verzi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditImage.ModalController.SaveFailed",
+      "value": "Upravený obrázek se nepodařilo uložit. Vaše úpravy zůstaly zachovány. Zkuste to znovu."
     },
     {
       "_": "types.LangPackString",
@@ -19685,8 +19700,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EncryptedExport.BrowserInstructions",
+      "value": "Zadejte heslo v prohlížeči. Pokud export přesunete, ponechte „%1$@“ a složku „%2$@“ pohromadě."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.Cancelled",
+      "value": "Export byl zrušen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EncryptedExport.CloseAnyway",
       "value": "Přesto zavřít"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.CopyPassword",
+      "value": "Kopírovat heslo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.CreationFailed",
+      "value": "Šifrovaný export se nepodařilo vytvořit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.DiskFull",
+      "value": "Disk je plný, šifrovaný export proto nelze uložit."
     },
     {
       "_": "types.LangPackString",
@@ -19695,13 +19735,118 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EncryptedExport.EncryptExport",
+      "value": "Šifrovat export"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.EncryptedDescription",
+      "value": "Export se otevře ve webovém prohlížeči, jako je Safari nebo Chrome, a vyžádá si heslo. Skryté jsou i názvy konverzací a souborů. Telegram heslo zobrazí po spuštění exportu. Pro každý export je jiné a nelze ho obnovit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.Encrypting",
+      "value": "Šifrování… %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.ExportPassword",
+      "value": "Heslo exportu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.ExportReady",
+      "value": "Export připraven"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.FolderPermissionDenied",
+      "value": "Telegram nemůže ukládat soubory do vybrané složky. Vyberte jinou složku a zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.FolderUnavailable",
+      "value": "Vybraná složka již není dostupná. Vyberte jinou složku a zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.InsufficientSpace",
+      "value": "Pro uložení šifrovaného exportu není dost volného místa. Je potřeba asi %1$@, ale k dispozici je jen %2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.LowDiskSpace",
+      "value": "Na disku dochází volné místo, a proto Telegram export zastavil, aby váš Mac dál fungoval. Uvolněte nějaké místo a zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EncryptedExport.OpenInBrowser",
       "value": "Otevřít v prohlížeči"
     },
     {
       "_": "types.LangPackString",
+      "key": "EncryptedExport.PasswordCopiedAdvice",
+      "value": "Heslo zkopírováno. Uložte si ho na bezpečné místo. Telegram ho nedokáže obnovit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.PasswordCopiedToClipboard",
+      "value": "Heslo zkopírováno do schránky."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.PasswordCreationFailed",
+      "value": "Heslo pro export se nepodařilo vytvořit. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.PasswordForThisExport",
+      "value": "HESLO PRO TENTO EXPORT"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.PreparationDiskFull",
+      "value": "Disk vašeho Macu je plný, export proto nelze připravit. Uvolněte nějaké místo a zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.PrivateFolderFailed",
+      "value": "Soukromou složku pro export se nepodařilo připravit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.ReadFailed",
+      "value": "Exportované soubory se nepodařilo načíst k zašifrování. Zkuste export zopakovat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.RegularDescription",
+      "value": "Export se uloží jako běžná složka, kterou může otevřít kdokoli s přístupem k tomuto Macu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.SavePasswordAdvice",
+      "value": "Uložte si ho hned na bezpečné místo: Telegram ho neuchovává a nelze ho obnovit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.SavePasswordReminder",
+      "value": "Uložte si toto heslo. Budete ho potřebovat k otevření exportu a Telegram ho nedokáže obnovit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.SaveThePassword",
+      "value": "Uložit heslo?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EncryptedExport.ShowInFinder",
       "value": "Zobrazit ve Finderu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.UncopiedPasswordWarning",
+      "value": "Nezkopíroval/a jste heslo. Bez něj nikdo tento export neotevře a Telegram heslo znovu nezobrazí."
     },
     {
       "_": "types.LangPackString",
@@ -20415,6 +20560,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.ReadPaymentReceipt",
+      "value": "přečíst účet za platbu v “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.ReceiptNotFound",
+      "value": "Zpráva %1$d v %2$@ nemá účet. Použijte zprávu, která uvádí, že platba proběhla."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.Sticker",
+      "value": "samolepka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.TrendingSetsLoadFailed",
+      "value": "Populární sady se nenačetly. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.ViewTrendingSets",
+      "value": "zobrazit populární sady typu %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceiptActions.InstallSetNote",
+      "value": "add_sticker_set s názvem sady ji nainstaluje."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FileSize.B",
       "value": "%@ B"
     },
@@ -20440,8 +20615,81 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.AddFolderConfirmation",
+      "value": "Agent chce přidat tuto sdílenou složku a připojit se k %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.AddFolderFailed",
+      "value": "Telegram odmítl složku přidat (možná je dosažen limit složek)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.AddFolderTimedOut",
+      "value": "vypršel čas na přidání složky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.AddFolderTitle",
+      "value": "Přidat složku “%1$@”?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FolderLinkAndStickers.Actions.Change",
       "value": "Změnit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.ChangeConfirmation",
+      "value": "Agent chce %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.ChangeGroupStickersTitle",
+      "value": "Změnit samolepky skupiny?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.ChangeStickerSetFailed",
+      "value": "Telegram odmítl: sadu samolepek skupiny nastavují jen správci, kteří mohou měnit informace o skupině, a malé skupiny ji mít nemohou."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.ChangeStickerSetTimedOut",
+      "value": "vypršel čas na změnu sady samolepek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.FolderLinkUnavailable",
+      "value": "Tento odkaz na složku už nefunguje nebo se nenačetl."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.RemoveGroupStickers",
+      "value": "odebrat sadu samolepek skupiny “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.SetGroupStickers",
+      "value": "nastavit %1$@ jako sadu samolepek skupiny “%2$@” pro všechny její členy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.StickerSetNotFound",
+      "value": "Sada samolepek s názvem %1$@ neexistuje."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickersActions.AlreadyJoined",
+      "value": "Už jste ve všech konverzacích této složky."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Zadejte join: true pro přidání složky a připojení ke %1$d konverzacím, ve kterých ještě nejste.",
+      "key": "FolderLinkAndStickersActions.JoinMissingChats",
+      "many_value": "Zadejte join: true pro přidání složky a připojení k %1$d konverzacím, ve kterých ještě nejste.",
+      "one_value": "Zadejte join: true pro přidání složky a připojení k %1$d konverzaci, ve které ještě nejste.",
+      "other_value": "Zadejte join: true pro přidání složky a připojení k %1$d konverzacím, ve kterých ještě nejste."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -20520,6 +20768,14 @@
       "_": "types.LangPackString",
       "key": "FolderLinks.Actions.ShareFolderTitle",
       "value": "Sdílet složku?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Už máte maximální povolený počet sdílených složek nebo odkazů (%1$d).",
+      "key": "FolderLinks.Actions.SharedFoldersLimitReached",
+      "many_value": "Už máte maximální povolený počet sdílených složek nebo odkazů (%1$d).",
+      "one_value": "Už máte maximální povolený počet sdílených složek nebo odkazů (%1$d).",
+      "other_value": "Už máte maximální povolený počet sdílených složek nebo odkazů (%1$d)."
     },
     {
       "_": "types.LangPackString",
@@ -59793,5 +60049,5 @@
       "value": "Zobrazit záměny"
     }
   ],
-  "version": 3036946
+  "version": 3036952
 }

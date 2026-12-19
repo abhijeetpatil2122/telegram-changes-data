@@ -648,8 +648,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ConfirmFirst",
+      "value": "Nejdřív potvrdit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ConfirmStepExample",
+      "value": "confirm: Pokračovat?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.Continue",
       "value": "Pokračovat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.DeleteShortcut",
+      "value": "Smazat zkratku"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.DescribeChangePlaceholder",
+      "value": "Popište změnu, např. přelož to také do angličtiny"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.DescribeShortcutPlaceholder",
+      "value": "Popište, co má dělat, např. každé ráno vypiš nepřečtené konverzace a shrň ty nejrušnější"
     },
     {
       "_": "types.LangPackString",
@@ -658,8 +683,118 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.EmojiPlaceholder",
+      "value": "Emoji, např. 📝"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.InputStepExample",
+      "value": "input: tema | O čem?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.NamePlaceholder",
+      "value": "Název, např. Shrnutí"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.NewShortcut",
+      "value": "Nová zkratka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.RewriteSteps",
+      "value": "Přepsat kroky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.RunATelegramAction",
+      "value": "Spustit akci Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.Save",
       "value": "Uložit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ScriptPlaceholder",
+      "value": "ask: Shrň {{chat}} v 5 odrážkách"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.SendToTheChat",
+      "value": "Odeslat do konverzace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ShowANote",
+      "value": "Zobrazit poznámku"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ShowInAllChats",
+      "value": "Zobrazit ve všech konverzacích"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.Steps",
+      "value": "Kroky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.StepsHelp",
+      "value": "Kroky se provádějí shora dolů, jeden na řádek. Řádek začínající # je poznámka.\n\n**Získat data** · okamžitě, bez AI\n**run:** akce {json} · akce Telegramu, např. run: unread_count\n**input:** název | otázka · zeptá se vás na hodnotu\n**set:** název = hodnota · uloží hodnotu\n\n**Použít AI**\n**write:** prompt s {{data}} · jedno rychlé volání AI nad těmito daty\n**ask:** prompt · plnohodnotný agent se všemi nástroji, nejpomalejší\n\n**Kontrola**\n**confirm:** otázka · zastaví se, pokud nesouhlasíte\n**require:** zpráva · zastaví se, když je poslední výsledek prázdný\n\n**Zobrazit nebo odeslat**\n**say:** text · poznámka v konverzaci s asistentem\n**send:** text · odešle do této konverzace, předtím se zeptá\n\nPřidejte -> name za run, write nebo ask a výsledek se uloží jako {{name}}.\nK dispozici: {{chat}}, {{chat_id}}, {{result}}, {{date}}, {{time}}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.WriteSteps",
+      "value": "Napsat kroky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.WriteWithAI",
+      "value": "Napsat pomocí AI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.WritingSteps",
+      "value": "Psaní kroků…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.ExpectedStep",
+      "value": "očekáváno `klíčové slovo: text`, např. `ask: Shrň {{chat}}`"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Fast",
+      "value": "rychlé"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.InThisChat",
+      "value": "v této konverzaci"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.InputNeedsName",
+      "value": "input vyžaduje název, např. `input: tema | O čem?`"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.InvalidParameters",
+      "value": "parametry %1$@ musí být objekt JSON, např. {\"limit\": 20}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.AddToAllChats",
+      "value": "Přidat do všech konverzací"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.CopySuffix",
+      "value": " kopie"
     },
     {
       "_": "types.LangPackString",
@@ -678,8 +813,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.InAllChats",
+      "value": "ve všech konverzacích"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.LibraryController.ListSeparator",
       "value": ", "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.NewShortcut",
+      "value": "Nová zkratka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.RemoveFromAllChats",
+      "value": "Odebrat ze všech konverzací"
     },
     {
       "_": "types.LangPackString",
@@ -693,8 +843,161 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.ShortcutsHelp",
+      "value": "Přidané zkratky se zobrazují nad polem pro psaní v každé konverzaci s asistentem a fungují v konverzaci, ke které patří. Když se asistenta zeptáte dvakrát na totéž, sám vám zkratku navrhne."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.Starters",
+      "value": "Pro začátek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.YourShortcuts",
+      "value": "Vaše zkratky"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Řádek %1$d: %2$@",
+      "key": "AIShortcut.Line",
+      "many_value": "Řádek %1$d: %2$@",
+      "one_value": "Řádek %1$d: %2$@",
+      "other_value": "Řádek %1$d: %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.MissingParameter",
+      "value": "%1$@ vyžaduje %2$@; přijímá %3$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.NoAI",
+      "value": "bez AI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.NothingToWorkWith",
+      "value": "Není s čím pracovat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.RunNeedsAction",
+      "value": "run vyžaduje název akce, např. `run: unread_count`"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.AgentDidNotAnswer",
+      "value": "Agent neodpověděl."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.InvalidParameters",
+      "value": "Parametry %1$@ nejsou platný JSON."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.ModelDidNotAnswer",
+      "value": "Model neodpověděl."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.NoChat",
+      "value": "Není konverzace, do které lze odeslat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.NothingToSend",
+      "value": "Není co odeslat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.RequiresChat",
+      "value": "Tato zkratka funguje v asistentovi konverzace: otevřete ho z konverzace nebo profilu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.SayNeedsText",
+      "value": "say vyžaduje text"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.SendNeedsText",
+      "value": "send vyžaduje text"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.SetNeedsValue",
+      "value": "set vyžaduje `název = hodnota`"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.ActionItems",
+      "value": "Úkoly"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.Again",
+      "value": "Znovu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.BriefReply",
+      "value": "write: Odpověz na tento požadavek stručně, jako v odpovědi v konverzaci, a použij jen níže uvedená data z Telegramu: \"%1$@\". Data: %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.DraftReply",
+      "value": "Návrh odpovědi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.FactCheck",
+      "value": "Ověření faktů"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.LinksAndFiles",
+      "value": "Odkazy a soubory"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.Summary",
+      "value": "Shrnutí"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.Suggester.Translate",
       "value": "Přeložit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.WhatDidIMiss",
+      "value": "Co jsem zmeškal/a"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.UndefinedVariable",
+      "value": "{{%1$@}} není před tímto řádkem definováno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.UnknownAction",
+      "value": "akce Telegramu %1$@ neexistuje"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.UnknownParameter",
+      "value": "%1$@ nemá parametr %2$@; přijímá %3$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.UnknownStep",
+      "value": "neznámý krok `%1$@`; použijte jeden z: %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.WriteNeedsPrompt",
+      "value": "write vyžaduje prompt s daty, např. `write: Shrň {{messages}}`"
     },
     {
       "_": "types.LangPackString",
@@ -779,8 +1082,237 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ActionFailed",
+      "value": "Akce „%1$@“ se neprovedla."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Collapsed",
+      "value": "sbaleno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ControlDisabled",
+      "value": "Prvek %1$@ je momentálně neaktivní."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ControlNotPressable",
+      "value": "Prvek %1$@ nelze stisknout; použijte set_value, scroll nebo vlastní akci."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ControlNotScrollable",
+      "value": "Prvek %1$@ nelze posouvat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.DedicatedActionRequired",
+      "value": "použijte vyhrazenou akci"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Disabled",
+      "value": "neaktivní"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ElementChanged",
+      "value": "Prvek %1$@ se od snímku změnil. Pořiďte nový ui_snapshot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ElementNoLongerVisible",
+      "value": "Prvek %1$@ už není na obrazovce. Pořiďte nový ui_snapshot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.EmptyList",
+      "value": "prázdný seznam"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Expanded",
+      "value": "rozbaleno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Focused",
+      "value": "má fokus"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.InvalidElementId",
+      "value": "„%1$@“ není id prvku; použijte id jako s3e12 z posledního ui_snapshot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.InvalidScrollDirection",
+      "value": "Směr musí být up, down, top nebo bottom."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.InvalidSliderValue",
+      "value": "Posuvník přijímá číslo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.InvalidSwitchValue",
+      "value": "Přepínač přijímá on nebo off."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.NothingToScroll",
+      "value": "Není co posouvat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Off",
+      "value": "vypnuto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.On",
+      "value": "zapnuto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.OutdatedSnapshot",
+      "value": "%1$@ pochází ze staršího ui_snapshot a obrazovka se mohla změnit. Pořiďte nový ui_snapshot a použijte jeho id."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.PasswordField",
+      "value": "pole hesla"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Performed",
+      "value": "provedeno: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.PressFailed",
+      "value": "Prvek %1$@ na stisknutí nereagoval."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ProtectedScreen",
+      "value": "chráněná obrazovka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ProtectedScreenNotice",
+      "value": "Chráněná obrazovka: agent ji nemůže číst ani ovládat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.QuotedLabel",
+      "value": "„%1$@“"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AXAgent.Engine.Selected",
       "value": "vybráno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.SwitchFailed",
+      "value": "Přepínač nereagoval."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.TextNotEditable",
+      "value": "Tento text nelze upravit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.TurnedOff",
+      "value": "vypnuto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.TurnedOn",
+      "value": "zapnuto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.UnknownAction",
+      "value": "Prvek %1$@ nemá akci „%2$@“. Jeho akce: %3$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.UnlabeledControl",
+      "value": "neoznačený ovládací prvek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ValueRequired",
+      "value": "set_value vyžaduje hodnotu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ValueUnsupported",
+      "value": "Prvek %1$@ nepřijímá hodnotu."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "seznam se %1$d řádky, viditelné: %2$d, posuňte pro další",
+      "key": "AXAgent.Engine.VisibleRows",
+      "many_value": "seznam s %1$d řádky, viditelné: %2$d, posuňte pro další",
+      "one_value": "seznam s %1$d řádkem, viditelné: %2$d, posuňte pro další",
+      "other_value": "seznam s %1$d řádky, viditelné: %2$d, posuňte pro další"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "To jsou %1$d akce na obrazovce za %2$d min, což je maximum. Dokončete to vyhrazenými akcemi nebo se zeptejte uživatele.",
+      "key": "AXAgent.RateLimiter.ActionLimitReached",
+      "many_value": "To je %1$d akce na obrazovce za %2$d min, což je maximum. Dokončete to vyhrazenými akcemi nebo se zeptejte uživatele.",
+      "one_value": "To je %1$d akce na obrazovce za %2$d min, což je maximum. Dokončete to vyhrazenými akcemi nebo se zeptejte uživatele.",
+      "other_value": "To je %1$d akcí na obrazovce za %2$d min, což je maximum. Dokončete to vyhrazenými akcemi nebo se zeptejte uživatele."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Několik akcí na obrazovce za sebou selhalo, proto jsou akce ui_* pozastaveny na %1$d s. Pořiďte ui_snapshot a zkontrolujte, co je na obrazovce, nebo použijte vyhrazenou akci.",
+      "key": "AXAgent.RateLimiter.ActionsPaused",
+      "many_value": "Několik akcí na obrazovce za sebou selhalo, proto jsou akce ui_* pozastaveny na %1$d s. Pořiďte ui_snapshot a zkontrolujte, co je na obrazovce, nebo použijte vyhrazenou akci.",
+      "one_value": "Několik akcí na obrazovce za sebou selhalo, proto jsou akce ui_* pozastaveny na %1$d s. Pořiďte ui_snapshot a zkontrolujte, co je na obrazovce, nebo použijte vyhrazenou akci.",
+      "other_value": "Několik akcí na obrazovce za sebou selhalo, proto jsou akce ui_* pozastaveny na %1$d s. Pořiďte ui_snapshot a zkontrolujte, co je na obrazovce, nebo použijte vyhrazenou akci."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.AssistantProtected",
+      "value": "Je to součást samotného AI asistenta, kterou agent nemůže ovládat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.ConfirmationProtected",
+      "value": "Je to uvnitř potvrzovacího dialogu, na který odpovídá jen uživatel."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.PasswordFieldProtected",
+      "value": "Je to pole hesla, které agent nikdy nečte ani nevyplňuje."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.PrivacyChangeProtected",
+      "value": "Zpřístupnění nastavení soukromí všem („%1$@“) je na uživateli; použijte privacy_settings, které se zeptá."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.ScreenProtected",
+      "value": "Je na chráněné obrazovce (%1$@): platby, hvězdy, peněženka, kód zámku, hesla, přihlášení, relace a exporty zůstávají na uživateli a jeho vyhrazených akcích."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.SensitiveAction",
+      "value": "Akce „%1$@“ vypadá jako platba nebo akce s účtem („%2$@“); použijte vyhrazenou akci, která se zeptá uživatele."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.SensitiveControl",
+      "value": "„%1$@“ vypadá jako ovládací prvek platby nebo účtu („%2$@“); použijte vyhrazenou akci, která se zeptá uživatele."
     },
     {
       "_": "types.LangPackString",
@@ -934,8 +1466,83 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Account.Actions.And",
+      "value": " a "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.Bio",
+      "value": "O mně: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.BioRejected",
+      "value": "Telegram text O mně odmítl; může být příliš dlouhý"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.Birthday",
+      "value": "Narozeniny: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.BirthdayRejected",
+      "value": "Telegram datum narozenin odmítl"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.BirthdayRemovalRejected",
+      "value": "Telegram odmítl odstranit narozeniny"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.BirthdayRemoved",
+      "value": "odstraněno"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Account.Actions.Change",
       "value": "Změnit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.ChangeNotifications",
+      "value": "Změnit oznámení?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.ChangePhoto",
+      "value": "Změnit fotku?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.ChangePrivacy",
+      "value": "Změnit soukromí?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.ChangePrivacyAudience",
+      "value": "Agent chce změnit, kdo může %1$@, na %2$@. Lidé, které jste přidali jako výjimky, zůstanou beze změny."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.ChangeProfile",
+      "value": "Agent chce změnit váš profil:\n\n%1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.ContactAlerts",
+      "value": "%1$@ upozornění, když se připojí kontakty"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.EditProfile",
+      "value": "Upravit profil?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.FirstName",
+      "value": "Jméno: %1$@"
     },
     {
       "_": "types.LangPackString",
@@ -944,13 +1551,133 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Account.Actions.LastName",
+      "value": "Příjmení: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.NotificationChanges",
+      "value": "Agent chce %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.Notifications",
+      "value": "%1$@ oznámení pro %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.NotificationsLoadFailed",
+      "value": "Nastavení oznámení se nenačetlo. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.PhotoRejected",
+      "value": "Telegram fotku odmítl; u skupiny nebo kanálu potřebujete právo měnit informace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.Previews",
+      "value": "%1$@ náhledy zpráv pro %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.PrivacySaveFailed",
+      "value": "Telegram neuložil nastavení soukromí."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.PrivacySettingsLoadFailed",
+      "value": "Nastavení soukromí se nenačetlo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.PrivacySettingsLoadRetry",
+      "value": "Nastavení soukromí se nenačetlo. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.ProfileLoadFailed",
+      "value": "Profil se nenačetl. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Account.Actions.Save",
       "value": "Uložit"
     },
     {
       "_": "types.LangPackString",
+      "key": "Account.Actions.SeeDevices",
+      "value": "zobrazit zařízení přihlášená k vašemu účtu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SeeNotifications",
+      "value": "zobrazit vaše nastavení oznámení"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SeePrivacy",
+      "value": "zobrazit vaše nastavení soukromí"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SeeProfile",
+      "value": "zobrazit váš profil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SeeStarsBalance",
+      "value": "zobrazit váš zůstatek hvězd"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SeeStarsTransactions",
+      "value": "zobrazit vaše transakce hvězd"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SessionsLoadFailed",
+      "value": "Relace se nenačetly. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.SetPhoto",
+      "value": "Agent chce nastavit %1$@ jako fotku pro %2$@."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Account.Actions.Show",
       "value": "zobrazit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.StarsBalanceLoadFailed",
+      "value": "Zůstatek hvězd se nenačetl. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.StarsHistoryLoadFailed",
+      "value": "Historie hvězd se nenačetla. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.TurnOff",
+      "value": "vypnout"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.TurnOn",
+      "value": "zapnout"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.UnknownPrivacySetting",
+      "value": "Neznámé nastavení soukromí."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.YourContacts",
+      "value": "vaše kontakty"
     },
     {
       "_": "types.LangPackString",
@@ -986,6 +1713,11 @@
       "_": "types.LangPackString",
       "key": "Account.ViewController.Money",
       "value": "Money"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.ViewController.On",
+      "value": "Zapnuto"
     },
     {
       "_": "types.LangPackString",
@@ -1214,6 +1946,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccountViewController.Dictator",
+      "value": "Dictator"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccountViewController.Title",
       "value": "Nastavení"
     },
@@ -1234,8 +1971,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Admin.Actions.AdminRightsRequired",
+      "value": "Jen pro správce superskupin a kanálů."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Admin.Actions.Change",
       "value": "Změnit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.ChangeSettings",
+      "value": "Změnit nastavení konverzace?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.HistoryHidden",
+      "value": "Noví členové nevidí dřívější zprávy."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.HistoryVisibilityChangeFailed",
+      "value": "Telegram nezměnil, kdo vidí dřívější zprávy."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.HistoryVisible",
+      "value": "Noví členové vidí dřívější zprávy."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.PostSignaturesChangeFailed",
+      "value": "Telegram nezměnil podpisy příspěvků."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.PostsSigned",
+      "value": "Příspěvky jsou podepsány jménem správce."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.PostsUnsigned",
+      "value": "Příspěvky nejsou podepsány."
     },
     {
       "_": "types.LangPackString",
@@ -63506,5 +64283,5 @@
       "value": "Zobrazit záměny"
     }
   ],
-  "version": 3037074
+  "version": 3037099
 }

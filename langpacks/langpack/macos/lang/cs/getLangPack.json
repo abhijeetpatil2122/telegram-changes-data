@@ -1239,6 +1239,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Admin.Actions.RecentActionsLoadFailed",
+      "value": "Nedávné akce „%1$@“ se nepodařilo načíst. Vidí je jen správci a základní skupiny žádné nemají."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.SettingsChanges",
+      "value": "Agent chce změnit „%1$@“:\n"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Admins.AddAdmin",
       "value": "Přidat správce"
     },
@@ -1319,8 +1329,88 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Affiliate.Actions.ChatUnavailable",
+      "value": "Tato konverzace není dostupná."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.Join",
+      "value": "Připojit se"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.JoinConfirmation",
+      "value": "Agent chce připojit %1$@ k partnerskému programu %2$@ a získat referenční odkaz."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.JoinProgram",
+      "value": "Připojit se k partnerskému programu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.JoinedProgramsNote",
+      "value": "Sdílejte odkaz a vydělávejte; akce leave s botem nebo odkazem to ukončí."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Affiliate.Actions.Leave",
       "value": "Opustit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.LeaveConfirmation",
+      "value": "Agent chce odebrat %1$@ z partnerského programu %2$@. Jeho odkaz přestane vydělávat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.LeaveProgram",
+      "value": "Opustit partnerský program?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.LinkMissing",
+      "value": "Telegram nevrátil odkaz."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.NoProgramsNote",
+      "value": "Žádné připojené programy; akce suggested vypíše boty, kteří platí za sdílení."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.ProgramUnavailable",
+      "value": "%1$@ nemá partnerský program, ke kterému se můžete připojit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.ProgramsLoadFailed",
+      "value": "Partnerské programy se nenačetly. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.RemovalPending",
+      "value": "Telegram to zatím neodebral; za chvíli to zkontrolujte znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.RequestTimedOut",
+      "value": "Telegram neodpověděl včas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.SeeJoined",
+      "value": "zobrazit partnerské programy botů, ke kterým se %1$@ připojil/a"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.SeeSuggested",
+      "value": "zobrazit partnerské programy botů, ke kterým se %1$@ může připojit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.SuggestedProgramsNote",
+      "value": "Připojte se akcí join s botem; Telegram vám dá odkaz, který vyplácí podíl z toho, co lidé, které přivedete, utratí v daném botovi."
     },
     {
       "_": "types.LangPackString",
@@ -1822,13 +1912,118 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.PickerController.ActiveProviderChanged",
+      "value": "Aktivní poskytovatel se změnil. Otevřete tato nastavení znovu z profilu agenta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ChooseModel",
+      "value": "Vybrat model"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.PickerController.Expert",
       "value": "Expert"
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.PickerController.Fast",
+      "value": "Rychlý"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadFailed",
+      "value": "Modely se nepodařilo načíst."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadMoreFailed",
+      "value": "Další modely se nepodařilo načíst."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadMoreModels",
+      "value": "Načíst další modely"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadingModels",
+      "value": "Načítání modelů…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.PickerController.Medium",
       "value": "Střední"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ModelUnavailable",
+      "value": "Tento model již není dostupný. Vyberte jiný model."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Models",
+      "value": "MODELY"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.NoModels",
+      "value": "Žádné dostupné modely."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.NoSearchResults",
+      "value": "Hledání neodpovídají žádné modely."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ProviderNoResponse",
+      "value": "Poskytovatel neodpověděl. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ProviderUnavailable",
+      "value": "Tento poskytovatel již není dostupný. Vyberte jiného poskytovatele v profilu agenta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Reasoning",
+      "value": "Uvažování"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReasoningEffort",
+      "value": "Úsilí uvažování"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReasoningUnavailable",
+      "value": "Tato úroveň uvažování již není pro aktuální model dostupná."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReasoningUnsupported",
+      "value": "Aktuální model nepodporuje úrovně uvažování."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReconnectProvider",
+      "value": "Znovu připojte API klíč svého poskytovatele v profilu agenta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.SaveFailed",
+      "value": "Vaši volbu se nepodařilo uložit. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Saving",
+      "value": "Ukládání…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.SearchModels",
+      "value": "Hledat modely"
     },
     {
       "_": "types.LangPackString",
@@ -1842,13 +2037,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.AddAPIKey",
+      "value": "Přidejte svůj AI API klíč"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.ProfileRow.AddAnotherProvider",
       "value": "Přidat jiného poskytovatele"
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.DeleteProviderHint",
+      "value": "Poskytovatele smažete kliknutím pravým tlačítkem."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.LoadFailed",
+      "value": "Poskytovatele se nepodařilo načíst. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.LoadingProviders",
+      "value": "Načítání poskytovatelů…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.ProfileRow.Model",
       "value": "Model"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.ReasoningEffort",
+      "value": "Úsilí uvažování"
     },
     {
       "_": "types.LangPackString",
@@ -1862,6 +2082,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.ProviderController.APIKeyHeader",
+      "value": "API KLÍČ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.ProviderController.Connect",
       "value": "Připojit %1$@"
     },
@@ -1872,13 +2097,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ConnectFailed",
+      "value": "Nepodařilo se připojit. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.ProviderController.Connected",
       "value": "%1$@ připojen!"
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.ProviderController.Connecting",
+      "value": "Připojuji..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.EnterAPIKey",
+      "value": "Zadejte svůj API klíč."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.GetAPIKey",
+      "value": "Získejte svůj API klíč v [konzoli %1$@](%2$@)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.GetAPIKeySettings",
+      "value": "Získejte svůj API klíč nebo API token v nastavení poskytovatele AI."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.InvalidAPIKey",
+      "value": "Neplatný API klíč"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.LoadFailed",
+      "value": "Poskytovatele se nepodařilo načíst. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.LoadingProviders",
+      "value": "Načítání poskytovatelů…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.ProviderController.PasteAPIKey",
       "value": "Vložte svůj API klíč %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ProviderHeader",
+      "value": "POSKYTOVATEL"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ProviderNoResponse",
+      "value": "%1$@ neodpověděl. Zkuste to prosím znovu později."
     },
     {
       "_": "types.LangPackString",
@@ -1892,13 +2167,104 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.ProviderController.Start",
+      "value": "Začít"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.AskAgentDescription",
+      "value": "Zeptejte se místního agenta, který běží v izolovaném virtuálním počítači na tomto Macu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.AskTelegramAgent",
+      "value": "Zeptat se agenta Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.Scripting.Chat",
       "value": "Konverzace"
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.Scripting.DraftMessageDescription",
+      "value": "Otevře konverzaci s konceptem v poli pro zadání zprávy. Nic se neodešle, dokud nestisknete Odeslat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.DraftTelegramMessage",
+      "value": "Koncept zprávy v Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.LogInToTelegramFirst",
+      "value": "Nejprve se přihlaste do Telegramu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.OpenChatDescription",
+      "value": "Otevře konverzaci podle @uživatelského jména nebo ID konverzace."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.OpenTelegramChat",
+      "value": "Otevřít konverzaci v Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.Question",
+      "value": "Otázka"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.SendMessageDescription",
+      "value": "Odešle zprávu do konverzace podle @uživatelského jména nebo ID konverzace. Telegram vás před odesláním požádá o potvrzení."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.SendTelegramMessage",
+      "value": "Poslat zprávu v Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.TelegramUnreadChats",
+      "value": "Nepřečtené konverzace v Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.TelegramUnreadCount",
+      "value": "Počet nepřečtených v Telegramu"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.Scripting.Text",
       "value": "Text"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d nepřečtené",
+      "key": "Agent.Scripting.Unread",
+      "many_value": "%1$d nepřečtených",
+      "one_value": "%1$d nepřečtená",
+      "other_value": "%1$d nepřečtených"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.UnreadChatsDescription",
+      "value": "Konverzace s nepřečtenými zprávami a poslední zpráva každé z nich jako text."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d nepřečtené",
+      "key": "Agent.Scripting.UnreadCount",
+      "many_value": "%1$d nepřečtených",
+      "one_value": "%1$d nepřečtená",
+      "other_value": "%1$d nepřečtených"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.UnreadCountDescription",
+      "value": "Počet nepřečtených zpráv v Telegramu."
     },
     {
       "_": "types.LangPackString",
@@ -2105,8 +2471,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AppDelegate.LocalErasureFailed",
+      "value": "Telegram nemohl dokončit mazání místních dat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.LocalErasureFailedInfo",
+      "value": "Některé položky ve složce dat Telegramu jsou zamčené nebo chráněné proti zápisu, takže je nelze odstranit ani přesunout stranou, a Telegram se nespustí, dokud to nepůjde.\n\nVe Finderu vyberte zamčené položky ve složce níže, zvolte Soubor > Informace a vypněte Zamčeno (nebo si nastavte oprávnění Čtení a zápis), případně složku smažte. Poté klikněte na Zkusit znovu.\n\n%1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AppDelegate.Quit",
       "value": "Ukončit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.ShowFolder",
+      "value": "Zobrazit složku"
     },
     {
       "_": "types.LangPackString",
@@ -2115,13 +2496,88 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AppDelegate.WaitingForLocalErasure",
+      "value": "Čekání, až Telegram dokončí mazání místních dat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.WaitingForLocalErasureInfo",
+      "value": "Jiné okno Telegramu stále maže místní data. Telegram bude pokračovat, jakmile skončí."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AppIcon.Actions.Change",
       "value": "Změnit"
     },
     {
       "_": "types.LangPackString",
+      "key": "AppIcon.Actions.ChangeIcon",
+      "value": "Změnit ikonu aplikace?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIcon.Actions.IconConfirmation",
+      "value": "Agent chce změnit ikonu Telegramu v Docku na „%1$@“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIconActions.ChangeFailed",
+      "value": "Ikona aplikace se nezměnila."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIconActions.ChangeIconNote",
+      "value": "Pro změnu ikony v Docku předejte icon s názvem."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIconActions.IconsLoadFailed",
+      "value": "Ikony aplikace se nenačetly. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIconActions.PremiumRequired",
+      "value": "„%1$@“ vyžaduje Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AppSettings.Actions.Change",
       "value": "Změnit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettings.Actions.ChangeSettings",
+      "value": "Změnit nastavení?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettings.Actions.SeeSettings",
+      "value": "zobrazit nastavení aplikace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettings.Actions.SettingsChanges",
+      "value": "Agent chce změnit:\n"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingChangeFailed",
+      "value": "Nastavení %1$@ se nezměnilo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingMissing",
+      "value": "Nastavení %1$@ neexistuje."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingsNotAvailable",
+      "value": "nastavení aplikace není k dispozici"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingsUnavailable",
+      "value": "Nastavení aplikace zde není k dispozici."
     },
     {
       "_": "types.LangPackString",
@@ -2200,8 +2656,98 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeAppearance",
+      "value": "změnit vzhled aplikace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeChatTheme",
+      "value": "Změnit motiv konverzace?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeEmojiStatus",
+      "value": "změnit váš stav s emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeLanguage",
+      "value": "Změnit jazyk Telegramu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeWallpaper",
+      "value": "Změnit tapetu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeWallpaperFor",
+      "value": "změnit tapetu%1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChatThemeConfirmation",
+      "value": "Agent chce %1$@ v „%2$@“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ClearEmojiStatus",
+      "value": "zrušit váš stav s emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ForBoth",
+      "value": " pro vás oba"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.LanguageConfirmation",
+      "value": "Agent chce přepnout rozhraní Telegramu na „%1$@“."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.RemoveTheme",
+      "value": "odebrat motiv"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.RemoveWallpaper",
+      "value": "odstranit tapetu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.SeeAppearance",
+      "value": "zobrazit vzhled aplikace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.SeeChatThemes",
+      "value": "zobrazit motivy konverzace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.SeeLanguage",
+      "value": "zobrazit jazyk aplikace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.SeeWallpapers",
+      "value": "zobrazit tapety"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.SetTheme",
+      "value": "nastavit motiv %1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Appearance.Actions.Switch",
       "value": "Přepnout"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.WallpaperConfirmation",
+      "value": "Agent chce %1$@ v „%2$@“."
     },
     {
       "_": "types.LangPackString",
@@ -2317,6 +2863,116 @@
       "_": "types.LangPackString",
       "key": "Appearance.YourNameColor",
       "value": "Barva vašeho jména"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.AppearanceChangeUnavailable",
+      "value": "změna vzhledu aplikace není k dispozici"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.AppearanceUnavailable",
+      "value": "Vzhled aplikace zde není k dispozici."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.ChangeFailed",
+      "value": "Aplikace změnu nepoužila. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.ChatThemeMissing",
+      "value": "%1$@ není motiv konverzace; seznam je v chat_themes: %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.CustomEmojiMissing",
+      "value": "Neexistuje žádné vlastní emoji s ID %1$d."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.EmojiNotInSet",
+      "value": "%1$@ neobsahuje %2$@; obsahuje emoji %3$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.EmojiSetLoadFailed",
+      "value": "Sada se nenačetla. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.EmojiSetMissing",
+      "value": "Neexistuje žádná sada emoji s názvem %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.EmojiStatusPremiumRequired",
+      "value": "Telegram stav s emoji odmítl; vyžaduje Telegram Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.LanguageDownloadFailed",
+      "value": "Jazyk se nestáhl. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.LanguagesLoadFailed",
+      "value": "Seznam jazyků se nenačetl. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.OfficialLanguageMissing",
+      "value": "Telegram nemá oficiální jazyk %1$@; seznam je v app_language."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.StickerSetNotEmoji",
+      "value": "%1$@ je sada samolepek; stav s emoji vyžaduje sadu vlastních emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.ThemesLoadFailed",
+      "value": "Motivy se nenačetly. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.WallpaperBoostsRequired",
+      "value": "Telegram odmítl; kanály potřebují pro tapetu dostatek vylepšení"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.WallpaperChangeWait",
+      "value": "Telegram žádá, abyste před další změnou tapety počkali"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.WallpaperMissing",
+      "value": "%1$@ nepatří mezi tapety Telegramu; vypíše je wallpapers"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.WallpapersLoadFailed",
+      "value": "Tapety se nenačetly. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceExtrasActions.AccentMissing",
+      "value": "Pro aktuální motiv neexistuje zvýraznění %1$d; vypíše je app_appearance."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceExtrasActions.AccentUnavailable",
+      "value": "Barvy zvýraznění zde nelze změnit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceExtrasActions.ChangeFailed",
+      "value": "Aplikace změnu nepoužila. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceExtrasActions.NightScheduleUnavailable",
+      "value": "Plán nočního režimu zde nelze změnit."
     },
     {
       "_": "types.LangPackString",
@@ -2605,8 +3261,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.ArchiveNonContacts",
+      "value": "archivovat a ztlumit nové konverzace od lidí mimo kontakty"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ArchiveSettingsActions.Change",
       "value": "Změnit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.ChangeArchiveSettings",
+      "value": "Změnit nastavení archivu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.ChangeTimedOut",
+      "value": "Časový limit změny nastavení archivu vypršel."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.KeepFoldersArchived",
+      "value": "ponechat konverzace ze složek v archivu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.KeepUnmutedArchived",
+      "value": "ponechat konverzace se zapnutými oznámeními v archivu i při nových zprávách"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.RequestedChanges",
+      "value": "Agent chce "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.SettingsLoadFailed",
+      "value": "Nastavení archivu se nenačetlo. Zkuste to znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.StopArchivingNonContacts",
+      "value": "přestat archivovat nové konverzace od lidí mimo kontakty"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.UnarchiveFolders",
+      "value": "při nových zprávách vyjmout konverzace ve složkách z archivu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.UnarchiveUnmuted",
+      "value": "při nových zprávách vyjmout konverzace se zapnutými oznámeními z archivu"
     },
     {
       "_": "types.LangPackString",
@@ -3300,13 +4006,66 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Bot.InvitationServiceText.InvitedUser",
+      "value": "%1$@ pozval/a uživatele k botovi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Bot.InvitationServiceText.InvitedYou",
       "value": "%1$@ vás pozval/a k tomuto botovi."
     },
     {
       "_": "types.LangPackString",
+      "key": "Bot.InvitationServiceText.UserInvited",
+      "value": "Tento uživatel byl pozván k botovi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitationServiceText.YouInvited",
+      "value": "Byl/a jste pozván/a k tomuto botovi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.AlreadyStarted",
+      "value": "Vybraní lidé již s tímto botem vedou aktivní konverzaci."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.ChooseDifferentPeople",
+      "value": "Vyberte k pozvání jiné lidi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.InvitationSent",
+      "value": "Pozvánka byla odeslána alespoň jedné vybrané osobě."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Bot.InvitePicker.Invite",
       "value": "Pozvat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.OnlyOwner",
+      "value": "Lidi může pozvat pouze současný vlastník bota."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.PrivacyRestricted",
+      "value": "Nastavení soukromí vybraných lidí tuto pozvánku neumožňuje."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.RateLimited",
+      "value": "Příliš mnoho pozvánek. Zkuste to později."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Vyberte nejvýše %1$d osoby k pozvání do %2$@.",
+      "key": "Bot.InvitePicker.RecipientLimit",
+      "many_value": "Vyberte nejvýše %1$d osob k pozvání do %2$@.",
+      "one_value": "Vyberte nejvýše %1$d osobu k pozvání do %2$@.",
+      "other_value": "Vyberte nejvýše %1$d osob k pozvání do %2$@."
     },
     {
       "_": "types.LangPackString",
@@ -62747,5 +63506,5 @@
       "value": "Zobrazit záměny"
     }
   ],
-  "version": 3037003
+  "version": 3037074
 }

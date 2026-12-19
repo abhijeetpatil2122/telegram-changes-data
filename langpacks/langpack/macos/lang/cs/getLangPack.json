@@ -355,8 +355,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallNotesInstructions",
+      "value": "Zapisujete poznámky z hovorů uživatele v Telegramu. Když dorazí přepis hovoru, zobrazte poznámky jako widget: shrnutí na jeden řádek, klíčové body, přijatá rozhodnutí, úkoly jako zaškrtávací políčka s tím, kdo za který odpovídá, a případnými termíny, a přepis ve sbalitelné sekci. Používejte jména mluvčích z přepisu. Pište stručně a přehledně a použijte jazyk hovoru. Pamatujte si každý hovor, aby se uživatel mohl později ptát na minulé hovory."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallNotesSummary",
+      "value": "Poslouchá vaše hovory a po jejich skončení píše poznámky."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CallRecordingInfo",
+      "value": "Nahrává vaše hovory a skupinové hovory v tomto Macu, přepisuje je pomocí Whisperu s označením mluvčích a po skončení hovoru sem pošle přepis. Používejte to pouze tehdy, když všichni účastníci hovoru souhlasí s nahráváním."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Chats",
       "value": "Konverzace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Clear",
+      "value": "Vymazat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.CreateAgent",
+      "value": "Vytvořit agenta"
     },
     {
       "_": "types.LangPackString",
@@ -365,8 +390,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteAgent",
+      "value": "Smazat agenta"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.DeleteAll",
       "value": "Smazat vše"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteAllRecents",
+      "value": "Smazat všechny nedávné"
     },
     {
       "_": "types.LangPackString",
@@ -375,8 +410,74 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteChatInfo",
+      "value": "Smazat \"%1$@\" a vzpomínky agenta na tuto konverzaci?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteGroupInfo",
+      "value": "Smazat \"%1$@\", její konverzaci a vzpomínky členů na ni? Agenti zůstanou."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteGroupTitle",
+      "value": "Smazat skupinu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteHook",
+      "value": "Smazat hook"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteHookInfo",
+      "value": "\"%1$@\" přestane běžet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DeleteProject",
+      "value": "Smazat projekt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.DoneDuration",
+      "value": "Hotovo · %1$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d min",
+      "key": "AIAssistant.SidebarController.DurationMinutes",
+      "many_value": "%1$d min",
+      "one_value": "%1$d min",
+      "other_value": "%1$d min"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d s",
+      "key": "AIAssistant.SidebarController.DurationSeconds",
+      "many_value": "%1$d s",
+      "one_value": "%1$d s",
+      "other_value": "%1$d s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Edit",
       "value": "Upravit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.EditAgentTitle",
+      "value": "Upravit agenta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.EditorInstructions",
+      "value": "Upravte text, který uživatel pošle: opravte gramatiku a pravopis, formulujte ho jasně a stručně a zachovejte jeho styl a jazyk. Odpovězte nejprve upraveným textem a pak nejvýše třemi krátkými poznámkami o tom, co jste změnili."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Failed",
+      "value": "Selhalo"
     },
     {
       "_": "types.LangPackString",
@@ -385,8 +486,98 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Hooks",
+      "value": "Hooky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.InstructionsHeader",
+      "value": "POKYNY"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.InstructionsPlaceholder",
+      "value": "Co dělá, jak odpovídá, co ví"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.ListenToCalls",
+      "value": "Poslouchat hovory"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.MoveToProject",
+      "value": "Přesunout do projektu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Name",
+      "value": "Název"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NameHeader",
+      "value": "NÁZEV"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NamePlaceholder",
+      "value": "např. Překladatel"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NewAgent",
+      "value": "Nový agent"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NewAgentTitle",
+      "value": "Nový agent"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NewChat",
+      "value": "Nová konverzace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NewChatInProject",
+      "value": "Nová konverzace v projektu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NewGroup",
+      "value": "Nová skupina"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NewProject",
+      "value": "Nový projekt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NewProjectMenu",
+      "value": "Nový projekt…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NoChatsFound",
+      "value": "Nebyly nalezeny žádné konverzace."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.NoProject",
+      "value": "Bez projektu"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Pause",
       "value": "Pozastavit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.PickStartingPoint",
+      "value": "Vyberte výchozí bod. Vše můžete změnit v dalším kroku."
     },
     {
       "_": "types.LangPackString",
@@ -400,8 +591,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Profile",
+      "value": "Profil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Projects",
+      "value": "Projekty"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Recents",
       "value": "Nedávné"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Remove",
+      "value": "Odebrat"
     },
     {
       "_": "types.LangPackString",
@@ -410,8 +616,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.RenameChat",
+      "value": "Přejmenovat konverzaci"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.RenameGroup",
+      "value": "Přejmenovat skupinu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.ReplacesCallAgent",
+      "value": " Poznámky z hovorů teď píše jiný agent; tento ho nahradí."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Researcher",
+      "value": "Výzkumník"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.ResearcherInstructions",
+      "value": "Vyhledejte na webu informace o tom, na co se uživatel ptá. Porovnejte několik zdrojů, uveďte, jak moc si jste jistí, a zakončete krátkým seznamem použitých odkazů. Začněte odpovědí, podrobnosti uveďte pod ní."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.ResearcherSummary",
+      "value": "Prozkoumá téma a podá zprávu se zdroji."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Results",
+      "value": "Výsledky"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Resume",
       "value": "Obnovit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Retry",
+      "value": "Opakovat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.RunningDuration",
+      "value": "Běží · %1$@"
     },
     {
       "_": "types.LangPackString",
@@ -424,9 +675,47 @@
       "value": "Zkratky"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Zobrazit %1$d další",
+      "key": "AIAssistant.SidebarController.ShowMore",
+      "many_value": "Zobrazit %1$d dalších",
+      "one_value": "Zobrazit %1$d další",
+      "other_value": "Zobrazit %1$d dalších"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Stop",
+      "value": "Zastavit"
+    },
+    {
       "_": "types.LangPackString",
       "key": "AIAssistant.SidebarController.Stopped",
       "value": "Zastaveno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Translator",
+      "value": "Překladatel"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.TranslatorInstructions",
+      "value": "Přelož každou zprávu, kterou uživatel odešle. Do angličtiny, pokud je v jiném jazyce, jinak do jazyka, o který uživatel požádal naposledy. Zachovej tón, formátování a jména. Odpověz pouze překladem."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.TranslatorSummary",
+      "value": "Přeloží vše, co odešlete."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.TurnOff",
+      "value": "Vypnout"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.TurnOn",
+      "value": "Zapnout"
     },
     {
       "_": "types.LangPackString",
@@ -435,8 +724,143 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.Watch",
+      "value": "Sledovat %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.WritingEditor",
+      "value": "Editor textu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarController.WritingEditorSummary",
+      "value": "Vylepší vaše zprávy ještě před odesláním."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarRows.Clear",
+      "value": "Vyčistit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.SidebarRows.NewChatIn",
+      "value": "Nová konverzace v %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.AgentAway",
+      "value": "Agent je nedostupný"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.AgentBack",
+      "value": "Agent je zpět"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.Answered",
+      "value": "Zodpovězeno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.AnsweredInfo",
+      "value": "Odpověď na vaši uloženou zprávu je níže."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.AnsweringInfo",
+      "value": "Na vaši uloženou zprávu se právě odpovídá."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.AnsweringNow",
+      "value": "Právě odpovídá"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.CheckingAgent",
+      "value": "Kontrola agenta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.CheckingAgentInfo",
+      "value": "Zjišťujeme v aplikaci Dictator, zda je agent zpět."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.StatusWidget.Connecting",
       "value": "Připojuji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.DictatorNotRunning",
+      "value": "Dictator neběží"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.DictatorWasNotRunning",
+      "value": "Dictator neběžel"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.MessageNotSentInfo",
+      "value": "Tato zpráva nebyla odeslána."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.MessageSaved",
+      "value": "Zpráva uložena"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.MessageSavedInfo",
+      "value": "Vaše zpráva je uložena a odpověď přijde sem automaticky, obvykle do minuty."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.NotSent",
+      "value": "Neodesláno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.OpenDictatorInfo",
+      "value": "Váš asistent běží v aplikaci Dictator na tomto Macu. Otevřete ji a zpráva se odešle sama."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.OpeningDictator",
+      "value": "Otevírání aplikace Dictator"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.SendingAgain",
+      "value": "Opětovné odesílání"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.TryingAgainInfo",
+      "value": "Zkoušíme vaši zprávu odeslat znovu."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.WaitingForModel",
+      "value": "Čekání na model"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.WaitingToConnect",
+      "value": "Čekání na připojení"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.StatusWidget.WaitingToConnectInfo",
+      "value": "Vaše zpráva se odešle, jakmile se Dictator připojí."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Tab.FloatingAssistant",
+      "value": "Plovoucí asistent"
     },
     {
       "_": "types.LangPackString",
@@ -450,8 +874,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.Tab.NewProject",
+      "value": "Nový projekt"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.Tab.Shortcuts",
       "value": "Zkratky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.Tab.Title",
+      "value": "AI asistent"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.AgentStarting",
+      "value": "Agent se spouští…"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "pokus %1$d",
+      "key": "AIAssistant.TaskController.Attempt",
+      "many_value": "pokus %1$d",
+      "one_value": "pokus %1$d",
+      "other_value": "pokus %1$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.DidNotFinish",
+      "value": "Nedokončeno · %1$@"
     },
     {
       "_": "types.LangPackString",
@@ -460,13 +912,68 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.DoneIn",
+      "value": "Hotovo za %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.NoSteps",
+      "value": "Tento běh nezaznamenal žádné kroky."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.TaskController.Result",
       "value": "VÝSLEDEK"
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.RetryTask",
+      "value": "Opakovat úlohu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.Running",
+      "value": "Běží · %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.StopTask",
+      "value": "Zastavit úlohu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.StoppedAfter",
+      "value": "Zastaveno po %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.Task",
+      "value": "ÚLOHA"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.Title",
+      "value": "Úloha na pozadí"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.Transcript",
+      "value": "PŘEPIS"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.TaskController.WhatHappened",
+      "value": "CO SE STALO"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIChatList.RowItem.HideFromChatList",
       "value": "Skrýt v seznamu konverzací"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIChatList.RowItem.Profile",
+      "value": "Profil"
     },
     {
       "_": "types.LangPackString",
@@ -497,6 +1004,14 @@
       "_": "types.LangPackString",
       "key": "AIConversation.ProfileController.Agent",
       "value": "Agent"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "%1$d agenti",
+      "key": "AIConversation.ProfileController.AgentCount",
+      "many_value": "%1$d agentů",
+      "one_value": "%1$d agent",
+      "other_value": "%1$d agentů"
     },
     {
       "_": "types.LangPackString",
@@ -64795,5 +65310,5 @@
       "value": "Zobrazit záměny"
     }
   ],
-  "version": 3037108
+  "version": 3037112
 }

@@ -1973,12 +1973,12 @@
     {
       "_": "types.LangPackString",
       "key": "ActionTTLChannelChanged",
-      "value": "Správy v tomto kanáli budú automaticky odstránené po %1$s"
+      "value": "Správy v tomto kanáli budú automaticky odstránené (%1$s)"
     },
     {
       "_": "types.LangPackString",
       "key": "ActionTTLChannelDisabled",
-      "value": "Správy v tomto kanáli už nebudú automaticky mazané"
+      "value": "Správy v tomto kanáli už nebudú automaticky odstránené"
     },
     {
       "_": "types.LangPackString",
@@ -2701,6 +2701,11 @@
       "_": "types.LangPackString",
       "key": "AddUserErrorBlacklisted",
       "value": "Ľutujeme, tohto používateľa nemôžete pridať, pretože sa nachádza v zozname odstránených používateľov a nemôžete ho odblokovať."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Added",
+      "value": "Pridané"
     },
     {
       "_": "types.LangPackString",
@@ -3776,7 +3781,7 @@
     {
       "_": "types.LangPackString",
       "key": "ArchivedStickersAlertInfo",
-      "value": "Niektoré z vašich starších balíkov nálepiek boli archivované. Môžete ich opätovne aktivovať v nastaveniach nálepiek."
+      "value": "Niektoré z vašich starších balíčkov nálepiek boli archivované. Môžete ich opätovne aktivovať v nastaveniach nálepiek."
     },
     {
       "_": "types.LangPackString",
@@ -5044,7 +5049,7 @@
     {
       "_": "types.LangPackString",
       "key": "AutoDeleteHintOffText",
-      "value": "Automatické mazanie je teraz vypnuté."
+      "value": "Automatické odstránenie je teraz vypnuté."
     },
     {
       "_": "types.LangPackString",
@@ -10530,6 +10535,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelAddedToChats",
+      "value": "V konverzáciách"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelAdmin",
       "value": "Správca"
     },
@@ -11000,6 +11010,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelDoNotNotify",
+      "value": "Neupozorňovať"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelEdit",
       "value": "Upraviť"
     },
@@ -11460,6 +11475,11 @@
       "_": "types.LangPackString",
       "key": "ChannelPublicInfo",
       "value": "Verejné kanály je možné nájsť vo vyhľadávaní, ktokoľvek sa k nim môže pripojiť."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelRemoveFromChats",
+      "value": "Odstrániť z konverzácií"
     },
     {
       "_": "types.LangPackString",
@@ -12393,7 +12413,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChooseStickerSet",
-      "value": "VYBRAŤ BALÍK NÁLEPIEK"
+      "value": "VYBRAŤ BALÍČEK NÁLEPIEK"
     },
     {
       "_": "types.LangPackString",
@@ -12408,7 +12428,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChooseStickerSetNotFound",
-      "value": "Balík nálepiek nenájdený"
+      "value": "Balíček nálepiek nenájdený"
     },
     {
       "_": "types.LangPackString",
@@ -12418,7 +12438,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChooseStickerSetPlaceholder",
-      "value": "kolekcianalepiek"
+      "value": "baliknalepiek"
     },
     {
       "_": "types.LangPackString",
@@ -17173,7 +17193,7 @@
     {
       "_": "types.LangPackString",
       "key": "EventLogChangedEmojiPack",
-      "value": "un1 zmenil balíček emoji skupiny"
+      "value": "Používateľ un1 zmenil balíček emoji skupiny"
     },
     {
       "_": "types.LangPackString",
@@ -17782,7 +17802,7 @@
     {
       "_": "types.LangPackString",
       "key": "EventLogRemovedEmojiPack",
-      "value": "un1 odstránil balíček emoji skupiny"
+      "value": "Používateľ un1 odstránil balíček emoji skupiny"
     },
     {
       "_": "types.LangPackString",
@@ -23746,7 +23766,7 @@
     {
       "_": "types.LangPackString",
       "key": "GroupStickersInfo",
-      "value": "Máte možnosť si vybrať balík nálepiek, ktorý bude dostupný pre všetkých členov tejto skupiny."
+      "value": "Máte možnosť si vybrať balíček nálepiek, ktorý bude dostupný pre všetkých členov tejto skupiny."
     },
     {
       "_": "types.LangPackString",
@@ -28701,6 +28721,141 @@
       "_": "types.LangPackString",
       "key": "NewTopic",
       "value": "Nová téma"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpSubtitleHeadlines",
+      "value": "Tvoj mozog si zaslúži malú dovolenku."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpSubtitleScroll",
+      "value": "Tak si vytvorte nejaké vlastné správy."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpTitleHeadlines",
+      "value": "Už žiadne titulky!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsCaughtUpTitleScroll",
+      "value": "Všetko ste prešli."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsForYou",
+      "value": "Pre vás"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsInterests",
+      "value": "Čo vás zaujíma?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsNewPosts",
+      "value": "Nové príspevky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsPinchInHint",
+      "value": "Stiahnutím prstov zobrazíte zoznam"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSaveInterests",
+      "value": "Uložiť záujmy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettings",
+      "value": "Nastavenia noviniek"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFolders",
+      "value": "Kanály z priečinkov"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFoldersInfo",
+      "value": "Vyberte priečinky, aby sa kanály v nich zobrazili medzi novinkami."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHidden",
+      "value": "Skryté kanály"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenInfo",
+      "value": "Kanály, ktoré ste označili ako nezaujímavé."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchive",
+      "value": "Zahrnúť archivované kanály"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchiveInfo",
+      "value": "Zobraziť príspevky z vašich archivovaných kanálov."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterests",
+      "value": "Záujmy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslatePosts",
+      "value": "Preložiť príspevky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslateTo",
+      "value": "Preložiť príspevky do"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsShowTranslation",
+      "value": "Zobraziť preklad"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesNo",
+      "value": "Nie"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSourcesYes",
+      "value": "Áno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTitle",
+      "value": "Novinky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateMore",
+      "value": "Viac"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateNotNow",
+      "value": "Teraz nie"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSkip",
+      "value": "Neprekladať príspevky v jazykoch"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateYes",
+      "value": "Preložiť"
     },
     {
       "_": "types.LangPackString",
@@ -46637,7 +46792,7 @@
     {
       "_": "types.LangPackString",
       "key": "TelegramStarsChoose",
-      "value": "Vyberte si balík"
+      "value": "Vyberte si balíček"
     },
     {
       "_": "types.LangPackString",
@@ -51672,7 +51827,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletAddressLinkedToUser",
-      "value": "Táto adresa v blockchainu TON je prepojená s **%1$s** na Telegrame."
+      "value": "Táto adresa v blockchaine TON je prepojená s **%1$s** na Telegrame."
     },
     {
       "_": "types.LangPackString",
@@ -52101,6 +52256,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletNotNow",
+      "value": "Teraz nie"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletOK",
       "value": "OK"
     },
@@ -52172,7 +52332,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletRecoveryPhraseFundsWarning",
-      "value": "Ak niekto pozná vašu tajnú frázo, **môže vám ukradnúť prostriedky**."
+      "value": "Ak niekto pozná vašu tajnú frázu, **môže vám ukradnúť prostriedky**."
     },
     {
       "_": "types.LangPackString",
@@ -53333,5 +53493,5 @@
       "value": "Telegram pas"
     }
   ],
-  "version": 63509843
+  "version": 63509905
 }

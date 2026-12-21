@@ -2909,8 +2909,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Admin.Actions.AdminRightsRequired",
+      "value": "רק מנהלי קבוצות על וערוצים יכולים לשנות זאת."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Admin.Actions.Change",
       "value": "שנה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.ChangeSettings",
+      "value": "לשנות את הגדרות הצ'אט?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.HistoryHidden",
+      "value": "חברים חדשים לא רואים הודעות קודמות."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.HistoryVisibilityChangeFailed",
+      "value": "טלגרם לא שינה את מי שרואה הודעות קודמות."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.HistoryVisible",
+      "value": "חברים חדשים רואים הודעות קודמות."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.PostSignaturesChangeFailed",
+      "value": "טלגרם לא שינה את חתימות ההודעות."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.PostsSigned",
+      "value": "ההודעות נחתמות בשם המנהל."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.PostsUnsigned",
+      "value": "ההודעות אינן נחתמות."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.RecentActionsLoadFailed",
+      "value": "לא ניתן לטעון את הפעולות האחרונות של “⁨%1$@⁩”. רק המנהלים רואים אותן, ובקבוצות רגילות אין כאלה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Admin.Actions.SettingsChanges",
+      "value": "הסוכן רוצה לשנות את “⁨%1$@⁩”:\n"
     },
     {
       "_": "types.LangPackString",
@@ -3014,6 +3064,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Affiliate.Actions.JoinedProgramsNote",
+      "value": "שתף קישור כדי להרוויח; הפעולה leave עם bot או link מפסיקה זאת."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Affiliate.Actions.Leave",
       "value": "עזוב"
     },
@@ -3031,6 +3086,11 @@
       "_": "types.LangPackString",
       "key": "Affiliate.Actions.LinkMissing",
       "value": "טלגרם לא החזירה קישור."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.NoProgramsNote",
+      "value": "לא הצטרפת לתוכניות; הפעולה suggested מציגה בוטים שמשלמים על שיתוף."
     },
     {
       "_": "types.LangPackString",
@@ -3061,6 +3121,11 @@
       "_": "types.LangPackString",
       "key": "Affiliate.Actions.SeeSuggested",
       "value": "ראה תוכניות שותפים לבוטים ש⁨%1$@⁩ יכול להצטרף אליהן"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Affiliate.Actions.SuggestedProgramsNote",
+      "value": "הצטרף לאחת עם הפעולה join ו-bot; טלגרם נותנת קישור שמשלם חלק ממה שאנשים שהבאת מוציאים בבוט הזה."
     },
     {
       "_": "types.LangPackString",
@@ -3562,13 +3627,98 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.PickerController.ActiveProviderChanged",
+      "value": "הספק הפעיל השתנה. פתח שוב הגדרות אלה מפרופיל הסוכן."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.PickerController.Expert",
       "value": "מומחה"
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.PickerController.Fast",
+      "value": "מהיר"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadFailed",
+      "value": "לא ניתן לטעון מודלים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadMoreFailed",
+      "value": "לא ניתן לטעון מודלים נוספים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadMoreModels",
+      "value": "טען מודלים נוספים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.LoadingModels",
+      "value": "טוען מודלים…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.PickerController.Medium",
       "value": "בינוני"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ModelUnavailable",
+      "value": "המודל הזה כבר לא זמין. בחר מודל אחר."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Models",
+      "value": "מודלים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.NoModels",
+      "value": "אין מודלים זמינים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.NoSearchResults",
+      "value": "אין מודלים שתואמים לחיפוש."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ProviderNoResponse",
+      "value": "הספק לא הגיב. נסה שוב."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ProviderUnavailable",
+      "value": "ספק זה כבר לא זמין. בחר ספק אחר בפרופיל הסוכן."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.Reasoning",
+      "value": "היסק"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReasoningUnavailable",
+      "value": "רמת היסק זו כבר לא זמינה עבור המודל הנוכחי."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReasoningUnsupported",
+      "value": "המודל הנוכחי לא תומך ברמות היסק."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.ReconnectProvider",
+      "value": "חבר מחדש את מפתח ה-API של הספק בפרופיל הסוכן."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.PickerController.SaveFailed",
+      "value": "לא ניתן לשמור את הבחירה שלך. נסה שוב."
     },
     {
       "_": "types.LangPackString",
@@ -3582,6 +3732,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.AddAPIKey",
+      "value": "הוסף את מפתח ה-API של ה-AI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.DeleteProviderHint",
+      "value": "לחץ לחיצה ימנית על ספק כדי למחוק אותו."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.LoadFailed",
+      "value": "לא ניתן לטעון ספקים. נסה שוב."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProfileRow.LoadingProviders",
+      "value": "טוען ספקים…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Agent.ProfileRow.Model",
       "value": "מודל"
     },
@@ -3589,6 +3759,142 @@
       "_": "types.LangPackString",
       "key": "Agent.ProfileRow.ReasoningEffort",
       "value": "מאמץ היסק"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ConnectFailed",
+      "value": "לא ניתן להתחבר. נסה שוב."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.EnterAPIKey",
+      "value": "הזן את מפתח ה-API שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.GetAPIKey",
+      "value": "קבל את מפתח ה-API שלך ב[מסוף של ⁨%1$@⁩](⁨%2$@⁩)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.GetAPIKeySettings",
+      "value": "קבל את מפתח ה-API או טוקן ה-API שלך בהגדרות של ספק ה-AI שלך."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.InvalidAPIKey",
+      "value": "מפתח API לא חוקי"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.LoadFailed",
+      "value": "לא ניתן לטעון ספקים. נסה שוב."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.LoadingProviders",
+      "value": "טוען ספקים…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ProviderHeader",
+      "value": "ספק"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.ProviderNoResponse",
+      "value": "⁨%1$@⁩ לא הגיב. נסה שוב מאוחר יותר."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.Start",
+      "value": "התחל"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.AskAgentDescription",
+      "value": "שאל את הסוכן המקומי שפועל במכונה וירטואלית מבודדת ב-Mac הזה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.AskTelegramAgent",
+      "value": "שאל את סוכן טלגרם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.DraftMessageDescription",
+      "value": "פתח צ'אט עם טיוטה בשדה הקלט. שום דבר לא נשלח עד שתלחץ על שלח."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.DraftTelegramMessage",
+      "value": "טיוטת הודעה בטלגרם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.LogInToTelegramFirst",
+      "value": "התחבר לטלגרם תחילה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.OpenChatDescription",
+      "value": "פתח צ'אט לפי @username או מזהה צ'אט."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.OpenTelegramChat",
+      "value": "פתח צ'אט בטלגרם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.Question",
+      "value": "שאלה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.SendMessageDescription",
+      "value": "שלח הודעה לצ'אט לפי @username או מזהה צ'אט. טלגרם יבקש ממך אישור לפני השליחה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.SendTelegramMessage",
+      "value": "שלח הודעה בטלגרם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.TelegramUnreadChats",
+      "value": "צ'אטים שלא נקראו בטלגרם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.TelegramUnreadCount",
+      "value": "מספר שלא נקראו בטלגרם"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Agent.Scripting.Unread",
+      "many_value": "⁨%1$d⁩ לא נקראו",
+      "one_value": "⁨%1$d⁩ לא נקראה",
+      "other_value": "⁨%1$d⁩ לא נקראו",
+      "two_value": "⁨%1$d⁩ לא נקראו"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.UnreadChatsDescription",
+      "value": "צ'אטים עם הודעות שלא נקראו וההודעה האחרונה בכל אחד, כטקסט."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Agent.Scripting.UnreadCount",
+      "many_value": "⁨%1$d⁩ לא נקראו",
+      "one_value": "⁨%1$d⁩ לא נקראה",
+      "other_value": "⁨%1$d⁩ לא נקראו",
+      "two_value": "⁨%1$d⁩ לא נקראו"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.Scripting.UnreadCountDescription",
+      "value": "מספר ההודעות שלא נקראו בטלגרם."
     },
     {
       "_": "types.LangPackString",
@@ -3795,6 +4101,96 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AppDelegate.LocalErasureFailed",
+      "value": "טלגרם לא הצליח לסיים למחוק את הנתונים המקומיים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.LocalErasureFailedInfo",
+      "value": "חלק מהפריטים בתיקיית הנתונים של טלגרם נעולים או מוגנים מכתיבה, ולכן לא ניתן להסיר או להזיז אותם, וטלגרם לא יופעל עד שיהיה אפשר.\n\nב-Finder, בחר את הפריטים הנעולים בתיקיה שלהלן, בחר קובץ > קבל מידע וכבה את נעול (או תן לעצמך הרשאת קריאה וכתיבה), או מחק את התיקיה. לאחר מכן לחץ על נסה שוב.\n\n⁨%1$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.ShowFolder",
+      "value": "הצג תיקיה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.WaitingForLocalErasure",
+      "value": "ממתין שטלגרם יסיים למחוק את הנתונים המקומיים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppDelegate.WaitingForLocalErasureInfo",
+      "value": "חלון טלגרם אחר עדיין מוחק נתונים מקומיים. טלגרם ימשיך ברגע שיסיים."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIcon.Actions.ChangeIcon",
+      "value": "לשנות את סמל האפליקציה?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIcon.Actions.IconConfirmation",
+      "value": "הסוכן רוצה לשנות את סמל ה-Dock של טלגרם ל־“⁨%1$@⁩”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIconActions.ChangeFailed",
+      "value": "סמל האפליקציה לא השתנה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIconActions.ChangeIconNote",
+      "value": "העבר את icon עם שם כדי לשנות את הסמל ב-Dock."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIconActions.IconsLoadFailed",
+      "value": "סמלי האפליקציה לא נטענו. נסה שוב."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppIconActions.PremiumRequired",
+      "value": "“⁨%1$@⁩” דורש Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettings.Actions.ChangeSettings",
+      "value": "לשנות הגדרות?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettings.Actions.SeeSettings",
+      "value": "לראות את הגדרות האפליקציה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettings.Actions.SettingsChanges",
+      "value": "הסוכן רוצה לשנות:\n"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingChangeFailed",
+      "value": "⁨%1$@⁩ לא השתנה."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingMissing",
+      "value": "אין הגדרה ⁨%1$@⁩."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingsNotAvailable",
+      "value": "הגדרות האפליקציה אינן זמינות"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppSettingsActions.SettingsUnavailable",
+      "value": "הגדרות האפליקציה אינן זמינות כאן."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AppUpdate.CheckForUpdates",
       "value": "בדוק עדכונים"
     },
@@ -3862,6 +4258,96 @@
       "_": "types.LangPackString",
       "key": "AppUpdate.Uptodate",
       "value": "הגרסה האחרונה של טלגרם מותקנת."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeAppearance",
+      "value": "לשנות את מראה האפליקציה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeChatTheme",
+      "value": "לשנות את ערכת הנושא של הצ'אט?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeEmojiStatus",
+      "value": "לשנות את סטטוס האימוג'י שלך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeLanguage",
+      "value": "לשנות את השפה של טלגרם?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeWallpaper",
+      "value": "לשנות את הטפט?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChangeWallpaperFor",
+      "value": "לשנות את הטפט⁨%1$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ChatThemeConfirmation",
+      "value": "הסוכן רוצה ⁨%1$@⁩ ב־“⁨%2$@⁩”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ClearEmojiStatus",
+      "value": "לנקות את סטטוס האימוג'י שלך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.ForBoth",
+      "value": " עבור שניכם"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.LanguageConfirmation",
+      "value": "הסוכן רוצה להעביר את ממשק טלגרם ל־“⁨%1$@⁩”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.RemoveTheme",
+      "value": "להסיר את ערכת הנושא"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.RemoveWallpaper",
+      "value": "להסיר את הטפט"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.SeeAppearance",
+      "value": "לראות את מראה האפליקציה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.SeeChatThemes",
+      "value": "לראות ערכות נושא לצ'אט"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.SeeLanguage",
+      "value": "לראות את שפת האפליקציה"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.SeeWallpapers",
+      "value": "לראות טפטים"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.SetTheme",
+      "value": "להגדיר את ערכת הנושא ⁨%1$@⁩"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.Actions.WallpaperConfirmation",
+      "value": "הסוכן רוצה ⁨%1$@⁩ ב־“⁨%2$@⁩”."
     },
     {
       "_": "types.LangPackString",
@@ -3977,6 +4463,26 @@
       "_": "types.LangPackString",
       "key": "Appearance.YourNameColor",
       "value": "צבע השם שלך"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.AppearanceChangeUnavailable",
+      "value": "שינוי מראה האפליקציה אינו זמין"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.AppearanceUnavailable",
+      "value": "מראה האפליקציה אינו זמין כאן."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.ChangeFailed",
+      "value": "האפליקציה לא החילה את השינוי. נסה שוב."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceActions.ChatThemeMissing",
+      "value": "⁨%1$@⁩ אינו ערכת נושא לצ'אט; chat_themes מפרט אותן: ⁨%2$@⁩"
     },
     {
       "_": "types.LangPackString",
@@ -63438,5 +63944,5 @@
       "value": "הצג החלפות"
     }
   ],
-  "version": 3032606
+  "version": 3038062
 }

@@ -29948,6 +29948,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.WidgetInvalidJSON",
+      "value": "El widget devolvió algo que no es JSON."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.WidgetNotLoaded",
+      "value": "Ese widget no está cargado. Revisa el chat y message_id con widgets_list; open_chat recupera un widget cuando su chat está abierto cerca de él."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.HooksInstall.WidgetStopped",
       "value": "El widget se detuvo (te desplazaste o se agotó el tiempo de CPU). Llama a widgets_list y reinténtalo."
     },
@@ -29983,6 +29993,51 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.Status.ExtraHigh",
+      "value": "Muy alto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.High",
+      "value": "Alto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.HighDescription",
+      "value": "Piensa más, para tareas difíciles"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Low",
+      "value": "Bajo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.LowDescription",
+      "value": "Respuestas rápidas, poco razonamiento"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Medium",
+      "value": "Medio"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.MediumDescription",
+      "value": "Piensa antes de responder"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.Minimal",
+      "value": "Mínimo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.Status.None",
+      "value": "Ninguno"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LocalAgent.Status.UpdateAvailable",
       "value": " · actualización disponible"
     },
@@ -30000,6 +30055,11 @@
       "_": "types.LangPackString",
       "key": "LocalAgent.Status.Updating",
       "value": " · actualizando"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalWebWidget.Fallback",
+      "value": "Este widget 3D necesita una versión más reciente de Telegram para macOS."
     },
     {
       "_": "types.LangPackString",
@@ -30998,8 +31058,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MacLocationActions.LocationTimedOut",
+      "value": "macOS no dio una ubicación a tiempo; puede que la localización esté desactivada para Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MacLocationActions.LocationUnavailable",
+      "value": "la ubicación de este Mac no está disponible aquí"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MacLocationActions.Share",
       "value": "Compartir"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MacLocationActions.ShareLocationConfirmation",
+      "value": "El agente quiere saber dónde está este Mac ahora mismo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MacLocationActions.ShareYourLocationWithTheAgentQuestion",
+      "value": "¿Compartir tu ubicación con el agente?"
     },
     {
       "_": "types.LangPackString",
@@ -31159,8 +31239,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MemberTagActions.AdminRequired",
+      "value": "Etiquetar miembros en “%1$@” requiere privilegios de administrador."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.ChangeDisallowed",
+      "value": "Telegram no permite cambiar la etiqueta de %1$@ en “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.ChangeFailed",
+      "value": "La etiqueta no cambió."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.ChangeUnavailable",
+      "value": "Las etiquetas de miembros no se pueden cambiar aquí."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MemberTagActions.NotGroup",
       "value": "“%1$@” no es un grupo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.NotMember",
+      "value": "%1$@ no es miembro de “%2$@”."
     },
     {
       "_": "types.LangPackString",
@@ -31174,8 +31279,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MemberTagActions.RemoveTagConfirmation",
+      "value": "El agente quiere quitar la etiqueta de %1$@ en “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MemberTagActions.RemoveTagQuestion",
       "value": "¿Quitar la etiqueta?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.SetTag",
+      "value": "Poner etiqueta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.SetTagConfirmation",
+      "value": "El agente quiere etiquetar a %1$@ como “%2$@” en “%3$@”. Todos en el grupo la verán junto a su nombre."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MemberTagActions.SetTagQuestion",
+      "value": "¿Poner la etiqueta?"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -31660,6 +31785,11 @@
       "_": "types.LangPackString",
       "key": "MessagesActions.Clear",
       "value": "Borrar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessagesActions.ClearDraftConfirmation",
+      "value": "El agente quiere eliminar el borrador en “%1$@”."
     },
     {
       "_": "types.LangPackString",
@@ -61981,5 +62111,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3038388
+  "version": 3038392
 }

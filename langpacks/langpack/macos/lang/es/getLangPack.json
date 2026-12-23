@@ -27592,6 +27592,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Groups.Actions.ChannelUsernameUnavailable",
+      "value": "El canal “%1$@” se creó como privado: @%2$@ está ocupado o no está permitido."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Groups.Actions.Close",
       "value": "cerrar"
     },
@@ -27617,6 +27622,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Groups.Actions.CreateChannelConfirmation",
+      "value": "El agente quiere crear el canal %1$@ “%2$@”%3$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.CreateChannelFailed",
+      "value": "Telegram no creó el canal"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.CreateGroupConfirmation",
+      "value": "El agente quiere crear el %1$@ “%2$@”%3$@."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Groups.Actions.CreateGroupFailed",
       "value": "Telegram no creó el grupo"
     },
@@ -27627,8 +27647,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Groups.Actions.CreateInviteLinkFailed",
+      "value": "Telegram lo rechazó; puede que el usuario no sea administrador con permiso para invitar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.CreateTopicConfirmation",
+      "value": "El agente quiere crear el tema “%1$@” en “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.CreateTopicFailed",
+      "value": "Telegram lo rechazó; el chat debe ser un foro y el usuario, administrador"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Groups.Actions.Delete",
       "value": "Eliminar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.DeleteChatConfirmation",
+      "value": "El agente quiere eliminar “%1$@”%2$@. Esta acción no se puede deshacer."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.DeleteChatFailed",
+      "value": "Telegram se negó a eliminar “%1$@”"
     },
     {
       "_": "types.LangPackString",
@@ -27642,8 +27687,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Groups.Actions.DenyPermissions",
+      "value": "impedir a los miembros: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Groups.Actions.EditChatTitle",
       "value": "¿Editar este chat?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.EditDescriptionFailed",
+      "value": "Telegram rechazó la descripción; puede que el usuario no sea administrador"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.EditTitleFailed",
+      "value": "Telegram rechazó el nuevo título; puede que el usuario no sea administrador"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.EditTopic",
+      "value": "cambiar un tema en “%1$@”"
     },
     {
       "_": "types.LangPackString",
@@ -27662,13 +27727,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Groups.Actions.FromYourChatList",
+      "value": " de tu lista de chats"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Groups.Actions.Group",
       "value": "grupo"
     },
     {
       "_": "types.LangPackString",
+      "key": "Groups.Actions.InviteMemberFirst",
+      "value": "no es miembro y no se puede añadir; invítalo primero"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.Lift",
+      "value": "Levantar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.LiftRestrictionsConfirmation",
+      "value": "El agente quiere levantar todas las restricciones de %1$@ en “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.LiftRestrictionsTitle",
+      "value": "¿Levantar restricciones?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Groups.Actions.MakeAdmin",
       "value": "Promover a admin."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.MakeAdminConfirmation",
+      "value": "El agente quiere promover a %1$@ a administrador de “%2$@” con: %3$@%4$@."
     },
     {
       "_": "types.LangPackString",
@@ -27692,13 +27787,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Groups.Actions.RemoveAdminConfirmation",
+      "value": "El agente quiere quitar a %1$@ como administrador de “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Groups.Actions.RemoveAdminTitle",
       "value": "¿Quitar este administrador?"
     },
     {
       "_": "types.LangPackString",
+      "key": "Groups.Actions.RemoveMemberConfirmation",
+      "value": "El agente quiere quitar a %1$@ de “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Groups.Actions.RemoveMemberTitle",
       "value": "¿Quitar este miembro?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.RenameTopicFailed",
+      "value": "Telegram se negó a renombrar el tema"
     },
     {
       "_": "types.LangPackString",
@@ -27712,13 +27822,39 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Groups.Actions.RestrictMemberConfirmation",
+      "value": "El agente quiere restringir a %1$@ en “%2$@”%3$@: %4$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.RestrictMemberFailed",
+      "value": "Telegram no lo confirmó; puede que el usuario no tenga permiso para expulsar miembros"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Groups.Actions.RestrictMemberTitle",
       "value": "¿Restringir a este miembro?"
     },
     {
       "_": "types.LangPackString",
+      "key": "Groups.Actions.RestrictionsRequireSupergroup",
+      "value": "las restricciones requieren un supergrupo; quita al miembro o convierte el grupo"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Groups.Actions.Save",
       "value": "Guardar"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Groups.Actions.SetSlowMode",
+      "one_value": "establecer el modo lento a %1$d s",
+      "other_value": "establecer el modo lento a %1$d s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Groups.Actions.SetSlowModeFailed",
+      "value": "Telegram rechazó el modo lento; puede que el usuario no sea administrador"
     },
     {
       "_": "types.LangPackString",
@@ -27859,8 +27995,24 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.AutoDeleteAfter",
+      "value": "autoeliminar mensajes nuevos tras %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.AutoDeletePermissionDenied",
+      "value": "Telegram lo rechazó; puede que no tengas permiso para cambiar la autoeliminación aquí"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Housekeeping.Actions.CancelMessages",
       "value": "Cancelar mensajes"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Housekeeping.Actions.CancelScheduled",
+      "one_value": "El agente quiere cancelar %1$d mensaje programado en “%2$@”.",
+      "other_value": "El agente quiere cancelar %1$d mensajes programados en “%2$@”."
     },
     {
       "_": "types.LangPackString",
@@ -27881,6 +28033,11 @@
       "_": "types.LangPackString",
       "key": "Housekeeping.Actions.Clear",
       "value": "Borrar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.ClearHistoryConfirmation",
+      "value": "El agente quiere eliminar todos los mensajes en “%1$@”%2$@. No se puede deshacer."
     },
     {
       "_": "types.LangPackString",
@@ -62484,5 +62641,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3039055
+  "version": 3039062
 }

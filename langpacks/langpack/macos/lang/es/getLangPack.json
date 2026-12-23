@@ -22629,6 +22629,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EditImage.CanvasController.WeatherStickerLimit",
+      "value": "Puedes añadir un sticker de clima por historia."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EditImage.CanvasControls.ClearAll",
       "value": "Borrar todo"
     },
@@ -24242,6 +24247,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.ReadPaymentReceipt",
+      "value": "leer un recibo de pago en “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.ReceiptNotFound",
+      "value": "El mensaje %1$d en %2$@ no tiene recibo. Usa el mensaje que indica que se realizó un pago."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FeaturedAndReceipt.Actions.Sticker",
       "value": "sticker"
     },
@@ -24249,6 +24264,16 @@
       "_": "types.LangPackString",
       "key": "FeaturedAndReceipt.Actions.TrendingSetsLoadFailed",
       "value": "No se cargaron los packs destacados. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceipt.Actions.ViewTrendingSets",
+      "value": "ver los packs destacados de %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FeaturedAndReceiptActions.InstallSetNote",
+      "value": "add_sticker_set con el nombre de un pack lo instala."
     },
     {
       "_": "types.LangPackString",
@@ -24277,6 +24302,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.AddFolderConfirmation",
+      "value": "El agente quiere añadir esta carpeta compartida y unirse a %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.AddFolderFailed",
+      "value": "Telegram rechazó añadir la carpeta (puede que se haya alcanzado el límite de carpetas)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.AddFolderTimedOut",
+      "value": "se agotó el tiempo al añadir la carpeta"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FolderLinkAndStickers.Actions.AddFolderTitle",
       "value": "¿Añadir la carpeta “%1$@”?"
     },
@@ -24302,13 +24342,90 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.ChangeStickerSetTimedOut",
+      "value": "se agotó el tiempo al cambiar el pack de stickers"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.FolderLinkUnavailable",
+      "value": "Ese enlace de carpeta ya no funciona o no se cargó."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.RemoveGroupStickers",
+      "value": "quitar el pack de stickers del grupo “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.SetGroupStickers",
+      "value": "poner %1$@ como pack de stickers de “%2$@” para todos sus miembros"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickers.Actions.StickerSetNotFound",
+      "value": "No hay ningún pack de stickers llamado %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinkAndStickersActions.AlreadyJoined",
+      "value": "Ya estás en todos los chats de esta carpeta."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "FolderLinkAndStickersActions.JoinMissingChats",
+      "one_value": "Pasa join: true para añadir la carpeta y unirte al chat en el que aún no estás.",
+      "other_value": "Pasa join: true para añadir la carpeta y unirte a los %1$d chats en los que aún no estás."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "FolderLinks.Actions.ChatLimitReached",
+      "one_value": "Demasiados grupos y canales: máximo %1$d.",
+      "other_value": "Demasiados grupos y canales: máximo %1$d."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FolderLinks.Actions.ChatsLoadFailed",
       "value": "No se pudieron cargar los chats de “%1$@”."
     },
     {
       "_": "types.LangPackString",
+      "key": "FolderLinks.Actions.ChatsNotShareable",
+      "value": "Algunos de estos chats no se pueden compartir."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FolderLinks.Actions.CreateLink",
       "value": "Crear enlace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinks.Actions.CreateLinkConfirmation",
+      "value": "El agente quiere crear un enlace de invitación para “%1$@” con %2$@. Cualquiera con el enlace podrá unirse."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinks.Actions.DeleteFolderLinkTitle",
+      "value": "¿Eliminar el enlace de la carpeta?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinks.Actions.DeleteLinkConfirmation",
+      "value": "El agente quiere eliminar el enlace de invitación %1$@ de “%2$@”. Quienes ya se unieron se quedan."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinks.Actions.DeleteLinkTimedOut",
+      "value": "Se agotó el tiempo al eliminar el enlace."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinks.Actions.LinkNotFound",
+      "value": "Ese enlace ya no existe."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderLinks.Actions.LinksLoadFailed",
+      "value": "No se pudieron cargar los enlaces de “%1$@”."
     },
     {
       "_": "types.LangPackString",
@@ -24326,6 +24443,12 @@
       "value": "¿Compartir la carpeta?"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "FolderLinks.Actions.SharedFoldersLimitReached",
+      "one_value": "Ya tienes el máximo de carpetas compartidas o enlaces permitidos (%1$d).",
+      "other_value": "Ya tienes el máximo de carpetas compartidas o enlaces permitidos (%1$d)."
+    },
+    {
       "_": "types.LangPackString",
       "key": "FolderOrder.Actions.Change",
       "value": "Cambiar"
@@ -24337,8 +24460,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FolderOrder.Actions.ChangeFolderTagsFailed",
+      "value": "No se pudieron cambiar las etiquetas de carpetas. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FolderOrder.Actions.ChangeFolderTagsTitle",
       "value": "¿Cambiar las etiquetas de chats?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderOrder.Actions.FolderTagsPremiumRequired",
+      "value": "Las etiquetas de carpetas requieren Telegram Premium."
     },
     {
       "_": "types.LangPackString",
@@ -24347,8 +24480,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FolderOrder.Actions.HideFolderTags",
+      "value": "ocultar las etiquetas de color de carpetas en la lista de chats"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FolderOrder.Actions.Reorder",
       "value": "Reordenar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderOrder.Actions.ReorderFoldersConfirmation",
+      "value": "El agente quiere poner tus carpetas en este orden: %1$@."
     },
     {
       "_": "types.LangPackString",
@@ -24364,6 +24507,11 @@
       "_": "types.LangPackString",
       "key": "FolderOrder.Actions.SettingsLoadFailed",
       "value": "No se cargaron los ajustes de carpetas. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FolderOrder.Actions.ShowFolderTags",
+      "value": "mostrar las etiquetas de color de carpetas en los chats de la lista de chats"
     },
     {
       "_": "types.LangPackString",
@@ -24930,6 +25078,11 @@
       "_": "types.LangPackString",
       "key": "FrequentContacts.Actions.ChangeConfirmation",
       "value": "El agente quiere %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FrequentContacts.Actions.ChangeFrequentContactsFailed",
+      "value": "No se pudieron cambiar los contactos frecuentes. Reinténtalo."
     },
     {
       "_": "types.LangPackString",
@@ -62838,5 +62991,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3039084
+  "version": 3039089
 }

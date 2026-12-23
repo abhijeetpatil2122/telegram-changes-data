@@ -27919,8 +27919,24 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.MarkAsReadConfirmation",
+      "value": "El agente quiere marcar %1$@ como leído."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.MarkAsUnread",
+      "value": "marcar “%1$@” como no leído"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Housekeeping.Actions.Reschedule",
       "value": "Reprogramar"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Housekeeping.Actions.RescheduleConfirmation",
+      "one_value": "El agente quiere mover %1$d mensaje programado en “%2$@” al %3$@.",
+      "other_value": "El agente quiere mover %1$d mensajes programados en “%2$@” al %3$@."
     },
     {
       "_": "types.LangPackString",
@@ -27943,6 +27959,12 @@
       "value": "¿Enviar ahora?"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "Housekeeping.Actions.SendScheduled",
+      "one_value": "El agente quiere enviar %1$d mensaje programado en “%2$@” de inmediato.",
+      "other_value": "El agente quiere enviar %1$d mensajes programados en “%2$@” de inmediato."
+    },
+    {
       "_": "types.LangPackString",
       "key": "Housekeeping.Actions.TurnOffAutoDelete",
       "value": "desactivar autoeliminación"
@@ -27954,8 +27976,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.UnpinAllConfirmation",
+      "value": "El agente quiere desfijar todos los mensajes fijados en “%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Housekeeping.Actions.UnpinAllMessagesTitle",
       "value": "¿Desfijar todos los mensajes?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Housekeeping.Actions.UnpinPermissionDenied",
+      "value": "Telegram lo rechazó; puede que no tengas permiso para desfijar en este chat"
     },
     {
       "_": "types.LangPackString",
@@ -28302,6 +28334,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Insights.Actions.ChatStatisticsUnavailable",
+      "value": "Telegram no muestra estadísticas para “%1$@”; requieren privilegios de administrador y suficientes miembros"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Insights.Actions.ChatStatisticsUnsupported",
       "value": "Sólo los canales y supergrupos tienen estadísticas."
     },
@@ -28322,6 +28359,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Insights.Actions.PostStatisticsUnavailable",
+      "value": "Telegram no devolvió estadísticas para este post; requieren privilegios de administrador o un canal grande"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Insights.Actions.PostStatisticsUnsupported",
       "value": "Sólo los posts del canal tienen estadísticas."
     },
@@ -28339,6 +28381,11 @@
       "_": "types.LangPackString",
       "key": "Insights.Actions.ViewChatStatistics",
       "value": "ver las estadísticas de “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Insights.Actions.ViewPostStatistics",
+      "value": "ver las estadísticas de un post en “%1$@”"
     },
     {
       "_": "types.LangPackString",
@@ -28707,6 +28754,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "InviteLinks.Actions.DeleteAllRevokedLinksConfirmation",
+      "value": "El agente quiere eliminar para siempre todos los enlaces de invitación revocados de “%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "InviteLinks.Actions.DeleteInviteLinkTitle",
       "value": "¿Eliminar el enlace de invitación?"
     },
@@ -28714,6 +28766,26 @@
       "_": "types.LangPackString",
       "key": "InviteLinks.Actions.DeleteLinkFailed",
       "value": "Telegram no eliminó el enlace."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLinks.Actions.DeleteLinkTimedOut",
+      "value": "Se agotó el tiempo para eliminar el enlace."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLinks.Actions.DeleteLinksTimedOut",
+      "value": "Se agotó el tiempo para eliminar los enlaces."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLinks.Actions.DeleteRevokedLinkConfirmation",
+      "value": "El agente quiere eliminar para siempre el enlace de invitación revocado %1$@ de “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLinks.Actions.EditInviteLinkConfirmation",
+      "value": "El agente quiere cambiar el enlace de invitación %1$@ de “%2$@”: %3$@."
     },
     {
       "_": "types.LangPackString",
@@ -28737,6 +28809,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "InviteLinks.Actions.ReplacePrimaryLinkConfirmation",
+      "value": "El agente quiere reemplazar el enlace de invitación principal de “%1$@” por uno nuevo. El enlace antiguo %2$@ dejará de funcionar."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "InviteLinks.Actions.RequestTimedOut",
       "value": "Telegram no respondió a tiempo."
     },
@@ -28752,6 +28829,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "InviteLinks.Actions.RevokeLinkConfirmation",
+      "value": "El agente quiere revocar el enlace de invitación %1$@ de “%2$@”. Nadie nuevo podrá unirse con él; quienes ya se unieron se quedan."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "InviteLinks.Actions.RevokeLinkFailed",
       "value": "Telegram no revocó el enlace."
     },
@@ -28764,6 +28846,11 @@
       "_": "types.LangPackString",
       "key": "InviteLinks.Actions.ViewInviteLinks",
       "value": "ver los enlaces de invitación de “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLinks.Actions.ViewJoinedMembers",
+      "value": "ver quién se unió a “%1$@” con %2$@"
     },
     {
       "_": "types.LangPackString",
@@ -28792,8 +28879,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "JoinRequests.Actions.ApproveEveryone",
+      "value": "El agente quiere permitir que todos los que esperan se unan a “%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "JoinRequests.Actions.ApproveJoinRequestTitle",
       "value": "¿Aprobar la solicitud de unión?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "JoinRequests.Actions.ApprovePerson",
+      "value": "El agente quiere permitir que %1$@ se una a “%2$@”."
     },
     {
       "_": "types.LangPackString",
@@ -28807,8 +28904,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "JoinRequests.Actions.DeclineEveryone",
+      "value": "El agente quiere rechazar todas las solicitudes pendientes para unirse a “%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "JoinRequests.Actions.DeclineJoinRequestTitle",
       "value": "¿Rechazar la solicitud?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "JoinRequests.Actions.DeclinePerson",
+      "value": "El agente quiere rechazar la solicitud de %1$@ para unirse a “%2$@”."
     },
     {
       "_": "types.LangPackString",
@@ -28968,6 +29075,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Lists.Actions.AddTasksFailed",
+      "value": "Telegram no añadió las tareas. Añadir tareas requiere Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Lists.Actions.AddTasksPermissionDenied",
       "value": "Sólo su autor puede añadir elementos a esta lista de verificación."
     },
@@ -28975,6 +29087,11 @@
       "_": "types.LangPackString",
       "key": "Lists.Actions.Close",
       "value": "Cerrar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lists.Actions.ClosePollConfirmation",
+      "value": "El agente quiere detener una encuesta en “%1$@”. Nadie podrá votar después y no se puede reabrir."
     },
     {
       "_": "types.LangPackString",
@@ -28990,6 +29107,11 @@
       "_": "types.LangPackString",
       "key": "Lists.Actions.CloseThePollTitle",
       "value": "¿Cerrar la encuesta?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Lists.Actions.CompleteTasksFailed",
+      "value": "Telegram no aceptó el cambio. Marcar tareas requiere Telegram Premium."
     },
     {
       "_": "types.LangPackString",
@@ -29045,6 +29167,12 @@
       "_": "types.LangPackString",
       "key": "Lists.Actions.SendAsYouTitle",
       "value": "¿Enviar como tú?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Lists.Actions.SendChecklistConfirmation",
+      "one_value": "El agente quiere enviar la lista de verificación “%2$@” con %1$d tarea a “%3$@”.",
+      "other_value": "El agente quiere enviar la lista de verificación “%2$@” con %1$d tareas a “%3$@”."
     },
     {
       "_": "types.LangPackString",
@@ -62356,5 +62484,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3039044
+  "version": 3039055
 }

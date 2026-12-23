@@ -24933,6 +24933,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FrequentContacts.Actions.ContactNotFrequent",
+      "value": "%1$@ no está en tus contactos frecuentes"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FrequentContacts.Actions.DisableFrequentContacts",
+      "value": "desactivar los contactos frecuentes y borrar la lista que guarda Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FrequentContacts.Actions.EnableFrequentContacts",
+      "value": "activar los contactos frecuentes, las personas con las que más hablas, en la búsqueda"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FrequentContacts.Actions.FrequentContacts",
       "value": "Contactos frecuentes"
     },
@@ -24945,6 +24960,11 @@
       "_": "types.LangPackString",
       "key": "FrequentContacts.Actions.Remove",
       "value": "Quitar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FrequentContacts.Actions.RemoveContactConfirmation",
+      "value": "El agente quiere quitar a %1$@ de tus contactos frecuentes."
     },
     {
       "_": "types.LangPackString",
@@ -26430,8 +26450,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gifts.Actions.ArrangeGiftsTitle",
+      "value": "¿Ordenar los regalos?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gifts.Actions.Change",
       "value": "Cambiar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gifts.Actions.ChangeGiftTimedOut",
+      "value": "Se agotó el tiempo al cambiar el regalo."
     },
     {
       "_": "types.LangPackString",
@@ -26440,13 +26470,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gifts.Actions.HideGift",
+      "value": "ocultar el regalo #%1$d de tu perfil"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gifts.Actions.OwnGiftsLoadFailed",
       "value": "No se cargaron tus regalos. Reintentar."
     },
     {
       "_": "types.LangPackString",
+      "key": "Gifts.Actions.PinGift",
+      "value": "fijar el regalo #%1$d en la parte superior de tu perfil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gifts.Actions.ShowGift",
+      "value": "mostrar el regalo #%1$d en tu perfil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gifts.Actions.UnpinGift",
+      "value": "desfijar el regalo #%1$d"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gifts.Actions.ViewProfileGifts",
       "value": "ver los regalos en “%1$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftsActions.GiftNotFound",
+      "value": "Tu perfil no tiene el regalo #%1$d; lístalos con profile_gifts."
     },
     {
       "_": "types.LangPackString",
@@ -26836,13 +26891,74 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.AndRefuse",
+      "value": " y rechazar "
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GlobalPrivacy.Actions.Change",
       "value": "Cambiar"
     },
     {
       "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.ChangeWhichGiftsYouAcceptTitle",
+      "value": "¿Cambiar qué regalos aceptas?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.ChangeWhoCanMessageYouTitle",
+      "value": "¿Cambiar quién puede enviarte mensajes?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.FreeMessagesConfirmation",
+      "value": "El agente quiere permitir que todos te envíen mensajes gratis."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.GiftPrivacyConfirmation",
+      "value": "El agente quiere que aceptes %1$@%2$@, con el botón de regalo %3$@ en los chats."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.GiftPrivacyPremiumRequired",
+      "value": "Elegir qué regalos aceptas requiere Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.GiftPrivacyUnavailable",
+      "value": "Aquí no se puede cambiar la privacidad de los regalos."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.Hidden",
+      "value": "oculto"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GlobalPrivacy.Actions.LimitMessagesConfirmation",
       "value": "El agente quiere que sólo tus contactos y los usuarios de Telegram Premium puedan iniciar chats contigo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.MessagePrivacyPremiumRequired",
+      "value": "Limitar quién puede enviarte mensajes requiere Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.MessagePrivacyUnavailable",
+      "value": "Aquí no se puede cambiar la privacidad de mensajes."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GlobalPrivacy.Actions.NoGifts",
+      "value": "ningún regalo"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GlobalPrivacy.Actions.PaidMessagesConfirmation",
+      "one_value": "El agente quiere cobrar %1$d estrella por cada mensaje de personas que no son tus contactos. Recibes la mayor parte; puedes hacer excepciones en Privacidad y seguridad.",
+      "other_value": "El agente quiere cobrar %1$d estrellas por cada mensaje de personas que no son tus contactos. Recibes la mayor parte; puedes hacer excepciones en Privacidad y seguridad."
     },
     {
       "_": "types.LangPackString",
@@ -62722,5 +62838,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3039066
+  "version": 3039084
 }

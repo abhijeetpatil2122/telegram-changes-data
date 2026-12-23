@@ -4207,7 +4207,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_ai_compose_create_placeholder",
-      "value": "Geef aan wat je wilt genereren..."
+      "value": "Genereer tekst, formules of tabellen..."
     },
     {
       "_": "types.LangPackString",
@@ -4293,6 +4293,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_select_style",
       "value": "Kies een stijl"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_send_as_written",
+      "value": "Stuur zoals geschreven"
     },
     {
       "_": "types.LangPackString",
@@ -6564,8 +6569,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "lng_boost_group_needs_level_emoji",
-      "one_value": "Zodra je groep **niveau {count}** heeft bereikt, kun je een emojibundel instellen.",
-      "other_value": "Zodra je groep **niveau {count}** heeft bereikt, kun je een emojibundel instellen."
+      "one_value": "Zodra je groep **niveau {count}** heeft bereikt, kun je een emojibundel voor de groep instellen.",
+      "other_value": "Zodra je groep **niveau {count}** heeft bereikt, kun je een emojibundel voor de groep instellen."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -10263,12 +10268,12 @@
     {
       "_": "types.LangPackString",
       "key": "lng_cloud_password_waiting",
-      "value": "Bevestigingslink verstuurd naar {email}.."
+      "value": "Bevestigingslink verstuurd naar {email}…"
     },
     {
       "_": "types.LangPackString",
       "key": "lng_cloud_password_waiting_code",
-      "value": "Bevestigingscode verzonden naar {email}."
+      "value": "Bevestigingscode verzonden naar {email}…"
     },
     {
       "_": "types.LangPackString",
@@ -11583,7 +11588,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_context_animated_emoji",
-      "value": "Dit bericht bevat emoji uit de **{name} bundel**."
+      "value": "Dit bericht bevat emoji uit de **{name}**-bundel."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -11615,13 +11620,13 @@
     {
       "_": "types.LangPackString",
       "key": "lng_context_animated_reactions",
-      "value": "Reacties bevatten emoji van **{name} bundel**."
+      "value": "Reacties bevatten emoji uit de **{name}-bundel**."
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "lng_context_animated_reactions_many",
-      "one_value": "Reacties bevatten emoji van **{count} bundel**.",
-      "other_value": "Reacties bevatten emoji van **{count} bundels**."
+      "one_value": "Reacties bevatten emoji uit **{count} bundel**.",
+      "other_value": "Reacties bevatten emoji uit **{count} bundels**."
     },
     {
       "_": "types.LangPackString",
@@ -13783,6 +13788,11 @@
       "_": "types.LangPackString",
       "key": "lng_deleted_story",
       "value": "Verwijderd verhaal"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_dialogs_block",
+      "value": "Geselecteerde gebruikers blokkeren"
     },
     {
       "_": "types.LangPackString",
@@ -16183,7 +16193,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_export_option_sessions_about",
-      "value": "We slaan dit mogelijk op, zodat we jouw verbonden apparaten kunnen weergeven via Instellingen > Privacy en veiligheid > Alle sessies weergeven."
+      "value": "We slaan dit mogelijk op om je verbonden apparaten weer te geven via Instellingen > Privacy en veiligheid > Actieve sessies."
     },
     {
       "_": "types.LangPackString",
@@ -17301,7 +17311,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_filters_title",
-      "value": "Mappen"
+      "value": "Chatmappen"
     },
     {
       "_": "types.LangPackString",
@@ -22346,7 +22356,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_group_emoji_description",
-      "value": "Kies een emojibundel die voor alle groepsleden beschikbaar is."
+      "value": "Kies een emojibundel die voor alle groepsleden beschikbaar zal zijn."
     },
     {
       "_": "types.LangPackString",
@@ -23845,6 +23855,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_keys_legend_hold",
+      "value": "Houd ingedrukt"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_keys_legend_iv_close",
       "value": "Snelle weergave sluiten"
     },
@@ -23862,6 +23877,11 @@
       "_": "types.LangPackString",
       "key": "lng_keys_legend_iv_zoom_reset",
       "value": "Zoom resetten"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_keys_legend_media_2x",
+      "value": "2x zo snel"
     },
     {
       "_": "types.LangPackString",
@@ -23912,6 +23932,11 @@
       "_": "types.LangPackString",
       "key": "lng_keys_legend_media_fullscreen_escape",
       "value": "Volledig scherm verlaten"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_keys_legend_media_hold",
+      "value": "Afspeelsnelheid verhogen, sleep om de snelheid aan te passen"
     },
     {
       "_": "types.LangPackString",
@@ -24459,7 +24484,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_local_storage_cleared",
-      "value": "Gewist!"
+      "value": "{size} vrijgemaakt op je apparaat!"
     },
     {
       "_": "types.LangPackString",
@@ -29720,7 +29745,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_payments_webview_install_webkit",
-      "value": "We raden je aan om WebKitGTK (webkit2gtk-4.1/webkit2gtk-4.0) te installeren met behulp van je pakketbeheerder."
+      "value": "We raden je aan om WebKitGTK (webkitgtk-6.0/webkit2gtk-4.1/webkit2gtk-4.0) te installeren met behulp van je pakketbeheerder."
     },
     {
       "_": "types.LangPackString",
@@ -37902,7 +37927,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_settings_downloading_update",
-      "value": "Update downloaden {progress}..."
+      "value": "Update wordt gedownload {progress}…"
     },
     {
       "_": "types.LangPackString",
@@ -38584,6 +38609,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_power_chat_userpics",
+      "value": "Geanimeerde profielfoto's"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_power_emoji",
       "value": "Geanimeerde emoji"
     },
@@ -38861,7 +38891,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_settings_section_filters",
-      "value": "Mappen"
+      "value": "Chatmappen"
     },
     {
       "_": "types.LangPackString",
@@ -42707,6 +42737,16 @@
       "_": "types.LangPackString",
       "key": "lng_stories_link_invalid",
       "value": "Deze link is ongeldig of verlopen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_link_view_about",
+      "value": "{author} zal kunnen zien dat je het verhaal hebt bekeken."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_link_view_as",
+      "value": "Bekijken als {account}?"
     },
     {
       "_": "types.LangPackString",
@@ -46942,6 +46982,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_passcode_forgot_kept",
+      "value": "De walletsleutels zijn van dit apparaat verwijderd. De toegangscode is nog geldig."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_passcode_remember",
       "value": "15 minuten niet vragen"
     },
@@ -47981,5 +48026,5 @@
       "other_value": "Je hebt {count} sterren betaald."
     }
   ],
-  "version": 6550781
+  "version": 6656633
 }

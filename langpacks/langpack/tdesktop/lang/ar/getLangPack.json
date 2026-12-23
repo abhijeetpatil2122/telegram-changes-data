@@ -196,7 +196,7 @@
     {
       "_": "types.LangPackString",
       "key": "cloud_lng_language_ha",
-      "value": "الهوسا"
+      "value": "الهوساوية"
     },
     {
       "_": "types.LangPackString",
@@ -346,7 +346,7 @@
     {
       "_": "types.LangPackString",
       "key": "cloud_lng_language_ml",
-      "value": "المالايالامية"
+      "value": "الماليالامية"
     },
     {
       "_": "types.LangPackString",
@@ -4407,6 +4407,11 @@
       "_": "types.LangPackString",
       "key": "lng_ai_compose_select_style",
       "value": "تحديد نمط"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_ai_compose_send_as_written",
+      "value": "إرسال كما كُتب"
     },
     {
       "_": "types.LangPackString",
@@ -14260,8 +14265,68 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_dialogs_block",
+      "value": "حظر المستخدمين المحددين"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "هل تريد حظر ⁨{count}⁩ مستخدمين محددين؟ لن يتمكنوا بعد الآن من مراسلتك أو إضافتك إلى مجموعات.",
+      "key": "lng_dialogs_block_sure",
+      "many_value": "هل تريد حظر ⁨{count}⁩ مستخدمًا محددًا؟ لن يتمكنوا بعد الآن من مراسلتك أو إضافتك إلى مجموعات.",
+      "one_value": "هل تريد حظر ⁨{count}⁩ مستخدم محدد؟ لن يتمكن بعد الآن من مراسلتك أو إضافتك إلى مجموعات.",
+      "other_value": "هل تريد حظر ⁨{count}⁩ مستخدم محدد؟ لن يتمكنوا بعد الآن من مراسلتك أو إضافتك إلى مجموعات.",
+      "two_value": "هل تريد حظر مستخدمَين محددَين؟ لن يتمكنا بعد الآن من مراسلتك أو إضافتك إلى مجموعات.",
+      "zero_value": "هل تريد حظر ⁨{count}⁩ مستخدم محدد؟ لن يتمكنوا بعد الآن من مراسلتك أو إضافتك إلى مجموعات."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "هل تريد مسح سجل ⁨{count}⁩ محادثات محددة عندك فقط؟ لا يمكن التراجع عن هذا الإجراء.",
+      "key": "lng_dialogs_clear_sure",
+      "many_value": "هل تريد مسح سجل ⁨{count}⁩ محادثة محددة عندك فقط؟ لا يمكن التراجع عن هذا الإجراء.",
+      "one_value": "هل تريد مسح سجل ⁨{count}⁩ محادثة محددة عندك فقط؟ لا يمكن التراجع عن هذا الإجراء.",
+      "other_value": "هل تريد مسح سجل ⁨{count}⁩ محادثة محددة عندك فقط؟ لا يمكن التراجع عن هذا الإجراء.",
+      "two_value": "هل تريد مسح سجل محادثتين محددتين عندك فقط؟ لا يمكن التراجع عن هذا الإجراء.",
+      "zero_value": "هل تريد مسح سجل ⁨{count}⁩ محادثة محددة عندك فقط؟ لا يمكن التراجع عن هذا الإجراء."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "هل تريد حذف ⁨{count}⁩ محادثات محددة ومغادرة المجموعات والقنوات المحددة؟ لا يمكن التراجع عن هذا الإجراء.",
+      "key": "lng_dialogs_delete_leave_sure",
+      "many_value": "هل تريد حذف ⁨{count}⁩ محادثة محددة ومغادرة المجموعات والقنوات المحددة؟ لا يمكن التراجع عن هذا الإجراء.",
+      "one_value": "هل تريد مغادرة ⁨{count}⁩ محادثة محددة وحذفها؟ لا يمكن التراجع عن هذا الإجراء.",
+      "other_value": "هل تريد حذف ⁨{count}⁩ محادثة محددة ومغادرة المجموعات والقنوات المحددة؟ لا يمكن التراجع عن هذا الإجراء.",
+      "two_value": "هل تريد حذف محادثتين محددتين ومغادرة المجموعات والقنوات المحددة؟ لا يمكن التراجع عن هذا الإجراء.",
+      "zero_value": "هل تريد حذف ⁨{count}⁩ محادثة محددة ومغادرة المجموعات والقنوات المحددة؟ لا يمكن التراجع عن هذا الإجراء."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "هل تريد حذف ⁨{count}⁩ محادثات محددة عندك فقط؟ لا يمكن التراجع عن هذا الإجراء.",
+      "key": "lng_dialogs_delete_sure",
+      "many_value": "هل تريد حذف ⁨{count}⁩ محادثة محددة عندك فقط؟ لا يمكن التراجع عن هذا الإجراء.",
+      "one_value": "هل تريد حذف ⁨{count}⁩ محادثة محددة عندك فقط؟ لا يمكن التراجع عن هذا الإجراء.",
+      "other_value": "هل تريد حذف ⁨{count}⁩ محادثة محددة عندك فقط؟ لا يمكن التراجع عن هذا الإجراء.",
+      "two_value": "هل تريد حذف محادثتين محددتين عندك فقط؟ لا يمكن التراجع عن هذا الإجراء.",
+      "zero_value": "هل تريد حذف ⁨{count}⁩ محادثة محددة عندك فقط؟ لا يمكن التراجع عن هذا الإجراء."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_dialogs_hide_muted_chats",
       "value": "إخفاء المحادثات المكتومة"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_dialogs_select",
+      "value": "تحديد المحادثات"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "‏⁨{count}⁩ محادثات محددة",
+      "key": "lng_dialogs_selected",
+      "many_value": "‏⁨{count}⁩ محادثة محددة",
+      "one_value": "‏⁨{count}⁩ محادثة محددة",
+      "other_value": "‏⁨{count}⁩ محادثة محددة",
+      "two_value": "محادثتان محددتان",
+      "zero_value": "‏⁨{count}⁩ محادثة محددة"
     },
     {
       "_": "types.LangPackString",
@@ -16211,7 +16276,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_enable_notifications_from_tray",
-      "value": "تفعيل الاشعارات"
+      "value": "تفعيل الإشعارات"
     },
     {
       "_": "types.LangPackString",
@@ -18751,7 +18816,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_frozen_text3",
-      "value": "اطلب استئناف عبر ⁨{link}⁩ قبل ⁨{date}⁩، وإلا سوف يُحذف حسابك."
+      "value": "اطلب الاستئناف عبر ⁨{link}⁩ قبل ⁨{date}⁩، وإلا سوف يُحذف حسابك."
     },
     {
       "_": "types.LangPackString",
@@ -26317,6 +26382,21 @@
       "_": "types.LangPackString",
       "key": "lng_manage_peer_link_type",
       "value": "نوع الرابط"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_manage_peer_make_private_hide_link",
+      "value": "سيُعطَّل الرابط العام لقناتك ⁨{link}⁩. هل تريد المتابعة؟"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_manage_peer_make_private_text",
+      "value": "ستتم إزالة الرابط العام لقناتك ⁨{link}⁩، وسيصبح اسم المستخدم هذا متاحًا للجميع. هل تريد المتابعة؟"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_manage_peer_make_private_title",
+      "value": "جعل القناة خاصة؟"
     },
     {
       "_": "types.LangPackString",
@@ -39396,7 +39476,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_settings_dictation",
-      "value": "الإملاء الصوتي"
+      "value": "الإملاء"
     },
     {
       "_": "types.LangPackString",
@@ -40132,6 +40212,11 @@
       "_": "types.LangPackString",
       "key": "lng_settings_power_chat_spoiler",
       "value": "التأثيرات الحركية للتشويش"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_settings_power_chat_userpics",
+      "value": "صور الملف الشخصي المتحركة"
     },
     {
       "_": "types.LangPackString",
@@ -44352,6 +44437,16 @@
       "_": "types.LangPackString",
       "key": "lng_stories_link_invalid",
       "value": "هذا الرابط غير صحيح أو منتهي الصلاحية."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_link_view_about",
+      "value": "سيتمكن ⁨{author}⁩ من معرفة أنك شاهدت قصته."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_link_view_as",
+      "value": "العرض من حساب ⁨{account}⁩؟"
     },
     {
       "_": "types.LangPackString",
@@ -48825,6 +48920,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_passcode_forgot_kept",
+      "value": "تمت إزالة مفاتيح المحافظ من هذا الجهاز. لا يزال رمز القفل مفعّلًا."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_passcode_remember",
       "value": "عدم الطلب مجددًا لمدة ١٥ دقيقة"
     },
@@ -49904,5 +50004,5 @@
       "zero_value": "لقد دفعت ⁨{count}⁩ نجمة."
     }
   ],
-  "version": 6651972
+  "version": 6655782
 }

@@ -4260,6 +4260,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_send_as_written",
+      "value": "按原文发送"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_style_neutral",
       "value": "中立"
     },
@@ -11446,17 +11451,17 @@
     {
       "_": "types.LangPackString",
       "key": "lng_context_animated_reactions",
-      "value": "回应包含来自 **{name} 表情包** 的表情符号。"
+      "value": "回应包含 **{name}** 的表情符号。"
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "lng_context_animated_reactions_many",
-      "other_value": "回应包含来自 **{count} 个表情包** 的表情符号。"
+      "other_value": "回应包含 **{count} 个表情包** 的表情符号。"
     },
     {
       "_": "types.LangPackString",
       "key": "lng_context_animated_tag",
-      "value": "此标签来自 **{name} 表情包**。"
+      "value": "此标签来自 **{name}表情包**。"
     },
     {
       "_": "types.LangPackString",
@@ -13570,8 +13575,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_dialogs_block",
+      "value": "屏蔽所选用户"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_dialogs_block_sure",
+      "other_value": "屏蔽所选的 {count} 位用户？他们将无法再向您发送消息或邀请您加入群组。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_dialogs_clear_sure",
+      "other_value": "仅为您清空所选 {count} 个聊天的历史记录？此操作无法撤销。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_dialogs_delete_leave_sure",
+      "other_value": "删除所选的 {count} 个聊天并退出所选群组和频道？此操作无法撤销。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_dialogs_delete_sure",
+      "other_value": "仅为您删除所选的 {count} 个聊天？此操作无法撤销。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_dialogs_hide_muted_chats",
       "value": "隐藏已静音的聊天"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_dialogs_select",
+      "value": "选择聊天"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_dialogs_selected",
+      "other_value": "已选择 {count} 个聊天"
     },
     {
       "_": "types.LangPackString",
@@ -24947,6 +24987,21 @@
       "_": "types.LangPackString",
       "key": "lng_manage_peer_link_type",
       "value": "链接类型"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_manage_peer_make_private_hide_link",
+      "value": "您频道的公开链接 {link} 将被停用，是否继续？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_manage_peer_make_private_text",
+      "value": "您频道的公开链接 {link} 将被移除，该用户名将可供任何人使用，是否继续？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_manage_peer_make_private_title",
+      "value": "将频道设为私密？"
     },
     {
       "_": "types.LangPackString",
@@ -38030,6 +38085,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_power_chat_userpics",
+      "value": "动态头像"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_power_emoji",
       "value": "动态表情符号"
     },
@@ -42102,6 +42162,16 @@
       "_": "types.LangPackString",
       "key": "lng_stories_link_invalid",
       "value": "此链接已损坏或过期。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_link_view_about",
+      "value": "{author} 将能看到您查看了其动态。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_link_view_as",
+      "value": "以 {account} 身份查看？"
     },
     {
       "_": "types.LangPackString",
@@ -46280,6 +46350,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_passcode_forgot_kept",
+      "value": "钱包密钥已从此设备中移除，但锁定码仍保留。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_passcode_remember",
       "value": "15 分钟内不再询问"
     },
@@ -47309,5 +47384,5 @@
       "other_value": "您支付了 {count} 颗星星。"
     }
   ],
-  "version": 6649802
+  "version": 6655315
 }

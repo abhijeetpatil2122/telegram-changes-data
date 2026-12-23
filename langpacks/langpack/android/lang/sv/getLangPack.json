@@ -10,6 +10,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAutoRewriteOnHint",
+      "value": "**Automatisk omskrivning PÅ**\nTryck och håll ned för att stänga av den."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAutoRewriteTurnOff",
       "value": "Stäng av automatisk omskrivning"
     },
@@ -659,6 +664,11 @@
       "_": "types.LangPackString",
       "key": "AccDescrHideAccounts",
       "value": "Dölj konton"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescrHoldToDictate",
+      "value": "Håll ner för att diktera"
     },
     {
       "_": "types.LangPackString",
@@ -4387,7 +4397,7 @@
     {
       "_": "types.LangPackString",
       "key": "ArchivedEmojiPacksEmpty",
-      "value": "Inga arkiverade emojipaket"
+      "value": "Inga arkiverade emojiset"
     },
     {
       "_": "types.LangPackString",
@@ -18750,8 +18760,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "EmojiPackCount",
-      "one_value": "%1$d emojipaket",
-      "other_value": "%1$d emojipaket"
+      "one_value": "%1$d emojiset",
+      "other_value": "%1$d emojiset"
     },
     {
       "_": "types.LangPackString",
@@ -22888,6 +22898,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2BalanceGrams",
+      "value": "Grams"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2BalanceStars",
+      "value": "Stjärnor"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2BrowseCollectiblesInfo",
       "value": "Visa gåvor på din profil. Uppgradera begränsade upplagor till samlarobjekt som går att byta."
     },
@@ -23980,6 +24000,18 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleCollectionsLimit",
+      "one_value": "Du kan söka i %d samling åt gången.",
+      "other_value": "Du kan söka i upp till %d samlingar samtidigt."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleCollectionsTitle",
+      "one_value": "%d Samling",
+      "other_value": "%d Samlingar"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "Gift2ResaleCount",
       "one_value": "%d annons",
       "other_value": "%d annonser"
@@ -24009,6 +24041,12 @@
       "_": "types.LangPackString",
       "key": "Gift2ResaleFilterCollection",
       "value": "Samling"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift2ResaleFilterCollections",
+      "one_value": "%d Samling",
+      "other_value": "%d Samlingar"
     },
     {
       "_": "types.LangPackString",
@@ -24044,6 +24082,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift2ResaleFiltersCollectionEmpty",
+      "value": "Inga samlingar hittades."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift2ResaleFiltersEmptyClear",
       "value": "Rensa filter"
     },
@@ -24076,6 +24119,11 @@
       "_": "types.LangPackString",
       "key": "Gift2ResaleNoCount",
       "value": "inga resultat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift2ResaleSearchHint",
+      "value": "Samlingar och attribut"
     },
     {
       "_": "types.LangPackString",
@@ -29393,6 +29441,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LanguageHiDeva",
+      "value": "Alla Devanagari"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LanguageMrDeva",
+      "value": "Alla Devanagari"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LanguageName",
       "value": "Svenska"
     },
@@ -29430,6 +29488,11 @@
       "_": "types.LangPackString",
       "key": "LanguageUnsupportedError",
       "value": "Språk hittades inte."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LanguageUzLatinRussian",
+      "value": "Blandat"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -31616,13 +31679,13 @@
     {
       "_": "types.LangPackString",
       "key": "MessageContainsReactionsPack",
-      "value": "Emoji från %s-paket användes som reaktion"
+      "value": "Emoji från %s-set användes som reaktion"
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "MessageContainsReactionsPacks",
       "one_value": "",
-      "other_value": "Emojier från **%d paket** användes som reaktioner."
+      "other_value": "Emojier från **%d set** användes som reaktioner."
     },
     {
       "_": "types.LangPackString",
@@ -33299,13 +33362,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsSettings",
+      "value": "Nyhetsinställningar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFolders",
+      "value": "Kanaler från mappar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsFoldersInfo",
+      "value": "Välj mappar för att se deras kanaler i Nyheter."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsSettingsHidden",
       "value": "Dolda kanaler"
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsSettingsHiddenEmpty",
+      "value": "Inga dolda kanaler"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsSettingsHiddenInfo",
       "value": "Kanaler som du har markerat som ointressanta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchive",
+      "value": "Inkludera arkiverade kanaler"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsIncludeArchiveInfo",
+      "value": "Visa inlägg från dina arkiverade kanaler."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterests",
+      "value": "Intressen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsInterestsInfo",
+      "value": "Inlägg om de här ämnena visas i För dig."
     },
     {
       "_": "types.LangPackString",
@@ -33316,6 +33419,31 @@
       "_": "types.LangPackString",
       "key": "NewsSettingsSavedText",
       "value": "Du kan ändra dem här när som helst."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsShowInNews",
+      "value": "Visa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsSources",
+      "value": "Källor"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslatePosts",
+      "value": "Översätt inlägg"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslateTo",
+      "value": "Översätt inlägg till"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSettingsTranslation",
+      "value": "Översättning"
     },
     {
       "_": "types.LangPackString",
@@ -33372,6 +33500,11 @@
       "_": "types.LangPackString",
       "key": "NewsTranslatePrompt",
       "value": "Översätt inlägg på andra språk till %1$s?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslateSave",
+      "value": "Spara"
     },
     {
       "_": "types.LangPackString",
@@ -39732,7 +39865,7 @@
     {
       "_": "types.LangPackString",
       "key": "PremiumPreviewEmojiPack",
-      "value": "Detta emojipaket är endast tillgängligt för abonnenter på **Telegram Premium**."
+      "value": "Detta emojiset är endast tillgängligt för abonnenter på **Telegram Premium**."
     },
     {
       "_": "types.LangPackString",
@@ -40022,7 +40155,7 @@
     {
       "_": "types.LangPackString",
       "key": "PremiumStickerToolteip",
-      "value": "Detta paket innehåller premiumdekaler som denna."
+      "value": "Detta set innehåller premiumdekaler som denna."
     },
     {
       "_": "types.LangPackString",
@@ -48393,6 +48526,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "SKRÄPPOST"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Speaking",
       "value": "pratar"
     },
@@ -48400,6 +48538,31 @@
       "_": "types.LangPackString",
       "key": "SpeakingWithVolume",
       "value": "%1$d%% pratar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccDownloaded",
+      "value": "%1$s hämtat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccDownloading",
+      "value": "Hämtar, %1$d%%"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccNotDownloaded",
+      "value": "Inte hämtad"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccUpdateAvailable",
+      "value": "Uppdatering tillgänglig"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextAccVariants",
+      "value": "Välj variant"
     },
     {
       "_": "types.LangPackString",
@@ -48418,6 +48581,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextCaptionsPlateTitle",
+      "value": "Undertexter"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextDeleteModels",
       "value": "Ta bort alla modeller"
     },
@@ -48430,6 +48598,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextDetecting",
       "value": "Söker…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextDictationHeader",
+      "value": "Diktering"
     },
     {
       "_": "types.LangPackString",
@@ -48498,6 +48671,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextLangDownloaded",
+      "value": "Hämtad"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextLangDownloading",
       "value": "Hämtar… %1$d%%"
     },
@@ -48510,6 +48688,16 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextLearnMore",
       "value": "**Läs mer** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMoreLink",
+      "value": "**Läs mer** >"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLearnMorePlain",
+      "value": "Läs mer"
     },
     {
       "_": "types.LangPackString",
@@ -48533,6 +48721,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextLiveText",
+      "value": "Transkribera under inspelning"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextLiveTextInfo",
+      "value": "Gör det möjligt att skicka text istället för ett röstmeddelande."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextNoText",
       "value": "Inget tal upptäckt"
     },
@@ -48543,8 +48741,13 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToTextOnDevice2",
+      "value": "Transkribering på enheten"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToTextOnDeviceInfo",
-      "value": "Röstmeddelanden transkriberas privat – ingenting lämnar den här enheten. "
+      "value": "Röstmeddelanden transkriberas privat – ingenting lämnar den här enheten."
     },
     {
       "_": "types.LangPackString",
@@ -48555,6 +48758,11 @@
       "_": "types.LangPackString",
       "key": "SpeechToTextParagraphs",
       "value": "Dela upp i stycken"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToTextParagraphsInfo",
+      "value": "Delar upp textutskrifter som är längre än 300 tecken i stycken för att underlätta läsningen."
     },
     {
       "_": "types.LangPackString",
@@ -60099,6 +60307,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeAll",
+      "value": "Staka allt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeAmountButton",
+      "value": "Staka %1$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakeEarnEmptyInfo",
       "value": "på de Grams du stakar. Ta ut när som helst."
     },
@@ -60129,6 +60347,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakeTitle",
+      "value": "Staka Grams"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakedAmount",
       "value": "Stakat: %1$s"
     },
@@ -60154,8 +60377,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingDepositsClosed",
+      "value": "Poolen tar för närvarande inte emot nya insättningar. Du kan fortfarande ta ut dina insatser."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingErrorBalanceLow",
       "value": "Gramssaldot är för lågt för denna transaktion och avgiften för den."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingErrorDepositsClosed",
+      "value": "Poolen tar för närvarande inte emot nya insättningar."
     },
     {
       "_": "types.LangPackString",
@@ -60194,6 +60427,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingFooterMore",
+      "value": "**Staka dina återstående Gram** och tjäna %1$s per år."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingHalted",
       "value": "Poolen är pausad. Dina Grams förblir insatta; det går för närvarande inte att sätta in eller ta ut dem."
     },
@@ -60204,13 +60442,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingIntroButton",
+      "value": "Staka Grams"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingIntroEarn",
       "value": "Tjäna"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingIntroEarnInfo",
+      "value": "Få %1$s per år på stakade Gram. Belöningar kommer var 18:e timme."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingIntroWithdraw",
       "value": "Ta ut"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdrawInfo",
+      "value": "Avstaka när som helst. Gram återförs direkt eller senast när omgången slutar."
     },
     {
       "_": "types.LangPackString",
@@ -60226,6 +60479,11 @@
       "_": "types.LangPackString",
       "key": "WalletStakingReasonWithdrawal",
       "value": "Staking-uttag"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingReasonWithdrawalRequest",
+      "value": "Begäran om uttag av staking-medel"
     },
     {
       "_": "types.LangPackString",
@@ -60254,6 +60512,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingRowStaked",
+      "value": "Stakat"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingRowStatus",
       "value": "Status"
     },
@@ -60274,6 +60537,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingStakeMore",
+      "value": "Staka mer"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingStaked",
       "value": "%1$s i staking"
     },
@@ -60289,6 +60557,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingTitle",
+      "value": "Gram-staking"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingUnlocks",
       "value": "%1$s låses upp om %2$s"
     },
@@ -60299,8 +60572,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingUnstake",
+      "value": "Avstaka"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingUpdating",
       "value": "Uppdaterar din staking…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingWaitTransfer",
+      "value": "Vänta tills din tidigare överföring har bekräftats."
     },
     {
       "_": "types.LangPackString",
@@ -60311,6 +60594,11 @@
       "_": "types.LangPackString",
       "key": "WalletStakingWithdrawalRequested",
       "value": "Begäran om uttag"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingYourStake",
+      "value": "Din insats"
     },
     {
       "_": "types.LangPackString",
@@ -60519,8 +60807,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantInfo",
+      "value": "Gramen återförs till din plånbok direkt efter överföringen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakeInstantTitle",
       "value": "Återförs direkt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeNeedFee",
+      "value": "Avstakning kräver ett saldo på ~%1$s."
     },
     {
       "_": "types.LangPackString",
@@ -60541,6 +60839,11 @@
       "_": "types.LangPackString",
       "key": "WalletUnstakeRoundTitle",
       "value": "Återbetalas efter omgången"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeTitle",
+      "value": "Avstaka Gram"
     },
     {
       "_": "types.LangPackString",
@@ -61730,5 +62033,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 63526234
+  "version": 63551024
 }

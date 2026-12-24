@@ -2648,6 +2648,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BoostExpireOn",
+      "value": "ovoz muddati {date} tugaydi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BoostGiftDateEnds",
       "value": "Tugaydi"
     },
@@ -2851,6 +2856,24 @@
       "key": "BoostingGiveawayHowItWorksIncludeText",
       "one_value": "**{chat}** sovrinlarga **{quantity}** ta **{prize}** ham qoʻshdi. Bu sovrinlarni yetkazib berishga kanal adminlari masʼul.",
       "other_value": "**{chat}** sovrinlarga **{quantity}** ta **{prize}** ham qoʻshdi. Bu sovrinlarni yetkazib berishga kanal adminlari masʼul."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayHowItWorksSubText",
+      "one_value": "**{date}** Telegram **{chat}**ga qoʻshilgan **{quantity}** ta tasodifiy foydalanuvchini avtomatik tanlaydi.",
+      "other_value": "**{date}** Telegram **{chat}**ga qoʻshilgan **{quantity}** ta tasodifiy foydalanuvchini avtomatik tanlaydi."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayHowItWorksSubTextEnd",
+      "one_value": "**{date}** Telegram **{chat}**ga qoʻshilgan **{quantity}** ta tasodifiy foydalanuvchini avtomatik tanladi.",
+      "other_value": "**{date}** Telegram **{chat}**ga qoʻshilgan **{quantity}** ta tasodifiy foydalanuvchini avtomatik tanladi."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayHowItWorksSubTextSeveral1",
+      "one_value": "**{date}** Telegram **{chat}** {otherChannels}ga qoʻshilgan **{quantity}** ta tasodifiy foydalanuvchini avtomatik tanlaydi.",
+      "other_value": "**{date}** Telegram **{chat}** {otherChannels}ga qoʻshilgan **{quantity}** ta tasodifiy foydalanuvchini avtomatik tanlaydi."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -4614,6 +4637,16 @@
       "value": "Xabarlarni uzatish"
     },
     {
+      "_": "types.LangPackString",
+      "key": "ChatGiveawayInfoNotQualified",
+      "value": "Bu yutuqli oʻyinda ishtirok etish uchun **{chat}** kanaliga qoʻshiling. Qoʻshilish muddati **{date}** tugaydi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatGiveawayInfoNotQualifiedMany",
+      "value": "Bu yutuqli oʻyinda ishtirok etish uchun **{chat}** kanaliga (va {otherChannels}) qoʻshiling. Qoʻshilish muddati **{date}** tugaydi."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "ChatGiveawayInfoOtherChannels",
       "one_value": "roʻyxatdagi yana **{count}** ta kanalga",
@@ -5318,7 +5351,7 @@
     {
       "_": "types.LangPackString",
       "key": "ComposerSubtitleFrozenAccount",
-      "value": "Tafsilotlar uchun bosing"
+      "value": "Tafsilotlarni koʻrish uchun bosing"
     },
     {
       "_": "types.LangPackString",
@@ -6377,6 +6410,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "DownloadKeepAppOpen",
+      "value": "Yuklab olish boshlandi. U tugaguncha ilovani yopmang."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DownloadSizeUnsupported",
+      "value": "Brauzeringizda 2 GB dan katta fayllarni yuklab olish qoʻllab-quvvatlanmaydi."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "DownloadSpeedLimited",
       "value": "Yuklab olish tezligi cheklangan"
     },
@@ -6953,13 +6996,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorAddressStateInvalid",
+      "value": "Siz kiritgan viloyat yaroqsiz"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorAddressStreetInvalid",
       "value": "Siz kiritgan manzil yaroqsiz"
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorAdminRankEmojiNotAllowed",
+      "value": "Admin tegida emoji boʻlishi mumkin emas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorAdminRankInvalid",
+      "value": "Koʻrsatilgan admin tegi yaroqsiz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorAdminsTooMuch",
+      "value": "Adminlar juda koʻp"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorBotGroupsBlocked",
       "value": "Bu botni guruhlarga qoʻshib boʻlmaydi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorBotPrecheckoutTimeout",
+      "value": "Toʻlov soʻrovining muddati tugadi"
     },
     {
       "_": "types.LangPackString",
@@ -6970,6 +7038,16 @@
       "_": "types.LangPackString",
       "key": "ErrorChannelPrivate",
       "value": "Bu kanal maxfiy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorChannelsTooMuch",
+      "value": "Juda koʻp kanal/superguruhlarga qoʻshilgansiz"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorChatAdminRequired",
+      "value": "Buni bajarish uchun bu chatda admin boʻlishingiz kerak"
     },
     {
       "_": "types.LangPackString",
@@ -7003,8 +7081,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorChatWriteForbidden",
+      "value": "Bu chatda yoza olmaysiz"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorFocusInaccessibleMessage",
       "value": "Afsuski, bu xabarni koʻra olmaysiz. U joylangan chat aʼzosi emassiz."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorFreshAdmin",
+      "value": "Hozirgina admin etib tayinlandingiz, hali boshqa adminlarni qoʻsha yoki oʻzgartira olmaysiz"
     },
     {
       "_": "types.LangPackString",
@@ -7015,6 +7103,26 @@
       "_": "types.LangPackString",
       "key": "ErrorImageProcessFailed",
       "value": "Rasmni qayta ishlashda xatolik yuz berdi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorInputUserDeactivated",
+      "value": "Bu amalni oʻchirilgan hisobga nisbatan bajarib boʻlmaydi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorInviteHashEmpty",
+      "value": "Taklif heshi boʻsh"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorInviteHashExpired",
+      "value": "Taklif havolasining muddati tugagan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorInviteHashInvalid",
+      "value": "Taklif heshi yaroqsiz"
     },
     {
       "_": "types.LangPackString",
@@ -7073,8 +7181,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorNewsHiddenChannelsLimit",
+      "value": "Boshqa kanalni berkita olmaysiz. Avval Yangiliklar sozlamalarida biror kanalni qayta koʻrsating."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorPaidMediaForbidden",
+      "value": "Bu chatda pulli media yubora olmaysiz"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorPasswordFlood",
       "value": "Haddan ziyod urindingiz, keyinroq qayta urining"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorPeersListEmpty",
+      "value": "Roʻyxatga hech qanday chat qoʻshilmagan"
     },
     {
       "_": "types.LangPackString",
@@ -7098,6 +7221,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorProviderAccountTimeout",
+      "value": "Toʻlov provayderiga soʻrov muddati tugadi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorReqInfoEmailInvalid",
       "value": "Siz kiritgan email yaroqsiz"
     },
@@ -7113,13 +7241,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorScheduleDateInvalid",
+      "value": "Rejalashtirish sanasi yaroqsiz"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorSendRestrictedStickersAll",
-      "value": "Kechirasiz, bu guruhda stikerlar yuborish taqiqlangan."
+      "value": "Kechirasiz, bu guruhda stikerlar yuborish taqiqlangan"
     },
     {
       "_": "types.LangPackString",
       "key": "ErrorServiceWorkerDisabled",
       "value": "Service Worker faolsizlantirilgan. Media oqimi qoʻllab-quvvatlanmasligi mumkin. Sahifani <Shift> tugmasini bosib turmasdan qayta yuklab koʻring"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorSessionTooFresh",
+      "value": "Seans yangi, keyinroq qayta urining"
     },
     {
       "_": "types.LangPackString",
@@ -7163,6 +7301,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorStargiftConvertTooOld",
+      "value": "Bu hadyani endi yulduzlarga aylantirib boʻlmaydi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorSubscriptionAlreadyActive",
+      "value": "Allaqachon obuna boʻlgansiz"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorTransactionCreation",
       "value": "Tranzaksiya tayyorlanmadi. Qayta urining."
     },
@@ -7170,6 +7318,11 @@
       "_": "types.LangPackString",
       "key": "ErrorUnspecified",
       "value": "Xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorUserAlreadyParticipant",
+      "value": "Allaqachon guruhdasiz"
     },
     {
       "_": "types.LangPackString",
@@ -7188,6 +7341,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorUserKicked",
+      "value": "Bu foydalanuvchi ushbu superguruh/kanaldan chiqarilgan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorUserNotMutualContact",
+      "value": "Bu foydalanuvchi oʻzaro kontakt emas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorUserPrivacyRestricted",
+      "value": "Foydalanuvchining maxfiylik sozlamalari bunga ruxsat bermaydi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorUsersTooMuch",
       "value": "Foydalanuvchilarning maksimal sonidan oshib ketildi"
     },
@@ -7195,6 +7363,11 @@
       "_": "types.LangPackString",
       "key": "ErrorWalletCreating",
       "value": "Hamyoningiz hali yaratilmoqda. Birozdan keyin qayta urining."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorWallpaperDimensionsInvalid",
+      "value": "Fon rasmi oʻlchamlari yaroqsiz, boshqa fayl tanlang"
     },
     {
       "_": "types.LangPackString",
@@ -7799,6 +7972,16 @@
       "_": "types.LangPackString",
       "key": "Fragment",
       "value": "Fragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentPhoneMessage",
+      "value": "Bu telefon raqami **Fragment**'da {date} **{amount}** {details} evaziga sotib olingan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameMessage",
+      "value": "Bu foydalanuvchi nomi **Fragment**'da {date} **{amount}** {details} evaziga sotib olingan"
     },
     {
       "_": "types.LangPackString",
@@ -8522,6 +8705,26 @@
       "key": "GiftInfoPeerDescriptionOut",
       "one_value": "{peer} bu hadyani profilda saqlashi yoki uni **{amount}** yulduzga aylantirishi mumkin.",
       "other_value": "{peer} bu hadyani profilda saqlashi yoki uni **{amount}** yulduzga aylantirishi mumkin."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftInfoPeerOriginalInfo",
+      "value": "{peer}ga {date} hadya qilingan."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftInfoPeerOriginalInfoSender",
+      "value": "{sender} tomonidan {peer}ga {date} hadya qilingan."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftInfoPeerOriginalInfoText",
+      "value": "{peer}ga {date} “{text}” izohi bilan hadya qilingan."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftInfoPeerOriginalInfoTextSender",
+      "value": "{sender} tomonidan {peer}ga {date} “{text}” izohi bilan hadya qilingan."
     },
     {
       "_": "types.LangPackString",
@@ -9587,6 +9790,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GroupCallsUnsupported",
+      "value": "Kechirasiz, brauzeringiz guruh chaqiruvlarini qoʻllab-quvvatlamaydi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GroupChatsSearchContext",
       "value": "Guruh chatlari"
     },
@@ -10089,7 +10297,7 @@
     {
       "_": "types.LangPackString",
       "key": "JoinRequestAcceptAll",
-      "value": "Hammasini qabul qilish"
+      "value": "Hammasini qoʻshish"
     },
     {
       "_": "types.LangPackString",
@@ -10613,6 +10821,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LiveStreamUnsupported",
+      "value": "Katta jonli efirlar hozircha qoʻllab-quvvatlanmaydi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Loading",
       "value": "Yuklanmoqda..."
     },
@@ -10873,7 +11086,7 @@
     {
       "_": "types.LangPackString",
       "key": "MegaPrivateInfo",
-      "value": "Shaxsiy guruhlarga faqat taklif qilinsangiz yoki taklif havolangiz boʻlsa, qoʻshilishingiz mumkin."
+      "value": "Maxfiy guruhlarga faqat taklif qilinsangiz yoki taklif havolangiz boʻlsa, qoʻshilishingiz mumkin."
     },
     {
       "_": "types.LangPackString",
@@ -11184,6 +11397,11 @@
       "_": "types.LangPackString",
       "key": "MessagesPrivacyPremiumAbout",
       "value": "Bu sozlamani oʻzgartirish va Telegram Premiumning boshqa ekskluziv funksiyalaridan foydalanish uchun hoziroq obuna boʻling."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MiniAppQrScanUnsupported",
+      "value": "Bu ilovada QR kodni skanerlash hozircha qoʻllab-quvvatlanmaydi"
     },
     {
       "_": "types.LangPackString",
@@ -11887,7 +12105,7 @@
     {
       "_": "types.LangPackString",
       "key": "NoUsernameFound",
-      "value": "Foydalanuvchi nomi topilmadi."
+      "value": "Foydalanuvchi nomi topilmadi"
     },
     {
       "_": "types.LangPackString",
@@ -12049,7 +12267,7 @@
     {
       "_": "types.LangPackString",
       "key": "OnlyAcceptGramDescription",
-      "value": "Agar xaridor sizga Gramda toʻlasa, yulduzli toʻlovlardan farqli oʻlaroq, pulni qaytarib olish xavfi boʻlmaydi."
+      "value": "Xaridor sizga Gram bilan toʻlasa, yulduz bilan toʻlovlardan farqli ravishda pul qaytarilishi xavfi boʻlmaydi."
     },
     {
       "_": "types.LangPackString",
@@ -12437,6 +12655,66 @@
       "_": "types.LangPackString",
       "key": "PaymentCheckoutShippingMethod",
       "value": "Yetkazib berish usuli"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectCardNumber",
+      "value": "Karta raqami xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectCity",
+      "value": "Shahar xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectCountry",
+      "value": "Mamlakat xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectCvv",
+      "value": "CVV xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectEmail",
+      "value": "Email xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectMonth",
+      "value": "Oy xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectName",
+      "value": "Ism xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectPhone",
+      "value": "Telefon raqami xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectPostCode",
+      "value": "Pochta indeksi xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectState",
+      "value": "Viloyat xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectStreet",
+      "value": "Koʻcha manzili xato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentIncorrectYear",
+      "value": "Yil xato"
     },
     {
       "_": "types.LangPackString",
@@ -12846,12 +13124,12 @@
     {
       "_": "types.LangPackString",
       "key": "PollSubmitVotes",
-      "value": "OVOZ BERISH"
+      "value": "Ovoz berish"
     },
     {
       "_": "types.LangPackString",
       "key": "PollViewResults",
-      "value": "NATIJALAR"
+      "value": "Natijalarni koʻrish"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -14256,7 +14534,7 @@
     {
       "_": "types.LangPackString",
       "key": "ReplaceGuardBotTitle",
-      "value": "Qoʻriqchi botni almashtirish"
+      "value": "Botni almashtirish"
     },
     {
       "_": "types.LangPackString",
@@ -14422,6 +14700,11 @@
       "_": "types.LangPackString",
       "key": "ReportStory",
       "value": "Hikoya haqida shikoyat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReportSubmitError",
+      "value": "Shikoyatingizni yuborishda xatolik yuz berdi. Keyinroq qayta urining."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -15330,7 +15613,7 @@
     {
       "_": "types.LangPackString",
       "key": "SendActionChooseSticker",
-      "value": "stiker tanlamoqda"
+      "value": "stiker tanlamoqda {eyes}"
     },
     {
       "_": "types.LangPackString",
@@ -15731,6 +16014,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SettingsKeywordsBlockedUsers",
+      "value": "bloklash, qora roʻyxat, blokdan chiqarish, ban"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SettingsKeywordsChannels",
       "value": "kanallar, tarqatma"
     },
@@ -15756,6 +16044,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SettingsKeywordsLanguage",
+      "value": "til, lokal, tarjima"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SettingsKeywordsLastSeen",
       "value": "onlayn, oxirgi faollik, status"
     },
@@ -15773,6 +16066,11 @@
       "_": "types.LangPackString",
       "key": "SettingsKeywordsPasscode",
       "value": "kirish kodi, pin, qulf, ekran qulfi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SettingsKeywordsPasskeys",
+      "value": "kirish kaliti, webauthn, biometrik, barmoq izi"
     },
     {
       "_": "types.LangPackString",
@@ -16487,7 +16785,7 @@
     {
       "_": "types.LangPackString",
       "key": "SlowModeHint",
-      "value": "Sekin rejim faol. Keyingi xabaringizni\n{time} dan keyin yuborishingiz mumkin."
+      "value": "Sekin rejim faol. Keyingi xabaringizni {time} dan keyin yuborishingiz mumkin."
     },
     {
       "_": "types.LangPackString",
@@ -17245,6 +17543,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarsSubscriptionCancelInfo",
+      "value": "Agar hozir bekor qilsangiz ham, obunangizdan {date} gacha foydalana olasiz."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarsSubscriptionCancelledText",
       "value": "Obunangizni bekor qildingiz."
     },
@@ -17272,7 +17575,7 @@
     {
       "_": "types.LangPackString",
       "key": "StarsSubscriptionExpiredInfo",
-      "value": "Obunangiz muddati {date} sanasida tugagan."
+      "value": "Obunangiz muddati {date} tugagan."
     },
     {
       "_": "types.LangPackString",
@@ -17282,7 +17585,7 @@
     {
       "_": "types.LangPackString",
       "key": "StarsSubscriptionRefulfillInfo",
-      "value": "Kanalni tark etdingiz, lekin {date} sanasigacha qaytishingiz mumkin."
+      "value": "Kanalni tark etdingiz, lekin qaytishingiz mumkin. Qaytish muddati {date} tugaydi."
     },
     {
       "_": "types.LangPackString",
@@ -17507,7 +17810,7 @@
     {
       "_": "types.LangPackString",
       "key": "StatsGroupPosters",
-      "value": "Aʼzolar xabarlari"
+      "value": "Xabar yozayotgan aʼzolar"
     },
     {
       "_": "types.LangPackString",
@@ -18931,7 +19234,7 @@
     {
       "_": "types.LangPackString",
       "key": "TranslationToneNeutral",
-      "value": "Neutral"
+      "value": "Neytral"
     },
     {
       "_": "types.LangPackString",
@@ -19076,7 +19379,7 @@
     {
       "_": "types.LangPackString",
       "key": "UniqueStatusProofOfOwnershipDescription",
-      "value": "Ismingiz yonidagi belgini bosilsa, hadyaning egasi va xususiyatlari koʻrsatiladi."
+      "value": "Ismingiz yonidagi bu hadya belgisi bosilsa, hadya haqidagi axborot va egasi koʻrsatiladi."
     },
     {
       "_": "types.LangPackString",
@@ -19308,6 +19611,11 @@
       "_": "types.LangPackString",
       "key": "UserInfoSuggestPhoto",
       "value": "{user} uchun rasm taklif qilish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UserNameCopied",
+      "value": "Foydalanuvchi ismi nusxalandi"
     },
     {
       "_": "types.LangPackString",
@@ -19848,6 +20156,26 @@
       "key": "Voice",
       "one_value": "{count} ta ovozli xabar",
       "other_value": "{count} ta ovozli xabar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChatInactive",
+      "value": "Bu videochat faol emas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChatJoinConfirm",
+      "value": "**{chat}** videochatiga qoʻshilasizmi?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChatJoinConfirmChannel",
+      "value": "**{chat}** jonli efiriga qoʻshilmoqchimisiz?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChatJoinFailed",
+      "value": "Videochatga qoʻshilinmadi"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -20651,12 +20979,12 @@
     {
       "_": "types.LangPackString",
       "key": "WalletEnterPhraseSubtitle",
-      "value": "Zaxiralashni qayta yoqish uchun hamyoningiz maxfiy iborasini kiriting."
+      "value": "Zaxiralashni qayta yoqish uchun hamyoningiz maxfiy jumlasini kiriting."
     },
     {
       "_": "types.LangPackString",
       "key": "WalletEnterPhraseTitle",
-      "value": "Maxfiy iborani kiritish"
+      "value": "Maxfiy jumlani kiritish"
     },
     {
       "_": "types.LangPackString",
@@ -20671,7 +20999,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletExportError",
-      "value": "Maxfiy ibora eksport qilinmadi. Qayta urining."
+      "value": "Maxfiy jumla eksport qilinmadi. Qayta urining."
     },
     {
       "_": "types.LangPackString",
@@ -20796,7 +21124,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletImportPhraseSubtitle",
-      "value": "Import qilmoqchi boʻlgan hamyoningiz maxfiy iborasini kiriting."
+      "value": "Import qilmoqchi boʻlgan hamyoningiz maxfiy jumlasini kiriting."
     },
     {
       "_": "types.LangPackString",
@@ -20806,7 +21134,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletIntroSendText",
-      "value": "Gramni istalgan kishiga oʻtkazing.\nChatlarda 📎 → Pul bandini bosing."
+      "value": "Gramlarni istalgan kishiga oʻtkazing.\nChatlarda 📎 → Pul bandini bosing."
     },
     {
       "_": "types.LangPackString",
@@ -20846,7 +21174,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletKeyMismatchError",
-      "value": "Hamyon kaliti boshqa qurilmada oʻzgartirildi. Bu qurilmadan yuborishda davom etish uchun joriy maxfiy iborani kiriting."
+      "value": "Hamyon kaliti boshqa qurilmada oʻzgartirildi. Bu qurilmadan yuborishda davom etish uchun joriy maxfiy jumlani kiriting."
     },
     {
       "_": "types.LangPackString",
@@ -20866,7 +21194,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletLogoutWarning",
-      "value": "Hisobdan chiqqaningizda bu qurilmada saqlangan hamyonlaringiz maxfiy iboralari oʻchiriladi. Avval har bir iboraning bulutli zaxira nusxasi yoki yozma nusxasi borligini tekshiring."
+      "value": "Hisobdan chiqqaningizda bu qurilmada saqlangan hamyonlaringiz maxfiy jumlalari oʻchiriladi. Avval har bir jumlaning bulutli zaxira nusxasi yoki yozma nusxasi borligini tekshiring."
     },
     {
       "_": "types.LangPackString",
@@ -20968,12 +21296,12 @@
     {
       "_": "types.LangPackString",
       "key": "WalletPhraseInfoCanSteal",
-      "value": "Agar kimdadir maxfiy iborangiz boʻlsa, u **mablagʻlaringizni oʻgʻirlashi mumkin**."
+      "value": "Agar kimdadir maxfiy jumlangiz boʻlsa, u **mablagʻlaringizni oʻgʻirlashi mumkin**."
     },
     {
       "_": "types.LangPackString",
       "key": "WalletPhraseInfoNeverShare",
-      "value": "Maxfiy iborangizni hech kimga **hech qachon ulashmang**."
+      "value": "Maxfiy jumlangizni hech kimga **hech qachon ulashmang**."
     },
     {
       "_": "types.LangPackString",
@@ -20983,22 +21311,22 @@
     {
       "_": "types.LangPackString",
       "key": "WalletPhraseKeepError",
-      "value": "Ibora bu qurilmada saqlanmadi. Qayta urining."
+      "value": "Jumla bu qurilmada saqlanmadi. Qayta urining."
     },
     {
       "_": "types.LangPackString",
       "key": "WalletPhraseKept",
-      "value": "Maxfiy iborangiz endi bu qurilmada saqlanadi."
+      "value": "Maxfiy jumlangiz endi bu qurilmada saqlanadi."
     },
     {
       "_": "types.LangPackString",
       "key": "WalletPhraseNotKept",
-      "value": "Hamyoningiz tiklandi, lekin maxfiy ibora bu qurilmada saqlanmadi. Bu hamyondan yuborish uchun uni qayta kiriting."
+      "value": "Hamyoningiz tiklandi, lekin maxfiy jumla bu qurilmada saqlanmadi. Bu hamyondan yuborish uchun uni qayta kiriting."
     },
     {
       "_": "types.LangPackString",
       "key": "WalletPhraseOutdatedError",
-      "value": "Bu maxfiy ibora endi hamyonni boshqarmaydi. Uning joriy iborasini kiriting."
+      "value": "Bu maxfiy jumla endi hamyonni boshqarmaydi. Uning joriy jumlasini kiriting."
     },
     {
       "_": "types.LangPackString",
@@ -21083,7 +21411,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletRecoveryPhraseSubtitle",
-      "value": "Maxfiy iborangiz – hamyoningizni zaxiralash kaliti. Uni doimo sir va xavfsiz saqlang."
+      "value": "Maxfiy jumlangiz – hamyoningizni zaxiralash kaliti. Uni doimo sir va xavfsiz saqlang."
     },
     {
       "_": "types.LangPackString",
@@ -21098,7 +21426,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletReleaseKeyText",
-      "value": "Gram hamyoningiz kalitlari ilova kirish kodi bilan himoyalangan va unga bogʻliq. Uni faolsizlantirishdan oldin zaxiralash yoqilganini yoki maxfiy iboralar yozib olinganini tekshiring."
+      "value": "Gram hamyoningiz kalitlari ilova kirish kodi bilan himoyalangan va unga bogʻliq. Uni faolsizlantirishdan oldin zaxiralash yoqilganini yoki maxfiy jumlalar yozib olinganini tekshiring."
     },
     {
       "_": "types.LangPackString",
@@ -21358,7 +21686,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletShowRecoveryPhrase",
-      "value": "Maxfiy iborani koʻrsatish"
+      "value": "Maxfiy jumlani koʻrsatish"
     },
     {
       "_": "types.LangPackString",
@@ -21705,7 +22033,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletSwitchText",
-      "value": "{address} hamyoni joriy hamyoningiz oʻrnini egallaydi. Keyinroq qayta almashish uchun joriy hamyonni shu qurilmada saqlab qoldiring, aks holda, uning maxfiy iborasini saqlamagan boʻlsangiz, mablagʻlariga kira olmay qolasiz."
+      "value": "{address} hamyoni joriy hamyoningiz oʻrnini egallaydi. Keyinroq qayta almashish uchun joriy hamyonni shu qurilmada saqlab qoldiring, aks holda, uning maxfiy jumlasini saqlamagan boʻlsangiz, mablagʻlariga kira olmay qolasiz."
     },
     {
       "_": "types.LangPackString",
@@ -22021,7 +22349,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletWrongPhraseError",
-      "value": "Bu maxfiy ibora hamyoningizga mos kelmaydi"
+      "value": "Bu maxfiy jumla hamyoningizga mos kelmaydi"
     },
     {
       "_": "types.LangPackString",
@@ -22052,6 +22380,11 @@
       "_": "types.LangPackString",
       "key": "WebAppAddToAttachmentAdd",
       "value": "Qoʻshish"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WebAppAddToAttachmentAllowMessages",
+      "value": "**{user}** menga xabarlar yuboraversin"
     },
     {
       "_": "types.LangPackString",
@@ -22221,5 +22554,5 @@
       "value": "Ismingiz"
     }
   ],
-  "version": 471640
+  "version": 471643
 }

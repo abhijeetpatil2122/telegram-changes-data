@@ -2886,6 +2886,7 @@ var NewAd = {
     $form.field('placement').value('channel_post');
     if ($form.field('use_phone_country').length) {
       $form.field('use_phone_country').prop('checked', false);
+      NewAd.updateCountryPairFields($form);
       NewAd.updateLocationsVisibility($form, false);
     }
     $form.field('ad_activate_date').trigger('selectval', ['']);

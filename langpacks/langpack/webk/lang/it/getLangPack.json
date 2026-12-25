@@ -41,6 +41,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.CameraAccess",
+      "value": "Accesso fotocamera"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.ChangeTopicColor",
       "value": "Cambia colore topic"
     },
@@ -131,6 +136,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.MediaAccess",
+      "value": "Accesso fotocamera e microfono"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.MediaActions",
       "value": "Azioni media"
     },
@@ -138,6 +148,11 @@
       "_": "types.LangPackString",
       "key": "AccDescr.MessageHistory",
       "value": "Cronologia messaggi"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescr.MicrophoneAccess",
+      "value": "Accesso microfono"
     },
     {
       "_": "types.LangPackString",
@@ -2071,8 +2086,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.Summary.StyledLanguage",
+      "value": "%2$s, %1$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.AlwaysUse.Summary.WithEmoji",
       "value": "%s + emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.ToneInvalid",
+      "value": "Questo stile è stato eliminato o il link non è valido."
     },
     {
       "_": "types.LangPackString",
@@ -2093,6 +2118,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.ApplyOnSend.Label.Style",
       "value": "Stile %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.ApplyOnSend.Label.StyledTranslate",
+      "value": "Traduzione in %2$s (%1$s)"
     },
     {
       "_": "types.LangPackString",
@@ -4442,13 +4472,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotMediaAccess.Camera",
+      "value": "**%1$s** richiede l'accesso alla tua **fotocamera**. Potrai revocare questo accesso nel profilo di **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotMediaAccess.CameraMicrophone",
       "value": "**%1$s** richiede l'accesso alla tua **fotocamera** e al tuo **microfono**. Potrai revocare questo accesso nel profilo di **%2$s**."
     },
     {
       "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophoneRevoked",
+      "value": "L'accesso alla fotocamera e al microfono è stato disattivato, l'app è stata riavviata."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraRevoked",
+      "value": "L'accesso alla fotocamera è stato disattivato, l'app è stata riavviata."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Microphone",
+      "value": "**%1$s** richiede l'accesso al tuo **microfono**. Potrai revocare questo accesso nel profilo di **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.MicrophoneRevoked",
+      "value": "L'accesso al microfono è stato disattivato, l'app è stata riavviata."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Reload",
+      "value": "Ricarica"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotMediaAccess.ReloadNote",
       "value": "La mini app dovrà essere ricaricata per applicare questo permesso."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadText",
+      "value": "Ricarica la mini app per applicare le nuove impostazioni dei permessi."
     },
     {
       "_": "types.LangPackString",
@@ -4480,6 +4545,11 @@
       "_": "types.LangPackString",
       "key": "BotProfileOpenApp",
       "value": "Apri app"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.ViewProfile",
+      "value": "Apri profilo"
     },
     {
       "_": "types.LangPackString",
@@ -4583,8 +4653,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotUsername.BotLimit",
+      "value": "Questo bot ha già un username Premium. Rimuovilo prima di aggiungerne un altro."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Endings",
+      "value": "Deve terminare con \"bot\", o %1$s con [Telegram Premium]()."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsComma",
+      "value": "%1$s, %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsOr",
+      "value": "%1$s o %2$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotUsername.ExpiredStatus",
       "value": "Premium richiesto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredText",
+      "value": "%s ha smesso di funzionare al termine del tuo abbonamento Telegram Premium. Rinnova Premium per riattivarlo o rimuovilo."
     },
     {
       "_": "types.LangPackString",
@@ -4595,6 +4690,22 @@
       "_": "types.LangPackString",
       "key": "BotUsername.HiddenStatus",
       "value": "nascosto"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotUsername.OwnerLimit",
+      "one_value": "Puoi avere solo %1$d username che termina con %2$s tra tutti i tuoi bot.",
+      "other_value": "Puoi avere solo %1$d username che terminano con %2$s tra tutti i tuoi bot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequired",
+      "value": "Gli username che terminano con \"%1$s\" richiedono Telegram Premium. [Abbonati ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequiredGeneric",
+      "value": "Questo username richiede Telegram Premium. [Abbonati ›]()"
     },
     {
       "_": "types.LangPackString",
@@ -4610,6 +4721,11 @@
       "_": "types.LangPackString",
       "key": "BotUsername.RenewPremium",
       "value": "Rinnova Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.SuffixMissing",
+      "value": "L'username deve terminare con %s."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -4656,6 +4772,41 @@
       "_": "types.LangPackString",
       "key": "BotVerify.Manage",
       "value": "Verifica account"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Bot",
+      "value": "Questo bot è già stato verificato da te. Vuoi rimuovere la verifica?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Channel",
+      "value": "Questo canale è già stato verificato da te. Vuoi rimuovere la verifica?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Group",
+      "value": "Questo gruppo è già stato verificato da te. Vuoi rimuovere la verifica?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.User",
+      "value": "Questo account è già stato verificato da te. Vuoi rimuovere la verifica?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveDone",
+      "value": "Hai rimosso questa verifica."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveTitle",
+      "value": "Rimuovi la verifica"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Sent",
+      "value": "**%s** è stato notificato e riceverà il tuo segno di verifica e la descrizione dopo aver accettato."
     },
     {
       "_": "types.LangPackString",
@@ -12177,6 +12328,21 @@
       "_": "types.LangPackString",
       "key": "Experimental.Info",
       "value": "Strumenti per il test e il debug. Possono rallentare Telegram o renderlo meno stabile, quindi modificali solo se sai bene a cosa servono."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InlineVideo",
+      "value": "Lettore video integrato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InlineVideo.SearchKeywords",
+      "value": "riproduzione, controlli video, lettore integrato"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InlineVideo.Subtitle",
+      "value": "Metti in pausa, scorri e regola l'audio direttamente nelle chat"
     },
     {
       "_": "types.LangPackString",
@@ -25937,6 +26103,12 @@
       "other_value": "Questa sarà la tua valutazione tra **%s**, dopo che **%s punti** saranno aggiunti."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsRating.FuturePointsDescription",
+      "one_value": "Questa sarà la tua valutazione tra **%2$s**, dopo che **%1$s punto** sarà aggiunto.",
+      "other_value": "Questa sarà la tua valutazione tra **%2$s**, dopo che **%1$s punti** saranno aggiunti."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarsRating.Level",
       "value": "Livello %d"
@@ -25962,6 +26134,12 @@
       "key": "StarsRating.PendingDescription",
       "one_value": "La valutazione si aggiorna **%s** dopo gli acquisti. **%s punto** è in attesa.",
       "other_value": "La valutazione si aggiorna **%s** dopo gli acquisti. **%s punti** sono in attesa."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsRating.PendingPointsDescription",
+      "one_value": "La valutazione si aggiorna **%2$s** dopo gli acquisti. **%1$s punto** è in attesa.",
+      "other_value": "La valutazione si aggiorna **%2$s** dopo gli acquisti. **%1$s punti** sono in attesa."
     },
     {
       "_": "types.LangPackString",
@@ -31854,5 +32032,5 @@
       "other_value": "%1$d messaggi"
     }
   ],
-  "version": 419682
+  "version": 419690
 }

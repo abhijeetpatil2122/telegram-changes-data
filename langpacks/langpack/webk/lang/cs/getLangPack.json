@@ -43,6 +43,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.CameraAccess",
+      "value": "Přístup ke kameře"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.ChangeTopicColor",
       "value": "Změnit barvu vlákna"
     },
@@ -133,6 +138,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.MediaAccess",
+      "value": "Přístup ke kameře a mikrofonu"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.MediaActions",
       "value": "Akce médií"
     },
@@ -140,6 +150,11 @@
       "_": "types.LangPackString",
       "key": "AccDescr.MessageHistory",
       "value": "Historie zpráv"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescr.MicrophoneAccess",
+      "value": "Přístup k mikrofonu"
     },
     {
       "_": "types.LangPackString",
@@ -2083,8 +2098,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.Summary.StyledLanguage",
+      "value": "%1$s %2$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.AlwaysUse.Summary.WithEmoji",
       "value": "%s + emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.ToneInvalid",
+      "value": "Tento styl byl odebrán nebo odkaz nefunguje."
     },
     {
       "_": "types.LangPackString",
@@ -2105,6 +2130,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.ApplyOnSend.Label.Style",
       "value": "%s styl"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.ApplyOnSend.Label.StyledTranslate",
+      "value": "%1$s překlad do %2$s"
     },
     {
       "_": "types.LangPackString",
@@ -2208,6 +2238,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.LanguageWithStyle",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.MessageChanged",
       "value": "Zpráva se změnila. Znovu otevřete editor AI, abyste výsledek aplikovali na aktuální zprávu."
     },
@@ -2305,6 +2340,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.StyleBy",
       "value": "Styl od %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.StyleNeutral",
+      "value": "Neutrální"
     },
     {
       "_": "types.LangPackString",
@@ -4483,8 +4523,101 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInvite.AlreadyMany",
+      "value": "Vybraní uživatelé už s tímto botem konverzaci mají."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.AlreadyOne",
+      "value": "%s už s tímto botem konverzaci má."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Failed",
+      "value": "Žádného z vybraných uživatelů se nepodařilo pozvat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.InvitedYouOwned",
+      "value": "%1$s vás pozval/a do tohoto bota, jehož vlastníkem je %2$s."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Najednou můžete pozvat až %d uživatele.",
+      "key": "BotInvite.Limit",
+      "many_value": "Najednou můžete pozvat až %d uživatelů.",
+      "one_value": "Najednou můžete pozvat až %d uživatele.",
+      "other_value": "Najednou můžete pozvat až %d uživatelů."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.ReportInviter",
+      "value": "Opravdu chcete nahlásit jako spam uživatele %s, který vás pozval k tomuto botovi?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.SentMany",
+      "value": "Pozvánky odeslány."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.SentOne",
+      "value": "Pozvánka odeslána."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Title",
+      "value": "Pozvat do bota"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotLocationAccessText",
       "value": "**%s** žádá o přístup k vaší poloze. Tento přístup budete moci kdykoli zrušit na stránce profilu **%s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Camera",
+      "value": "**%1$s** žádá o přístup k vaší **kameře**. Tento přístup můžete zrušit na stránce profilu **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophone",
+      "value": "**%1$s** žádá o přístup k vaší **kameře** a **mikrofonu**. Tento přístup můžete zrušit na stránce profilu **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophoneRevoked",
+      "value": "Přístup ke kameře a mikrofonu je vypnutý, aplikace byla restartována."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraRevoked",
+      "value": "Přístup ke kameře je vypnutý, aplikace byla restartována."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Microphone",
+      "value": "**%1$s** žádá o přístup k vašemu **mikrofonu**. Tento přístup můžete zrušit na stránce profilu **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.MicrophoneRevoked",
+      "value": "Přístup k mikrofonu je vypnutý, aplikace byla restartována."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Reload",
+      "value": "Obnovit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadNote",
+      "value": "Aby se toto oprávnění uplatnilo, bude nutné miniaplikaci znovu načíst."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadText",
+      "value": "Obnovte miniaplikaci, aby se uplatnila nová nastavení oprávnění."
     },
     {
       "_": "types.LangPackString",
@@ -4518,6 +4651,11 @@
       "_": "types.LangPackString",
       "key": "BotProfileOpenApp",
       "value": "Otevřít aplikaci"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.ViewProfile",
+      "value": "Zobrazit profil"
     },
     {
       "_": "types.LangPackString",
@@ -4571,6 +4709,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotStatus.Agent",
+      "value": "Agent"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Ai",
+      "value": "ai"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.App",
+      "value": "aplikace"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Game",
+      "value": "hra"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Gay",
+      "value": "nebinární"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotStop",
       "value": "Zablokovat bota"
     },
@@ -4585,12 +4748,190 @@
       "value": "RESTART"
     },
     {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Add",
+      "value": "Přidat uživatelské jméno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.AddInfo",
+      "value": "S Telegram Premium může mít váš bot ještě jedno uživatelské jméno."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.BotLimit",
+      "value": "Tento bot již má uživatelské jméno Premium. Před přidáním dalšího ho nejprve odstraňte."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Endings",
+      "value": "Musí končit na 'bot' – nebo %1$s s [Telegram Premium]()."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsComma",
+      "value": "%1$s, %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsOr",
+      "value": "%1$s nebo %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredStatus",
+      "value": "Vyžadováno Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredText",
+      "value": "Bot %s přestal fungovat po skončení vašeho předplatného Telegram Premium. Chcete-li, aby opět fungoval, obnovte Premium nebo bota odstraňte."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredTitle",
+      "value": "Uživatelské jméno Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.HiddenStatus",
+      "value": "skryté"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Ve všech svých botech můžete mít pouze %1$d uživatelská jména končící na %2$s.",
+      "key": "BotUsername.OwnerLimit",
+      "many_value": "Ve všech svých botech můžete mít pouze %1$d uživatelských jmen končících na %2$s.",
+      "one_value": "Ve všech svých botech můžete mít pouze %1$d uživatelské jméno končící na %2$s.",
+      "other_value": "Ve všech svých botech můžete mít pouze %1$d uživatelských jmen končících na %2$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequired",
+      "value": "Uživatelská jména končící na '%1$s' vyžadují Telegram Premium. [Předplatit ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequiredGeneric",
+      "value": "Uživatelské jméno vyžaduje Telegram Premium. [Předplatit ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RemoveText",
+      "value": "Chcete odstranit %s z tohoto bota?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RemoveTitle",
+      "value": "Odstranit uživatelské jméno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RenewPremium",
+      "value": "Obnovit Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.SuffixMissing",
+      "value": "Uživatelské jméno musí končit na %s."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "%d uživatelé",
       "key": "BotUsers",
       "many_value": "%d uživatelů",
       "one_value": "%d uživatel",
       "other_value": "%d uživatelů"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Bot",
+      "value": "Popis každého bota si můžete přizpůsobit podle svých představ."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Channel",
+      "value": "Popis každého kanálu si můžete přizpůsobit podle svých představ."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Group",
+      "value": "Popis každé skupiny si můžete přizpůsobit podle svých představ."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.User",
+      "value": "Popis každého účtu si můžete přizpůsobit podle svých představ."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Bot",
+      "value": "Ověřit bota"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Channel",
+      "value": "Ověřit kanál"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Group",
+      "value": "Ověřit skupinu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Manage",
+      "value": "Ověřené účty"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Bot",
+      "value": "Tohoto bota jste již ověřil/a. Chcete zrušit ověření?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Channel",
+      "value": "Tento kanál jste již ověřil/a. Chcete zrušit ověření?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Group",
+      "value": "Tuto skupinu jste již ověřil/a. Chcete zrušit ověření?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.User",
+      "value": "Tento účet jste již ověřil/a. Chcete zrušit ověření?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveDone",
+      "value": "Zrušil/a jste toto ověření."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveTitle",
+      "value": "Zrušit ověření"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Sent",
+      "value": "**%s** byl informován a po přijetí obdrží vaši ověřovací značku a popis."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Text",
+      "value": "Chcete ověřit **%s** pomocí své ověřovací značky a popisu?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Title",
+      "value": "Vyberte konverzaci k ověření"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.User",
+      "value": "Ověřit uživatele"
     },
     {
       "_": "types.LangPackString",
@@ -6133,6 +6474,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Code.ToggleWrap",
+      "value": "Přepnout zalomení řádků"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Confirm.ReportSpam.Channel",
       "value": "Nahlásit spam a opustit kanál?"
     },
@@ -7349,6 +7695,16 @@
       "_": "types.LangPackString",
       "key": "Chat.SendVoice.PrivacyError",
       "value": "%@ nepřijímá hlasové a videozprávy"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.BotInvitedUser",
+      "value": "%1$s byl/a pozvána %2$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.BotInvitedYou",
+      "value": "%svás pozval/a do tohoto bota."
     },
     {
       "_": "types.LangPackString",
@@ -9068,6 +9424,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ColorBlack",
+      "value": "Černá"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ColorBlue",
       "value": "Modrá"
     },
@@ -9110,6 +9471,16 @@
       "_": "types.LangPackString",
       "key": "ColorViolet",
       "value": "Fialová"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColorWhite",
+      "value": "Bílá"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColorYellow",
+      "value": "Žlutá"
     },
     {
       "_": "types.LangPackString",
@@ -12192,6 +12563,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.InlineVideo",
+      "value": "Vestavěný videopřehrávač"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InlineVideo.SearchKeywords",
+      "value": "přehrávání, ovládací prvky videa, vestavěný přehrávač"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InlineVideo.Subtitle",
+      "value": "Pozastavte, vyhledejte a upravte zvuk přímo v konverzacích"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.InstantChatList",
       "value": "Seznam okamžitých konverzací"
     },
@@ -14896,6 +15282,11 @@
       "_": "types.LangPackString",
       "key": "Language.ceb",
       "value": "cebuánštiny"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.ckb",
+      "value": "Kurdština (sorani)"
     },
     {
       "_": "types.LangPackString",
@@ -17993,6 +18384,21 @@
       "_": "types.LangPackString",
       "key": "NobodyViewsArchived",
       "value": "Nejsou k dispozici žádná zobrazení"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedText",
+      "value": "Konverzace přesunuta na váš hlavní seznam."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedTitle",
+      "value": "Beru na vědomí!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamNoCaps",
+      "value": "Není spam"
     },
     {
       "_": "types.LangPackString",
@@ -23896,6 +24302,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamAutoMarkedHint",
+      "value": "Tato zpráva byla automaticky označena jako spam."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "SPAM"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToText.AccDownloaded",
       "value": "%s staženo"
     },
@@ -23918,6 +24334,41 @@
       "_": "types.LangPackString",
       "key": "SpeechToText.AccVariants",
       "value": "Vyberte variantu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy",
+      "value": "Přesnost rozpoznávání"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Auto",
+      "value": "Automaticky nastavit přesnost"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Auto.SearchKeywords",
+      "value": "rozpoznávání řeči, kvalita přepisu, rychlost, diktování, hlasové zprávy, titulky k videím, popisky"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Balanced",
+      "value": "Vyvážená"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Fast",
+      "value": "Rychlá"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Thorough",
+      "value": "Důkladná"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.AccuracyInfo",
+      "value": "Automatický režim se přizpůsobuje rychlosti vašeho zařízení. Toto nastavení se vztahuje na diktování přímo v zařízení, hlasové zprávy a titulky k videím."
     },
     {
       "_": "types.LangPackString",
@@ -26200,6 +26651,14 @@
       "other_value": "Toto bude vaše hodnocení za **%s** po přidání **%s** bodů."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Toto bude vaše hodnocení za **%2$s** po připočtení **%1$s bodů**.",
+      "key": "StarsRating.FuturePointsDescription",
+      "many_value": "Toto bude vaše hodnocení za **%2$s** po připočtení **%1$s bodů**.",
+      "one_value": "Toto bude vaše hodnocení za **%2$s** po připočtení **%1$s bodu**.",
+      "other_value": "Toto bude vaše hodnocení za **%2$s** po připočtení **%1$s bodů**."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarsRating.Level",
       "value": "Úroveň %d"
@@ -26229,6 +26688,14 @@
       "many_value": "Hodnocení se aktualizuje za **%s** dnů po nákupu. **%s** bodů je v čekání.",
       "one_value": "Hodnocení se aktualizuje za **%s** den po nákupu. **%s** bod je v čekání.",
       "other_value": "Hodnocení se aktualizuje za **%s** dnů po nákupu. **%s** bodů je v čekání."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Hodnocení se po nákupech aktualizuje za **%2$s**. **%1$s body** jsou zatím nevyřízeny.",
+      "key": "StarsRating.PendingPointsDescription",
+      "many_value": "Hodnocení se po nákupech aktualizuje za **%2$s**. **%1$s bodů** je zatím nevyřízeno.",
+      "one_value": "Hodnocení se po nákupech aktualizuje za **%2$s**. **%1$s bod** je zatím nevyřízen.",
+      "other_value": "Hodnocení se po nákupech aktualizuje za **%2$s**. **%1$s bodů** je zatím nevyřízeno."
     },
     {
       "_": "types.LangPackString",
@@ -26874,6 +27341,11 @@
       "_": "types.LangPackString",
       "key": "Story.Notification",
       "value": "zveřejnil/a příběh"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Notification.Hidden",
+      "value": "Byl zveřejněn nový příběh"
     },
     {
       "_": "types.LangPackString",
@@ -28184,12 +28656,37 @@
       "other_value": "%d vláken"
     },
     {
+      "_": "types.LangPackString",
+      "key": "TopicsLayout",
+      "value": "Rozložení vlákna"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutInfo",
+      "value": "Zvolte, jak se budou vlákna zobrazovat všem členům."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutList",
+      "value": "Seznam"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutTabs",
+      "value": "Karty"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "%d vlákna smazána",
       "key": "TopicsSelected",
       "many_value": "%d vláken smazáno",
       "one_value": "%d vlákno smazáno",
       "other_value": "%d vláken smazáno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsSidebar",
+      "value": "Postranní panel"
     },
     {
       "_": "types.LangPackString",
@@ -28674,6 +29171,14 @@
       "many_value": "**%s** vylepšil/a skupinu %s×",
       "one_value": "**%s** vylepšil/a skupinu %s×",
       "other_value": "**%s** vylepšil/a skupinu %s×"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "**%2$s** vylepšil/a skupinu %1$dkrát",
+      "key": "UserBoostedGroupTimes",
+      "many_value": "**%2$s** vylepšil/a skupinu %1$dkrát",
+      "one_value": "**%2$s** vylepšil/a skupinu %1$dkrát",
+      "other_value": "**%2$s** vylepšil/a skupinu %1$dkrát"
     },
     {
       "_": "types.LangPackString",
@@ -29173,6 +29678,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Video.Subtitles.Move",
+      "value": "Pomocí šipek můžete posouvat titulky."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Video.Subtitles.Reset",
       "value": "Obnovit vzhled"
     },
@@ -29180,6 +29690,11 @@
       "_": "types.LangPackString",
       "key": "Video.Subtitles.ResetPosition",
       "value": "Obnovit pozici"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Serif",
+      "value": "Serif"
     },
     {
       "_": "types.LangPackString",
@@ -32163,5 +32678,5 @@
       "other_value": "%1$d zpráv"
     }
   ],
-  "version": 419606
+  "version": 420326
 }

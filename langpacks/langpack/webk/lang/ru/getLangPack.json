@@ -43,6 +43,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.CameraAccess",
+      "value": "Доступ к камере"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.ChangeTopicColor",
       "value": "Изменить цвет темы"
     },
@@ -133,6 +138,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.MediaAccess",
+      "value": "Доступ к камере и микрофону"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.MediaActions",
       "value": "Действия с медиафайлом"
     },
@@ -140,6 +150,11 @@
       "_": "types.LangPackString",
       "key": "AccDescr.MessageHistory",
       "value": "История сообщений"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescr.MicrophoneAccess",
+      "value": "Доступ к микрофону"
     },
     {
       "_": "types.LangPackString",
@@ -250,6 +265,11 @@
       "_": "types.LangPackString",
       "key": "AccDescr.WithMemberTag",
       "value": "с тегом участника: %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescr.Zoom",
+      "value": "Масштаб"
     },
     {
       "_": "types.LangPackString",
@@ -727,6 +747,16 @@
       "_": "types.LangPackString",
       "key": "AddAdminErrorNotAMember",
       "value": "Вы не можете назначить этого пользователя администратором, потому что он не состоит в группе и Вы не можете его пригласить."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AddAdminNotMemberConfirm",
+      "value": "**%1$s** не состоит в этой группе. Добавить в группу и назначить администратором?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AddAdminNotSubscriberConfirm",
+      "value": "**%1$s** не подписан(а) на этот канал. Добавить в канал и назначить администратором?"
     },
     {
       "_": "types.LangPackString",
@@ -1943,6 +1973,106 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AgentChat.ChooseModel",
+      "value": "Модель и глубина рассуждений"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentChat.ConnectModel",
+      "value": "Подключить модель"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentChat.Effort",
+      "value": "Глубина рассуждений"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentChat.Effort.ExtraHigh",
+      "value": "Очень высокая"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentChat.Effort.High",
+      "value": "Высокая"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentChat.Effort.Low",
+      "value": "Низкая"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentChat.Effort.Max",
+      "value": "Максимальная"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentChat.Effort.Medium",
+      "value": "Средняя"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentChat.Placeholder",
+      "value": "Вопрос к %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.Connect",
+      "value": "Подключить %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.Connected",
+      "value": "%1$s подключён!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.Connecting",
+      "value": "Соединение…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.KeyInfo",
+      "value": "Получить API-ключ или токен можно в [настройках Вашего ИИ-сервиса]()."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.KeyInvalid",
+      "value": "Некорректный API-ключ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.KeyPlaceholder",
+      "value": "Вставьте API-ключ %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.KeyTitle",
+      "value": "API-ключ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.ManyModels",
+      "value": "Сотни моделей"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.ProviderHeader",
+      "value": "ИИ-сервис"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.ProviderInfo",
+      "value": "Выберите ИИ-сервис, в котором Вы зарегистрированы."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AgentConnect.Title",
+      "value": "Привязать API-ключ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.AlwaysUse",
       "value": "Запомнить для этого чата"
     },
@@ -1968,8 +2098,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.Summary.StyledLanguage",
+      "value": "%1$s, %2$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.AlwaysUse.Summary.WithEmoji",
       "value": "%s + эмодзи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.ToneInvalid",
+      "value": "Ссылка некорректна или стиль был удалён."
     },
     {
       "_": "types.LangPackString",
@@ -1990,6 +2130,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.ApplyOnSend.Label.Style",
       "value": "стиль %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.ApplyOnSend.Label.StyledTranslate",
+      "value": "перевод в стиле «%1$s» (%2$s)"
     },
     {
       "_": "types.LangPackString",
@@ -2093,6 +2238,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.LanguageWithStyle",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.MessageChanged",
       "value": "Сообщение изменилось. Снова откройте ИИ-редактор, чтобы применить результат к текущей версии сообщения."
     },
@@ -2190,6 +2340,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.StyleBy",
       "value": "Стиль от %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.StyleNeutral",
+      "value": "Нейтральный"
     },
     {
       "_": "types.LangPackString",
@@ -4323,6 +4478,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotAuthLoggedInSuccess",
+      "value": "Вы авторизовались на %1$s."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotCantAddToAttachMenu",
       "value": "Этого бота нельзя добавить в меню вложений."
     },
@@ -4363,8 +4523,101 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInvite.AlreadyMany",
+      "value": "У этих пользователей уже есть чат с ботом."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.AlreadyOne",
+      "value": "У %s уже есть чат с этим ботом."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Failed",
+      "value": "Не удалось пригласить выбранных пользователей."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.InvitedYouOwned",
+      "value": "%1$s пригласил(а) Вас в чат с ботом, которым владеет %2$s."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "За раз можно пригласить до %d пользователей.",
+      "key": "BotInvite.Limit",
+      "many_value": "За раз можно пригласить до %d пользователей.",
+      "one_value": "За раз можно пригласить до %d пользователя.",
+      "other_value": "За раз можно пригласить до %d пользователя."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.ReportInviter",
+      "value": "Вы точно хотите пожаловаться на спам от пользователя %s, который пригласил Вас в чат с этим ботом?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.SentMany",
+      "value": "Приглашения отправлены."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.SentOne",
+      "value": "Приглашение отправлено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Title",
+      "value": "Пригласить в чат с ботом"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotLocationAccessText",
       "value": "**%s** запрашивает доступ к геопозиции. Это разрешение можно будет в любой момент отозвать в профиле **%s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Camera",
+      "value": "**%1$s** запрашивает доступ к Вашей **камере**. Это разрешение можно будет отозвать в профиле **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophone",
+      "value": "**%1$s** запрашивает доступ к Вашей **камере** и **микрофону**. Это разрешение можно будет отозвать в профиле **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophoneRevoked",
+      "value": "Доступ к камере и микрофону отключён, приложение перезапущено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraRevoked",
+      "value": "Доступ к камере отключён, приложение перезапущено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Microphone",
+      "value": "**%1$s** запрашивает доступ к Вашему **микрофону**. Это разрешение можно будет отозвать в профиле **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.MicrophoneRevoked",
+      "value": "Доступ к микрофону отключён, приложение перезапущено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Reload",
+      "value": "Обновить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadNote",
+      "value": "Чтобы применить это разрешение, потребуется обновить мини-приложение."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadText",
+      "value": "Обновите мини-приложение, чтобы применить новые разрешения."
     },
     {
       "_": "types.LangPackString",
@@ -4398,6 +4651,11 @@
       "_": "types.LangPackString",
       "key": "BotProfileOpenApp",
       "value": "Открыть приложение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.ViewProfile",
+      "value": "Показать профиль"
     },
     {
       "_": "types.LangPackString",
@@ -4451,6 +4709,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotStatus.Agent",
+      "value": "агент"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Ai",
+      "value": "ИИ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.App",
+      "value": "приложение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Game",
+      "value": "игра"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Gay",
+      "value": "небинарный"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotStop",
       "value": "Заблокировать бота"
     },
@@ -4465,12 +4748,190 @@
       "value": "ПЕРЕЗАПУСТИТЬ"
     },
     {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Add",
+      "value": "Добавить имя пользователя"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.AddInfo",
+      "value": "С Telegram Premium у бота может быть ещё одно имя пользователя."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.BotLimit",
+      "value": "У бота уже есть имя пользователя, доступное только с Premium. Удалите его, прежде чем добавить другое."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Endings",
+      "value": "Должно заканчиваться на «bot» — или %1$s с [Telegram Premium]()."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsComma",
+      "value": "%1$s, %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsOr",
+      "value": "%1$s или %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredStatus",
+      "value": "Только с Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredText",
+      "value": "Имя %s перестало работать, так как закончилась Ваша подписка Telegram Premium. Продлите Premium, чтобы оно снова заработало, или удалите его."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredTitle",
+      "value": "Имя пользователя с Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.HiddenStatus",
+      "value": "скрыто"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "У Ваших ботов суммарно может быть не более %1$d имён пользователя, заканчивающихся на %2$s.",
+      "key": "BotUsername.OwnerLimit",
+      "many_value": "У Ваших ботов суммарно может быть не более %1$d имён пользователя, заканчивающихся на %2$s.",
+      "one_value": "У Ваших ботов суммарно может быть не более %1$d имени пользователя, заканчивающегося на %2$s.",
+      "other_value": "У Ваших ботов суммарно может быть не более %1$d имени пользователя, заканчивающегося на %2$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequired",
+      "value": "Имена пользователя, заканчивающиеся на «%1$s», доступны только с Telegram Premium. [Оформить ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequiredGeneric",
+      "value": "Использовать это имя можно только с Telegram Premium. [Оформить ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RemoveText",
+      "value": "Удалить имя пользователя %s у этого бота?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RemoveTitle",
+      "value": "Удалить имя пользователя"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RenewPremium",
+      "value": "Продлить Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.SuffixMissing",
+      "value": "Имя должно заканчиваться на %s."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "%d пользователя",
       "key": "BotUsers",
       "many_value": "%d пользователей",
       "one_value": "%d пользователь",
       "other_value": "%d пользователей"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Bot",
+      "value": "Текст комментария можно менять для каждого бота."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Channel",
+      "value": "Текст комментария можно менять для каждого канала."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Group",
+      "value": "Текст комментария можно менять для каждой группы."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.User",
+      "value": "Текст комментария можно менять для каждого аккаунта."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Bot",
+      "value": "Верифицировать бота"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Channel",
+      "value": "Верифицировать канал"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Group",
+      "value": "Верифицировать группу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Manage",
+      "value": "Верифицировать аккаунты"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Bot",
+      "value": "Вы уже подтвердили подлинность этого бота. Хотите отозвать верификацию?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Channel",
+      "value": "Вы уже подтвердили подлинность этого канала. Хотите отозвать верификацию?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Group",
+      "value": "Вы уже подтвердили подлинность этой группы. Хотите отозвать верификацию?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.User",
+      "value": "Вы уже подтвердили подлинность этого аккаунта. Хотите отозвать верификацию?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveDone",
+      "value": "Вы отозвали верификацию."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveTitle",
+      "value": "Отозвать верификацию"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Sent",
+      "value": "**%s** получил(а) уведомление. Ваш значок верификации с комментарием начнёт отображаться после подтверждения."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Text",
+      "value": "Хотите подтвердить подлинность **%s** с помощью Вашего значка верификации и комментария?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Title",
+      "value": "Чат для верификации"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.User",
+      "value": "Верифицировать аккаунт"
     },
     {
       "_": "types.LangPackString",
@@ -5034,6 +5495,11 @@
       "_": "types.LangPackString",
       "key": "Call.Decline",
       "value": "Отклонить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Call.EncryptedAlertText",
+      "value": "Если %1$@ видит те же эмодзи, что и Вы, звонок на 100% защищён."
     },
     {
       "_": "types.LangPackString",
@@ -6008,6 +6474,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Code.ToggleWrap",
+      "value": "Переключить перенос строк"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Confirm.ReportSpam.Channel",
       "value": "Сообщить о спаме и покинуть канал?"
     },
@@ -6812,6 +7283,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Input.Editor.Toolbar.TableSelectionEnd",
+      "value": "Переместить конец выделения"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Input.Editor.Toolbar.TableSplitCell",
       "value": "Разделить ячейку"
     },
@@ -7219,6 +7695,16 @@
       "_": "types.LangPackString",
       "key": "Chat.SendVoice.PrivacyError",
       "value": "%@ заблокировал(а) голосовые и видеосообщения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.BotInvitedUser",
+      "value": "%2$s пригласил(а) пользователя %1$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.BotInvitedYou",
+      "value": "%s пригласил(а) Вас в чат с этим ботом."
     },
     {
       "_": "types.LangPackString",
@@ -8938,6 +9424,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ColorBlack",
+      "value": "Чёрный"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ColorBlue",
       "value": "Синий"
     },
@@ -8980,6 +9471,16 @@
       "_": "types.LangPackString",
       "key": "ColorViolet",
       "value": "Фиолетовый"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColorWhite",
+      "value": "Белый"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColorYellow",
+      "value": "Жёлтый"
     },
     {
       "_": "types.LangPackString",
@@ -9210,6 +9711,11 @@
       "_": "types.LangPackString",
       "key": "Community.ChatRemoved",
       "value": "Чат удалён из сообщества"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Community.ChatSettings",
+      "value": "Настройки чата сообщества"
     },
     {
       "_": "types.LangPackString",
@@ -9836,6 +10342,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ConferenceCall.Invite.Limit",
+      "value": "Достигнут лимит: больше участников добавить нельзя."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Invite.NotConnected",
+      "value": "Вы сможете добавить больше людей, когда подключитесь."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ConferenceCall.Invite.Title",
       "value": "Добавить людей"
     },
@@ -9956,6 +10472,11 @@
       "_": "types.LangPackString",
       "key": "ConferenceEncryptedInfo",
       "value": "Ключ шифрования звонка представлен этими четырьмя эмодзи. Они должны совпадать у всех участников и меняются, когда кто-то подключается или выходит."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceEncryptedShort",
+      "value": "Зашифрован"
     },
     {
       "_": "types.LangPackString",
@@ -10808,6 +11329,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Dictation.ChangeLanguage",
+      "value": "Изменить язык, %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Detecting",
+      "value": "Определение…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.DownloadFailed",
+      "value": "Не удалось загрузить модель: %s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.DownloadSize",
+      "value": "%1$s · %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Downloading",
+      "value": "Загрузка модели распознавания речи: %s…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Dictation.DownloadingModel",
       "value": "Загрузка модели…"
     },
@@ -10845,6 +11391,71 @@
       "_": "types.LangPackString",
       "key": "Dictation.EnhanceSelectStyle",
       "value": "Выберите стиль"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Enhancing",
+      "value": "Улучшение…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.EntryMic",
+      "value": "Диктовать"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Failed",
+      "value": "Диктовка остановлена из-за ошибки."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Google.Text",
+      "value": "Для выбранного языка (%s) в Chrome недоступно распознавание речи на устройстве. При диктовке на этом языке Ваша речь будет отправляться в Google для распознавания."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Google.Title",
+      "value": "Диктовать через Google?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Listening",
+      "value": "Голосовой ввод…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.LiveText",
+      "value": "Текст голосового сообщения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.MoreViaGoogle",
+      "value": "Другие языки через Google"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Network",
+      "value": "Для диктовки через Google нужно подключение к интернету."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Settings",
+      "value": "Настройки голосового ввода"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Stop",
+      "value": "Остановить диктовку"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.Unavailable",
+      "value": "%s: диктовка недоступна в этом браузере."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Dictation.ViaGoogle",
+      "value": "%s · через Google"
     },
     {
       "_": "types.LangPackString",
@@ -13923,6 +14534,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfImageLeftOut",
+      "value": "Изображение в файле слишком большое для показа. Скачайте файл, чтобы увидеть его целиком."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfPageOf",
+      "value": "Страница %1$d из %2$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfPartLeftOut",
+      "value": "Не удалось показать часть файла. Скачайте его, чтобы увидеть целиком."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InAppBrowser.PdfTabGone",
+      "value": "Файл уже закрыт. Откройте его снова из чата в Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "InAppBrowser.Restore",
       "value": "Восстановить"
     },
@@ -14571,6 +15202,11 @@
       "_": "types.LangPackString",
       "key": "Language.ceb",
       "value": "Себуанский"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.ckb",
+      "value": "Курдский (сорани)"
     },
     {
       "_": "types.LangPackString",
@@ -16272,6 +16908,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MediaEditor.Tabs",
+      "value": "Инструменты редактирования"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MediaEditor.TextAlignment",
       "value": "Выравнивание текста"
     },
@@ -16312,8 +16953,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MediaEditor.VideoCropEnd",
+      "value": "Конец фрагмента"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MediaEditor.VideoCropStart",
+      "value": "Начало фрагмента"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MediaEditor.VideoMutedTooltip",
       "value": "Звук отключён, короткое видео будет воспроизводиться автоматически и по кругу, как GIF-анимация"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MediaEditor.VideoPosition",
+      "value": "Позиция воспроизведения"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -16854,6 +17510,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MultiAccount.Switched",
+      "value": "Выбран аккаунт %s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Multiplier",
       "value": "%s x %s"
     },
@@ -17243,6 +17904,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.Expanded",
+      "value": "Развёрнутый вид"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.Feedback.Less",
       "value": "Мы будем реже показывать похожие публикации."
     },
@@ -17283,6 +17949,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.Interests.Error",
+      "value": "Не удалось сохранить Ваши интересы. Попробуйте снова."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.Interests.Title",
       "value": "Чем Вы интересуетесь?"
     },
@@ -17295,6 +17966,14 @@
       "_": "types.LangPackString",
       "key": "News.NewPosts",
       "value": "Новые публикации"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Новых: %d",
+      "key": "News.NewPostsCount",
+      "many_value": "Новых: %d",
+      "one_value": "Новых: %d",
+      "other_value": "Новых: %d"
     },
     {
       "_": "types.LangPackString",
@@ -17335,6 +18014,16 @@
       "_": "types.LangPackString",
       "key": "News.RemoveFromNews",
       "value": "Убрать из новостей"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Retry",
+      "value": "Повторить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Search",
+      "value": "Недавние новости"
     },
     {
       "_": "types.LangPackString",
@@ -17388,8 +18077,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "News.Time.Days",
+      "value": "%d дн."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Hours",
+      "value": "%d ч."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Minutes",
+      "value": "%d мин."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Months",
+      "value": "%d мес."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "News.Time.Now",
       "value": "сейчас"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Weeks",
+      "value": "%d нед."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "News.Time.Years",
+      "value": "%d г."
     },
     {
       "_": "types.LangPackString",
@@ -17585,6 +18304,21 @@
       "_": "types.LangPackString",
       "key": "NobodyViewsArchived",
       "value": "Просмотры недоступны"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedText",
+      "value": "Чат перенесён в основной список."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedTitle",
+      "value": "Принято!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamNoCaps",
+      "value": "Это не спам"
     },
     {
       "_": "types.LangPackString",
@@ -18042,6 +18776,11 @@
       "_": "types.LangPackString",
       "key": "PaidMessages.ChargeFee",
       "value": "Брать плату"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaidMessages.ChargeFeeWarning",
+      "value": "Вы точно хотите взимать плату за сообщения от %s?"
     },
     {
       "_": "types.LangPackString",
@@ -19384,8 +20123,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Popup.Attach.FileActions",
+      "value": "Действия с файлом"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Popup.Attach.GroupMedia",
       "value": "Объединить в альбом"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.ItemPosition",
+      "value": "%1$s, %2$d из %3$d"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.MoveEarlier",
+      "value": "Переместить ближе к началу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.MoveLater",
+      "value": "Переместить ближе к концу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Popup.Attach.Moved",
+      "value": "Перемещено на место %1$d из %2$d"
     },
     {
       "_": "types.LangPackString",
@@ -21989,6 +22753,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RichPaste.ApplyMarkdown",
+      "value": "Применить форматирование Markdown"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PasteAsPlainText",
+      "value": "Вставить без форматирования"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PastedAsPlainText",
+      "value": "Вставлено без форматирования"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PastedWithMarkdown",
+      "value": "Вставлено с форматированием Markdown"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.Premium",
+      "value": "%s, чтобы сохранять форматирование при вставке."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RoundVideoTranscription.PremiumAlert",
       "value": "Расшифровка голосовых и видеосообщений доступна с подпиской Telegram Premium. [Подробнее]()"
     },
@@ -22440,6 +23229,11 @@
       "_": "types.LangPackString",
       "key": "Schedule.SendWhenOnline",
       "value": "Когда будет в сети"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Schedule.TimeInPast",
+      "value": "Указанное время уже прошло. Выберите время в будущем."
     },
     {
       "_": "types.LangPackString",
@@ -23428,6 +24222,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamAutoMarkedHint",
+      "value": "Это сообщение было автоматически помечено как спам."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "СПАМ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.AccDownloaded",
+      "value": "Загружено: %s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToText.AccDownloading",
       "value": "Загрузка, %d%"
     },
@@ -23440,6 +24249,46 @@
       "_": "types.LangPackString",
       "key": "SpeechToText.AccUpdateAvailable",
       "value": "Доступно обновление"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.AccVariants",
+      "value": "Выбрать вариант"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy",
+      "value": "Точность распознавания"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Auto",
+      "value": "Автоматическая настройка точности"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Auto.SearchKeywords",
+      "value": "распознавание речи, точность, качество расшифровки, скорость, диктовка, голосовые сообщения, субтитры, субтитры к видео, расшифровка, speech recognition, subtitles"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Balanced",
+      "value": "Сбалансированно"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Fast",
+      "value": "Быстро"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Thorough",
+      "value": "Тщательно"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.AccuracyInfo",
+      "value": "Автоматический режим учитывает скорость устройства. Настройка применяется к диктовке, голосовым сообщениям и субтитрам к видео, которые обрабатываются на устройстве."
     },
     {
       "_": "types.LangPackString",
@@ -23490,6 +24339,21 @@
       "_": "types.LangPackString",
       "key": "SpeechToText.LangDownloading",
       "value": "Загрузка… %d%"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Languages",
+      "value": "Поддерживаемые языки"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.LiveText",
+      "value": "Расшифровка во время записи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.LiveTextInfo",
+      "value": "Позволяет отправлять текст вместо голосового сообщения."
     },
     {
       "_": "types.LangPackString",
@@ -23548,6 +24412,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpeechToText.Title.SearchKeywords",
+      "value": "голосовой ввод, речь в текст, диктовка, диктовать, голос, голосовые сообщения, расшифровка, расшифровать, распознавание речи, микрофон, языковая модель, на устройстве, конфиденциальность, speech to text, dictation, transcribe"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToText.TranscriptionCloud",
       "value": "В облаке"
     },
@@ -23575,6 +24444,31 @@
       "_": "types.LangPackString",
       "key": "SpeechToText.Update",
       "value": "Обновить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Variant.Bokmal",
+      "value": "Букмол"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Variant.Gulf",
+      "value": "Страны Залива"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Variant.LatinRussian",
+      "value": "Латиница, русский"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Variant.Levantine",
+      "value": "Левантийский"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Variant.Nynorsk",
+      "value": "Нюнорск"
     },
     {
       "_": "types.LangPackString",
@@ -25677,6 +26571,14 @@
       "other_value": "Таким станет Ваш рейтинг через **%s**, когда будет учтено **%s** балла."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Таким станет Ваш рейтинг через **%2$s**, когда будут учтены **%1$s балла**.",
+      "key": "StarsRating.FuturePointsDescription",
+      "many_value": "Таким станет Ваш рейтинг через **%2$s**, когда будет учтено **%1$s баллов**.",
+      "one_value": "Таким станет Ваш рейтинг через **%2$s**, когда будет учтён **%1$s балл**.",
+      "other_value": "Таким станет Ваш рейтинг через **%2$s**, когда будет учтено **%1$s балла**."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarsRating.Level",
       "value": "Уровень %d"
@@ -25706,6 +26608,14 @@
       "many_value": "Рейтинг обновится через **%s** после покупок. Будут учтены **%s баллов**.",
       "one_value": "Рейтинг обновится через **%s** после покупок. Будет учтён **%s балл**.",
       "other_value": "Рейтинг обновится через **%s** после покупок. Будут учтены **%s балла**."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Рейтинг обновится через **%2$s** после покупок. Будут учтены **%1$s балла**.",
+      "key": "StarsRating.PendingPointsDescription",
+      "many_value": "Рейтинг обновится через **%2$s** после покупок. Будет учтено **%1$s баллов**.",
+      "one_value": "Рейтинг обновится через **%2$s** после покупок. Будет учтён **%1$s балл**.",
+      "other_value": "Рейтинг обновится через **%2$s** после покупок. Будет учтено **%1$s балла**."
     },
     {
       "_": "types.LangPackString",
@@ -26354,6 +27264,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Story.Notification.Hidden",
+      "value": "Новая история"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Story.Notification.Reacted",
       "value": "%1$s на историю"
     },
@@ -26928,6 +27843,16 @@
       "_": "types.LangPackString",
       "key": "SuggestedPosts.AcceptOfferDescription.ForSubscriber",
       "value": "Вы точно хотите принять изменения и дать согласие на публикацию поста в **%s**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.AcceptOfferDescription.ForSubscriberPaid",
+      "value": "Вы точно хотите разрешить публикацию этого поста в канале **%s**?\nВы заплатите **%s**. Время публикации: **%s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.AcceptOfferDescription.ForSubscriberPaidNow",
+      "value": "Вы точно хотите дать согласие на публикацию поста в **%s**?\nВы заплатите **%s** за публикацию прямо сейчас."
     },
     {
       "_": "types.LangPackString",
@@ -27651,12 +28576,37 @@
       "other_value": "%d темы"
     },
     {
+      "_": "types.LangPackString",
+      "key": "TopicsLayout",
+      "value": "Расположение тем"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutInfo",
+      "value": "Выберите расположение тем на экране у всех участников."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutList",
+      "value": "Список"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutTabs",
+      "value": "Вкладки"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "Выбраны %d темы",
       "key": "TopicsSelected",
       "many_value": "Выбрано %d тем",
       "one_value": "Выбрана %d тема",
       "other_value": "Выбрано %d тем"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsSidebar",
+      "value": "Боковая панель"
     },
     {
       "_": "types.LangPackString",
@@ -28143,6 +29093,14 @@
       "other_value": "**%s** проголосовал(а) за группу **%s** раз."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "**%2$s** проголосовал(а) за группу %1$d раза",
+      "key": "UserBoostedGroupTimes",
+      "many_value": "**%2$s** проголосовал(а) за группу %1$d раз",
+      "one_value": "**%2$s** проголосовал(а) за группу %1$d раз",
+      "other_value": "**%2$s** проголосовал(а) за группу %1$d раза"
+    },
+    {
       "_": "types.LangPackString",
       "key": "UserInfo.CustomPhotoHelp",
       "value": "Вы можете предложить контакту установить новую фотографию профиля — или изменить его фотографию только у себя."
@@ -28625,6 +29583,56 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Video.Subtitles",
+      "value": "Автоматические субтитры"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Background",
+      "value": "Цвет фона"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.BackgroundOpacity",
+      "value": "Непрозрачность фона"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Move",
+      "value": "Перемещайте субтитры клавишами со стрелками."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Reset",
+      "value": "Сбросить оформление"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.ResetPosition",
+      "value": "Сбросить положение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Serif",
+      "value": "С засечками"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Size",
+      "value": "Размер текста"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.TextColor",
+      "value": "Цвет текста"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.TextOpacity",
+      "value": "Непрозрачность текста"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Video.Unsupported.Desktop",
       "value": "__К сожалению, просмотр этого видеофайла в Telegram для браузера недоступен. Попробуйте открыть его в [приложении для компьютера](https://getdesktop.telegram.org/).__"
     },
@@ -28802,6 +29810,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.AddToGroup.All",
+      "value": "Выбранные пользователи не состоят в группе «%1$@». Добавить их в группу?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.AddToGroup.One",
+      "value": "%1$@ не состоит в группе «%2$@». Добавить в группу?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Invite.AddToGroup.Some",
+      "value": "Некоторые из выбранных пользователей не состоят в группе «%1$@». Добавить их в группу?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.Invite.Button",
       "value": "Пригласить"
     },
@@ -28827,6 +29850,11 @@
       "_": "types.LangPackString",
       "key": "VoiceChat.Invite.SearchResults",
       "value": "Результаты поиска"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.InviteLink.CanSpeak",
+      "value": "Вошедшие по ссылке могут говорить"
     },
     {
       "_": "types.LangPackString",
@@ -30206,6 +31234,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Wallet.Send.DepositFunds",
+      "value": "Пополнить баланс >"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Wallet.Send.NetworkFee",
       "value": "Сетевая комиссия:"
     },
@@ -30949,6 +31982,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletProfileOwnsNoGrams",
+      "value": "У %1$s пока нет GRAM."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletProtectAccount",
       "value": "Защита Вашего аккаунта"
     },
@@ -31560,5 +32598,5 @@
       "other_value": "%1$d сообщений"
     }
   ],
-  "version": 419792
+  "version": 688068
 }

@@ -6796,7 +6796,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "BoostFeatureBackground",
-      "other_value": "%d 個頻道背景"
+      "other_value": "%d 張頻道背景"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -12182,6 +12182,16 @@
       "_": "types.LangPackStringPluralized",
       "key": "ChannelCaptionLimitPremiumPromo",
       "other_value": "縮短說明文字，或訂閱 **Telegram Premium** 以將上限翻倍到 **%1$s** 個字元。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelCollectibleLinks",
+      "value": "典藏品連結"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelCollectibleLinksHeader",
+      "value": "連結"
     },
     {
       "_": "types.LangPackString",
@@ -21596,7 +21606,7 @@
     {
       "_": "types.LangPackString",
       "key": "FragmentCollectibleErrorNotFound",
-      "value": "未找到收藏品。"
+      "value": "未找到典藏品。"
     },
     {
       "_": "types.LangPackString",
@@ -21616,7 +21626,12 @@
     {
       "_": "types.LangPackString",
       "key": "FragmentUsernameAssigned",
-      "value": "**%1$s** 現已關聯到 **%2$s**。"
+      "value": "**%1$s** 現已連結到 **%2$s**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameAssignedToPeer",
+      "value": "已連結至「%1$s」"
     },
     {
       "_": "types.LangPackString",
@@ -21636,7 +21651,7 @@
     {
       "_": "types.LangPackString",
       "key": "FragmentUsernameBotPayUsername",
-      "value": "使用者名稱"
+      "value": "用戶名稱"
     },
     {
       "_": "types.LangPackString",
@@ -24830,6 +24845,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftCraftPurchaseConfirmingText",
+      "value": "完成後即可開始製作。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftCraftPurchaseInProgress",
       "value": "購買進行中…"
     },
@@ -26524,6 +26544,26 @@
       "value": "**%1$s** 於 **%3$s** 向 **%2$s** 贈送了此禮物"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "GiftUnlistedMore",
+      "other_value": "另有 %1$s 件此類禮物，但均為非賣品。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftUnlistedNotOfferable",
+      "value": "不接受報價"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftUnlistedOfferable",
+      "value": "可接受報價"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GiftUnlistedOnly",
+      "other_value": "共有 %1$s 件此類禮物，但均為非賣品。"
+    },
+    {
       "_": "types.LangPackString",
       "key": "GiftUnlistedTitle",
       "value": "非賣品"
@@ -26602,6 +26642,11 @@
       "_": "types.LangPackString",
       "key": "GiftValueOnSaleTelegram",
       "value": "在 Telegram 上出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftValueWeekChange",
+      "value": "本週 %1$s"
     },
     {
       "_": "types.LangPackString",
@@ -27361,7 +27406,7 @@
     {
       "_": "types.LangPackString",
       "key": "GroupMessagesPriceInfo",
-      "value": "您的群組每有一則訊息就會獲取 %1$s 設定費用（~%2$s$）"
+      "value": "每收到一則訊息，您的群組將獲取設定費用的 %1$s（~%2$s$）。"
     },
     {
       "_": "types.LangPackString",
@@ -45595,8 +45640,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SecurityCodeChatHiddenCode",
+      "value": "其中包含您的安全碼。\n若要檢視，請結束通話或停止螢幕錄影。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SecurityCodeChatHiddenNever",
+      "value": "切勿分享您的安全碼。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SecurityCodeChatHiddenText",
+      "value": "通話和螢幕錄影期間\n會隱藏此聊天室。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SecurityCodeChatHiddenTitle",
       "value": "安全警報"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SecurityCodeChatHiddenWarning",
+      "value": "如果有人要求您在通話期間\n開啟此聊天室，他們可能正試圖\n竊取您的安全碼並盜用您的帳號。"
     },
     {
       "_": "types.LangPackString",
@@ -47487,6 +47552,11 @@
       "_": "types.LangPackString",
       "key": "SimBindResendSms",
       "value": "重新傳送簡訊"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBindSecondaryTitle",
+      "value": "在您的主要裝置上確認 SIM"
     },
     {
       "_": "types.LangPackString",
@@ -59540,6 +59610,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletProfileOwnsGramsStaked",
+      "value": "%1$s 擁有 %2$s，其中包含已質押的 %3$s。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletProfileOwnsNoGrams",
       "value": "%1$s 目前還沒有 Gram。"
     },
@@ -61444,5 +61519,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 63675522
+  "version": 63688069
 }

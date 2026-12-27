@@ -41,6 +41,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.CameraAccess",
+      "value": "Acesso à Câmera"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.ChangeTopicColor",
       "value": "Mudar cor do tópico"
     },
@@ -131,6 +136,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.MediaAccess",
+      "value": "Acesso à Câmera e ao Microfone"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.MediaActions",
       "value": "Ações de mídia"
     },
@@ -138,6 +148,11 @@
       "_": "types.LangPackString",
       "key": "AccDescr.MessageHistory",
       "value": "Histórico de mensagens"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescr.MicrophoneAccess",
+      "value": "Acesso ao Microfone"
     },
     {
       "_": "types.LangPackString",
@@ -2071,8 +2086,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.Summary.StyledLanguage",
+      "value": "%2$s %1$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.AlwaysUse.Summary.WithEmoji",
       "value": "%s + emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.ToneInvalid",
+      "value": "Esse estilo foi apagado ou o link é inválido."
     },
     {
       "_": "types.LangPackString",
@@ -2093,6 +2118,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.ApplyOnSend.Label.Style",
       "value": "Estilo %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.ApplyOnSend.Label.StyledTranslate",
+      "value": "Tradução para %2$s no estilo %1$s"
     },
     {
       "_": "types.LangPackString",
@@ -2196,6 +2226,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.LanguageWithStyle",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.MessageChanged",
       "value": "A mensagem mudou. Abra novamente o editor de IA para aplicar um resultado à mensagem atual."
     },
@@ -2293,6 +2328,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.StyleBy",
       "value": "Estilo por %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.StyleNeutral",
+      "value": "Neutro"
     },
     {
       "_": "types.LangPackString",
@@ -4381,8 +4421,99 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInvite.AlreadyMany",
+      "value": "Esses usuários já têm um chat com este bot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.AlreadyOne",
+      "value": "%s já tem um chat com este bot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Failed",
+      "value": "Nenhum usuário selecionado pôde ser convidado."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.InvitedYouOwned",
+      "value": "%1$s te convidou para este bot de %2$s."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotInvite.Limit",
+      "one_value": "Você pode convidar até %d usuário por vez.",
+      "other_value": "Você pode convidar até %d usuários por vez."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.ReportInviter",
+      "value": "Deseja mesmo denunciar %s, que te convidou para este bot, por spam?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.SentMany",
+      "value": "Convites enviados."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.SentOne",
+      "value": "Convite enviado."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Title",
+      "value": "Convidar para o Bot"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotLocationAccessText",
       "value": "**%s** solicita acesso à sua localização. Você poderá revogar esse acesso quando quiser no perfil de **%s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Camera",
+      "value": "**%1$s** solicita acesso à sua **câmera**. Você poderá revogar esse acesso no perfil de **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophone",
+      "value": "**%1$s** solicita acesso à sua **câmera** e ao seu **microfone**. Você poderá revogar esse acesso no perfil de **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophoneRevoked",
+      "value": "Acesso à câmera e ao microfone desativado. O app foi reiniciado."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraRevoked",
+      "value": "Acesso à câmera desativado. O app foi reiniciado."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Microphone",
+      "value": "**%1$s** solicita acesso ao seu **microfone**. Você poderá revogar esse acesso no perfil de **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.MicrophoneRevoked",
+      "value": "Acesso ao microfone desativado. O app foi reiniciado."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Reload",
+      "value": "Recarregar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadNote",
+      "value": "Será necessário recarregar o miniapp para aplicar esta permissão."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadText",
+      "value": "Recarregue o miniapp para aplicar as novas permissões."
     },
     {
       "_": "types.LangPackString",
@@ -4414,6 +4545,11 @@
       "_": "types.LangPackString",
       "key": "BotProfileOpenApp",
       "value": "Abrir App"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.ViewProfile",
+      "value": "Ver Perfil"
     },
     {
       "_": "types.LangPackString",
@@ -4467,6 +4603,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotStatus.Agent",
+      "value": "agente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Ai",
+      "value": "IA"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.App",
+      "value": "app"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Game",
+      "value": "jogo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Gay",
+      "value": "não binário"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotStop",
       "value": "Bloquear bot"
     },
@@ -4481,10 +4642,186 @@
       "value": "REINICIAR"
     },
     {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Add",
+      "value": "Adicionar Nome de Usuário"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.AddInfo",
+      "value": "Com o Telegram Premium, seu bot pode ter mais um nome de usuário."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.BotLimit",
+      "value": "Este bot já possui um nome de usuário Premium. Remova-o antes de adicionar outro."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Endings",
+      "value": "Deve terminar com 'bot' – ou %1$s com o [Telegram Premium]()."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsComma",
+      "value": "%1$s, %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsOr",
+      "value": "%1$s ou %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredStatus",
+      "value": "Premium Necessário"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredText",
+      "value": "%s parou de funcionar quando sua assinatura do Telegram Premium terminou. Renove o Premium para que volte a funcionar ou remova-o."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredTitle",
+      "value": "Nome de Usuário Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.HiddenStatus",
+      "value": "oculto"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotUsername.OwnerLimit",
+      "one_value": "Você só pode ter %1$d nome de usuário terminando em %2$s em todos os seus bots.",
+      "other_value": "Você só pode ter %1$d nomes de usuário terminando em %2$s em todos os seus bots."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequired",
+      "value": "Nomes de usuário terminando em '%1$s' requerem o Telegram Premium. [Assinar ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequiredGeneric",
+      "value": "Este nome de usuário requer o Telegram Premium. [Assinar ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RemoveText",
+      "value": "Deseja remover %s deste bot?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RemoveTitle",
+      "value": "Remover Nome de Usuário"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RenewPremium",
+      "value": "Renovar Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.SuffixMissing",
+      "value": "O nome de usuário deve terminar em %s."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "BotUsers",
       "one_value": "%d usuário",
       "other_value": "%d usuários"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Bot",
+      "value": "Você pode personalizar sua descrição para cada bot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Channel",
+      "value": "Você pode personalizar sua descrição para cada canal."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Group",
+      "value": "Você pode personalizar sua descrição para cada grupo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.User",
+      "value": "Você pode personalizar sua descrição para cada conta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Bot",
+      "value": "Verificar Bot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Channel",
+      "value": "Verificar Canal"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Group",
+      "value": "Verificar Grupo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Manage",
+      "value": "Verificar Contas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Bot",
+      "value": "Você já verificou este bot. Deseja remover a verificação?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Channel",
+      "value": "Este canal já foi verificado por você. Deseja remover a verificação?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Group",
+      "value": "Você já verificou este grupo. Deseja remover a verificação?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.User",
+      "value": "Você já verificou esta conta. Deseja remover a verificação?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveDone",
+      "value": "Você removeu esta verificação."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveTitle",
+      "value": "Remover Verificação"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Sent",
+      "value": "Notificamos **%s**, que receberá sua marca de verificação e descrição ao aceitar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Text",
+      "value": "Deseja verificar **%s** com sua marca de verificação e descrição?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Title",
+      "value": "Chat para Verificar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.User",
+      "value": "Verificar Usuário"
     },
     {
       "_": "types.LangPackString",
@@ -5991,6 +6328,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Code.ToggleWrap",
+      "value": "Alternar Quebra de Linha"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Confirm.ReportSpam.Channel",
       "value": "Denunciar por Spam e Sair do Canal?"
     },
@@ -7191,6 +7533,16 @@
       "_": "types.LangPackString",
       "key": "Chat.SendVoice.PrivacyError",
       "value": "%@ não aceita mensagens de voz e vídeo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.BotInvitedUser",
+      "value": "%2$s convidou %1$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.BotInvitedYou",
+      "value": "%s te convidou para este bot."
     },
     {
       "_": "types.LangPackString",
@@ -8896,6 +9248,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ColorBlack",
+      "value": "Preto"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ColorBlue",
       "value": "Azul"
     },
@@ -8938,6 +9295,16 @@
       "_": "types.LangPackString",
       "key": "ColorViolet",
       "value": "Violeta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColorWhite",
+      "value": "Branco"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColorYellow",
+      "value": "Amarelo"
     },
     {
       "_": "types.LangPackString",
@@ -14573,6 +14940,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.ckb",
+      "value": "Curdo (Sorani)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.co",
       "value": "Corso"
     },
@@ -17629,6 +18001,21 @@
       "_": "types.LangPackString",
       "key": "NobodyViewsArchived",
       "value": "Nenhuma visualização disponível"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedText",
+      "value": "O chat foi movido para sua lista principal."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedTitle",
+      "value": "Anotado!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamNoCaps",
+      "value": "Não é Spam"
     },
     {
       "_": "types.LangPackString",
@@ -21969,6 +22356,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RichPaste.ApplyMarkdown",
+      "value": "Aplicar formatação Markdown"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PasteAsPlainText",
+      "value": "Colar como texto plano"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PastedAsPlainText",
+      "value": "Colado como texto plano"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PastedWithMarkdown",
+      "value": "Colado com formatação Markdown"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.Premium",
+      "value": "%s para preservar a formatação ao colar."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RoundVideoTranscription.PremiumAlert",
       "value": "Assine o Telegram Premium para desbloquear transcrições de vídeo e áudio. [Saiba Mais]()"
     },
@@ -23397,6 +23809,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamAutoMarkedHint",
+      "value": "Esta mensagem foi marcada automaticamente como spam."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "SPAM"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToText.AccDownloaded",
       "value": "%s baixado"
     },
@@ -23419,6 +23841,41 @@
       "_": "types.LangPackString",
       "key": "SpeechToText.AccVariants",
       "value": "Escolher variante"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy",
+      "value": "Precisão do Reconhecimento"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Auto",
+      "value": "Ajustar Precisão Automaticamente"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Auto.SearchKeywords",
+      "value": "reconhecimento de voz, reconhecimento de fala, precisão, qualidade da transcrição, transcrever, velocidade, ditado, mensagens de voz, áudio, legendas, legendas de vídeo, speech recognition, dictation, subtitles"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Balanced",
+      "value": "Equilibrada"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Fast",
+      "value": "Rápida"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Thorough",
+      "value": "Minuciosa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.AccuracyInfo",
+      "value": "O modo automático se adapta à velocidade do seu dispositivo. Esta configuração vale para ditado, mensagens de voz e legendas de vídeo processados no dispositivo."
     },
     {
       "_": "types.LangPackString",
@@ -25631,6 +26088,12 @@
       "other_value": "Esta será sua classificação em **%s**, após **%s pontos** serem adicionados."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsRating.FuturePointsDescription",
+      "one_value": "Esta será sua classificação em **%2$s**, após **%1$s ponto** ser adicionado.",
+      "other_value": "Esta será sua classificação em **%2$s**, após **%1$s pontos** serem adicionados."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarsRating.Level",
       "value": "Nível %d"
@@ -25656,6 +26119,12 @@
       "key": "StarsRating.PendingDescription",
       "one_value": "A classificação atualiza em **%s** após as compras. ** %s ponto** está pendente.",
       "other_value": "A classificação atualiza em **%s** após as compras. ** %s pontos** estão pendentes."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsRating.PendingPointsDescription",
+      "one_value": "A classificação será atualizada daqui a **%2$s** com as compras feitas. **%1$s ponto** está pendente.",
+      "other_value": "A classificação será atualizada daqui a **%2$s** com as compras feitas. **%1$s pontos** estão pendentes."
     },
     {
       "_": "types.LangPackString",
@@ -26281,6 +26750,11 @@
       "_": "types.LangPackString",
       "key": "Story.Notification",
       "value": "postou um story"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Notification.Hidden",
+      "value": "Novo story postado"
     },
     {
       "_": "types.LangPackString",
@@ -27569,10 +28043,35 @@
       "other_value": "%d tópicos"
     },
     {
+      "_": "types.LangPackString",
+      "key": "TopicsLayout",
+      "value": "Layout dos Tópicos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutInfo",
+      "value": "Escolha como os tópicos aparecerão para todos os membros."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutList",
+      "value": "Lista"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutTabs",
+      "value": "Guias"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "TopicsSelected",
       "one_value": "%d tópico selecionado",
       "other_value": "%d tópicos selecionados"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsSidebar",
+      "value": "Barra Lateral"
     },
     {
       "_": "types.LangPackString",
@@ -28053,6 +28552,12 @@
       "other_value": "**%s** impulsionou o grupo **%s** vezes"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "UserBoostedGroupTimes",
+      "one_value": "**%2$s** impulsionou o grupo %1$d vez",
+      "other_value": "**%2$s** impulsionou o grupo %1$d vezes"
+    },
+    {
       "_": "types.LangPackString",
       "key": "UserInfo.CustomPhotoHelp",
       "value": "Defina uma foto para este contato que só você verá ou sugira uma nova foto de perfil."
@@ -28528,6 +29033,56 @@
       "_": "types.LangPackString",
       "key": "ViaBot",
       "value": "via"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles",
+      "value": "Legendas Automáticas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Background",
+      "value": "Cor do Fundo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.BackgroundOpacity",
+      "value": "Opacidade do Fundo"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Move",
+      "value": "Use as setas do teclado para mover as legendas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Reset",
+      "value": "Redefinir Aparência"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.ResetPosition",
+      "value": "Redefinir Posição"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Serif",
+      "value": "Serifa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Size",
+      "value": "Tamanho do Texto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.TextColor",
+      "value": "Cor do Texto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.TextOpacity",
+      "value": "Opacidade do Texto"
     },
     {
       "_": "types.LangPackString",
@@ -31462,5 +32017,5 @@
       "other_value": "%1$d mensagens"
     }
   ],
-  "version": 665843
+  "version": 688075
 }

@@ -41,6 +41,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.CameraAccess",
+      "value": "Tilgang til kamera"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.ChangeTopicColor",
       "value": "Endre emnefarge"
     },
@@ -131,6 +136,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.MediaAccess",
+      "value": "Tilgang til kamera og mikrofon"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.MediaActions",
       "value": "Mediehandling"
     },
@@ -138,6 +148,11 @@
       "_": "types.LangPackString",
       "key": "AccDescr.MessageHistory",
       "value": "Meldingshistorikk"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescr.MicrophoneAccess",
+      "value": "Tilgang til mikrofon"
     },
     {
       "_": "types.LangPackString",
@@ -2071,8 +2086,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.Summary.StyledLanguage",
+      "value": "%2$s (%1$s)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.AlwaysUse.Summary.WithEmoji",
       "value": "%s + emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.ToneInvalid",
+      "value": "Denne stilen er slettet, eller lenken er ugyldig."
     },
     {
       "_": "types.LangPackString",
@@ -2093,6 +2118,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.ApplyOnSend.Label.Style",
       "value": "%s stil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.ApplyOnSend.Label.StyledTranslate",
+      "value": "Oversettelse: %2$s (%1$s)"
     },
     {
       "_": "types.LangPackString",
@@ -2196,6 +2226,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.LanguageWithStyle",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.MessageChanged",
       "value": "Meldingen er endret. Åpne AI-redigereren på nytt for å bruke et resultat på gjeldende melding."
     },
@@ -2293,6 +2328,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.StyleBy",
       "value": "Stil laget av %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.StyleNeutral",
+      "value": "Nøytral"
     },
     {
       "_": "types.LangPackString",
@@ -4381,8 +4421,99 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInvite.AlreadyMany",
+      "value": "De valgte brukerne har allerede en samtale med denne roboten."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.AlreadyOne",
+      "value": "%s har allerede en samtale med roboten."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Failed",
+      "value": "Ingen av de valgte brukerne kunne inviteres."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.InvitedYouOwned",
+      "value": "%1$s inviterte deg til å bruke denne roboten, som eies av %2$s."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotInvite.Limit",
+      "one_value": "Du kan invitere inntil %d bruker om gangen.",
+      "other_value": "Du kan invitere inntil %d brukere om gangen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.ReportInviter",
+      "value": "Er du sikker på at du vil rapportere %s, som inviterte deg til å bruke roboten, for spam?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.SentMany",
+      "value": "Invitasjoner sendt."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.SentOne",
+      "value": "Invitasjon sendt."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Title",
+      "value": "Inviter til å bruke roboten"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotLocationAccessText",
       "value": "**%s** ber om tilgang til posisjonen din. Du kan fjerne denne tilgangen når som helst på profilsiden til **%s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Camera",
+      "value": "**%1$s** ber om tilgang til **kameraet** ditt. Du kan fjerne denne tilgangen på profilsiden til **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophone",
+      "value": "**%1$s** ber om tilgang til **kameraet** og **mikrofonen** din. Du kan fjerne denne tilgangen på profilsiden til **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophoneRevoked",
+      "value": "Tilgangen til kamera og mikrofon er slått av, og appen ble startet på nytt."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraRevoked",
+      "value": "Tilgangen til kameraet er slått av, og appen ble startet på nytt."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Microphone",
+      "value": "**%1$s** ber om tilgang til **mikrofonen** din. Du kan fjerne denne tilgangen på profilsiden til **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.MicrophoneRevoked",
+      "value": "Tilgangen til mikrofonen er slått av, og appen ble startet på nytt."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Reload",
+      "value": "Last inn på nytt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadNote",
+      "value": "Miniappen må lastes inn på nytt for at tillatelsen skal tre i kraft."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadText",
+      "value": "Last inn miniappen på nytt for å ta i bruk de nye tillatelsene."
     },
     {
       "_": "types.LangPackString",
@@ -4414,6 +4545,11 @@
       "_": "types.LangPackString",
       "key": "BotProfileOpenApp",
       "value": "Åpne app"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.ViewProfile",
+      "value": "Se profil"
     },
     {
       "_": "types.LangPackString",
@@ -4467,6 +4603,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotStatus.Agent",
+      "value": "agent"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Ai",
+      "value": "AI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.App",
+      "value": "app"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Game",
+      "value": "spill"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Gay",
+      "value": "ikke-binær"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotStop",
       "value": "Blokker robot"
     },
@@ -4481,10 +4642,186 @@
       "value": "START PÅ NYTT"
     },
     {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Add",
+      "value": "Legg til brukernavn"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.AddInfo",
+      "value": "Med Telegram Premium kan roboten din ha ett brukernavn til."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.BotLimit",
+      "value": "Denne roboten har allerede et Premium-brukernavn. Fjern det før du legger til et annet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Endings",
+      "value": "Må ende på \"bot\" – eller %1$s med [Telegram Premium]()."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsComma",
+      "value": "%1$s, %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsOr",
+      "value": "%1$s eller %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredStatus",
+      "value": "Premium nødvendig"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredText",
+      "value": "%s sluttet å virke da Telegram Premium-abonnementet ditt utløp. Forny Premium for å ta brukernavnet i bruk igjen, eller fjern det."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredTitle",
+      "value": "Premium-brukernavn"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.HiddenStatus",
+      "value": "skjult"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotUsername.OwnerLimit",
+      "one_value": "Du kan bare ha %1$d brukernavn som slutter på %2$s på tvers av alle robotene dine.",
+      "other_value": "Du kan bare ha %1$d brukernavn som slutter på %2$s på tvers av alle robotene dine."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequired",
+      "value": "Brukernavn med endelsen \"%1$s\" krever Telegram Premium. [Abonner ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequiredGeneric",
+      "value": "Dette brukernavnet krever Telegram Premium. [Abonner ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RemoveText",
+      "value": "Vil du fjerne %s fra denne roboten?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RemoveTitle",
+      "value": "Fjern brukernavn"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RenewPremium",
+      "value": "Forny Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.SuffixMissing",
+      "value": "Brukernavnet må ende på %s."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "BotUsers",
       "one_value": "%d bruker",
       "other_value": "%d brukere"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Bot",
+      "value": "Du kan tilpasse beskrivelsen din for hver enkelt robot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Channel",
+      "value": "Du kan tilpasse beskrivelsen for hver enkelt kanal."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Group",
+      "value": "Du kan tilpasse beskrivelsen din for hver enkelt gruppe."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.User",
+      "value": "Du kan tilpasse beskrivelsen din for hver enkelt konto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Bot",
+      "value": "Verifiser robot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Channel",
+      "value": "Verifiser kanal"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Group",
+      "value": "Verifiser gruppe"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Manage",
+      "value": "Verifiser kontoer"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Bot",
+      "value": "Denne roboten er allerede verifisert av deg. Vil du fjerne verifiseringen?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Channel",
+      "value": "Denne kanalen er allerede verifisert av deg. Vil du fjerne verifiseringen?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Group",
+      "value": "Denne gruppen er allerede verifisert av deg. Vil du fjerne verifiseringen?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.User",
+      "value": "Denne kontoen er allerede verifisert av deg. Vil du fjerne verifiseringen?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveDone",
+      "value": "Du har fjernet denne verifiseringen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveTitle",
+      "value": "Fjern verifisering"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Sent",
+      "value": "**%s** er varslet og får verifiseringsmerket og beskrivelsen din etter å ha godtatt forespørselen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Text",
+      "value": "Vil du verifisere **%s** med verifiseringsmerket og beskrivelsen din?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Title",
+      "value": "Samtale å verifisere"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.User",
+      "value": "Verifiser bruker"
     },
     {
       "_": "types.LangPackString",
@@ -5991,6 +6328,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Code.ToggleWrap",
+      "value": "Slå linjebryting av/på"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Confirm.ReportSpam.Channel",
       "value": "Rapportér spam og forlat kanal?"
     },
@@ -7191,6 +7533,16 @@
       "_": "types.LangPackString",
       "key": "Chat.SendVoice.PrivacyError",
       "value": "%@ tillater ikke talemeldinger eller videomeldinger"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.BotInvitedUser",
+      "value": "%1$s ble invitert av %2$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.BotInvitedYou",
+      "value": "%s inviterte deg til å bruke denne roboten."
     },
     {
       "_": "types.LangPackString",
@@ -8896,6 +9248,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ColorBlack",
+      "value": "Svart"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ColorBlue",
       "value": "Blå"
     },
@@ -8938,6 +9295,16 @@
       "_": "types.LangPackString",
       "key": "ColorViolet",
       "value": "Fiolett"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColorWhite",
+      "value": "Hvit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColorYellow",
+      "value": "Gul"
     },
     {
       "_": "types.LangPackString",
@@ -14573,6 +14940,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.ckb",
+      "value": "Kurdisk (sorani)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.co",
       "value": "Korsikansk"
     },
@@ -17629,6 +18001,21 @@
       "_": "types.LangPackString",
       "key": "NobodyViewsArchived",
       "value": "Ingen visninger tilgjengelig"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedText",
+      "value": "Samtalen ble flyttet til hovedlisten din."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedTitle",
+      "value": "Notert!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamNoCaps",
+      "value": "Ikke spam"
     },
     {
       "_": "types.LangPackString",
@@ -21969,6 +22356,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RichPaste.ApplyMarkdown",
+      "value": "Bruk markdown-formatering"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PasteAsPlainText",
+      "value": "Lim inn som ren tekst i stedet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PastedAsPlainText",
+      "value": "Limt inn som ren tekst"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PastedWithMarkdown",
+      "value": "Limt inn med markdown-formatering"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.Premium",
+      "value": "%s for å bevare formateringen når du limer inn."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RoundVideoTranscription.PremiumAlert",
       "value": "Abonner på Telegram Premium for å låse opp transkripsjon av video og lyd. [Les mer]()"
     },
@@ -23397,6 +23809,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamAutoMarkedHint",
+      "value": "Denne meldingen ble automatisk merket som spam."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "SPAM"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToText.AccDownloaded",
       "value": "%s lastet ned"
     },
@@ -23419,6 +23841,41 @@
       "_": "types.LangPackString",
       "key": "SpeechToText.AccVariants",
       "value": "Velg variant"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy",
+      "value": "Gjenkjenningsnøyaktighet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Auto",
+      "value": "Juster nøyaktighet automatisk"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Auto.SearchKeywords",
+      "value": "talegjenkjenning, nøyaktighet, transkribering, kvalitet, hastighet, diktering, talemeldinger, undertekster, teksting, tale til tekst, speech recognition, transcription, accuracy, dictation, subtitles, captions"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Balanced",
+      "value": "Balansert"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Fast",
+      "value": "Rask"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Thorough",
+      "value": "Grundig"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.AccuracyInfo",
+      "value": "Automatisk modus tilpasser seg hastigheten til enheten din. Innstillingen gjelder diktering, talemeldinger og videoundertekster som behandles på enheten."
     },
     {
       "_": "types.LangPackString",
@@ -25631,6 +26088,12 @@
       "other_value": "Dette vil være rangeringen din om **%s**, etter **%s poeng** er lagt til."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsRating.FuturePointsDescription",
+      "one_value": "Dette blir vurderingen din om **%2$s**, etter at **%1$s poeng** er lagt til.",
+      "other_value": "Dette blir vurderingen din om **%2$s**, etter at **%1$s poeng** er lagt til."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarsRating.Level",
       "value": "Nivå %d"
@@ -25656,6 +26119,12 @@
       "key": "StarsRating.PendingDescription",
       "one_value": "Rangering oppdateres **%s** etter kjøp. **%s poeng **er ventende.",
       "other_value": "Rangering oppdateres **%s** etter kjøp. **%s poeng **er ventende."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsRating.PendingPointsDescription",
+      "one_value": "Om **%2$s** oppdateres vurderingen din med **%1$s poeng** fra kjøp.",
+      "other_value": "Om **%2$s** oppdateres vurderingen din med **%1$s poeng** fra kjøp."
     },
     {
       "_": "types.LangPackString",
@@ -26281,6 +26750,11 @@
       "_": "types.LangPackString",
       "key": "Story.Notification",
       "value": "la ut en historie"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Notification.Hidden",
+      "value": "Ny historie ble lagt ut"
     },
     {
       "_": "types.LangPackString",
@@ -27569,10 +28043,35 @@
       "other_value": "%d emner"
     },
     {
+      "_": "types.LangPackString",
+      "key": "TopicsLayout",
+      "value": "Emneoppsett"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutInfo",
+      "value": "Velg hvordan emner skal vises for alle medlemmer."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutList",
+      "value": "Liste"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutTabs",
+      "value": "Faner"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "TopicsSelected",
       "one_value": "%d emne valgt",
       "other_value": "%d emner valgt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsSidebar",
+      "value": "Sidepanel"
     },
     {
       "_": "types.LangPackString",
@@ -28053,6 +28552,12 @@
       "other_value": "**%s** boostet gruppen %s ganger"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "UserBoostedGroupTimes",
+      "one_value": "**%2$s** boostet gruppen %1$d gang",
+      "other_value": "**%2$s** boostet gruppen %1$d ganger"
+    },
+    {
       "_": "types.LangPackString",
       "key": "UserInfo.CustomPhotoHelp",
       "value": "Angi et bilde for denne kontakten som bare du vil se, eller foreslå et nytt profilbilde til dem."
@@ -28528,6 +29033,56 @@
       "_": "types.LangPackString",
       "key": "ViaBot",
       "value": "via"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles",
+      "value": "Automatiske undertekster"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Background",
+      "value": "Bakgrunnsfarge"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.BackgroundOpacity",
+      "value": "Synlighet for bakgrunn"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Move",
+      "value": "Bruk piltastene til å flytte undertekstene."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Reset",
+      "value": "Tilbakestill utseende"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.ResetPosition",
+      "value": "Tilbakestill plassering"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Serif",
+      "value": "Serif"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Size",
+      "value": "Tekststørrelse"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.TextColor",
+      "value": "Tekstfarge"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.TextOpacity",
+      "value": "Synlighet for tekst"
     },
     {
       "_": "types.LangPackString",
@@ -31462,5 +32017,5 @@
       "other_value": "%1$d meldinger"
     }
   ],
-  "version": 412832
+  "version": 688085
 }

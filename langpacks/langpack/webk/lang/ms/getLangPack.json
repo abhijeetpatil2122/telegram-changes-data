@@ -40,6 +40,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.CameraAccess",
+      "value": "Akses kamera"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.ChangeTopicColor",
       "value": "Tukar warna topik"
     },
@@ -130,6 +135,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.MediaAccess",
+      "value": "Akses kamera dan mikrofon"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.MediaActions",
       "value": "Aksi media"
     },
@@ -137,6 +147,11 @@
       "_": "types.LangPackString",
       "key": "AccDescr.MessageHistory",
       "value": "Sejarah mesej"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescr.MicrophoneAccess",
+      "value": "Akses mikrofon"
     },
     {
       "_": "types.LangPackString",
@@ -2065,8 +2080,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.Summary.StyledLanguage",
+      "value": "%2$s %1$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.AlwaysUse.Summary.WithEmoji",
       "value": "%s + emoji"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.AlwaysUse.ToneInvalid",
+      "value": "Gaya ini telah dihapus atau linknya tak sah."
     },
     {
       "_": "types.LangPackString",
@@ -2087,6 +2112,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.ApplyOnSend.Label.Style",
       "value": "%s gaya"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.ApplyOnSend.Label.StyledTranslate",
+      "value": "Terjemahan %1$s ke %2$s"
     },
     {
       "_": "types.LangPackString",
@@ -2190,6 +2220,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AiEditor.LanguageWithStyle",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AiEditor.MessageChanged",
       "value": "Mesej telah ditukar. Buka semula editor AI untuk guna keputusan pada mesej semasa."
     },
@@ -2287,6 +2322,11 @@
       "_": "types.LangPackString",
       "key": "AiEditor.StyleBy",
       "value": "Gaya oleh %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AiEditor.StyleNeutral",
+      "value": "Neutral"
     },
     {
       "_": "types.LangPackString",
@@ -4330,8 +4370,98 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotInvite.AlreadyMany",
+      "value": "Pengguna yang dipilih sudah ada bual dengan bot ini."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.AlreadyOne",
+      "value": "%s sudah ada bual dengan bot ini."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Failed",
+      "value": "Tiada pengguna yang dipilih berjaya dijemput."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.InvitedYouOwned",
+      "value": "%1$s jemput anda ke bot ini yang dimiliki oleh %2$s."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotInvite.Limit",
+      "other_value": "Anda boleh jemput hingga %d pengguna serentak."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.ReportInviter",
+      "value": "Anda pasti ingin lapor %s, yang jemput anda ke bot ini, kerana kirim spam?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.SentMany",
+      "value": "Jemputan dikirim."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.SentOne",
+      "value": "Jemputan dikirim."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInvite.Title",
+      "value": "Jemput ke Bot"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotLocationAccessText",
       "value": "**%s** mohon akses ke lokasi anda. Anda boleh batal akses ini di halaman profil **%s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Camera",
+      "value": "**%1$s** mohon akses ke **kamera** anda. Anda boleh batal akses ini di halaman profil **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophone",
+      "value": "**%1$s** mohon akses ke **kamera** dan **mikrofon** anda. Anda boleh batal akses ini di halaman profil **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraMicrophoneRevoked",
+      "value": "Akses kamera dan mikrofon dimatikan, apl telah dimulakan semula."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.CameraRevoked",
+      "value": "Akses kamera dimatikan, apl telah dimulakan semula."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Microphone",
+      "value": "**%1$s** mohon akses ke **mikrofon** anda. Anda boleh batal akses ini di halaman profil **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.MicrophoneRevoked",
+      "value": "Akses mikrofon dimatikan, apl telah dimulakan semula."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.Reload",
+      "value": "Muat Semula"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadNote",
+      "value": "Apl mini perlu dimuat semula untuk guna permisi ini."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.ReloadText",
+      "value": "Muat semula apl mini untuk guna tetapan permisi baru."
     },
     {
       "_": "types.LangPackString",
@@ -4362,6 +4492,11 @@
       "_": "types.LangPackString",
       "key": "BotProfileOpenApp",
       "value": "Buka Apl"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotProfileWidget.ViewProfile",
+      "value": "Lihat Profil"
     },
     {
       "_": "types.LangPackString",
@@ -4415,6 +4550,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotStatus.Agent",
+      "value": "ejen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Ai",
+      "value": "AI"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.App",
+      "value": "apl"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Game",
+      "value": "permainan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatus.Gay",
+      "value": "bukan binari"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotStop",
       "value": "Sekat bot"
     },
@@ -4429,9 +4589,184 @@
       "value": "SET SEMULA"
     },
     {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Add",
+      "value": "Tambah Nama Samaran"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.AddInfo",
+      "value": "Dengan Telegram Premium, bot anda boleh ada satu lagi nama samaran."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.BotLimit",
+      "value": "Bot ini sudah ada nama samaran Premium. Hapus nama itu sebelum tambah satu lagi."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.Endings",
+      "value": "Mesti berakhir dengan 'bot' – atau %1$s dengan [Telegram Premium]()."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsComma",
+      "value": "%1$s, %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.EndingsOr",
+      "value": "%1$s atau %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredStatus",
+      "value": "Premium diperlukan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredText",
+      "value": "%s berhenti berfungsi bila langganan Telegram Premium anda tamat. Perbaharui Premium supaya ia berfungsi semula, atau hapus nama samaran ini."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.ExpiredTitle",
+      "value": "Nama Samaran Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.HiddenStatus",
+      "value": "disorok"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BotUsername.OwnerLimit",
+      "other_value": "Anda hanya boleh ada %1$d nama samaran berakhir dengan %2$s di semua bot anda."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequired",
+      "value": "Nama samaran yang berakhir dengan '%1$s' perlu Telegram Premium. [Langgan ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.PremiumRequiredGeneric",
+      "value": "Nama samaran ini perlu Telegram Premium. [Langgan ›]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RemoveText",
+      "value": "Anda ingin hapus %s dari bot ini?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RemoveTitle",
+      "value": "Hapus Nama Samaran"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.RenewPremium",
+      "value": "Perbaharui Premium"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotUsername.SuffixMissing",
+      "value": "Nama samaran mesti berakhir dengan %s."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "BotUsers",
       "other_value": "%d pengguna"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Bot",
+      "value": "Anda boleh sesuaikan keterangan anda untuk setiap bot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Channel",
+      "value": "Anda boleh sesuaikan keterangan anda untuk setiap saluran."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.Group",
+      "value": "Anda boleh sesuaikan keterangan anda untuk setiap grup."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.About.User",
+      "value": "Anda boleh sesuaikan keterangan anda untuk setiap akaun."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Bot",
+      "value": "Sahkan Bot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Channel",
+      "value": "Sahkan Saluran"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Group",
+      "value": "Sahkan Grup"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Manage",
+      "value": "Sahkan Akaun"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Bot",
+      "value": "Bot ini telah disahkan oleh anda. Anda ingin batal pengesahan?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Channel",
+      "value": "Saluran ini telah disahkan oleh anda. Anda ingin batal pengesahan?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.Group",
+      "value": "Grup ini telah disahkan oleh anda. Anda ingin batal pengesahan?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Remove.User",
+      "value": "Akaun ini telah disahkan oleh anda. Anda ingin batal pengesahan?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveDone",
+      "value": "Anda telah batal pengesahan ini."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.RemoveTitle",
+      "value": "Batal pengesahan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Sent",
+      "value": "**%s** telah diberitahu dan akan terima tanda pengesahan dan keterangan anda setelah bersetuju."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Text",
+      "value": "Anda ingin sahkan **%s** dengan tanda pengesahan dan keterangan anda?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.Title",
+      "value": "Pilih Bual untuk Disahkan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotVerify.User",
+      "value": "Sahkan Pengguna"
     },
     {
       "_": "types.LangPackString",
@@ -5920,6 +6255,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Code.ToggleWrap",
+      "value": "Tukar balutan baris"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Confirm.ReportSpam.Channel",
       "value": "Repot Spam dan Keluar Saluran?"
     },
@@ -7112,6 +7452,16 @@
       "_": "types.LangPackString",
       "key": "Chat.SendVoice.PrivacyError",
       "value": "%@ tak terima mesej suara atau video"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.BotInvitedUser",
+      "value": "%1$s dijemput oleh %2$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Service.BotInvitedYou",
+      "value": "%s jemput anda ke bot ini."
     },
     {
       "_": "types.LangPackString",
@@ -8810,6 +9160,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ColorBlack",
+      "value": "Hitam"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ColorBlue",
       "value": "Biru"
     },
@@ -8852,6 +9207,16 @@
       "_": "types.LangPackString",
       "key": "ColorViolet",
       "value": "Unggu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColorWhite",
+      "value": "Putih"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ColorYellow",
+      "value": "Kuning"
     },
     {
       "_": "types.LangPackString",
@@ -14410,6 +14775,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.ckb",
+      "value": "Kurdish (Sorani)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.co",
       "value": "Corsika"
     },
@@ -17447,6 +17817,21 @@
       "_": "types.LangPackString",
       "key": "NobodyViewsArchived",
       "value": "Tiada lihat tersedia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedText",
+      "value": "Bual dipindah ke senarai utama anda."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamMovedTitle",
+      "value": "Diambil maklum!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NotSpamNoCaps",
+      "value": "Bukan Spam"
     },
     {
       "_": "types.LangPackString",
@@ -21740,6 +22125,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RichPaste.ApplyMarkdown",
+      "value": "Guna format Markdown"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PasteAsPlainText",
+      "value": "Tampal sebagai teks biasa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PastedAsPlainText",
+      "value": "Ditampal sebagai teks biasa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.PastedWithMarkdown",
+      "value": "Ditampal dengan format Markdown"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RichPaste.Premium",
+      "value": "%s untuk kekalkan format bila tampal."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RoundVideoTranscription.PremiumAlert",
       "value": "Langgani Telegram Premium untuk buka transkripsi video dan audio. [Baca Lagi]()"
     },
@@ -23160,6 +23570,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SpamAutoMarkedHint",
+      "value": "Mesej ini ditanda sebagai spam secara automatik."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpamBadge",
+      "value": "SPAM"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SpeechToText.AccDownloaded",
       "value": "%s dimuatturun"
     },
@@ -23182,6 +23602,41 @@
       "_": "types.LangPackString",
       "key": "SpeechToText.AccVariants",
       "value": "Pilih varian"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy",
+      "value": "Ketepatan Pengecaman"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Auto",
+      "value": "Laras Ketepatan Secara Auto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Auto.SearchKeywords",
+      "value": "pengecaman pertuturan, kualiti transkripsi, ketepatan, kelajuan, diktasi, mesej suara, sari kata video, kapsyen, speech recognition, transcription quality, speed, dictation, voice messages, subtitles, captions"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Balanced",
+      "value": "Seimbang"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Fast",
+      "value": "Laju"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.Accuracy.Thorough",
+      "value": "Teliti"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SpeechToText.AccuracyInfo",
+      "value": "Mod auto ikut kelajuan peranti anda. Tetapan ini untuk diktasi pada peranti, mesej suara dan sari kata video."
     },
     {
       "_": "types.LangPackString",
@@ -25359,6 +25814,11 @@
       "other_value": "Ini adalah penilaian anda dalam  **%s**, selepas **%s** mata ditambah."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsRating.FuturePointsDescription",
+      "other_value": "Ini akan jadi penilaian anda dalam **%2$s**, selepas **%1$s mata** ditambah."
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarsRating.Level",
       "value": "Tingkat %d"
@@ -25382,6 +25842,11 @@
       "_": "types.LangPackStringPluralized",
       "key": "StarsRating.PendingDescription",
       "other_value": "Penilaian dikemaskini **%s** hari selepas dibeli. **%s** mata belum diguna."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsRating.PendingPointsDescription",
+      "other_value": "Penilaian dikemas kini dalam **%2$s** selepas pembelian. **%1$s mata** belum ditambah."
     },
     {
       "_": "types.LangPackString",
@@ -25997,6 +26462,11 @@
       "_": "types.LangPackString",
       "key": "Story.Notification",
       "value": "pos stori"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Story.Notification.Hidden",
+      "value": "Stori baru dipos"
     },
     {
       "_": "types.LangPackString",
@@ -27274,9 +27744,34 @@
       "other_value": "%d topik"
     },
     {
+      "_": "types.LangPackString",
+      "key": "TopicsLayout",
+      "value": "Susun atur topik"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutInfo",
+      "value": "Pilih bagaimana topik dipapar untuk semua ahli."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutList",
+      "value": "Senarai"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsLayoutTabs",
+      "value": "Tab"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "TopicsSelected",
       "other_value": "%d topik dipilih"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TopicsSidebar",
+      "value": "Bar Tepi"
     },
     {
       "_": "types.LangPackString",
@@ -27754,6 +28249,11 @@
       "other_value": "**%s** tingkat grup %s kali."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "UserBoostedGroupTimes",
+      "other_value": "**%2$s** tingkat grup %1$d kali"
+    },
+    {
       "_": "types.LangPackString",
       "key": "UserInfo.CustomPhotoHelp",
       "value": "Set foto untuk kenalan ini yang hanya anda akan nampak, atau saran foto profil baru kepada mereka."
@@ -28227,6 +28727,56 @@
       "_": "types.LangPackString",
       "key": "ViaBot",
       "value": "melalui"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles",
+      "value": "Sari kata auto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Background",
+      "value": "Warna Latar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.BackgroundOpacity",
+      "value": "Kelegapan Latar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Move",
+      "value": "Guna kekunci anak panah untuk alih sari kata."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Reset",
+      "value": "Set Semula Penampilan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.ResetPosition",
+      "value": "Set Semula Kedudukan"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Serif",
+      "value": "Serif"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.Size",
+      "value": "Saiz Teks"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.TextColor",
+      "value": "Warna Teks"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Video.Subtitles.TextOpacity",
+      "value": "Kelegapan Teks"
     },
     {
       "_": "types.LangPackString",
@@ -31144,5 +31694,5 @@
       "other_value": "%1$d mesej"
     }
   ],
-  "version": 418789
+  "version": 688087
 }

@@ -2226,6 +2226,12 @@
       "value": "Avaa valikko"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "AriaLabelSenderBoosts",
+      "one_value": "Nostatti ryhmää {count} kerran",
+      "other_value": "Nostatti ryhmää {count} kertaa"
+    },
+    {
       "_": "types.LangPackString",
       "key": "AriaMenuDisableNightMode",
       "value": "Poista yötila käytöstä"
@@ -3056,6 +3062,11 @@
       "other_value": "{count} kanavanimiväriä"
     },
     {
+      "_": "types.LangPackString",
+      "key": "BoostFeatureNoAds",
+      "value": "Poista mainokset käytöstä"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "BoostFeatureProfileColor",
       "one_value": "{count} väri kanavalle",
@@ -3138,6 +3149,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BoostLevelUnlocks",
+      "value": "Taso {level} avaa:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BoostOwnerBoost",
+      "value": "Nostata"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BoostReason",
       "value": "Syy"
     },
@@ -3148,13 +3169,60 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BoostReassignDone",
+      "value": "{boosts} {chats}."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostReassignDoneBoosts",
+      "one_value": "{count} nostatus siirrettiin",
+      "other_value": "{count} nostatusta siirrettiin"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostReassignDoneChannels",
+      "one_value": "{count} muulta kanavalta",
+      "other_value": "{count} muulta kanavalta"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostReassignDoneGroups",
+      "one_value": "{count} muulta ryhmältä",
+      "other_value": "{count} muulta ryhmältä"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostReassignDoneGroupsAndChannels",
+      "one_value": "{count} muulta ryhmältä ja kanavalta",
+      "other_value": "{count} muulta ryhmältä ja kanavalta"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BoostReassignExpiresOn",
       "value": "Nostatus päättyy {date}"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostReassignText",
+      "one_value": "Jos haluat nostattaa kanavaa **{chat}**, siirrä nostatus toiselta kanavalta tai anna **Telegram Premium** lahjaksi kaverille ja saa **{count}** lisänostatus.",
+      "other_value": "Jos haluat nostattaa kanavaa **{chat}**, siirrä nostatus toiselta kanavalta tai anna **Telegram Premium** lahjaksi kaverille ja saa **{count}** lisänostatusta."
     },
     {
       "_": "types.LangPackString",
       "key": "BoostReassignTitle",
       "value": "Siirrä nostatuksia"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostReassignWaitForCooldown",
+      "one_value": "Odota, että voit nostattaa, tai saa **{count}** lisänostatus lahjoittamalla **Telegram Premium** -tilaus.",
+      "other_value": "Odota, että voit nostattaa, tai saa **{count}** lisänostatusta lahjoittamalla **Telegram Premium** -tilaus."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostStoriesPerDay",
+      "one_value": "**{count}** tarinan päivässä",
+      "other_value": "**{count}** tarinaa päivässä"
     },
     {
       "_": "types.LangPackString",
@@ -4529,8 +4597,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelBoostAutoTranslateText",
+      "value": "Kanavasi tulee nostaa **tasolle {level}**, jotta voit ottaa viestien automaattiset käännökset käyttöön."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelBoostBoostChannel",
       "value": "Nostata kanavaa"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelBoostEnableStoriesText",
+      "value": "Vielä {moreBoosts} kanavallesi, että voit julkaista tarinoita."
     },
     {
       "_": "types.LangPackString",
@@ -4562,6 +4640,11 @@
       "_": "types.LangPackString",
       "key": "ChannelBoostReplaceBoost",
       "value": "Nostatat tällä hetkellä kanavaa **{currentChat}**. Haluatko sen sijaan nostattaa kanavaa **{chat}**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelBoostStoryLimitText",
+      "value": "Vielä {moreBoosts} kanavallesi, että voit julkaista {stories}."
     },
     {
       "_": "types.LangPackString",
@@ -11306,8 +11389,29 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GroupBoostEnableStoriesText",
+      "value": "Vielä {moreBoosts} ryhmällesi, että voit julkaista tarinoita."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GroupBoostForBadge",
+      "value": "Nostata ryhmää **{chat}**, jotta se voi käyttää uusia toimintoja. Saat viesteihisi **tunnuksen**, joka osoittaa sinun nostattaneen ryhmää."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GroupBoostMemberBoosted",
+      "one_value": "**{user}** nostatti ryhmää **{count}** kerran.",
+      "other_value": "**{user}** nostatti ryhmää **{count}** kertaa."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GroupBoostPremiumUsersCanBoost",
       "value": "**Premium**-käyttäjät voivat nostattaa ryhmää tällä linkillä:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GroupBoostStoryLimitText",
+      "value": "Vielä {moreBoosts} ryhmällesi, että voit julkaista {stories}."
     },
     {
       "_": "types.LangPackString",
@@ -12357,6 +12461,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LinkCopyFailed",
+      "value": "Linkkiä ei voitu kopioida."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LinkCreatedeBy",
       "value": "Linkin luonut"
     },
@@ -12807,6 +12916,11 @@
       "_": "types.LangPackString",
       "key": "MenuCopyDate",
       "value": "Kopioi päivämäärä"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MenuHolidayEffects",
+      "value": "Pyhäpäivien tehosteet"
     },
     {
       "_": "types.LangPackString",
@@ -13571,6 +13685,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsHiddenChannelDone",
+      "value": "Et näe enää julkaisuja kanavalta {title}."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsHiddenChannels",
       "value": "Piilotetut kanavat"
     },
@@ -13583,6 +13702,11 @@
       "_": "types.LangPackString",
       "key": "NewsHiddenChannelsUnhide",
       "value": "Älä piilota"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsHiddenNotFromChannel",
+      "value": "Älä näytä julkaisuja: {title}"
     },
     {
       "_": "types.LangPackString",
@@ -13631,8 +13755,19 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsMarkAllRead",
+      "value": "Merkitse kaikki luetuiksi"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsNewPosts",
       "value": "Uudet julkaisut"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "NewsNewPostsCount",
+      "one_value": "{count} uusi",
+      "other_value": "{count} uutta"
     },
     {
       "_": "types.LangPackString",
@@ -13653,6 +13788,11 @@
       "_": "types.LangPackString",
       "key": "NewsSaveInterests",
       "value": "Tallenna mielenkiinnon kohteet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsSearchPlaceholder",
+      "value": "Uusimmat uutiset"
     },
     {
       "_": "types.LangPackString",
@@ -13721,8 +13861,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewsTranslationAsk",
+      "value": "Käännetäänkö muunkieliset julkaisut kielelle {language}?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewsTranslationDoNotTranslate",
       "value": "Älä käännä julkaisuja:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslationNotNow",
+      "value": "Ei nyt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslationOther",
+      "value": "Muu"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewsTranslationTranslate",
+      "value": "Käännä"
     },
     {
       "_": "types.LangPackString",
@@ -18603,6 +18763,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SettingsForceSnow",
+      "value": "Lunta ympäri vuoden"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SettingsGeneralDesc",
       "value": "Taustakuva, teema, näppäimistö"
     },
@@ -18755,6 +18920,11 @@
       "_": "types.LangPackString",
       "key": "SettingsLanguageDesc",
       "value": "{language}, käännä viestit"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SettingsLaunchNewYear",
+      "value": "Juhlista uutta vuotta"
     },
     {
       "_": "types.LangPackString",
@@ -23486,6 +23656,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletConnectActionSend",
+      "value": "Lähetä"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletConnectActionToken",
       "value": "Tokenien siirto"
     },
@@ -23528,6 +23703,11 @@
       "_": "types.LangPackString",
       "key": "WalletConnectAssetMissing",
       "value": "Tietoja ei voitu tarkistaa. Kokeile avata pyyntö uudelleen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectAssetUnverified",
+      "value": "Pyydetty, muttei tarkistettu"
     },
     {
       "_": "types.LangPackString",
@@ -23616,6 +23796,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletConnectEstimateNote",
+      "value": "Esikatselu on arvio. Saapuvia siirtoja ei taata."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletConnectExpired",
       "value": "Pyyntö on vanhentunut."
     },
@@ -23669,6 +23854,11 @@
       "_": "types.LangPackString",
       "key": "WalletConnectNoMetadata",
       "value": "Joitain tietoja ei ole saatavilla. Tarkista sopimuksen osoite ja summa ennen hyväksymistä."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectOwnWallet",
+      "value": "Lompakkosi"
     },
     {
       "_": "types.LangPackString",
@@ -23746,6 +23936,11 @@
       "_": "types.LangPackString",
       "key": "WalletConnectScreenTitle",
       "value": "Lompakkopyyntö"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectSendToContract",
+      "value": "Lähetä sopimukseen"
     },
     {
       "_": "types.LangPackString",
@@ -25555,5 +25750,5 @@
       "value": "Nimesi"
     }
   ],
-  "version": 474616
+  "version": 475140
 }

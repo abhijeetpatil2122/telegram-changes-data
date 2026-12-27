@@ -661,7 +661,7 @@
     {
       "_": "types.LangPackString",
       "key": "ActionTTLChanged",
-      "value": "un1 已设置在 %1$s 之后自动删除消息"
+      "value": "%s 已设置在 %s 之后自动删除消息"
     },
     {
       "_": "types.LangPackString",
@@ -691,12 +691,12 @@
     {
       "_": "types.LangPackString",
       "key": "ActionUserScored",
-      "value": "un1 获得 %1$s 分"
+      "value": "un1 获得 %2$s 分"
     },
     {
       "_": "types.LangPackString",
       "key": "ActionUserScoredInGame",
-      "value": "un1 在«un2»中获得 %1$s 分"
+      "value": "un1 在un3 中获得 %2$s 分"
     },
     {
       "_": "types.LangPackString",
@@ -2831,7 +2831,7 @@
     {
       "_": "types.LangPackString",
       "key": "AreYouSureDeleteThisChatSavedMessages",
-      "value": "您确定要清空收藏夹内的消息吗？"
+      "value": "您确定要清空 **我的收藏** 吗？"
     },
     {
       "_": "types.LangPackString",
@@ -2856,7 +2856,7 @@
     {
       "_": "types.LangPackString",
       "key": "AreYouSureShareMyContactInfoBot",
-      "value": "机器人将会获取您的手机号码。这可能对机器人与其它服务的集成有用。"
+      "value": "机器人将会获取您的手机号码。这可能对机器人与其它服务的集成有用。\n\n⚠️ 警告！切勿在小程序中输入您的 Telegram 登录验证码。"
     },
     {
       "_": "types.LangPackString",
@@ -4576,7 +4576,7 @@
     {
       "_": "types.LangPackString",
       "key": "BotStop",
-      "value": "停用机器人"
+      "value": "屏蔽机器人"
     },
     {
       "_": "types.LangPackString",
@@ -6311,7 +6311,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "Chat.DownloadLimit.Text",
-      "other_value": "订阅 [Telegram 高级版]() 以将下载速度提高 %d 倍。"
+      "other_value": "订阅 [Telegram 高级版]() 以将下载速度提高 %1$d 倍。"
     },
     {
       "_": "types.LangPackString",
@@ -7166,7 +7166,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Message.Sponsored.Link",
-      "value": "https://promote.telegram.org"
+      "value": "https://ads.telegram.org"
     },
     {
       "_": "types.LangPackString",
@@ -7176,7 +7176,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Message.ViewApp",
-      "value": "打开应用"
+      "value": "启用应用"
     },
     {
       "_": "types.LangPackString",
@@ -7866,7 +7866,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "Chat.UploadLimit.Text",
-      "other_value": "订阅 [Telegram 高级版]() 可将上传速度提升 %d 倍。"
+      "other_value": "订阅 [Telegram 高级版]() 可将上传速度提升 %1$d 倍。"
     },
     {
       "_": "types.LangPackString",
@@ -12120,6 +12120,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.A11y.RestartOff",
+      "value": "要重启 Telegram 以关闭键盘和屏幕阅读器支持吗？本网站的每个 Telegram 标签页都会重新加载。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.A11y.RestartOn",
+      "value": "要重启 Telegram 以开启键盘和屏幕阅读器支持吗？本网站的每个 Telegram 标签页都会重新加载。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.A11y.Subtitle",
       "value": "键盘导航、焦点环和屏幕阅读器支持"
     },
@@ -12127,6 +12137,16 @@
       "_": "types.LangPackString",
       "key": "Experimental.BubbleMode",
       "value": "气泡模式"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.BubbleMode.SearchKeywords",
+      "value": "气泡、无气泡、无气泡样式、消息样式、聊天样式、布局"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.BubbleMode.Subtitle",
+      "value": "关闭：所有聊天均无气泡，都在纯文本页面上显示，就像与 AI 智能体的聊天一样"
     },
     {
       "_": "types.LangPackString",
@@ -12160,6 +12180,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.DebugInfoCopied",
+      "value": "调试信息已复制到剪贴板。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.Debugging",
       "value": "调试"
     },
@@ -12190,6 +12215,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.InlineVideo",
+      "value": "内嵌视频播放器"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InlineVideo.SearchKeywords",
+      "value": "播放、视频控件、内嵌播放器"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InlineVideo.Subtitle",
+      "value": "直接在聊天中暂停、定位并调节声音"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InstantChatList",
+      "value": "即时聊天列表"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.InstantChatList.Subtitle",
+      "value": "在应用加载时显示上次会话的聊天列表"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.Interface",
       "value": "界面"
     },
@@ -12205,8 +12255,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.Logs.Cleared",
+      "value": "已清理日志。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.Logs.Collect",
       "value": "收集日志"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Logs.Collect.Debug",
+      "value": "调试模式下始终开启"
     },
     {
       "_": "types.LangPackString",
@@ -12220,13 +12280,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.Logs.Empty",
+      "value": "目前尚无日志。请开启“收集日志”功能，并重现刚才出现的问题。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.Logs.Info",
       "value": "日志只有在您发送时才会离开此设备。日志可能包含聊天名称和部分消息内容，因此请仅发送给您信任的人。"
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.Logs.Ready",
+      "value": "日志已经准备好分享了。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.Logs.Send",
       "value": "将日志发送到聊天"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Logs.SentTo",
+      "value": "日志已发送至 %s。"
     },
     {
       "_": "types.LangPackString",
@@ -12257,6 +12332,26 @@
       "_": "types.LangPackString",
       "key": "Experimental.OffscreenCanvas.Subtitle",
       "value": "动态贴纸在主线程之外绘制"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OnNotice",
+      "value": "实验性设置已开启"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OpenHint",
+      "value": "实验性设置"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OpusDred",
+      "value": "恢复丢失的语音"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.OpusDred.Subtitle",
+      "value": "通话数据中包含使语音在网络质量较差时能够被重建的信息（Opus DRED）"
     },
     {
       "_": "types.LangPackString",
@@ -12297,6 +12392,26 @@
       "_": "types.LangPackString",
       "key": "Experimental.ResetAll",
       "value": "全部重启"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Restart",
+      "value": "重启"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Restart.EveryTab",
+      "value": "这些更改将在重启后生效：本网站的每个 Telegram 标签页都会重新加载。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Restart.ThisTab",
+      "value": "这些更改将在本标签页重新加载后生效。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.Restart.Title",
+      "value": "重新启动 Telegram"
     },
     {
       "_": "types.LangPackString",
@@ -12372,6 +12487,11 @@
       "_": "types.LangPackString",
       "key": "Experimental.Transport.WebSocket",
       "value": "仅 WebSocket"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.WidgetSandbox",
+      "value": "小组件沙箱"
     },
     {
       "_": "types.LangPackString",
@@ -13681,7 +13801,7 @@
     {
       "_": "types.LangPackString",
       "key": "GroupEmptyTitle1",
-      "value": "您已创建了一个群组。"
+      "value": "您已创建了一个 **群组**。"
     },
     {
       "_": "types.LangPackString",
@@ -14176,7 +14296,7 @@
     {
       "_": "types.LangPackString",
       "key": "InviteLink.Subscription.Caption",
-      "value": "向通过此链接加入您频道的用户收取订阅费用。[了解更多 >](https://telegram.org/)"
+      "value": "向通过此链接加入您频道的用户收取订阅费用。[了解更多 >](https://telegram.org/tos/stars)"
     },
     {
       "_": "types.LangPackString",
@@ -15811,7 +15931,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.QR.Cancel",
-      "value": "手机号登录"
+      "value": "手机号登录 >"
     },
     {
       "_": "types.LangPackString",
@@ -15831,7 +15951,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.QR.Login",
-      "value": "扫描二维码登录"
+      "value": "二维码登录 >"
     },
     {
       "_": "types.LangPackString",
@@ -18571,7 +18691,7 @@
     {
       "_": "types.LangPackString",
       "key": "Passkey.Row2.Title",
-      "value": "使用人脸识别登录"
+      "value": "使用面容识别登录"
     },
     {
       "_": "types.LangPackString",
@@ -19111,12 +19231,12 @@
     {
       "_": "types.LangPackString",
       "key": "PeerInfo.AppFooter",
-      "value": "启动此小程序即表示您同意[小程序服务条款](https://telegram.org/privacy)。"
+      "value": "启动此小程序即表示您同意[小程序服务条款](https://telegram.org/tos/mini-apps)。"
     },
     {
       "_": "types.LangPackString",
       "key": "PeerInfo.AppFooterAdmin",
-      "value": "发布此小程序即表示您同意 [Telegram 开发人员服务条款](https://telegram.org/privacy)。"
+      "value": "发布此小程序即表示您同意 [Telegram 开发人员服务条款](https://telegram.org/tos/bot-developers)。"
     },
     {
       "_": "types.LangPackString",
@@ -19236,7 +19356,7 @@
     {
       "_": "types.LangPackString",
       "key": "PhoneNumber.Code.Fragment.Info",
-      "value": "在 [Fragment](%1$@) 的号码板块获取验证码。"
+      "value": "在 [Fragment]() 的号码板块获取验证码"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -20046,7 +20166,7 @@
     {
       "_": "types.LangPackString",
       "key": "PremiumPreviewTagsDescription2",
-      "value": "使用标签整理收藏的消息，以便快速访问。"
+      "value": "使用标签整理我的收藏，以便快速访问。"
     },
     {
       "_": "types.LangPackString",
@@ -20686,7 +20806,7 @@
     {
       "_": "types.LangPackString",
       "key": "PrivacySettingsController.LastSeenDescription",
-      "value": "注意：如果对方没有和你分享他们的最近在线时间，则你只能看到大致的时间段，如最近，一周内，一个月内等。"
+      "value": "除非您是高级版订阅用户，否则如果您不与对方分享您的最后上线时间，您也无法看到对方的最后上线时间或在线状态，只能看到大致的时间段（最近、一周内、一个月内）。"
     },
     {
       "_": "types.LangPackString",
@@ -23366,7 +23486,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "SimilarChannels.Unlock",
-      "other_value": "订阅 **Telegram 高级版** 最多可解锁 **%d** 个相似频道。"
+      "other_value": "订阅 **[Telegram 高级版]()** 最多可解锁 **%1$d** 个相似频道。"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -24246,7 +24366,7 @@
     {
       "_": "types.LangPackString",
       "key": "StarGiftOffer.CreateOfferSubtitleTON",
-      "value": "输入您想为 **%s** 出价的 TON 数量。"
+      "value": "输入您想为 **%s** 出价的 TON 数量"
     },
     {
       "_": "types.LangPackString",
@@ -25086,7 +25206,7 @@
     {
       "_": "types.LangPackString",
       "key": "Stars.Subscribe.Description",
-      "value": "您想要以每月 **%s**的价格订阅 **%s** 吗？"
+      "value": "您想要以每月 **%s** 的价格订阅 **%s** 吗？"
     },
     {
       "_": "types.LangPackString",
@@ -25911,7 +26031,7 @@
     {
       "_": "types.LangPackString",
       "key": "Sticker.Premium.Click.Info",
-      "value": "这套产品包含像这样的高级贴纸。[查看套餐]()"
+      "value": "此贴纸包中有像这样的高级版贴纸。[查看贴纸包]()"
     },
     {
       "_": "types.LangPackString",
@@ -28556,7 +28676,7 @@
     {
       "_": "types.LangPackString",
       "key": "UsernameLinkInactive",
-      "value": "活跃"
+      "value": "未启用"
     },
     {
       "_": "types.LangPackString",
@@ -31589,5 +31709,5 @@
       "other_value": "%1$d 条消息"
     }
   ],
-  "version": 608745
+  "version": 645252
 }

@@ -16347,6 +16347,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.ExportUnavailable",
+      "value": "La exportación HTML no está disponible aquí."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.WithMedia",
+      "value": "con fotos, videos, mensajes de voz y archivos de hasta %1$d MB cada uno"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatExportHtmlActions.WithoutMedia",
+      "value": "sin multimedia"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatFocusActions.NoMessagesAroundDate",
+      "value": "%1$@ no tiene mensajes cerca de esa fecha."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatGift.Info.FromGiveAway",
       "value": "Ganaste un premio en un sorteo organizado por **%1$@**.\n\nTu premio es una suscripción a **Telegram Premium** de **%2$@** meses."
     },
@@ -16453,13 +16473,58 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatImport.Actions.AdminRequired",
+      "value": "Necesitas ser administrador de “%1$@” para importar en él."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.Blocked",
+      "value": "Bloqueaste a %1$@ o te bloqueó."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatImport.Actions.ChatUnavailable",
       "value": "Ese chat no está disponible."
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportDenied",
+      "value": "Telegram no permitió la importación."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportFailed",
+      "value": "Telegram no importó el chat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportRateLimit",
+      "value": "Demasiadas importaciones recientes; reinténtalo más tarde."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportTimedOut",
+      "value": "Se agotó el tiempo de la importación."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.ImportUnavailable",
+      "value": "Telegram no puede importar en “%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatImport.Actions.MutualContactsRequired",
       "value": "Sólo puedes importar en el chat de una persona si son contactos mutuos."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.StageExportFailed",
+      "value": "no se pudo preparar la exportación"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatImport.Actions.UnrecognizedExport",
+      "value": "Telegram no reconoce esto como una exportación de chat; exporta el chat desde WhatsApp, Line o KakaoTalk como texto"
     },
     {
       "_": "types.LangPackString",
@@ -16475,6 +16540,12 @@
       "_": "types.LangPackString",
       "key": "ChatImportActions.ImportChatTitle",
       "value": "¿Importar el chat?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "ChatImportActions.ImportHistory",
+      "one_value": "El agente quiere importar %1$@ (aprox. %2$d línea, sin multimedia) en “%3$@”. Todos allí verán los mensajes importados.",
+      "other_value": "El agente quiere importar %1$@ (aprox. %2$d líneas, sin multimedia) en “%3$@”. Todos allí verán los mensajes importados."
     },
     {
       "_": "types.LangPackString",
@@ -17958,6 +18029,11 @@
       "value": "APPS RECIENTES"
     },
     {
+      "_": "types.LangPackString",
+      "key": "ChatListUI.HooksInstall.DictatorCrashReport",
+      "value": "Reporte de cierre de Dictator %1$@ (%2$@, harness)"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "ChatListUI.HooksInstall.DictatorQuitUnexpectedly",
       "one_value": "Dictator se detuvo",
@@ -18662,6 +18738,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.AdminRequired",
+      "value": "Necesitas ser administrador de ambos."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.BoostsRequired",
+      "value": "Telegram no lo cambió; necesita suficientes impulsos."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatSettings.Actions.ChatUnavailable",
       "value": "Ese chat no está disponible."
     },
@@ -18669,6 +18755,26 @@
       "_": "types.LangPackString",
       "key": "ChatSettings.Actions.CreatorRequired",
       "value": "Sólo el creador del grupo puede convertirlo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.ForwardingConsentRequired",
+      "value": "%1$@ tiene que aceptar para que se vuelva a permitir guardar y reenviar; Telegram le envió la solicitud."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.HistoryHidden",
+      "value": "Ese grupo oculta su historial a los nuevos miembros; activa primero history_for_new_members con chat_options."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.LinkFailed",
+      "value": "Telegram no los vinculó."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.NoteSaveFailed",
+      "value": "Telegram no guardó la nota; las notas son para tus contactos."
     },
     {
       "_": "types.LangPackString",
@@ -63798,5 +63904,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3045149
+  "version": 3045150
 }

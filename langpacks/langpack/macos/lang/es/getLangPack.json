@@ -5163,8 +5163,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AppearanceActions.WallpaperMissing",
+      "value": "%1$@ no es uno de los fondos de Telegram; wallpapers los enumera"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AppearanceActions.WallpapersLoadFailed",
       "value": "No se cargaron los fondos. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceExtrasActions.AccentMissing",
+      "value": "No existe el realce %1$d para el tema actual; app_appearance los enumera."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceExtrasActions.AccentUnavailable",
+      "value": "Aquí no se pueden cambiar los colores de realce."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceExtrasActions.ChangeFailed",
+      "value": "La app no aplicó el cambio. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AppearanceExtrasActions.NightScheduleUnavailable",
+      "value": "Aquí no se puede cambiar la programación nocturna."
     },
     {
       "_": "types.LangPackString",
@@ -5453,13 +5478,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.ArchiveNonContacts",
+      "value": "archivar y silenciar nuevos chats de quienes no son contactos"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ArchiveSettingsActions.Change",
       "value": "Cambiar"
     },
     {
       "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.ChangeArchiveSettings",
+      "value": "¿Cambiar los ajustes del archivo?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.ChangeTimedOut",
+      "value": "Se agotó el tiempo para cambiar los ajustes del archivo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.KeepFoldersArchived",
+      "value": "mantener archivados los chats de carpetas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.KeepUnmutedArchived",
+      "value": "mantener archivados los chats no silenciados al recibir mensajes nuevos"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ArchiveSettingsActions.SettingsLoadFailed",
       "value": "No se cargaron los ajustes del archivo. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.StopArchivingNonContacts",
+      "value": "dejar de archivar nuevos chats de quienes no son contactos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.UnarchiveFolders",
+      "value": "sacar del archivo los chats de carpetas al recibir mensajes nuevos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveSettingsActions.UnarchiveUnmuted",
+      "value": "sacar del archivo los chats no silenciados al recibir mensajes nuevos"
     },
     {
       "_": "types.LangPackString",
@@ -6211,6 +6276,12 @@
       "_": "types.LangPackString",
       "key": "Bot.InvitePicker.Title",
       "value": "Invitar al bot"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Bot.InvitePicker.TooManyUsers",
+      "one_value": "Puedes invitar hasta %1$d persona a la vez.",
+      "other_value": "Puedes invitar hasta %1$d personas a la vez."
     },
     {
       "_": "types.LangPackString",
@@ -19268,7 +19339,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatSettings.Actions.TooManyMemberships",
-      "value": "Estás en demasiados grupos y canales; sal de algunos primero (inactive_chats los muestra)."
+      "value": "Estás en demasiados grupos y canales; sal de algunos primero (inactive_chats los enumera)."
     },
     {
       "_": "types.LangPackString",
@@ -19499,7 +19570,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatTools.Actions.TopicMissing",
-      "value": "No hay ningún tema #%1$d ahí; list_topics los muestra."
+      "value": "No hay ningún tema #%1$d ahí; list_topics los enumera."
     },
     {
       "_": "types.LangPackString",
@@ -51872,7 +51943,7 @@
     {
       "_": "types.LangPackString",
       "key": "StoriesAndStickersActions.IsNotOneOfYourSetsStickerSetsListsThem",
-      "value": "%1$@ no es uno de tus packs; sticker_sets los muestra"
+      "value": "%1$@ no es uno de tus packs; sticker_sets los enumera"
     },
     {
       "_": "types.LangPackString",
@@ -51952,7 +52023,7 @@
     {
       "_": "types.LangPackString",
       "key": "StoriesAndStickersActions.YouHaveNoActiveStoryReadStoriesWithChatMe",
-      "value": "No tienes ninguna historia activa %1$d; read_stories con el chat “me” las muestra."
+      "value": "No tienes ninguna historia activa %1$d; read_stories con el chat “me” las enumera."
     },
     {
       "_": "types.LangPackString",
@@ -64353,5 +64424,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3045163
+  "version": 3045169
 }

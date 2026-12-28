@@ -18677,6 +18677,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.PremiumRequiredToHideAds",
+      "value": "Ocultar los anuncios requiere Telegram Premium."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.PublicGroupUsernameRequired",
+      "value": "Telegram no lo cambió; los grupos públicos necesitan un nombre de usuario para esto."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.ReactionsChangeFailed",
+      "value": "Telegram no cambió las reacciones; las reacciones con emojis personalizados necesitan impulsos."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatSettings.Actions.SettingsLoadFailed",
       "value": "No se cargaron los ajustes de “%1$@”."
     },
@@ -18687,8 +18702,93 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.TimedOut",
+      "value": "Se agotó el tiempo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.TooManyLinkedChannels",
+      "value": "Ese grupo ya está vinculado a demasiados canales."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.TooManyMemberships",
+      "value": "Estás en demasiados grupos y canales; sal de algunos primero (inactive_chats los muestra)."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.UnknownSetting",
+      "value": "No existe el ajuste de chat %1$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.VoiceChatStartFailed",
+      "value": "Telegram no lo inició; necesitas el permiso para gestionar chats de voz."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatSettingsActions.ChangeAction",
       "value": "Cambiar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.ChangeSettings",
+      "value": "El agente quiere cambiar “%1$@”:\n"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.ClearNoteAbout",
+      "value": "borrar tu nota sobre %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.ConvertSupergroupTitle",
+      "value": "¿Convertir en supergrupo?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.ConvertToSupergroup",
+      "value": "El agente quiere convertir “%1$@” en un supergrupo: hasta 200.000 miembros, enlaces públicos, temas y más herramientas de administración. No se puede deshacer."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.HideSponsoredMessagesChannels",
+      "value": "ocultar los mensajes patrocinados en canales"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.LookUpBotsSimilar",
+      "value": "buscar bots similares a %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.SavePrivateNoteAbout",
+      "value": "guardar una nota privada sobre %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.ShowSavedMessages",
+      "value": "mostrar Mensajes guardados como %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.ShowSponsoredMessagesChannels",
+      "value": "mostrar los mensajes patrocinados en canales"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.StartAction",
+      "value": "Iniciar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.StartMembersNotified",
+      "value": "El agente quiere iniciar %1$@ en “%2$@”%3$@. Los miembros recibirán una notificación."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsActions.StartTitle",
+      "value": "¿Iniciar %1$@?"
     },
     {
       "_": "types.LangPackString",
@@ -18737,8 +18837,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatTools.Actions.AddStickerFailed",
+      "value": "Telegram no añadió el sticker; puede que no pertenezca a un pack de stickers."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatTools.Actions.ChatUnavailable",
       "value": "Ese chat no está disponible."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.DeleteTimedOut",
+      "value": "Se agotó el tiempo al eliminar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.DeleteTopicFailed",
+      "value": "Telegram no eliminó el tema."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.MarkReadFailed",
+      "value": "Telegram no lo marcó como leído."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.MoveMessageFailed",
+      "value": "Telegram no movió el mensaje #%1$d."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.NoGifOrSticker",
+      "value": "Ese mensaje no tiene un GIF ni un sticker."
     },
     {
       "_": "types.LangPackString",
@@ -18752,13 +18882,79 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatTools.Actions.PinChangeFailed",
+      "value": "Telegram no cambió el mensaje fijado; necesitas permiso para fijar mensajes."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "ChatTools.Actions.PinnedTopicLimit",
+      "one_value": "Se puede fijar como máximo %1$d tema.",
+      "other_value": "Se pueden fijar como máximo %1$d temas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.PollGone",
+      "value": "Esa encuesta ya no existe."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.PollOptionGone",
+      "value": "Esa opción ya no existe."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.PollResultsHidden",
+      "value": "Los resultados están ocultos hasta que el usuario vote o se cierre la encuesta."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatTools.Actions.RemovePollOptionFailed",
       "value": "Telegram no quitó la opción; sólo puedes quitar opciones que puedas gestionar."
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatTools.Actions.RemoveTimedOut",
+      "value": "Se agotó el tiempo al quitar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.RescheduleTimedOut",
+      "value": "Se agotó el tiempo al reprogramar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.SaveTimedOut",
+      "value": "Se agotó el tiempo al guardar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.ScheduledMessageMissing",
+      "value": "No hay ningún mensaje programado #%1$d ahí."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.SendAsChangeFailed",
+      "value": "Telegram no hizo el cambio; algunas identidades requieren Premium."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatTools.Actions.SendAsSelfOnly",
       "value": "En “%1$@” sólo puedes enviar como tú."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.TopicMissing",
+      "value": "No hay ningún tema #%1$d ahí; list_topics los muestra."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatTools.Actions.TopicsUnavailable",
+      "value": "Los temas no están disponibles."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatToolsActions.Add",
+      "value": "añadir un %1$@ de “%2$@” a tu %3$@"
     },
     {
       "_": "types.LangPackString",
@@ -18769,6 +18965,26 @@
       "_": "types.LangPackString",
       "key": "ChatToolsActions.AddOptionTitle",
       "value": "¿Añadir opción?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatToolsActions.AddPoll",
+      "value": "El agente quiere añadir “%1$@” a la encuesta en “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatToolsActions.BotTitle",
+      "value": "¿%1$@ el bot?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatToolsActions.ChangeBusinessBot",
+      "value": "El agente quiere %1$@ %2$@ en “%3$@”."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatToolsActions.ChangeSendAs",
+      "value": "El agente quiere que tus mensajes en “%1$@” se envíen como %2$@."
     },
     {
       "_": "types.LangPackString",
@@ -63582,5 +63798,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3045148
+  "version": 3045149
 }

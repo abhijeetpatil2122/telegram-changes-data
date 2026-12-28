@@ -1105,6 +1105,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Appearance.MessageStyle",
+      "value": "メッセージ形式"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.MessageStyle.Bubbles",
+      "value": "吹き出し"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.MessageStyle.BubblesInfo",
+      "value": "すべてのチャットでメッセージが吹き出しで表示されます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.MessageStyle.Simple",
+      "value": "プレーン"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Appearance.MessageStyle.SimpleInfo",
+      "value": "すべてのチャットでメッセージが吹き出しなしで表示されます。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Appearance.NameColor",
       "value": "配色を設定"
     },
@@ -4641,7 +4666,7 @@
     {
       "_": "types.LangPackString",
       "key": "BotVerification.Remove.User.Text",
-      "value": "このユーザーはすでにあなたが認証しています。認証を削除しますか？"
+      "value": "この相手はすでにあなたが認証しています。認証を削除しますか？"
     },
     {
       "_": "types.LangPackString",
@@ -7226,7 +7251,7 @@
     {
       "_": "types.LangPackString",
       "key": "Channel.AddedToChats",
-      "value": "チャットに追加"
+      "value": "チャットに追加しました"
     },
     {
       "_": "types.LangPackString",
@@ -13372,6 +13397,36 @@
       "_": "types.LangPackString",
       "key": "Chat.SearchTagsPlaceholder",
       "value": "メッセージもしくはタグを検索"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.SecurityAlert.Contains",
+      "value": "このチャットにはセキュリティコードが含まれています。表示するには、通話を終了するか画面録画を停止してください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.SecurityAlert.GoBack",
+      "value": "戻る"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.SecurityAlert.Hidden",
+      "value": "通話中および画面録画中はこのチャットは非表示になります。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.SecurityAlert.NeverShare",
+      "value": "セキュリティコードは決して他人と共有しないでください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.SecurityAlert.Title",
+      "value": "セキュリティ警告"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.SecurityAlert.Warning",
+      "value": "通話中に誰かからこのチャットを開くよう求められた場合、セキュリティコードを盗んでアカウントを乗っ取ろうとしている可能性があります。"
     },
     {
       "_": "types.LangPackString",
@@ -22705,6 +22760,141 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "DualVideo.ContinueRecording",
+      "value": "録画を続ける"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.DualCameraMode",
+      "value": "デュアルカメラモード"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Mask.Beauty",
+      "value": "ビューティー"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Mask.Incognito",
+      "value": "匿名"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Mask.Meme",
+      "value": "ミーム"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Mask.None",
+      "value": "マスクなし"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Music",
+      "value": "音楽"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.MusicPaused",
+      "value": "一時停止中"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.MusicPlaying",
+      "value": "再生中"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.PlayOnce",
+      "value": "1度だけ再生"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.PlayOnceHint",
+      "value": "タップによってこのメッセージを**1度だけ再生可能**に設定します。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Premium.DualText",
+      "value": "前面と背面のカメラで同時に録画し、タップで切り替えられます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Premium.DualTitle",
+      "value": "デュアルカメラ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Premium.RecordingPaused",
+      "value": "**録画を一時停止しました。** 内容は失われていません。続きから再開できます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Premium.Required",
+      "value": "Telegram Premiumが必要です"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Premium.ShapesText",
+      "value": "録画中でも、丸型ビデオをハート・六角形・角丸四角に変更できます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Premium.ShapesTitle",
+      "value": "ビデオの形"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Premium.Subscribe",
+      "value": "プレミアムに登録"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Premium.Subscribed",
+      "value": "プレミアムに登録されました"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.RecordingFailed",
+      "value": "ビデオメッセージを録画できませんでした。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.RecordingFailedPartKept",
+      "value": "新しい部分を録画できませんでした。ビデオメッセージの残りの部分は保持されています。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Shape.Circle",
+      "value": "円"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Shape.Heart",
+      "value": "ハート"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Shape.Hexagon",
+      "value": "六角形"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.Shape.Squircle",
+      "value": "角丸四角"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.TrimFailed",
+      "value": "トリミングしたビデオを保存できませんでした。何も送信されていません。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DualVideo.TrimFailedContinue",
+      "value": "トリミングしたビデオを保存できませんでした。もう一度お試しください。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ENCRYPTED_MESSAGE",
       "value": "新しいメッセージ%1$@"
     },
@@ -25195,6 +25385,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift.Craft.ConfirmingPurchase.Text",
+      "value": "完了次第、クラフトできるようになります。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Craft.ConfirmingPurchase.Title",
+      "value": "購入を確認中…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift.Craft.Craft",
       "value": "%@を作成"
     },
@@ -25282,6 +25482,16 @@
       "_": "types.LangPackString",
       "key": "Gift.Craft.Info.Understood",
       "value": "理解しました"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Craft.MoveFailed",
+      "value": "**%@** はウォレットにあります。そこからギフトへ移動できます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Craft.PurchaseInProgress",
+      "value": "購入手続き中…"
     },
     {
       "_": "types.LangPackString",
@@ -25452,6 +25662,56 @@
       "_": "types.LangPackString",
       "key": "Gift.Hidden.Title",
       "value": "自己紹介からギフトを削除"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Market.Clear",
+      "value": "消去"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift.Market.CollectionsLimit",
+      "other_value": "コレクションは最大%@件まで選択できます"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift.Market.OnSale",
+      "other_value": "%@件出品中"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Market.Recent",
+      "value": "最近"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Market.Search",
+      "value": "コレクションを検索"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Market.Sort.Newest",
+      "value": "新しい順"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Market.Sort.NumberAsc",
+      "value": "番号：昇順"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Market.Sort.PriceAsc",
+      "value": "価格：安い順"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Market.Sort.PriceDesc",
+      "value": "価格：高い順"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Market.Title",
+      "value": "ギフトマーケット"
     },
     {
       "_": "types.LangPackString",
@@ -26410,6 +26670,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift.Store.Filter.Collection",
+      "value": "コレクション"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift.Store.Filter.FixedSale",
       "value": "オンチェーン販売"
     },
@@ -26427,6 +26692,11 @@
       "_": "types.LangPackStringPluralized",
       "key": "Gift.Store.Filter.Selected.Backdrop",
       "other_value": "%@ バックドロップ"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift.Store.Filter.Selected.Collection",
+      "other_value": "%@ コレクション"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -26480,6 +26750,51 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift.Store.Sheet.Backdrops",
+      "value": "バックドロップ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Store.Sheet.Collections",
+      "value": "コレクション"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift.Store.Sheet.CraftedModels",
+      "other_value": "%@ モデル"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Store.Sheet.Models",
+      "value": "モデル"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift.Store.Sheet.OnSale",
+      "other_value": "%@件出品中"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Store.Sheet.Reset",
+      "value": "リセット"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Store.Sheet.SelectAllCrafted",
+      "value": "クラフト済みモデルをすべて選択"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Store.Sheet.ShowResults",
+      "value": "結果を表示"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Store.Sheet.Symbols",
+      "value": "シンボル"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift.Store.ShowStarsListings",
       "value": "スター限定の内容だけを表示する"
     },
@@ -26517,6 +26832,36 @@
       "_": "types.LangPackString",
       "key": "Gift.Store.StarsOnlyListings",
       "value": "スターのみ"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift.Store.Unlisted.Empty",
+      "other_value": "該当するギフトが%@件ありますが、非売品です。[このまま表示 >]()"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift.Store.Unlisted.Gifts",
+      "other_value": "%@件のギフト"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Gift.Store.Unlisted.More",
+      "other_value": "該当するギフトがさらに%@件ありますが、非売品です。[このまま表示 >]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Store.Unlisted.NotOfferable",
+      "value": "オファーは受け付けておりません"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Store.Unlisted.Offerable",
+      "value": "オファー受付中"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Store.Unlisted.Title",
+      "value": "非売品"
     },
     {
       "_": "types.LangPackString",
@@ -26727,6 +27072,11 @@
       "_": "types.LangPackString",
       "key": "Gift.Unique.Value",
       "value": "価格"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Unique.ValueThisWeek",
+      "value": "今週の%@"
     },
     {
       "_": "types.LangPackString",
@@ -26987,6 +27337,11 @@
       "_": "types.LangPackString",
       "key": "Gift.Value.DescriptionLastPriceTelegram",
       "value": "これは**%@**のTelegramでの最後の販売価格です。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.Value.ForSale",
+      "value": "セール中"
     },
     {
       "_": "types.LangPackString",
@@ -27395,6 +27750,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Gift.View.OfferToBuy",
+      "value": "購入を申請"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Gift.View.OnSale",
       "value": "%@で販売中"
     },
@@ -27532,6 +27892,11 @@
       "_": "types.LangPackString",
       "key": "Gift.View.Send",
       "value": "ギフトを贈る"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Gift.View.SendAsGift",
+      "value": "ギフトとして贈る"
     },
     {
       "_": "types.LangPackString",
@@ -30819,6 +31184,11 @@
       "value": "退出 %@"
     },
     {
+      "_": "types.LangPackString",
+      "key": "LiveLocation.Activity.Stop",
+      "value": "停止"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "LiveLocation.MenuChatsCount",
       "other_value": "%@件のチャットで現在地を共有中"
@@ -33787,6 +34157,11 @@
       "_": "types.LangPackString",
       "key": "Message.AudioTranscription.ErrorTooLong",
       "value": "長すぎる音声は書き写せません。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Message.AudioTranscription.ShowTranscript",
+      "value": "トランスクリプトを表示"
     },
     {
       "_": "types.LangPackString",
@@ -46585,6 +46960,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Profile.HidePhoneNumber",
+      "value": "電話番号を非表示"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Profile.MessageLifetime1d",
       "value": "24時間"
     },
@@ -46637,6 +47017,11 @@
       "_": "types.LangPackString",
       "key": "Profile.ShareContactButton",
       "value": "電話番号を共有"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Profile.ShowPhoneNumber",
+      "value": "電話番号を表示"
     },
     {
       "_": "types.LangPackString",
@@ -49535,6 +49920,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Settings.GiftMarket",
+      "value": "ギフトマーケット"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Settings.KeepPassword",
       "value": "覚えています"
     },
@@ -50930,6 +51320,401 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SimBinding.Action.AllowSimCheck",
+      "value": "SIM確認を許可"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Action.ConfirmAgain",
+      "value": "SIMカードをもう一度確認"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Action.ConfirmSimCard",
+      "value": "SIMカードを確認"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Action.GetCode",
+      "value": "SMSでコードを受け取る"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Action.MakeMainDevice",
+      "value": "このiPhoneをメイン端末にする"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Action.SendSms",
+      "value": "SMSを送信"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Action.VerifyNow",
+      "value": "今すぐ確認"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Action.VerifySimCard",
+      "value": "SIMカードを確認"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Cancel",
+      "value": "キャンセル"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Devices",
+      "value": "デバイス"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Done.Another",
+      "value": "別のデバイスがメイン端末に設定されました。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Done.MainDevice",
+      "value": "このiPhoneがメイン端末に設定されました。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Done.Verified",
+      "value": "SIMカードが確認されました。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Error.Failed",
+      "value": "SIMカードを確認できませんでした。もう一度お試しください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Error.Permission",
+      "value": "許可がないため、TelegramはSIMカードを確認できません。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Error.SenderMismatch",
+      "value": "別の番号からSMSが送信されました。%@のSIMカードから送信してください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Error.SmsExpired",
+      "value": "時間内にSMSが届きませんでした。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Error.StrongPrimary",
+      "value": "メイン端末はSMSで確認されています。このiPhoneに変更するには、このiPhoneからSMSを送信してください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Error.TooMany",
+      "value": "試行回数が多すぎます。%@後にもう一度お試しください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Error.Unsupported",
+      "value": "iOSはこのiPhoneのSIMカードを確認できません。代わりにSMSを送信してください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Flow.Checking",
+      "value": "確認中…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Flow.OpenMessagesAgain",
+      "value": "メッセージをもう一度開く"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Flow.SendAgain",
+      "value": "再送信"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Flow.TimeLeft",
+      "value": "残り%@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Flow.TryAgain",
+      "value": "もう一度"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Flow.Waiting",
+      "value": "SMSの到着を待っています…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Footer",
+      "value": "インドの電気通信規制により、インドの電話番号のアカウントではこれが必須です。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.LogOut",
+      "value": "ログアウト"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.LogOutConfirmation.Text",
+      "value": "このデバイスの秘密のチャットは失われます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.LogOutConfirmation.Title",
+      "value": "ログアウトしますか？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Login.PermissionRequired",
+      "value": "この番号で登録するには、そのSIMカードがこの端末に挿入されていることをTelegramが確認する必要があります。もう一度試して、確認を許可してください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Login.SimElsewhere",
+      "value": "この番号は、そのSIMカードが挿入されている端末でのみ登録可能です。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Login.TryAgain",
+      "value": "もう一度"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Login.Unsupported",
+      "value": "このデバイスでは、この番号を確認できません。その電話番号のSIMカードが挿入されている端末から登録を行ってください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Login.UnsupportedOldSystem",
+      "value": "この電話番号で登録するには、SIMカードを確認するためにiOS 27以降を搭載したiPhoneが必要です。iOSをアップデートするか、この電話番号のSIMカードが入っている別の端末から登録を行ってください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.MainDevice.Text",
+      "value": "%@のSIMカードが入っている端末でTelegramを開いてください。そこでSIMカードが確認されると、このデバイスは自動的にロック解除されます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.MainDevice.TextNamed",
+      "value": "%2$@のSIMカードが入っている%1$@でTelegramを開いてください。そこでSIMカードが確認されると、このデバイスは自動的にロック解除されます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.MainDevice.Title",
+      "value": "メイン端末のSIMをご確認ください"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Notice.LimitedPassiveText",
+      "value": "メイン端末でSIMカードが確認されると再開されます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Notice.LimitedText",
+      "value": "再開するにはSIMカードを確認してください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Notice.LimitedTitle",
+      "value": "一部の操作が一時停止中です"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Notice.PromptText",
+      "value": "インドの電話番号のアカウントでは必須です。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Notice.PromptTitle",
+      "value": "SIMカードを確認"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.OtherWays.Code",
+      "value": "SMSでコードを受け取る"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.OtherWays.Header",
+      "value": "その他の方法"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.OtherWays.Sms",
+      "value": "このiPhoneからSMSを送信"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.SessionMark",
+      "value": "SIM確認用のメイン端末"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Settings.AnotherDevice",
+      "value": "別のデバイス"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Settings.NotSetUp",
+      "value": "設定されていません"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Settings.Row",
+      "value": "SIM認証"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Settings.ThisIPhone",
+      "value": "このiPhone"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Sheet.BindText",
+      "value": "インドの電気通信規制により、%@のSIMカードが端末に挿入されていることをTelegramが確認する必要があります。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Sheet.BindTitle",
+      "value": "SIMカードを確認"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Sheet.NotNow",
+      "value": "今はしない"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Sheet.PermissionText",
+      "value": "%@のSIMカードがこのiPhoneに挿入されていることを確認するため、Telegramに許可が必要です。iOSから確認画面が表示されます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Sheet.PermissionTitle",
+      "value": "SIM確認を許可"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Sheet.WarningText",
+      "value": "%@のSIMカードがこのiPhoneに挿入されたままであることをTelegramが確認する必要があります。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Sheet.WarningTitle",
+      "value": "SIMカードを確認"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.SwitchAccount",
+      "value": "アカウントを切り替え"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.ThisPhone.Text",
+      "value": "%@のSIMカードがこの端末に挿入されていることをTelegramが確認する必要があります。チャットは安全に保護されており、確認が完了次第すぐに元に戻ります。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.ThisPhone.Title",
+      "value": "SIMカードを確認"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Toast.Limited",
+      "value": "SIMカードが確認されるまで一時停止中です。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Toast.LimitedPassive",
+      "value": "メイン端末でSIMカードが確認されるまで一時停止中です。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Toast.Verify",
+      "value": "確認"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.Another.Text",
+      "value": "%@のSIM確認はメイン端末で行われます。このiPhoneに移行するには、このiPhoneをメイン端末に設定してください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.Another.Title",
+      "value": "別のデバイスがメイン端末です"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.Another.TitleNamed",
+      "value": "メイン端末は%@です"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.Escalation",
+      "value": "SIMカードの再確認が引き続き必要です。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.Main.Text",
+      "value": "Telegramは、%@のSIMカードがこのiPhoneに挿入されていることを定期的に確認します。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.Main.Title",
+      "value": "このiPhoneがメイン端末です"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.None.Text",
+      "value": "インドの電気通信規制により、%@のSIMカードが端末に挿入されていることをTelegramが確認する必要があります。このiPhoneがメイン端末になります。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.None.Title",
+      "value": "SIMカードを確認"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.NotNeeded",
+      "value": "このアカウントではSIM認証は不要です。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.Passive.Text",
+      "value": "Telegramはメイン端末で%@のSIMカードを確認します。求められたら、その端末でTelegramを開いてください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.Passive.TextNamed",
+      "value": "Telegramは%1$@上で%2$@のSIMカードを確認します。求められたら、その端末でTelegramを開いてください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.Passive.Title",
+      "value": "SIM確認は端末で行われます"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.Verification.Title",
+      "value": "SIM認証"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.YourPhone.Text",
+      "value": "%@のSIMカードが入っている端末でTelegramを開いてください。そこでSIMカードが確認されると、このデバイスは自動的にロック解除されます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimBinding.YourPhone.Title",
+      "value": "端末で確認してください"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SocksProxySetup.AdNoticeHelp",
       "value": "このプロキシはスポンサーを表示する事がありますが、あなたのTelegramの通信経路を提供する事はありません。"
     },
@@ -51336,7 +52121,7 @@
     {
       "_": "types.LangPackString",
       "key": "SpeechToTextInfo.Compact.Title",
-      "value": "コンパクトな言語データ"
+      "value": "コンパクトな言語"
     },
     {
       "_": "types.LangPackString",
@@ -59695,6 +60480,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.LiveCaptions",
+      "value": "リアルタイム字幕"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.LiveCaptionsDownloading",
+      "value": "音声モデルをダウンロード中…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.LiveCaptionsDownloadingPercent",
+      "value": "音声モデルをダウンロード中… %@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.LiveCaptionsOff",
+      "value": "オフ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.LiveCaptionsOn",
+      "value": "オン"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.LiveCaptionsSettings",
+      "value": "音声設定"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.LiveCaptionsUnavailable",
+      "value": "リアルタイム字幕は利用できません"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.Message",
       "value": "メッセージ"
     },
@@ -62040,6 +62860,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Wallet.PeerBalanceNoticeStaked",
+      "value": "%1$@は%2$@を所有しています（うち%3$@はステーク中）。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Wallet.PreviousWalletsBalance",
       "value": "古いウォレットにも%@が入っています。"
     },
@@ -62510,6 +63335,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Wallet.Staking.CardMonthlyReward",
+      "value": "+%@ / 月"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.DailyProfit",
+      "value": "日次収益"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Wallet.Staking.Deposit",
       "value": "ステーキングを預け入れ"
     },
@@ -62567,6 +63402,16 @@
       "_": "types.LangPackString",
       "key": "Wallet.Staking.ErrorUnreachable",
       "value": "ステーキングプールに接続できません。もう一度お試しください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.LifetimeEarnings",
+      "value": "累計収益"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.MonthlyProfit",
+      "value": "月間収益"
     },
     {
       "_": "types.LangPackString",
@@ -62752,6 +63597,11 @@
       "_": "types.LangPackString",
       "key": "Wallet.Staking.WithdrawalUnlocksIn",
       "value": "%@後から引き出しが可能です"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Staking.YearlyProfit",
+      "value": "年間収益"
     },
     {
       "_": "types.LangPackString",
@@ -63387,6 +64237,151 @@
       "_": "types.LangPackString",
       "key": "Wallet.UnlinkedAddress",
       "value": "このアドレスには、リンクされたTelegramアカウントがありません。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.AssignAddressTitle",
+      "value": "アドレスを割り当て"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.AssignWalletText",
+      "value": "**%@** があなたのウォレットのアドレスとして割り当てられます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.AssignedToast",
+      "value": "**%1$@** が **%2$@** のアドレスとして設定されました。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.BotPaymentPay",
+      "value": "支払 %@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.BotPaymentPending",
+      "value": "支払い処理中..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.BotPaymentPendingText",
+      "value": "**%@** の支払いを処理しています。支払いが確認され次第、このユーザー名がボットに割り当てられます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.BotPaymentPendingTitle",
+      "value": "支払い処理中"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.BotPaymentText",
+      "value": "**%1$@** をボットのアドレスとして使用するには、ウォレットから1回限り **%2$@** を支払う必要があります。\n\n支払いが確認されると、ユーザー名が **%3$@** に割り当てられます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.BotPaymentTitle",
+      "value": "ボットに使用"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.Bots",
+      "value": "Bot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.BoughtFor",
+      "value": "購入価格"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.BoughtForTonValue",
+      "value": "%1$@ (~%2$@)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.Channels",
+      "value": "チャンネル"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.CollectibleUsername",
+      "value": "Telegramユーザー名"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.CurrentlyUsed",
+      "value": "リンク済み"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.Groups",
+      "value": "グループ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.LinkedTo",
+      "value": "**%@** にリンク中"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.LinkedToProfile",
+      "value": "**あなたのプロフィール** にリンク中"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.MyProfile",
+      "value": "あなたのプロフィール"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.MyWallet",
+      "value": "あなたのウォレット"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.NoResults",
+      "value": "チャットが見つかりません"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.Proceed",
+      "value": "続ける"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.Purchased",
+      "value": "購入日"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.ReassignText",
+      "value": "**%1$@** は現在 **%2$@** にリンクされています。\n\n**%3$@** に移動しますか？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.ReassignTextProfile",
+      "value": "**%1$@** は現在 **%2$@** にリンクされています。\n\n**あなたのプロフィール** に移動しますか？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.ReassignTitle",
+      "value": "ユーザー名を再割り当てしますか？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.UseAsAddress",
+      "value": "リンク先..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.UseAsAddressFor",
+      "value": "ユーザー名のリンク先"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Wallet.Username.UseFor",
+      "value": "リンク先..."
     },
     {
       "_": "types.LangPackString",
@@ -65115,6 +66110,66 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Widget.Control.AgentChat",
+      "value": "チャットを開く"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.AgentDescription",
+      "value": "@agentとのチャットを開くか、話しかけて指示を出してください。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.AgentDictation",
+      "value": "音声入力開始"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.ContactChat",
+      "value": "チャット"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.ContactChoose",
+      "value": "連絡先を選択"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.ContactDescription",
+      "value": "チャットを開くか、選択した相手に電話をかけます。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.ContactTitle",
+      "value": "連絡先"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.ContactVideoCall",
+      "value": "ビデオ通話"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.ContactVoiceCall",
+      "value": "音声通話"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.SavedMessagesDescription",
+      "value": "「保存用メッセージ」にメモを書き込むか、音声入力します。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.SavedMessagesDictation",
+      "value": "口述する"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Widget.Control.SavedMessagesText",
+      "value": "新規メモ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Widget.LongTapToEdit",
       "value": "ウィジェットを押すと編集できます。"
     },
@@ -65184,5 +66239,5 @@
       "value": "無効なセキュリティコードです。"
     }
   ],
-  "version": 23640248
+  "version": 23906601
 }

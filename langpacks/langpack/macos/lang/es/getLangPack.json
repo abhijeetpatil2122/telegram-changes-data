@@ -6163,6 +6163,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.AlreadyStarted",
+      "value": "Las personas seleccionadas ya tienen un chat activo con este bot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Bot.InvitePicker.ChooseDifferentPeople",
+      "value": "Elige otras personas para invitar."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Bot.InvitePicker.InvitationSent",
       "value": "Invitación enviada a al menos una persona seleccionada."
     },
@@ -6185,6 +6195,12 @@
       "_": "types.LangPackString",
       "key": "Bot.InvitePicker.RateLimited",
       "value": "Demasiadas invitaciones. Reinténtalo más tarde."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Bot.InvitePicker.RecipientLimit",
+      "one_value": "Elige hasta %1$d persona para invitar a %2$@.",
+      "other_value": "Elige hasta %1$d personas para invitar a %2$@."
     },
     {
       "_": "types.LangPackString",
@@ -6443,8 +6459,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotsActions.AnswerTimedOut",
+      "value": "El bot no respondió a tiempo."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotsActions.CommandsLoadFailed",
       "value": "No se cargaron los comandos del bot. Reinténtalo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.InlineBotUnavailable",
+      "value": "%1$@ no respondió; puede que no sea un bot integrado."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.InlineQuery",
+      "value": "preguntar a %1$@ por “%2$@”"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.InlineResultGone",
+      "value": "ese resultado ya no existe; vuelve a ejecutar inline_query"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.NoButtons",
+      "value": "Ese mensaje no tiene botones."
     },
     {
       "_": "types.LangPackString",
@@ -6458,13 +6499,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotsActions.PressButton",
+      "value": "El agente quiere presionar “%1$@” en un mensaje de “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotsActions.SendAsYou",
       "value": "¿Enviarlo como tú?"
     },
     {
       "_": "types.LangPackString",
+      "key": "BotsActions.SendInlineResult",
+      "value": "El agente quiere enviar un resultado de %1$@ (“%2$@”) a “%3$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotsActions.Start",
       "value": "Iniciar"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.StartBot",
+      "value": "El agente quiere iniciar %1$@%2$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotsActions.StartPayload",
+      "value": " con “%1$@”"
     },
     {
       "_": "types.LangPackString",
@@ -7240,6 +7301,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BusinessActions.AwayMessageSaveFailed",
+      "value": "Telegram no guardó el mensaje de ausencia."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BusinessActions.Change",
       "value": "Cambiar"
     },
@@ -7255,6 +7321,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BusinessActions.ChangeChatLink",
+      "value": "El agente quiere que %1$@ rellene “%2$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BusinessActions.ChangeOpeningHours",
       "value": "¿Cambiar el horario de apertura?"
     },
@@ -7262,6 +7333,31 @@
       "_": "types.LangPackString",
       "key": "BusinessActions.ChangeTheBusinessIntro",
       "value": "¿Cambiar la introducción del negocio?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BusinessActions.ChatLinkDeleteFailed",
+      "value": "El enlace del chat no se eliminó."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BusinessActions.ChatLinkSaveFailed",
+      "value": "Telegram no guardó el enlace del chat."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BusinessActions.ChatLinksLimitReached",
+      "value": "Tienes el máximo de enlaces de chat que permite Telegram. Elimina uno primero."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BusinessActions.ChatLinksLoadFailed",
+      "value": "No se cargaron los enlaces de chat de Business. Son una función de Telegram Business."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BusinessActions.ChatbotDisconnectFailed",
+      "value": "Telegram no desconectó el chatbot."
     },
     {
       "_": "types.LangPackString",
@@ -7280,6 +7376,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BusinessActions.CreateChatLink",
+      "value": "El agente quiere crear un enlace que abre un chat contigo y rellena “%1$@”."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BusinessActions.Delete",
       "value": "Eliminar"
     },
@@ -7292,6 +7393,17 @@
       "_": "types.LangPackString",
       "key": "BusinessActions.DeleteAQuickReply",
       "value": "¿Eliminar una respuesta rápida?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BusinessActions.DeleteChatLink",
+      "value": "El agente quiere eliminar %1$@. Dejará de funcionar para todos los que lo tengan."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BusinessActions.DeleteQuickReply",
+      "one_value": "El agente quiere eliminar /%1$@ y su mensaje.",
+      "other_value": "El agente quiere eliminar /%1$@ y sus %2$d mensajes."
     },
     {
       "_": "types.LangPackString",
@@ -64241,5 +64353,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3045161
+  "version": 3045163
 }

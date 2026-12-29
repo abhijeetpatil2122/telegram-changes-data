@@ -60,6 +60,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AttachmentClosed",
+      "value": "%1$@ er lukket, så jeg er ikke lenger knyttet til den."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.Help",
+      "value": "**Kommandoer**\n/compact: oppsummer denne samtalen slik at agenten beholder hovedpoengene med mindre kontekst\n/new eller /reset: start en ny samtale\n/retry: kjør den siste forespørselen som feilet\n/commands: kommandoer for status, modell, plugins, oppgaver, automatiseringer og minne som fungerer selv når AI-modellen er nede\n\n**Alt annet fungerer ved å spørre.** For eksempel:\n- \"Koble til Playwright MCP-serveren\" eller \"Installer Fly.io-pluginen\"\n- \"Her er en plugin-fil, installer den\" (legg ved en .md-plugin)\n- \"Sett den daglige grensen til 2000\" eller \"Bytt til en raskere modell\"\n- \"Gjør Alice til administrator i Team og slå på sakte modus\"\n- \"Følg med på Design Team og si fra hvis lanseringen nevnes\"\n- \"Lag en agent som skriver versjonsnotater\" og \"Spør den om gårsdagens anrop\"\n\nAlt som svekker sikkerheten eller øker kostnadene, krever din godkjenning på Macen."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RetryCommand",
+      "value": "Kjør den siste forespørselen som feilet"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIStyleModal.AddAuthorLink",
       "value": "Legg til en lenke til kontoen min"
     },
@@ -134,6 +149,12 @@
       "_": "types.LangPackString",
       "key": "AISummary.Title",
       "value": "AI-sammendrag"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AXAgent.RateLimiter.ActionsPaused",
+      "one_value": "Flere handlinger på skjermen feilet på rad, så ui_*-handlinger er satt på pause i %1$d s. Ta et ui_snapshot og sjekk hva som er på skjermen, eller bruk en dedikert handling.",
+      "other_value": "Flere handlinger på skjermen feilet på rad, så ui_*-handlinger er satt på pause i %1$d s. Ta et ui_snapshot og sjekk hva som er på skjermen, eller bruk en dedikert handling."
     },
     {
       "_": "types.LangPackString",
@@ -1155,6 +1176,11 @@
       "_": "types.LangPackString",
       "key": "Agent.ProfileRow.SubscriptionRequired",
       "value": "Denne samtaleroboten fungerer bare hvis du har et aktivt abonnement på en AI-tjeneste."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Agent.ProviderController.EnterAPIKey",
+      "value": "Skriv inn API-nøkkelen din."
     },
     {
       "_": "types.LangPackString",
@@ -2535,7 +2561,7 @@
     {
       "_": "types.LangPackString",
       "key": "BotInfo.LaunchInfo",
-      "value": "Ved å publisere denne miniapplikasjonen, godtar du [Telegrams tjenestevilkår for utviklere](https://telegram.org/tos/bot-developers)."
+      "value": "Ved å publisere denne miniappen, godtar du [Telegrams tjenestevilkår for utviklere](https://telegram.org/tos/bot-developers)."
     },
     {
       "_": "types.LangPackString",
@@ -2545,7 +2571,7 @@
     {
       "_": "types.LangPackString",
       "key": "BotInfo.LaunchInfo.User",
-      "value": "Ved å starte denne miniapplikasjonen, godtar du [Tjenestevilkår for miniapplikasjoner.](%@)"
+      "value": "Ved å starte denne miniappen, godtar du [Tjenestevilkår for miniapper.](%@)"
     },
     {
       "_": "types.LangPackString",
@@ -3080,12 +3106,12 @@
     {
       "_": "types.LangPackString",
       "key": "Business.Intro.Placeholder.Text",
-      "value": "Angi melding"
+      "value": "Skriv inn melding"
     },
     {
       "_": "types.LangPackString",
       "key": "Business.Intro.Placeholder.Title",
-      "value": "Angi tittel"
+      "value": "Skriv inn tittel"
     },
     {
       "_": "types.LangPackString",
@@ -3276,12 +3302,12 @@
     {
       "_": "types.LangPackString",
       "key": "Business.Message.Recepients.Include",
-      "value": "Angi samtaler…"
+      "value": "Velg samtaler…"
     },
     {
       "_": "types.LangPackString",
       "key": "Business.Message.Recepients.Include.Info",
-      "value": "Angi samtaler eller hele samtalekategorier som roboten **VIL** få tilgang til."
+      "value": "Velg samtaler eller hele samtalekategorier som roboten **VIL** få tilgang til."
     },
     {
       "_": "types.LangPackString",
@@ -3356,7 +3382,7 @@
     {
       "_": "types.LangPackString",
       "key": "Business.QuickReply.Add.Placeholder",
-      "value": "Angi navn…"
+      "value": "Skriv inn navn..."
     },
     {
       "_": "types.LangPackString",
@@ -4009,7 +4035,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChangeNumber.SendData.Error.PhoneNumberOccupied",
-      "value": "Nummeret %@ er allerede knyttet til en Telegram-konto. Vennligst slett den kontoen før du tar i bruk dette nummeret."
+      "value": "Nummeret %@ er allerede koblet til en Telegram-konto. Slett den aktuelle kontoen før du tar i bruk dette nummeret."
     },
     {
       "_": "types.LangPackString",
@@ -6358,12 +6384,12 @@
     {
       "_": "types.LangPackString",
       "key": "ChannelMessages.Paid.Info",
-      "value": "Du vil motta %1$@ av det angitte gebyret (~%2$@$) pr. innkommende melding."
+      "value": "Du vil motta %1$@ av det valgte gebyret (~%2$@$) pr. innkommende melding."
     },
     {
       "_": "types.LangPackString",
       "key": "ChannelMessages.Paid.Info.Zero",
-      "value": "Kanalen din vil motta %1$@ av det angitte gebyret for hver innkommende melding."
+      "value": "Kanalen din får %1$@ av det valgte gebyret for hver innkommende melding."
     },
     {
       "_": "types.LangPackString",
@@ -6463,7 +6489,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChannelPermission.PaidMessages.Setup.Info",
-      "value": "Gruppen din vil motta %1$@% av den valgte avgiften (~%2$@$) for hver innkommende melding."
+      "value": "Gruppen din får %1$@% av den valgte avgiften (~%2$@$) for hver innkommende melding."
     },
     {
       "_": "types.LangPackString",
@@ -7970,7 +7996,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Empty.Business.QuickReply.Info1",
-      "value": "Angi en melding nedenfor som vil bli sendt i samtalen når du skriver \"**/%@**\"."
+      "value": "Skriv inn en melding nedenfor som vil bli sendt i samtalen når du skriver \"**/%@**\""
     },
     {
       "_": "types.LangPackString",
@@ -8767,23 +8793,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.InputStateContainers.AddToChats",
+      "value": "Legg til i Samtaler"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputStateContainers.AddedToChats",
+      "value": "Lagt til i Samtaler"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.InputStateContainers.RemoveFromChats",
+      "value": "Fjern fra Samtaler"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.InstantView",
       "value": "UMIDDELBAR VISNING"
     },
     {
       "_": "types.LangPackString",
       "key": "Chat.InviteRequestAdminChannel",
-      "value": "**%1$@** er en administrator i **%2$@**, en kanal du har sendt en forespørsel om å få bli med i."
+      "value": "**%1$@** er en administrator i **%2$@**, en kanal du har sendt en forespørsel om å bli med i."
     },
     {
       "_": "types.LangPackString",
       "key": "Chat.InviteRequestAdminGroup",
-      "value": "**%1$@** er en administrator i **%2$@**, en gruppe du har sendt en forespørsel om å få bli med i."
+      "value": "**%1$@** er en administrator i **%2$@**, en gruppe du har sendt en forespørsel om å bli med i."
     },
     {
       "_": "types.LangPackString",
       "key": "Chat.InviteRequestInfo",
-      "value": "Du har mottatt denne beskjeden fordi du sendte en forespørsel **%2$@** om å få bli med i **%1$@**"
+      "value": "Du har mottatt denne beskjeden fordi du sendte en forespørsel %2$@ om å bli med i %1$@."
     },
     {
       "_": "types.LangPackString",
@@ -10672,12 +10713,12 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Service.SuggestPost.Header.Title",
-      "value": "Du foreslo et innlegg."
+      "value": "Du foreslår å legge ut denne meldingen."
     },
     {
       "_": "types.LangPackString",
       "key": "Chat.Service.SuggestPost.Header.Title.You",
-      "value": "Du foreslo å publisere dette innlegget."
+      "value": "Du foreslo å legge ut denne meldingen."
     },
     {
       "_": "types.LangPackString",
@@ -10732,7 +10773,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Service.SuggestPost.Status.Rejected.Incoming.LowBalance",
-      "value": "**%1$@** kunne inne publisere meldingen din, fordi du ikke hadde nok stjerner."
+      "value": "**%1$@** kunne inne legge ut meldingen din, fordi du ikke hadde nok stjerner."
     },
     {
       "_": "types.LangPackString",
@@ -10752,7 +10793,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Service.SuggestPost.Status.Rejected.Outgoing.LowBalance",
-      "value": "**%1$@** kunne ikke publisere innlegget, fordi brukeren ikke hadde nok stjerner."
+      "value": "**%1$@** kunne ikke legge ut meldingen, fordi brukeren ikke hadde nok stjerner."
     },
     {
       "_": "types.LangPackString",
@@ -11122,7 +11163,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.SuggestPost.Publish.ActionNow",
-      "value": "Publiser nå"
+      "value": "Legg ut nå"
     },
     {
       "_": "types.LangPackString",
@@ -11147,7 +11188,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.SuggestPost.Publish.DateConfirm",
-      "value": "Publiser %1$@"
+      "value": "Legg ut %1$@"
     },
     {
       "_": "types.LangPackString",
@@ -11848,7 +11889,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatExport.Controller.ChooseDate",
-      "value": "Velg dato..."
+      "value": "Angi dato…"
     },
     {
       "_": "types.LangPackString",
@@ -13844,12 +13885,12 @@
     {
       "_": "types.LangPackString",
       "key": "ChatSend.Failure.ChannelRestricted",
-      "value": "Du er begrenset fra å publisere i denne kanalen."
+      "value": "Du er begrenset fra å legge ut noe i denne kanalen."
     },
     {
       "_": "types.LangPackString",
       "key": "ChatSend.Failure.ChannelWriteForbidden",
-      "value": "Du kan ikke publisere i denne kanalen akkurat nå."
+      "value": "Du kan ikke legge ut noe i denne kanalen akkurat nå."
     },
     {
       "_": "types.LangPackString",
@@ -14192,7 +14233,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatService.JoinedChannelByRequest",
-      "value": "Din forespørsel om å få bli med i kanalen ble godkjent"
+      "value": "Forespørselen din om å bli med i kanalen ble godkjent"
     },
     {
       "_": "types.LangPackString",
@@ -14283,6 +14324,11 @@
       "_": "types.LangPackString",
       "key": "ChatService.YouChangedWallpaperBoth",
       "value": "Du har angitt en ny bakgrunn for %@ og deg"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettings.Actions.TooManyLinkedChannels",
+      "value": "Den gruppen er allerede koblet til for mange kanaler."
     },
     {
       "_": "types.LangPackString",
@@ -16475,7 +16521,7 @@
     {
       "_": "types.LangPackString",
       "key": "CustomAvatar.EnterSymbol",
-      "value": "Angi symboler"
+      "value": "Skriv inn symboler"
     },
     {
       "_": "types.LangPackString",
@@ -16933,7 +16979,7 @@
     {
       "_": "types.LangPackString",
       "key": "DiceRoll.EnterStakePlaceholder",
-      "value": "Angi din innsats"
+      "value": "Skriv inn innsatsen din"
     },
     {
       "_": "types.LangPackString",
@@ -17254,7 +17300,7 @@
     {
       "_": "types.LangPackString",
       "key": "Edit.PostSuggestion.Input.Placeholder",
-      "value": "Angi beløp"
+      "value": "Skriv inn beløp"
     },
     {
       "_": "types.LangPackString",
@@ -17264,7 +17310,7 @@
     {
       "_": "types.LangPackString",
       "key": "Edit.PostSuggestion.Price.Label",
-      "value": "ANGI EN PRIS I STJERNER"
+      "value": "SKRIV INN EN PRIS I STJERNER"
     },
     {
       "_": "types.LangPackString",
@@ -17274,7 +17320,7 @@
     {
       "_": "types.LangPackString",
       "key": "Edit.PostSuggestion.Price.Ton.Label",
-      "value": "ANGI GRAM-BELØP"
+      "value": "SKRIV INN GRAM-BELØP"
     },
     {
       "_": "types.LangPackString",
@@ -18258,6 +18304,11 @@
       "_": "types.LangPackString",
       "key": "EmptyPeer.Description",
       "value": "Velg en samtale for å sende meldinger"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EncryptedExport.BrowserInstructions",
+      "value": "Skriv inn passordet i nettleseren. Hvis du flytter eksporten, må du holde %1$@ og mappen %2$@ sammen."
     },
     {
       "_": "types.LangPackString",
@@ -19261,7 +19312,7 @@
     {
       "_": "types.LangPackString",
       "key": "ForumTopic.New.TopicName",
-      "value": "ANGI EMNENAVN"
+      "value": "SKRIV INN EMNENAVN"
     },
     {
       "_": "types.LangPackString",
@@ -19303,7 +19354,7 @@
     {
       "_": "types.LangPackString",
       "key": "Fragment.AdsInfo.Block.Text",
-      "value": "Hvem som helst kan publisere annonser på Telegram, selv på små budsjett. Se Telegram Annonseplattform for mer informasjon. [Les mer](https://ads.telegram.org)"
+      "value": "Hvem som helst kan legge ut annonser på Telegram, selv på små budsjett. Se Telegram Annonseplattform for mer informasjon. [Les mer](https://ads.telegram.org)"
     },
     {
       "_": "types.LangPackString",
@@ -19373,7 +19424,7 @@
     {
       "_": "types.LangPackString",
       "key": "Fragment.Star.WithdrawPlaceholder",
-      "value": "ANGI BELØPET DU VIL TA UT"
+      "value": "SKRIV INN BELØPET DU VIL TA UT"
     },
     {
       "_": "types.LangPackString",
@@ -21092,7 +21143,7 @@
     {
       "_": "types.LangPackString",
       "key": "Giveaway.Date.Info",
-      "value": "Velg når kanalabonnenter vil bli tilfeldig utvalgt til å motta Telegram Premium."
+      "value": "Angi når kanalabonnenter vil bli tilfeldig utvalgt til å motta Telegram Premium."
     },
     {
       "_": "types.LangPackString",
@@ -23161,6 +23212,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LocalAgent.Client.LocalAgentFailed",
+      "value": "Den lokale agenten feilet: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LocalAgent.HooksInstall.WidgetStopped",
+      "value": "Widgeten sluttet å kjøre (bladd bort eller tom for CPU-tid). Kjør widgets_list og prøv igjen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Localization.Preview.Error.Generic",
       "value": "Beklager, dette språket ser ikke ut til å eksistere."
     },
@@ -23292,7 +23353,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.EnterNewEmailTitle",
-      "value": "Angi ny e-post"
+      "value": "Skriv inn ny e-post"
     },
     {
       "_": "types.LangPackString",
@@ -23307,7 +23368,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.EnterPhrasePlaceholder",
-      "value": "Angi frase fra SMS"
+      "value": "Skriv inn frase fra SMS"
     },
     {
       "_": "types.LangPackString",
@@ -23327,7 +23388,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.EnterWordPlaceholder",
-      "value": "Angi ord fra SMS"
+      "value": "Skriv inn ord fra SMS"
     },
     {
       "_": "types.LangPackString",
@@ -23337,7 +23398,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.EnterWordTitle",
-      "value": "Angi ord"
+      "value": "Skriv inn ord"
     },
     {
       "_": "types.LangPackString",
@@ -23572,7 +23633,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.PhoneNumberNotRegistred",
-      "value": "Telefonnummeret er ikke registrert. Vennligst registrer deg på din mobile enhet dersom du ikke har en Telegramkonto."
+      "value": "Telefonnummeret er ikke registrert. Registrer deg på din mobile enhet dersom du ikke har en Telegram-konto."
     },
     {
       "_": "types.LangPackString",
@@ -23732,7 +23793,7 @@
     {
       "_": "types.LangPackString",
       "key": "LoginEmail.Description",
-      "value": "Vennligst legg til e-postadressen din for å bevare tilgang til kontoen din."
+      "value": "Du vil motta innloggingskoder for Telegram via e-post og ikke SMS. Skriv inn en e-postadresse du har tilgang til."
     },
     {
       "_": "types.LangPackString",
@@ -24582,12 +24643,12 @@
     {
       "_": "types.LangPackString",
       "key": "MessagesPrivacy.ChargeforMessages.Select.Info",
-      "value": "Du vil motta %1$@ av det angitte gebyret (~%2$@$) for hver innkommende melding."
+      "value": "Du vil motta %1$@ av det valgte gebyret (~%2$@$) for hver innkommende melding."
     },
     {
       "_": "types.LangPackString",
       "key": "MessagesPrivacy.Controller.EnterWholeNumber",
-      "value": "Angi et helt tall fra 1 til %1$d."
+      "value": "Skriv inn et helt tall fra 1 til %1$d."
     },
     {
       "_": "types.LangPackString",
@@ -24928,7 +24989,7 @@
     {
       "_": "types.LangPackString",
       "key": "Monetization.Withdraw.Error.Text",
-      "value": "Du kan bare hente belønninger hvis:\n\n• 2-trinns bekreftelse ble aktivert for kontoen din for mer enn **7 dager** siden.\n\n• Du har logget på denne enheten for mer enn **24 timer** siden."
+      "value": "Du kan bare hente belønninger hvis:\n\n• Totrinnsbekreftelse ble aktivert for kontoen din for mer enn **7 dager** siden.\n\n• Du har logget på denne enheten for mer enn **24 timer** siden."
     },
     {
       "_": "types.LangPackString",
@@ -25128,7 +25189,7 @@
     {
       "_": "types.LangPackString",
       "key": "NewPoll.AllowMultipleDesc",
-      "value": "Velgere kan velge mer enn ett alternativ"
+      "value": "Deltakere kan velge mer enn ett alternativ"
     },
     {
       "_": "types.LangPackString",
@@ -26465,7 +26526,7 @@
     {
       "_": "types.LangPackString",
       "key": "PaidMedia.Header",
-      "value": "ANGI PRIS FOR OPPLÅSNING"
+      "value": "SKRIV INN PRIS FOR OPPLÅSNING"
     },
     {
       "_": "types.LangPackString",
@@ -26531,7 +26592,7 @@
     {
       "_": "types.LangPackString",
       "key": "Passcode.EnterNewPlaceholder",
-      "value": "Angi ny tilgangskode"
+      "value": "Skriv inn ny tilgangskode"
     },
     {
       "_": "types.LangPackString",
@@ -26632,7 +26693,7 @@
     {
       "_": "types.LangPackString",
       "key": "PasscodeController.EnterPasscode.Placeholder",
-      "value": "Angi en tilgangskode"
+      "value": "Skriv inn en tilgangskode"
     },
     {
       "_": "types.LangPackString",
@@ -28544,7 +28605,7 @@
     {
       "_": "types.LangPackString",
       "key": "PeerInfo.SignMessagesAndShowAuthor.Desc",
-      "value": "Legg til navn og bilder av administratorene til i meldingene de publiserer, med lenke til profilen deres."
+      "value": "Legg til navn og bilder av administratorene i meldingene de legger ut, med lenke til profilen deres."
     },
     {
       "_": "types.LangPackString",
@@ -29589,7 +29650,7 @@
     {
       "_": "types.LangPackString",
       "key": "Premium.Boarding.Stories.Info",
-      "value": "Ubegrenset publisering, prioritert rekkefølge, usynlig modus, permanent visningshistorikk og mer."
+      "value": "Legg ut historier ubegrenset, prioritert i rekkefølge, usynlig modus, permanent visningshistorikk og mer."
     },
     {
       "_": "types.LangPackString",
@@ -32079,7 +32140,7 @@
     {
       "_": "types.LangPackString",
       "key": "RequestAcces.Error.HaveNotAccess.VideoMessages",
-      "value": "Telegram trenger tilgang til mikrofonen og kameraet ditt for å kunne gjøre opptak av videomeldinger."
+      "value": "Telegram trenger tilgang til mikrofonen og kameraet ditt for å kunne spille inn videomeldinger."
     },
     {
       "_": "types.LangPackString",
@@ -33703,7 +33764,7 @@
     {
       "_": "types.LangPackString",
       "key": "SecureId.InputError.LatinOnly",
-      "value": "Vennligst bruk bare latinske tegn"
+      "value": "Bruk bare latinske tegn"
     },
     {
       "_": "types.LangPackString",
@@ -36055,7 +36116,7 @@
     {
       "_": "types.LangPackString",
       "key": "Star.Auction.Bid.EnterBid",
-      "value": "Angi bud"
+      "value": "Skriv inn bud"
     },
     {
       "_": "types.LangPackString",
@@ -36637,8 +36698,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Star.ListScreen.AuthorizationExpired",
+      "value": "Autorisasjonen er utløpt. Skriv inn passordet ditt på nytt."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Star.ListScreen.WithdrawMinimumGrams",
       "value": "Du kan ikke ta ut mindre enn 10 Gram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Star.ListScreen.WithdrawalPasswordDescription",
+      "value": "Skriv inn totrinnsbekreftelsespassordet ditt for å sende %1$@ til Gram-lommeboken din."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -37636,6 +37707,16 @@
       "_": "types.LangPackString",
       "key": "StarGift.OnBlockchain.Info",
       "value": "Denne gaven er på TON-blokkjeden. [Se >]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGift.OnchainOffer.OfferAmountExplanation",
+      "value": "Skriv inn antall Gram du ønsker å tilby for "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGift.OnchainOffer.OfferAmountLimits",
+      "value": "Skriv inn et beløp fra %1$@ til %2$@ Gram."
     },
     {
       "_": "types.LangPackString",
@@ -39960,6 +40041,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryCreationCamera.LockRecording",
+      "value": "Lås innspilling"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCreationCamera.RecordingDuration",
+      "value": "Innspillingsvarighet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCreationCamera.StopRecording",
+      "value": "Stopp innspilling"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCreationController.CameraAccessRequired",
+      "value": "Gi Telegram tilgang til kameraet i systeminnstillingene for å ta opp en historie."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryCreationController.RecordingZoomFailed",
+      "value": "Telegram kunne ikke bruke opptakszoomen. Det opprinnelige opptaket er klart til redigering."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryFeed.TooltipArchive",
       "value": "Historier fra %@ ble flyttet til arkivet."
     },
@@ -41011,6 +41117,11 @@
       "_": "types.LangPackString",
       "key": "Telegram.WebSessionsController",
       "value": "Logget inn med Telegram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TelegramAgent.Environment.CannotPost",
+      "value": "Brukeren kan ikke legge ut noe i \"%1$@\", så ingenting ble sendt dit. Vis resultatet i denne assistentsamtalen i stedet (mcp__widgets__send_file for filer)."
     },
     {
       "_": "types.LangPackString",
@@ -42303,7 +42414,7 @@
     {
       "_": "types.LangPackString",
       "key": "Translate.SelectStyle",
-      "value": "Angi en stil"
+      "value": "Velg en stil"
     },
     {
       "_": "types.LangPackString",
@@ -42483,7 +42594,7 @@
     {
       "_": "types.LangPackString",
       "key": "TwoStepAuth.EmailCodeInvalid",
-      "value": "Du har skrevet inn en ugyldig kode. Prøv igjen."
+      "value": "Ugyldig kode, prøv igjen."
     },
     {
       "_": "types.LangPackString",
@@ -42743,7 +42854,7 @@
     {
       "_": "types.LangPackString",
       "key": "TwoStepAuth.SetupPasswordConfirmPasswordDesc",
-      "value": "Vennligst bekreft passordet ditt."
+      "value": "Bekreft passordet ditt."
     },
     {
       "_": "types.LangPackString",
@@ -42758,7 +42869,7 @@
     {
       "_": "types.LangPackString",
       "key": "TwoStepAuth.SetupPasswordEnterPasswordNew",
-      "value": "Angi ditt nye passord"
+      "value": "Skriv inn det nye passordet ditt"
     },
     {
       "_": "types.LangPackString",
@@ -42858,7 +42969,7 @@
     {
       "_": "types.LangPackString",
       "key": "UserInfo.SetPhoto",
-      "value": "Velg bilde for %@"
+      "value": "Angi bilde for %@"
     },
     {
       "_": "types.LangPackString",
@@ -42868,7 +42979,7 @@
     {
       "_": "types.LangPackString",
       "key": "UserInfo.SetPhoto.Confirm",
-      "value": "Vil du angi dette bildet for **%@**? Det vil erstatte bilder %@ velger, men det er kun synlig for deg."
+      "value": "Vil du angi dette bildet for %@? Det vil erstatte bilder %@ angir for seg selv, men det er kun synlig for deg."
     },
     {
       "_": "types.LangPackString",
@@ -42883,7 +42994,7 @@
     {
       "_": "types.LangPackString",
       "key": "UserInfo.SetPhoto.Title",
-      "value": "Velg bilde"
+      "value": "Angi bilde"
     },
     {
       "_": "types.LangPackString",
@@ -43053,7 +43164,7 @@
     {
       "_": "types.LangPackString",
       "key": "UsernameSettings.InputPlaceholder",
-      "value": "Angi brukernavnet ditt"
+      "value": "Skriv inn brukernavnet ditt"
     },
     {
       "_": "types.LangPackString",
@@ -43118,7 +43229,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.Alert.Recording",
-      "value": "Det gjøres opptak av lydstrømmen."
+      "value": "Lydstrømmen tas opp."
     },
     {
       "_": "types.LangPackString",
@@ -43193,7 +43304,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.Conference.StopCalling",
-      "value": "Avslutt anropet"
+      "value": "Stopp oppringning"
     },
     {
       "_": "types.LangPackString",
@@ -43440,12 +43551,12 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.RTMP.Error",
-      "value": "Oisann! Telegram ser ikke noen direktesending fra direktesendingsappen din. Vennligst forsikre deg om at du har angitt riktig serveradresse og strømmenøkkel i applikasjonen din."
+      "value": "Oisann! Telegram ser ikke noen direktesending fra direktesendingsappen din. Forsikre deg om at du har skrevet inn riktig serveradresse og nøkkel i applikasjonen din."
     },
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.RTMP.Info",
-      "value": "For å strømme med en annen app, legg inn server URL og strømmenøkkel i strømmeappen din."
+      "value": "For å sende direkte med en annen applikasjon må du skrive inn server URL og nøkkel i applikasjonen din."
     },
     {
       "_": "types.LangPackString",
@@ -43455,12 +43566,12 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.RTMP.Revoke",
-      "value": "Annuller strømmenøkkel"
+      "value": "Annuller direktesendingsnøkkel"
     },
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.RTMP.Revoke.Info",
-      "value": "En ny nøkkel vil bli generert. Du må oppdatere nøkkelen i strømmeappen din."
+      "value": "En ny nøkkel vil bli generert. Du må oppdatere nøkkelen i direktesendingsapplikasjonen din."
     },
     {
       "_": "types.LangPackString",
@@ -43470,7 +43581,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.RTMP.StreamKey",
-      "value": "strømmenøkkel"
+      "value": "direktesendingsnøkkel"
     },
     {
       "_": "types.LangPackString",
@@ -43500,12 +43611,12 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.Recording.Start.Text",
-      "value": "Vil du gjøre opptak av samtalen og lagre det som en lydfil?\n\nDeltakere vil se at det gjøres opptak av samtalen."
+      "value": "Vil du ta opp anropet og lagre opptaket som en lydfil?\n\nDeltakere vil se at anropet tas opp."
     },
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.Recording.Start.Text1",
-      "value": "Vil du gjøre opptak av samtalen og lagre det som en fil?\n\nDeltakere vil se at det gjøres opptak av samtalen."
+      "value": "Vil du ta opp samtalen og lagre det som en fil?\n\nDeltakere vil se at samtalen tas opp."
     },
     {
       "_": "types.LangPackString",
@@ -43765,7 +43876,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.Settings.RTMP",
-      "value": "STRØMMEDATA"
+      "value": "INNSTILLINGER FOR DIREKTESENDING"
     },
     {
       "_": "types.LangPackString",
@@ -46511,7 +46622,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.AuthorizedOperation.PasswordInfo",
-      "value": "Skriv inn ditt Telegram 2-trinns bekreftelsespassord for å fortsette."
+      "value": "Skriv inn passordet ditt for totrinnsbekreftelse i Telegram for å fortsette."
     },
     {
       "_": "types.LangPackString",
@@ -46596,7 +46707,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.AuthorizedOperation.TwoStepRequiredTitle",
-      "value": "To-trinns bekreftelse kreves"
+      "value": "Totrinnsbekreftelse kreves"
     },
     {
       "_": "types.LangPackString",
@@ -47660,7 +47771,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.LinkedRecipientRowItem.LinkedTo",
-      "value": "Denne TON-blokkjedeadressen er knyttet til %1$@ på Telegram."
+      "value": "Denne TON-blokkjedeadressen er koblet til %1$@ på Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -48866,6 +48977,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUI.Integration.MoveEarningsPassword",
+      "value": "Skriv inn totrinnsbekreftelsespassordet ditt for å flytte %1$@ til lommeboken din."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUI.Integration.MoveGramEarnings",
       "value": "**%1$@** vil bli flyttet fra Gram-inntekter til lommeboksaldoen din, slik at du kan fortsette med denne gaven."
     },
@@ -49790,5 +49906,5 @@
       "value": "Vis erstatninger"
     }
   ],
-  "version": 2537865
+  "version": 3046434
 }

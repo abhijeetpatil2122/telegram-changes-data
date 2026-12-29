@@ -4296,6 +4296,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_ai_compose_send_as_written",
+      "value": "Send as Written"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_ai_compose_style_neutral",
       "value": "Neutral"
     },
@@ -7925,7 +7930,7 @@
     {
       "_": "types.LangPackString",
       "key": "lng_bot_verify_user_remove",
-      "value": "This account is already verified by you. Do you want to remove verification?"
+      "value": "This user is already verified by you. Do you want to remove verification?"
     },
     {
       "_": "types.LangPackString",
@@ -13786,8 +13791,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_dialogs_block",
+      "value": "Block selected users"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_dialogs_block_sure",
+      "one_value": "Block {count} selected user? They will no longer be able to send you messages or add you to groups.",
+      "other_value": "Block {count} selected users? They will no longer be able to send you messages or add you to groups."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_dialogs_clear_sure",
+      "one_value": "Clear the history of {count} selected chat for yourself? This cannot be undone.",
+      "other_value": "Clear the history of {count} selected chats for yourself? This cannot be undone."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_dialogs_delete_leave_sure",
+      "one_value": "Delete and leave {count} selected chat? This cannot be undone.",
+      "other_value": "Delete {count} selected chats and leave the selected groups and channels? This cannot be undone."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_dialogs_delete_sure",
+      "one_value": "Delete {count} selected chat for yourself? This cannot be undone.",
+      "other_value": "Delete {count} selected chats for yourself? This cannot be undone."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_dialogs_hide_muted_chats",
       "value": "Hide muted chats"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_dialogs_select",
+      "value": "Select chats"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "lng_dialogs_selected",
+      "one_value": "{count} chat selected",
+      "other_value": "{count} chats selected"
     },
     {
       "_": "types.LangPackString",
@@ -25328,6 +25373,21 @@
       "_": "types.LangPackString",
       "key": "lng_manage_peer_link_type",
       "value": "Link type"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_manage_peer_make_private_hide_link",
+      "value": "Your channel's public link {link} will be deactivated. Continue?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_manage_peer_make_private_text",
+      "value": "Your channel's public link {link} will be removed, and this username will become available to anyone. Continue?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_manage_peer_make_private_title",
+      "value": "Make Channel Private?"
     },
     {
       "_": "types.LangPackString",
@@ -38599,6 +38659,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_settings_power_chat_userpics",
+      "value": "Animated profile photos"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_settings_power_emoji",
       "value": "Animated Emoji"
     },
@@ -42717,6 +42782,16 @@
       "_": "types.LangPackString",
       "key": "lng_stories_link_invalid",
       "value": "This link is broken or has expired."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_link_view_about",
+      "value": "{author} will be able to see that you viewed their story."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_stories_link_view_as",
+      "value": "View as {account}?"
     },
     {
       "_": "types.LangPackString",
@@ -46957,6 +47032,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_passcode_forgot_kept",
+      "value": "The wallet keys were removed from this device. The passcode is still set."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_passcode_remember",
       "value": "Don't ask for 15 minutes"
     },
@@ -47996,5 +48076,5 @@
       "other_value": "You paid {count} Stars."
     }
   ],
-  "version": 6550767
+  "version": 6693617
 }

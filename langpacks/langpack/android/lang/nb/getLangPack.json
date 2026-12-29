@@ -11868,7 +11868,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChangePhoneNumberOccupied",
-      "value": "Nummeret %1$s er allerede knyttet til en Telegram-konto. Vennligst slett den kontoen før du tar i bruk dette nummeret."
+      "value": "Nummeret %1$s er allerede koblet til en Telegram-konto. Slett den aktuelle kontoen før du tar i bruk dette nummeret."
     },
     {
       "_": "types.LangPackString",
@@ -12374,6 +12374,21 @@
       "key": "ChannelCaptionLimitPremiumPromo",
       "one_value": "Gjør bildeteksten kortere eller abonner på *Telegram Premium* for å doble grensen til **%1$s** tegn.",
       "other_value": "Gjør bildeteksten kortere eller abonner på *Telegram Premium* for å doble grensen til **%1$s** tegn."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelCollectibleLinks",
+      "value": "Samlebare lenker"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelCollectibleLinksHeader",
+      "value": "Lenker"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelCollectibleLinksHelp",
+      "value": "Trykk på en lenke for å vise eller skjule den på infosiden."
     },
     {
       "_": "types.LangPackString",
@@ -13603,6 +13618,11 @@
       "_": "types.LangPackString",
       "key": "ChatSettings",
       "value": "Samtaleinnstillinger"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSettingsPreviewSenderName",
+      "value": "Duck"
     },
     {
       "_": "types.LangPackString",
@@ -21876,6 +21896,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FragmentCollectibleErrorNotFound",
+      "value": "Dette samleobjektet ble ikke funnet."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FragmentPhoneCopy",
       "value": "Kopier telefonnummer"
     },
@@ -21891,8 +21916,153 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FragmentUsernameAlsoInWallet",
+      "value": "Også koblet til **lommeboken din >**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameAssign",
+      "value": "Koble til…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameAssignConfirmText",
+      "value": "Vil du koble **%1$s** til %2$s?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameAssignConfirmTitle",
+      "value": "Koble brukernavn"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameAssignTitle",
+      "value": "Koble brukernavn til"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameAssigned",
+      "value": "**%1$s** er nå koblet til **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameAssignedToPeer",
+      "value": "Koblet til %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBotPayButton",
+      "value": "Betal"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBotPayFailed",
+      "value": "Betalingen for **%1$s** feilet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBotPayNotEnough",
+      "value": "Du trenger minst %s i lommeboken for å koble dette brukernavnet til en robot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBotPayPending",
+      "value": "betalingen er under behandling"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBotPaySent",
+      "value": "Betaling sendt. **%1$s** vil bli koblet til **%2$s** så snart den er behandlet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBotPayTarget",
+      "value": "Koble til"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBotPayText",
+      "value": "Å koble **%1$s** til en robot krever en engangsbetaling. Etter det kan du koble den til hvilken som helst av robotene dine. Brukernavnet forblir i lommeboken."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBotPayTitle",
+      "value": "Tillat roboter"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBotPayUsername",
+      "value": "Brukernavn"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBotPayWait",
+      "value": "Betalingen din er under behandling. **%1$s** vil bli koblet til **%2$s** etter det."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameBoughtFor",
+      "value": "Kjøpt for"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameCollectible",
+      "value": "Telegram-brukernavn"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FragmentUsernameCopy",
       "value": "Kopier lenke"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameCurrentlyUsed",
+      "value": "koblet"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameErrorNotOwned",
+      "value": "Dette brukernavnet er ikke lenger i lommeboken din."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameErrorTarget",
+      "value": "Dette brukernavnet kan ikke kobles dit."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameErrorWallet",
+      "value": "Lommeboken din er ikke klar ennå. Prøv igjen om et øyeblikk."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameInWallet",
+      "value": "Koblet til **lommeboken din >**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameLinkWalletDone",
+      "value": "**%1$s** er nå koblet til lommeboken din."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameLinkWalletFailed",
+      "value": "Transaksjonen som koblet **%1$s** til lommeboken din feilet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameLinkWalletSent",
+      "value": "Transaksjonen er sendt. **%1$s** vil bli koblet til lommeboken din så snart den er bekreftet."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameLinkWalletText",
+      "value": "**%1$s** vil peke til lommeboken din i TON DNS. Dette krever en transaksjon på **%2$s** pluss nettverksavgiften.\n\nStedene brukernavnet brukes i Telegram forblir det samme."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameLinkWalletTitle",
+      "value": "Koble til lommebok"
     },
     {
       "_": "types.LangPackString",
@@ -21906,8 +22076,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FragmentUsernamePurchased",
+      "value": "Kjøpt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameReassignText",
+      "value": "**%1$s** er koblet til %2$s.\n\nVil du koble den til %3$s i stedet?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameReassignTitle",
+      "value": "Koble brukernavnet på nytt"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameTargetBot",
+      "value": "robot"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameTargetProfile",
+      "value": "personlig konto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameTargetWallet",
+      "value": "Lommeboken din"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FragmentUsernameTitle",
       "value": "**%s** er et samlebart brukernavn som tilhører"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameViewOnFragment",
+      "value": "Se på Fragment"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameYourProfile",
+      "value": "profilen din"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameYourWallet",
+      "value": "lommeboken din"
     },
     {
       "_": "types.LangPackString",
@@ -25920,6 +26135,16 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainNewPriceButton",
       "value": "Kjøp for %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainNewPriceText",
+      "value": "Prisen på **%1$s** har endret seg fra **%2$s** til **%3$s**. Vil du kjøpe den til ny pris?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainNewPriceTitle",
+      "value": "Pris endret"
     },
     {
       "_": "types.LangPackString",
@@ -32302,6 +32527,31 @@
       "_": "types.LangPackString",
       "key": "MessageStarsUnlock",
       "value": "Kjøp stjerner"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessageStyle",
+      "value": "Meldingsstil"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessageStyleBubbles",
+      "value": "Bobler"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessageStyleBubblesInfo",
+      "value": "Alle samtaler viser meldinger i bobler."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessageStylePlain",
+      "value": "Enkel"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MessageStylePlainInfo",
+      "value": "Alle samtaler viser meldinger uten bobler."
     },
     {
       "_": "types.LangPackString",
@@ -46201,6 +46451,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SecurityCodeChatHiddenBack",
+      "value": "Gå tilbake"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SecurityCodeChatHiddenCode",
       "value": "Den inneholder sikkerhetskoden din. Avslutt\nanropet eller stopp skjermopptaket for å se den."
     },
@@ -57907,6 +58162,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceTranscriptShow",
+      "value": "Vis transkripsjon"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoipAddBio",
       "value": "Legg til beskrivelse"
     },
@@ -59579,7 +59839,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletAddressLinkedToUser",
-      "value": "Denne TON-blokkjedeadressen er knyttet til **%1$s** på Telegram."
+      "value": "Denne TON-blokkjedeadressen er koblet til **%1$s** på Telegram."
     },
     {
       "_": "types.LangPackString",
@@ -62375,5 +62635,5 @@
       "value": "Telegram Passport"
     }
   ],
-  "version": 63713455
+  "version": 63716927
 }

@@ -3287,6 +3287,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotAllowWriteDescription",
+      "value": "Dette vil tillate roboten **{bot}** å sende deg meldinger på Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotAllowWriteTitle",
       "value": "Tillat meldinger"
     },
@@ -3579,6 +3584,11 @@
       "_": "types.LangPackString",
       "key": "BotShareMessageShare",
       "value": "Del med…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotSharePhoneDescription",
+      "value": "**{bot}** vil få vite telefonnummeret ditt. Dette kan være nyttig for integrasjon med andre tjenester.\n\n⚠️ Advarsel! Skriv aldri inn Telegram-påloggingskodene dine i miniapper."
     },
     {
       "_": "types.LangPackString",
@@ -21847,9 +21857,61 @@
       "value": "Stake alt"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakeBalance",
+      "one_value": "Saldo: {amount} Gram",
+      "other_value": "Saldo: {amount} Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeButton",
+      "value": "Stake {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeMax",
+      "value": "Du kan stake opptil {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeNeedsBalance",
+      "value": "Staking krever en balanse på minst {amount}."
+    },
+    {
       "_": "types.LangPackString",
       "key": "WalletStakeTitle",
       "value": "Stake Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakeYearlyText",
+      "value": "du tjener pr. år med ~{percent}. Trekk tilbake når som helst."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakeYearlyTitle",
+      "one_value": "~{amount} Gram",
+      "other_value": "~{amount} Gram"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingCompletesIn",
+      "value": "{amount} fullføres om {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingDepositsClosedNotice",
+      "value": "Nye innskudd er satt på pause. Du kan fortsatt ta ut."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingEarn",
+      "value": "Tjen ~{percent} pr. år"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingHaltedNotice",
+      "value": "Stakingen er satt på pause. Dine Gram forblir i staking til den gjenopptas."
     },
     {
       "_": "types.LangPackString",
@@ -21862,9 +21924,35 @@
       "value": "Tjen"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakingIntroEarnText",
+      "one_value": "Få ~{percent} per år på Gram i staking. Belønninger kommer hver time.",
+      "other_value": "Få ~{percent} per år på Gram i staking. Belønninger kommer hver {count}. time."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroTitle",
+      "value": "Gram-staking"
+    },
+    {
       "_": "types.LangPackString",
       "key": "WalletStakingIntroWithdraw",
       "value": "Ta ut"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingIntroWithdrawText",
+      "value": "Ta ut når som helst. Gram kommer tilbake umiddelbart eller senest når runden slutter."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingMinimum",
+      "value": "Minimum: {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingProcessing",
+      "value": "{amount} er under behandling"
     },
     {
       "_": "types.LangPackString",
@@ -21873,8 +21961,19 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingRateValue",
+      "value": "~{percent} pr. år"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingReason",
       "value": "Årsak"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakingRemaining",
+      "one_value": "{link} og tjen {amount} Gram pr. år.",
+      "other_value": "{link} og tjen {amount} Gram pr. år."
     },
     {
       "_": "types.LangPackString",
@@ -21892,6 +21991,12 @@
       "value": "Stake mer"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakingStaked",
+      "one_value": "{amount} Gram i staking",
+      "other_value": "{amount} Gram i staking"
+    },
+    {
       "_": "types.LangPackString",
       "key": "WalletStakingStakedLabel",
       "value": "I staking"
@@ -21905,6 +22010,21 @@
       "_": "types.LangPackString",
       "key": "WalletStakingStatusCompleted",
       "value": "Fullført"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingTitle",
+      "value": "I staking"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocking",
+      "value": "{amount} låses opp"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingUnlocksIn",
+      "value": "{amount} låses opp om {time}"
     },
     {
       "_": "types.LangPackString",
@@ -21925,6 +22045,12 @@
       "_": "types.LangPackString",
       "key": "WalletStakingWithdrawAnyTime",
       "value": "Ta ut når som helst"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletStakingYearly",
+      "one_value": "~{percent} (+{amount} Gram) pr. år",
+      "other_value": "~{percent} (+{amount} Gram) pr. år"
     },
     {
       "_": "types.LangPackString",
@@ -22188,8 +22314,74 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeAmountTooSmall",
+      "value": "Beløpet er for lite for uttak."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeButton",
+      "value": "Ta ut {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeDelayedNoInstant",
+      "value": "Gram kommer når den nåværende runden avsluttes."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeDelayedSoonTitle",
+      "value": "Returneres når runden slutter"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeDelayedTitle",
+      "value": "Returnert etter {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantText",
+      "value": "Gram kommer til lommeboken din rett etter forespørselen."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakeInstantTitle",
       "value": "Returneres umiddelbart"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeMax",
+      "value": "Du kan ta ut opptil {amount}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeNeedsFee",
+      "value": "Å ta ut av staking krever omtrent {amount} i lommeboken for nettverksavgifter."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartLater",
+      "value": "{amount} om {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartNow",
+      "value": "{amount} nå"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartRoundEnd",
+      "value": "{amount} når runden avsluttes"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRestMinimum",
+      "value": "La det bli igjen minst {amount} i staking, eller ta ut alt."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "WalletUnstakeStaked",
+      "one_value": "I staking: {amount} Gram",
+      "other_value": "I staking: {amount} Gram"
     },
     {
       "_": "types.LangPackString",
@@ -22399,5 +22591,5 @@
       "value": "Navnet ditt"
     }
   ],
-  "version": 477171
+  "version": 477434
 }

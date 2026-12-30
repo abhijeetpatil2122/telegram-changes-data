@@ -46,7 +46,7 @@
     {
       "_": "types.LangPackString",
       "key": "78Y-hA-62v.title",
-      "value": "எழுத்துப்பிழையைத் தானாகச் சரிபார்க்கவும்"
+      "value": "எழுத்துப்பிழை தானாகத் திருத்தவும்"
     },
     {
       "_": "types.LangPackString",
@@ -3619,12 +3619,12 @@
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.AddStep",
-      "value": "குறைந்தது ஒரு வழிமுறை சேர்க்கவும், எ.கா. `கேள்: பொழிப்பிடு {{chat}}`"
+      "value": "குறைந்தது ஒரு வழிமுறை சேர்க்கவும், எ.கா. `ask: பொழிப்பிடு {{chat}}`"
     },
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.AskNeedsPrompt",
-      "value": "கேள்விகேட்க ஏவுவரி தேவை"
+      "value": "ask-க்கு ஏவுவரி தேவை"
     },
     {
       "_": "types.LangPackString",
@@ -3664,7 +3664,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.ConfirmStepExample",
-      "value": "உறுதிசெய்: தொடரவா?"
+      "value": "confirm: தொடரவா?"
     },
     {
       "_": "types.LangPackString",
@@ -3699,7 +3699,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.InputStepExample",
-      "value": "உள்ளீடு: தலைப்பு | எதைப் பற்றி?"
+      "value": "input: தலைப்பு | எதைப் பற்றி?"
     },
     {
       "_": "types.LangPackString",
@@ -3729,7 +3729,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.ScriptPlaceholder",
-      "value": "கேள்: {{chat}}-ஐ 5 ஆகப் பொழிப்பிடு"
+      "value": "ask: {{chat}} 5 வரிப் பொழிப்பு"
     },
     {
       "_": "types.LangPackString",
@@ -3754,7 +3754,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.StepsHelp",
-      "value": "வழிமுறைகள் மேலிருந்து கீழாக, ஒரு வரிக்கு ஒன்றாக இயங்கும். # உடன் தொடங்கும் வரி ஒரு குறிப்புரை.\n\n**தரவு பெறுக** · உடனடி, செநு இல்லை\n**இயக்கு:** {json} செயல் · ஒரு கிராமியச் செயல், எ.கா. இயக்கு: unread_count\n**உள்ளீடு:** பெயர் | கேள்வி · உங்களிடம் ஒரு மதிப்பைக் கேட்கும்\n**அமை:** பெயர் = மதிப்பு · ஒரு மதிப்பை வைத்திருக்கும்\n\n**செய்யறிவு பயன்படுத்து**\n**எழுது:** {{data}} உடன் ஏவுவரி· அந்தத் தரவில் ஒரு விரைவுச் செநு விளிப்பு\n**கேள்:** ஏவுவரி · அனைத்துக் கருவிகளுடன் முழு முகவர், மிக மெதுவானது\n\n**சரிபார்**\n**உறுதிப்படுத்து:** கேள்வி · நீங்கள் ஒப்புக்கொள்ளாவிட்டால் நிற்கும்\n**தேவை:** தகவல் · கடைசி முடிவு காலியாக இருந்தால் நிற்கும்\n\n**காட்டு அல்லது அனுப்பு**\n**சொல்:** உரை · உதவியாளர் அரட்டையில் ஒரு குறிப்புரை\n**அனுப்பு:** உரை · இந்த அரட்டைக்கு அனுப்பும், முதலில் கேட்கும்\n\nமுடிவை {{name}} ஆக வைத்திருக்க இயக்கு, எழுது அல்லது கேள்விக்குப் பின் -> பெயர் சேர்க்கவும்.\nபயன்படுத்தத் தயார்: {{chat}}, {{chat_id}}, {{result}}, {{date}}, {{time}}."
+      "value": "வழிமுறைகள் மேலிருந்து கீழாக, ஒரு வரிக்கு ஒன்றாக இயங்கும். # உடன் தொடங்கும் வரி ஒரு குறிப்புரை.\n\n**தரவு பெறுக** · உடனடி, செநு இல்லை\n**run:** செயல் {json} · ஒரு கிராமியச் செயல், எ.கா. run: unread_count\n**input:** பெயர் | கேள்வி · உங்களிடம் ஒரு மதிப்பைக் கேட்கும்\n**set:** பெயர் = மதிப்பு · ஒரு மதிப்பை வைத்திருக்கும்\n\n**செய்யறிவு பயன்படுத்து**\n**write:** {{data}} உடன் ஏவுவரி · அந்தத் தரவில் ஒரு விரைவுச் செநு விளிப்பு\n**ask:** ஏவுவரி · அனைத்துக் கருவிகளுடன் முழு முகவர், மிக மெதுவானது\n\n**சரிபார்**\n**confirm:** கேள்வி · நீங்கள் ஒப்புக்கொள்ளாவிட்டால் நிற்கும்\n**require:** தகவல் · கடைசி முடிவு காலியாக இருந்தால் நிற்கும்\n\n**காட்டு அல்லது அனுப்பு**\n**say:** உரை · உதவியாளர் அரட்டையில் ஒரு குறிப்புரை\n**send:** உரை · இந்த அரட்டைக்கு அனுப்பும், முதலில் கேட்கும்\n\nமுடிவை {{name}} ஆக வைத்திருக்க run, write அல்லது ask-க்குப் பின் -> பெயர் சேர்க்கவும்.\nபயன்படுத்தத் தயார்: {{chat}}, {{chat_id}}, {{result}}, {{date}}, {{time}}."
     },
     {
       "_": "types.LangPackString",
@@ -3774,7 +3774,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.ExpectedStep",
-      "value": "`திறவுச்சொல்: உரை` எதிர்பார்க்கப்பட்டது, எ.கா. `கேள்: பொழிப்பிடு {{chat}}`"
+      "value": "`திறவுச்சொல்: உரை` எதிர்பார்க்கப்பட்டது, எ.கா. `ask: பொழிப்பிடு {{chat}}`"
     },
     {
       "_": "types.LangPackString",
@@ -3789,12 +3789,12 @@
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.InputNeedsName",
-      "value": "உள்ளீட்டிற்கு 1 பெயர் தேவை, எ.கா. `உள்ளீடு: தலைப்பு | எதைப் பற்றி?`"
+      "value": "input-க்கு ஒரு பெயர் தேவை, எ.கா. `input: தலைப்பு | எதைப் பற்றி?`"
     },
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.InvalidParameters",
-      "value": "%1$@-இன் அளவுருக்கள் JSON பொருளாக இருக்க வேண்டும், எ.கா. {\"வரம்பு\": 20}"
+      "value": "%1$@-இன் அளவுருக்கள் JSON பொருளாக இருக்க வேண்டும், எ.கா. {\"limit\": 20}"
     },
     {
       "_": "types.LangPackString",
@@ -3896,7 +3896,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.RunNeedsAction",
-      "value": "இயக்கச் செயல் பெயர் தேவை, எ.கா. `இயக்கு: unread_count`"
+      "value": "run-க்குச் செயல் பெயர் தேவை, எ.கா. `run: unread_count`"
     },
     {
       "_": "types.LangPackString",
@@ -3931,17 +3931,17 @@
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.SayNeedsText",
-      "value": "சொல்ல உரை தேவை"
+      "value": "say-க்கு உரை தேவை"
     },
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.SendNeedsText",
-      "value": "அனுப்ப உரை தேவை"
+      "value": "send-க்கு: உரை தேவை"
     },
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.SetNeedsValue",
-      "value": "அமைக்க `பெயர் = மதிப்பு` தேவை"
+      "value": "set-க்கு `பெயர் = மதிப்பு` தேவை"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -4017,7 +4017,7 @@
     {
       "_": "types.LangPackString",
       "key": "AIShortcut.WriteNeedsPrompt",
-      "value": "எழுத அதன் தரவுடன் ஏவுவரி தேவை, எ.கா. `எழுதுக: பொழிப்பிடு {{messages}}`"
+      "value": "write-க்கு அதன் தரவுடன் ஏவுவரி தேவை, எ.கா. `write: பொழிப்பிடு {{messages}}`"
     },
     {
       "_": "types.LangPackString",
@@ -4184,12 +4184,12 @@
     {
       "_": "types.LangPackString",
       "key": "AXAgent.Engine.Off",
-      "value": "நிறுத்து"
+      "value": "இல்லை"
     },
     {
       "_": "types.LangPackString",
       "key": "AXAgent.Engine.On",
-      "value": "இயக்கு"
+      "value": "உண்டு"
     },
     {
       "_": "types.LangPackString",
@@ -5058,7 +5058,7 @@
     {
       "_": "types.LangPackString",
       "key": "Admins.ChannelDescription",
-      "value": "உங்கள் குழுவை நிருவகித்து உதவ நிருவாகிகளைச் சேர்க்கலாம்"
+      "value": "உங்கள் பதிதடத்தை நிருவகிக்க நிருவாகிகளைச் சேர்க்கலாம்"
     },
     {
       "_": "types.LangPackString",
@@ -7182,7 +7182,7 @@
     {
       "_": "types.LangPackString",
       "key": "Audio.Playlist.Context.SaveToSavedMessages",
-      "value": "சேமித்தவைக்கு"
+      "value": "சேமித்தவற்றில்"
     },
     {
       "_": "types.LangPackString",
@@ -8014,7 +8014,7 @@
     {
       "_": "types.LangPackString",
       "key": "BotVerification.Added",
-      "value": "**%@** அறிவிக்கப்பட்டுள்ளது, மேலும் ஏற்றுக்கொண்டவுடன் உமது சரிபார்ப்புக்குறியையும் விளக்கத்தையும் பெறும்."
+      "value": "**%@**-க்கு அறிவிக்கப்பட்டது. ஏற்றுக்கொண்டவுடன் உமது சரிபார்ப்புக்குறியும் விளக்கமும் கிடைக்கும்."
     },
     {
       "_": "types.LangPackString",
@@ -8524,7 +8524,7 @@
     {
       "_": "types.LangPackString",
       "key": "Business.Hours.AddSet.Info",
-      "value": "உமது பகல் வேலை நேரத்தைக் குறிப்பிடவும்."
+      "value": "அந்த நாளின் வேலை நேரத்தைக் குறிப்பிடுக."
     },
     {
       "_": "types.LangPackString",
@@ -9560,7 +9560,7 @@
     {
       "_": "types.LangPackString",
       "key": "Call.VideoPaused",
-      "value": "%@-இன் காணொளி நிலுவையில்"
+      "value": "%@-இன் காணொளி நிற்கிறது"
     },
     {
       "_": "types.LangPackString",
@@ -11447,7 +11447,7 @@
     {
       "_": "types.LangPackString",
       "key": "Channel.Wallpaper.ApplyBoth",
-      "value": "எனக்கும் %@-கும் செயற்படுத்து"
+      "value": "எனக்கும் %@-க்கும் அமை"
     },
     {
       "_": "types.LangPackString",
@@ -13041,12 +13041,12 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.ActivityRowItem.Summarized",
-      "value": "%1$@ பொழித்தது · %2$@"
+      "value": "%1$@ பொழிப்பு · %2$@"
     },
     {
       "_": "types.LangPackString",
       "key": "Chat.ActivityRowItem.Summarizing",
-      "value": "%1$@ பொழிக்கிறது"
+      "value": "%1$@ பொழிப்பில்"
     },
     {
       "_": "types.LangPackString",
@@ -13459,7 +13459,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Context.AddFavoriteSticker",
-      "value": "பிடித்தவையில் சேர்"
+      "value": "பிடித்தவற்றில் சேர்"
     },
     {
       "_": "types.LangPackString",
@@ -13957,7 +13957,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Controller.DeleteForMe",
-      "value": "இது தெரிவுசெய்த தகவல்களின் உமது வழிமுறையை நீக்கும்."
+      "value": "இது தெரிவுசெய்த தகவல்களின் உமது நகலை நீக்கும்."
     },
     {
       "_": "types.LangPackString",
@@ -14099,7 +14099,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.DropFolder.Title",
-      "value": "அதை அனுப்ப இக்கோப்புறையில் போடவும்"
+      "value": "அனுப்ப இக்கோப்புறையை இங்கே விடுக"
     },
     {
       "_": "types.LangPackString",
@@ -14495,7 +14495,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Giveaway.Message.CountriesFrom",
-      "value": "%@ உடையது"
+      "value": "%@ நாட்டவர்"
     },
     {
       "_": "types.LangPackString",
@@ -15325,7 +15325,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Message.DeleteForMeAndPerson",
-      "value": "எனக்கும் %@-கும் அழி"
+      "value": "எனக்கு & %@-க்கு அழி"
     },
     {
       "_": "types.LangPackString",
@@ -15345,7 +15345,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Message.ImportedShort",
-      "value": "பதிவிறக்கப்பட்டது"
+      "value": "உட்கொணர்ந்திற்று"
     },
     {
       "_": "types.LangPackString",
@@ -15568,7 +15568,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Message.Todo.Total",
-      "value": "%1$@-இல் %2$@ முடிந்தன"
+      "value": "%2$@-இல் %1$@ முடிந்தன"
     },
     {
       "_": "types.LangPackString",
@@ -16688,7 +16688,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Service.Offer.ConfirmSale",
-      "value": "**%1$@**-ஐ **%2$@**-க்கு **%3$@ உடுக்கள்** என விற்கவா? விற்பனைக்குப் பிறகு **%4$@ உடுக்கள்** பெறுவீர்."
+      "value": "**%1$@**-ஐ **%2$@**-க்கு **%3$@** என விற்கவா? கட்டணம் போக **%4$@** பெறுவீர்."
     },
     {
       "_": "types.LangPackString",
@@ -16990,7 +16990,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Service.StoryExpiredMentionTextIncoming",
-      "value": "நீங்கள் குறிப்பிட்ட இக்கதை இப்போது கிடைக்கவில்லை"
+      "value": "உங்களைக் குறிப்பிட்ட கதை இப்போது கிடைக்கவில்லை"
     },
     {
       "_": "types.LangPackString",
@@ -17881,8 +17881,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "Chat.UndoManager.ChatsHistoryCleared",
-      "one_value": "அரட்டை வரலாறு துடைக்கப்பட்டது",
-      "other_value": "%d அரட்டைகள் வரலாறு துடைக்கப்பட்டது"
+      "one_value": "%d அரட்டை வரலாறு துடைக்கப்பட்டது",
+      "other_value": "%d அரட்டைகளின் வரலாறு துடைத்திற்று"
     },
     {
       "_": "types.LangPackString",
@@ -18286,7 +18286,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatEmpty.BusinessIntro.How",
-      "value": "எல்லா வெற்று அரட்டைகளுக்கும் மேலே உள்ள தகவலை **%@** [எப்படி]() சேர்த்தார்"
+      "value": "எல்லா வெற்று அரட்டைக்கும் மேலுள்ள தகவலை **%@** சேர்த்தார். [எப்படி?]()"
     },
     {
       "_": "types.LangPackString",
@@ -18576,7 +18576,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatGift.Info.FromGiveAway",
-      "value": "**%1$@** ஏற்பாட்டில் கொடுப்பளிப்புப் பரிசை வென்றீர்.\n\nஉமது பரிசு **%2$@** கொண்ட **கிராமியம் மிகைப்புச்** சந்தா ஆகும்."
+      "value": "**%1$@** ஏற்பாட்டில் கொடுப்பளிப்புப் பரிசை வென்றீர்.\n\nஉமது பரிசு **%2$@** மாதக் **கிராமியம் மிகைப்புச்** சந்தா ஆகும்."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -18592,12 +18592,12 @@
     {
       "_": "types.LangPackString",
       "key": "ChatGift.Info.Normal",
-      "value": "**%1$@** இடமிருந்து பரிசு பெற்றீர்.\n\nஉமது பரிசு **%2$@** **கிராமியம் மிகைப்புச்** சந்தா."
+      "value": "**%1$@** உமக்குப் பரிசளித்தார்.\n\nஉமது பரிசு **%2$@** மாதக் **கிராமியம் மிகைப்புச்** சந்தா."
     },
     {
       "_": "types.LangPackString",
       "key": "ChatGift.Info.Unclaimed",
-      "value": "**%1$@** ஏற்பாட்டில் கோரப்படாத கொடுப்பளிப்புப் பரிசை வென்றீர்.\n\nஉமது பரிசு **%2$@** கொண்ட **கிராமியம் மிகைப்புச்** சந்தா ஆகும்."
+      "value": "**%1$@** ஏற்பாட்டில் கோரப்படாத கொடுப்பளிப்புப் பரிசை வென்றீர்.\n\nஉமது பரிசு **%2$@** மாதக் **கிராமியம் மிகைப்புச்** சந்தா ஆகும்."
     },
     {
       "_": "types.LangPackString",
@@ -19987,8 +19987,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "ChatList.Service.GameScored1",
-      "one_value": "%@-இல் %d அடித்தார்",
-      "other_value": "%@-இல் %d அடித்தார்"
+      "one_value": "%d அடித்தார் (%@)",
+      "other_value": "%d அடித்தார் (%@)"
     },
     {
       "_": "types.LangPackString",
@@ -20589,7 +20589,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatSend.Failure.UserBlocked",
-      "value": "பெறுநர் உங்களை முடக்கினால் இத்தகவலை அனுப்ப இயலாது."
+      "value": "பெறுநர் உங்களைத் தடுத்ததால் இத்தகவலை அனுப்ப இயலாது."
     },
     {
       "_": "types.LangPackString",
@@ -21162,7 +21162,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatTitle.Business.AwayMessages",
-      "value": "வாழ்த்துரைகள்"
+      "value": "விலகுரை"
     },
     {
       "_": "types.LangPackString",
@@ -21303,7 +21303,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatToolsActions.Add",
-      "value": "“%2$@”-இலிருந்து %1$@-க்கு உமது %3$@-இல் சேர்க்க"
+      "value": "“%2$@”-இலுள்ள %1$@-ஐ உமது %3$@-இல் சேர்க்க"
     },
     {
       "_": "types.LangPackString",
@@ -21443,7 +21443,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChatTranslation.Actions.PremiumRequired",
-      "value": "முழு அரட்டைகளையும் மொழிபெயர்க்கக் கிராமியம் மிகைப்பு தேவை; அதுவில்லாமல் மொழிபெயர்ப்பு தனித் தகவல்களை மொழிபெயாக்கும்."
+      "value": "முழு அரட்டையை மொழிபெயர்க்கக் கிராமியம் மிகைப்பு தேவை; அஃது இன்றித் தனித் தகவல்களை மொழிபெயர்க்கும்."
     },
     {
       "_": "types.LangPackString",
@@ -21879,7 +21879,7 @@
     {
       "_": "types.LangPackString",
       "key": "Checkout.SavePasswordTimeout",
-      "value": "நீங்கள் %@-கான கடவுச்சொல்லைச் சேமிக்கவா?"
+      "value": "கடவுச்சொல்லை %@ வரை சேமிக்கவா?"
     },
     {
       "_": "types.LangPackString",
@@ -21919,7 +21919,7 @@
     {
       "_": "types.LangPackString",
       "key": "Checkout.WebConfirmation.Title",
-      "value": "செலுத்தப்பட்டது"
+      "value": "செலுத்தி முடிக்கவும்"
     },
     {
       "_": "types.LangPackString",
@@ -22084,7 +22084,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChoosePeer.Requirements.Channel.Empty",
-      "value": "கீழ்கண்டவற்றைப் பூர்த்தி செய்யும் பதிதடம் உங்களிடம் இல்லை:"
+      "value": "கீழ்க்கண்டவற்றைப் பூர்த்தி செய்யும் பதிதடம் உங்களிடம் இல்லை:"
     },
     {
       "_": "types.LangPackString",
@@ -22119,7 +22119,7 @@
     {
       "_": "types.LangPackString",
       "key": "ChoosePeer.Requirements.Group.Empty",
-      "value": "கீழ்கண்டவற்றைப் பூர்த்தி செய்யும் குழு உங்களிடம் இல்லை:"
+      "value": "கீழ்க்கண்டவற்றைப் பூர்த்தி செய்யும் குழு உங்களிடம் இல்லை:"
     },
     {
       "_": "types.LangPackString",
@@ -22642,7 +22642,7 @@
     {
       "_": "types.LangPackString",
       "key": "Community.MessageGroupOwner",
-      "value": "அரட்டை உரிமை மேலாண்மை"
+      "value": "குழு உரிமையாளருக்கு எழுது"
     },
     {
       "_": "types.LangPackString",
@@ -23345,7 +23345,7 @@
     {
       "_": "types.LangPackString",
       "key": "Confirm.Desc.PermissionInlineBotContact",
-      "value": "உமது தொலைப்பேசி எண்ணை இக்கூளி அறிவார். இது மற்ற சேவைகளுடன் ஒருங்கிணைப்பதற்குப் பயனுள்ளதாக இருக்கும்.\n\n⚠️ எச்சரிக்கை! இச்செயலியின் புகுபதிவுக் குறியீடுகளை ஒருபோதும் குறுஞ்செயலியில் உள்ளிடாதீர்."
+      "value": "உமது தொலைப்பேசி எண்ணை இக்கூளி அறியும். இது மற்ற பணியங்களுடன் ஒருங்கிணைப்பதற்குப் பயனுள்ளது.\n\n⚠️ எச்சரிக்கை! இச்செயலியின் புகுபதிவுக் குறியீடுகளை ஒருபோதும் குறுஞ்செயலியில் உள்ளிடாதீர்."
     },
     {
       "_": "types.LangPackString",
@@ -23680,7 +23680,7 @@
     {
       "_": "types.LangPackString",
       "key": "Context.CopyToClipboard",
-      "value": "நினைவியில் நகலானது"
+      "value": "நினைவியில் நகலெடு"
     },
     {
       "_": "types.LangPackString",
@@ -23819,12 +23819,12 @@
     {
       "_": "types.LangPackString",
       "key": "Conversation.ShareBotContactConfirmation",
-      "value": "உங்கள் தொலைப்பேசி எண்ணை இந்த %@ கூளி அறிவார். மற்ற பணியங்களுடன் ஒருங்கிணைப்பதற்கு இது பயனுள்ளதாக இருக்கும்."
+      "value": "உமது கைப்பேசி எண்ணை %@ கூளி அறியும். மற்ற பணியங்களுடன் ஒருங்கிணைக்க இது பயன்படும்."
     },
     {
       "_": "types.LangPackString",
       "key": "Conversation.ShareBotContactConfirmation.Unblock",
-      "value": "உங்கள் தொலைப்பேசி எண்ணை இந்த %@ கூளி அறிவார். மற்ற பணியங்களுடன் ஒருங்கிணைப்பதற்கு இது பயனுள்ளதாக இருக்கும்.\n\nஇக்கூளியையும் விடுவிக்கும்."
+      "value": "உமது கைப்பேசி எண்ணை %@ கூளி அறியும். மற்ற பணியங்களுடன் ஒருங்கிணைக்க இது பயன்படும்.\n\nஇக்கூளியையும் விடுவிக்கும்."
     },
     {
       "_": "types.LangPackString",
@@ -23859,7 +23859,7 @@
     {
       "_": "types.LangPackString",
       "key": "CopyRestricted.Group",
-      "value": "பொறுத்தருள்க, இப்பதிதடத்திலிருந்து நகலெடுத்தல் நிருவாகிகளால் முடக்கப்பட்டுள்ளது."
+      "value": "பொறுத்தருள்க, இக்குழுவிலிருந்து நகலெடுத்தல் நிருவாகிகளால் முடக்கப்பட்டுள்ளது."
     },
     {
       "_": "types.LangPackString",
@@ -26176,7 +26176,7 @@
     {
       "_": "types.LangPackString",
       "key": "EditVideo.ToolsController.Tint",
-      "value": "வெளிரிரவு"
+      "value": "நிறச்சாயல்"
     },
     {
       "_": "types.LangPackString",
@@ -27564,8 +27564,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "FolderLinkAndStickersActions.JoinMissingChats",
-      "one_value": "கோப்புறையைச் சேர்த்து, நீங்கள் இன்னும் சேராத %1$d அரட்டையில் சேரச் சேருதல்: மெய் எனத் தருக.",
-      "other_value": "கோப்புறையைச் சேர்த்து, நீங்கள் இன்னும் சேராத %1$d அரட்டைகளில் சேரச் சேருதல்: மெய் எனத் தருக."
+      "one_value": "கோப்புறையைச் சேர்த்து, நீங்கள் இன்னும் சேராத %1$d அரட்டையில் சேர join: true எனத் தருக.",
+      "other_value": "கோப்புறையைச் சேர்த்து, நீங்கள் இன்னும் சேராத %1$d அரட்டைகளில் சேர join: true எனத் தருக."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -27732,7 +27732,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "FormattedDate.DaysAgo",
-      "one_value": "%1$dநாளுக்குமுன்",
+      "one_value": "%1$d நாளுக்குமுன்",
       "other_value": "%1$d நாள்களுக்குமுன்"
     },
     {
@@ -28491,7 +28491,7 @@
     {
       "_": "types.LangPackString",
       "key": "Gallery.WaitDownload.Photo",
-      "value": "காணொளியை முழுமையாகப் பதிவிறக்கம் செய்யக் காத்திருங்கள்."
+      "value": "படத்தை முழுமையாகப் பதிவிறக்கம் செய்யக் காத்திருங்கள்."
     },
     {
       "_": "types.LangPackString",
@@ -28721,7 +28721,7 @@
     {
       "_": "types.LangPackString",
       "key": "GeneralSettings.PreviewChats.Text",
-      "value": "அட்டை முன்னோட்டம்"
+      "value": "முன்னோட்ட அரட்டை"
     },
     {
       "_": "types.LangPackString",
@@ -28786,7 +28786,7 @@
     {
       "_": "types.LangPackString",
       "key": "GeneralSettings.Spelling.CheckSpellingAutomatically",
-      "value": "எழுத்துப்பிழையைத் தானாகச் சரிபார்க்கவும்"
+      "value": "எழுத்துப்பிழை தானாகத் திருத்தவும்"
     },
     {
       "_": "types.LangPackString",
@@ -28876,7 +28876,7 @@
     {
       "_": "types.LangPackString",
       "key": "Gift.Hidden.NewText",
-      "value": "உமது விவரத்திலிருந்து இப்பரிசு நீக்கம்."
+      "value": "உமது விவரத்திலிருந்து பரிசு நீங்கிற்று."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -28974,7 +28974,7 @@
     {
       "_": "types.LangPackString",
       "key": "Gift.MoveToGifts.Success",
-      "value": "பரிசு உமது கணக்கிற்கு மாறியிற்று."
+      "value": "பரிசு உமது கணக்கிற்கு மாறிற்று."
     },
     {
       "_": "types.LangPackString",
@@ -28999,7 +28999,7 @@
     {
       "_": "types.LangPackString",
       "key": "Gift.MoveToWallet.Success",
-      "value": "பரிசு உமது அட்டைக்கு மாறியிற்று."
+      "value": "பரிசு உமது பணப்பைக்கு மாறிற்று."
     },
     {
       "_": "types.LangPackString",
@@ -29129,7 +29129,7 @@
     {
       "_": "types.LangPackString",
       "key": "Gift.SendSelf.HideMyName.Info",
-      "value": "எமது பெயரையும் தகவலையும் விவரப் பார்வையாளர்களிடமிருந்து மறை."
+      "value": "என் பெயரையும் தகவலையும் விவரப் பார்வையாளர்களிடமிருந்து மறை."
     },
     {
       "_": "types.LangPackString",
@@ -29149,7 +29149,7 @@
     {
       "_": "types.LangPackString",
       "key": "Gift.Tooltip.Unpinned",
-      "value": "பரிசு அகற்றிற்று"
+      "value": "பரிசு அகற்றப்பட்டது"
     },
     {
       "_": "types.LangPackString",
@@ -29349,7 +29349,7 @@
     {
       "_": "types.LangPackString",
       "key": "Gift.Unlist.Confirm.Ok",
-      "value": "பட்டியலற்றது"
+      "value": "பட்டியல் நீக்கு"
     },
     {
       "_": "types.LangPackString",
@@ -29870,7 +29870,7 @@
     {
       "_": "types.LangPackString",
       "key": "Giveaway.AdditionalPrize",
-      "value": "**%1$@** பரிசுகளுடன் **%2$@** சேர்க்கப்பட்டுள்ளது. இந்தப் பரிசுகளை வழங்குவது பதிதட நிருவாகிகள் பொறுப்பு."
+      "value": "**%1$@**, பரிசுகளுடன் **%2$@**-ஐயும் சேர்த்துள்ளது. இப்பரிசுகளை வழங்குவது பதிதட நிருவாகிகள் பொறுப்பு."
     },
     {
       "_": "types.LangPackString",
@@ -30042,7 +30042,7 @@
     {
       "_": "types.LangPackString",
       "key": "Giveaway.PaymentOptions.Reduce.Text",
-      "value": "உங்களால் இச்செயலியில் %1$@ %2$@ சந்தாக்களை வாங்க முடியாது. அளவை 25-ஆகக் குறைக்க விரும்புகிறீர்களா?"
+      "value": "உங்களால் இச்செயலியில் %2$@-மாதச் சந்தா %1$@ வாங்க முடியாது. அளவை 25-ஆகக் குறைக்க விரும்புகிறீர்களா?"
     },
     {
       "_": "types.LangPackString",
@@ -30088,8 +30088,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "Giveaway.ReceiverType.Countries",
-      "one_value": "%d நாட்டின் உடையது",
-      "other_value": "%d நாடுகளின் உடையது"
+      "one_value": "%d நாட்டிலிருந்து",
+      "other_value": "%d நாடுகளிலிருந்து"
     },
     {
       "_": "types.LangPackString",
@@ -30246,7 +30246,7 @@
     {
       "_": "types.LangPackString",
       "key": "Giveway.Channels.Info",
-      "value": "கொடுப்பளிப்பில் பங்கேற்க பதிதடங்களின் பயனர்களைத் தெரிவுசெய்க."
+      "value": "கொடுப்பளிப்பில் பங்கேற்கச் சேரும் பதிதடங்களைத் தெரிவுசெய்க."
     },
     {
       "_": "types.LangPackString",
@@ -30488,7 +30488,7 @@
     {
       "_": "types.LangPackString",
       "key": "GlobalTimer.Select.StatusEnabled",
-      "value": "%@ பிறகு தானாக அழி"
+      "value": "%@-இல் தானாக அழியும்"
     },
     {
       "_": "types.LangPackString",
@@ -30568,7 +30568,7 @@
     {
       "_": "types.LangPackString",
       "key": "Group.EventLog.Service.DisableInvites",
-      "value": "%@ குழு விளிப்பை முடக்கினார்"
+      "value": "%@ குழு அழைப்பை முடக்கினார்"
     },
     {
       "_": "types.LangPackString",
@@ -30733,7 +30733,7 @@
     {
       "_": "types.LangPackString",
       "key": "GroupCall.InviteLinks.Invited",
-      "value": "கிராமியம் விளிப்பில் சேர அழைக்கப்படுகிறீர்."
+      "value": "குழு விளிப்பில் சேர அழைக்கப்படுகிறீர்."
     },
     {
       "_": "types.LangPackString",
@@ -30924,7 +30924,7 @@
     {
       "_": "types.LangPackString",
       "key": "GroupPermission.AddedInfo",
-      "value": "%@ %@-ஆல் விதிவிலக்கு சேர்க்கப்பட்டது"
+      "value": "%@-ஆல் %@ விதிவிலக்கு சேர்ந்திற்று"
     },
     {
       "_": "types.LangPackString",
@@ -31557,7 +31557,7 @@
       "_": "types.LangPackStringPluralized",
       "key": "HashtagSearch.StoriesFound",
       "one_value": "%d கதை உள்ளது",
-      "other_value": "%d கதை உள்ளன"
+      "other_value": "%d கதைகள் உள்ளன"
     },
     {
       "_": "types.LangPackString",
@@ -31572,7 +31572,7 @@
     {
       "_": "types.LangPackString",
       "key": "Housekeeping.Actions.AutoDeleteAfter",
-      "value": "புதுத் தகவல்களை %1$@ பிறகு தானாக அழிக்க"
+      "value": "புதுத் தகவல்களை %1$@-இல் தானாக அழிக்க"
     },
     {
       "_": "types.LangPackString",
@@ -32103,7 +32103,7 @@
     {
       "_": "types.LangPackString",
       "key": "Insights.Actions.PostNotFound",
-      "value": "“%2$@”-இல் பதிவிட %1$d இல்லை; read_messages அடையாளங்களைக் காட்டும்"
+      "value": "“%2$@”-இல் பதிவு %1$d இல்லை; read_messages அடையாளங்களைக் காட்டும்"
     },
     {
       "_": "types.LangPackString",
@@ -32764,7 +32764,7 @@
     {
       "_": "types.LangPackString",
       "key": "LeaveChat.Actions.DeletedGroup",
-      "value": "அழிக்கப்பட்ட குழு"
+      "value": "குழு அழிந்திற்று"
     },
     {
       "_": "types.LangPackString",
@@ -35100,7 +35100,7 @@
     {
       "_": "types.LangPackString",
       "key": "LoginWidget.PhoneAccessInfo",
-      "value": "உமது **%1$@** கைப்பேசி எண்ணை **%2$@** அணுக விரும்புகிறது.\n\nஅனுமதிக்கவா?"
+      "value": "உமது **%2$@** கைப்பேசி எண்ணை **%1$@** அணுக விரும்புகிறது.\n\nஅனுமதிக்கவா?"
     },
     {
       "_": "types.LangPackString",
@@ -36755,7 +36755,7 @@
     {
       "_": "types.LangPackString",
       "key": "Monoforum.SentBy",
-      "value": "[%@]() என அனுப்பு"
+      "value": "அனுப்புநர்: [%@]()"
     },
     {
       "_": "types.LangPackString",
@@ -37474,7 +37474,7 @@
     {
       "_": "types.LangPackString",
       "key": "NewSessionReview.Accept.Title",
-      "value": "புதுப் புகுபதிவு, வெற்றி"
+      "value": "புதுப் புகுபதிவு ஏற்பு"
     },
     {
       "_": "types.LangPackString",
@@ -38020,7 +38020,7 @@
     {
       "_": "types.LangPackString",
       "key": "Notification.PaidMessagePriceChanged",
-      "value": "ஒரு தகவலுக்கு %1$@ என விலையை %2$@ மாற்றினார்"
+      "value": "ஒரு தகவலுக்கு %2$@ என விலையை %1$@ மாற்றினார்"
     },
     {
       "_": "types.LangPackString",
@@ -39038,8 +39038,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "PasscodeController.Cooldown",
-      "one_value": "",
-      "other_value": "அதிகமான முயற்சிகள், %1$d-க்குப் பின் மீண்டும் முயல்க."
+      "one_value": "அதிக முயற்சி, %1$d நொடிக்குப் பின் மீண்டும் முயல்க.",
+      "other_value": "அதிக முயற்சிகள், %1$d நொடிகளுக்குப் பின் மீண்டும் முயல்க."
     },
     {
       "_": "types.LangPackString",
@@ -40620,12 +40620,12 @@
     {
       "_": "types.LangPackString",
       "key": "PeerInfo.Gifts.SortByDate",
-      "value": "தேதியால் வரிசையானது"
+      "value": "தேதியால் வரிசையிடு"
     },
     {
       "_": "types.LangPackString",
       "key": "PeerInfo.Gifts.SortByValue",
-      "value": "மதிப்பால் வரிசையானது"
+      "value": "மதிப்பால் வரிசையிடு"
     },
     {
       "_": "types.LangPackString",
@@ -40921,7 +40921,7 @@
     {
       "_": "types.LangPackString",
       "key": "PeerInfo.SetAboutDescription",
-      "value": "உமது பதிதடத்திற்கான விளக்கத்தை வேண்டுமென்றால் வழங்கலாம்."
+      "value": "உமது குழுவிற்கான விளக்கத்தை வேண்டுமென்றால் வழங்கலாம்."
     },
     {
       "_": "types.LangPackString",
@@ -40986,7 +40986,7 @@
     {
       "_": "types.LangPackString",
       "key": "PeerInfo.SignMessagesAndShowAuthor.Desc",
-      "value": "நிருவாகிகள் அவர்களின் சுயவிவரத்துடன் இணைத்து, தமது பதிதடம் அல்லது தனிப்பட்ட கணக்காகப் பதிவிட அனுமதித்தல்."
+      "value": "நிருவாகிகள் இடும் பதிவுகளில் அவர்களின் பெயரும் படமும் சுயவிவரத் தொடுப்புடன் காட்டப்படும்."
     },
     {
       "_": "types.LangPackString",
@@ -42306,7 +42306,7 @@
     {
       "_": "types.LangPackString",
       "key": "Premium.Limit.FaveStickers.Info",
-      "value": "பொறுத்தருள்க, பிடித்தவையில் **%1$@** ஒட்டுபடங்களுக்கு மேல் சேர்க்கவியலாது. பழைய சேமித்த ஒட்டுபடத்துடன் மாற்றவும் அல்லது **கிராமியம் மிகைப்புச்** சந்தா செலுத்தி **%2$@** ஒட்டுபடங்கள் என வரம்பை இரட்டிப்பாக்குக."
+      "value": "பொறுத்தருள்க, பிடித்தவற்றில் **%1$@** ஒட்டுபடங்களுக்கு மேல் சேர்க்கவியலாது. பழைய சேமித்த ஒட்டுபடத்துடன் மாற்றவும் அல்லது **கிராமியம் மிகைப்புச்** சந்தா செலுத்தி **%2$@** ஒட்டுபடங்கள் என வரம்பை இரட்டிப்பாக்குக."
     },
     {
       "_": "types.LangPackString",
@@ -42356,7 +42356,7 @@
     {
       "_": "types.LangPackString",
       "key": "Premium.Limit.Locked.FaveStickers.Info",
-      "value": "பொறுத்தருள்க, பிடித்தவையில் **%1$@** ஒட்டுபடங்களுக்கு மேல் சேர்க்கவியலாது. எதிர்காலத்தில் இந்த வரம்பை அதிகரிக்க நாங்கள் முயல்கிறோம்."
+      "value": "பொறுத்தருள்க, பிடித்தவற்றில் **%1$@** ஒட்டுபடங்களுக்கு மேல் சேர்க்கவியலாது. எதிர்காலத்தில் இந்த வரம்பை அதிகரிக்க நாங்கள் முயல்கிறோம்."
     },
     {
       "_": "types.LangPackString",
@@ -42782,7 +42782,7 @@
     {
       "_": "types.LangPackString",
       "key": "PremiumBoarding.Stories.LinkFormatting.Title",
-      "value": "தொடுப்புமும் வகையாக்கமும்"
+      "value": "தொடுப்பும் வகையாக்கமும்"
     },
     {
       "_": "types.LangPackString",
@@ -43580,7 +43580,7 @@
     {
       "_": "types.LangPackString",
       "key": "PrivacySettings.Voice.PremiumError",
-      "value": "[கிராமியம் மிகைப்பு]() சந்தாதாரர் மட்டுமே குரல் & குரல் தகவல் பெறுவதைக் கட்டுப்படுத்தலாம்."
+      "value": "[கிராமியம் மிகைப்பு]() சந்தாதாரர் மட்டுமே குரல் & காணொளி பெறுவதைக் கட்டுப்படுத்தலாம்."
     },
     {
       "_": "types.LangPackString",
@@ -43700,7 +43700,7 @@
     {
       "_": "types.LangPackString",
       "key": "PrivacySettingsController.Gifts.WhoCanSee",
-      "value": "பரிசை என்விவரத்தில் காட்சிபடுத்துபவர்"
+      "value": "என்விவரத்தில் பரிசு தோன்றத் தக்கவர்"
     },
     {
       "_": "types.LangPackString",
@@ -44576,7 +44576,7 @@
     {
       "_": "types.LangPackString",
       "key": "QrStudio.Controller.MenuResetCode",
-      "value": "மீட்டமைவுக் குறியீடு"
+      "value": "குறியீட்டை மீட்டமை"
     },
     {
       "_": "types.LangPackString",
@@ -46408,7 +46408,7 @@
     {
       "_": "types.LangPackString",
       "key": "SecretTimer.Off",
-      "value": "நிறுத்து"
+      "value": "இல்லை"
     },
     {
       "_": "types.LangPackString",
@@ -48005,7 +48005,7 @@
     {
       "_": "types.LangPackString",
       "key": "Sessions.TerminateDescription",
-      "value": "இதைத்தவிர மற்றவற்றிலிருந்து விடுபதிக."
+      "value": "இதைத்தவிர மற்றவற்றில் விடுபதியும்."
     },
     {
       "_": "types.LangPackString",
@@ -49632,7 +49632,7 @@
     {
       "_": "types.LangPackString",
       "key": "Star.Auction.Acquired.BidAtLeast",
-      "value": "இச்சுற்றில் பங்கேற்க குறைந்தது %@ ஏலம் எடுக்கவும்."
+      "value": "இச்சுற்றில் பங்கேற்கக் குறைந்தது %@ ஏலமிடவும்."
     },
     {
       "_": "types.LangPackString",
@@ -49678,12 +49678,12 @@
     {
       "_": "types.LangPackString",
       "key": "Star.Auction.ActiveList.Minimum",
-      "value": "குறைந்தபட்ச"
+      "value": "குறைந்தது"
     },
     {
       "_": "types.LangPackString",
       "key": "Star.Auction.ActiveList.Outbid",
-      "value": "**%@** ஏலம் விட்டீர்கள்"
+      "value": "உமது **%@** ஏலத்தை மிஞ்சினர்"
     },
     {
       "_": "types.LangPackString",
@@ -49779,7 +49779,7 @@
     {
       "_": "types.LangPackString",
       "key": "Star.Auction.Bid.YouHaveBeenOutbid",
-      "value": "ஏலம் விட்டீர்கள்"
+      "value": "ஏலத்தை மிஞ்சினர்"
     },
     {
       "_": "types.LangPackString",
@@ -49876,18 +49876,18 @@
     {
       "_": "types.LangPackString",
       "key": "Star.Auction.Option.Info.Outbid",
-      "value": "ஏலம் விட்டீர்கள்"
+      "value": "ஏலத்தை மிஞ்சினர்"
     },
     {
       "_": "types.LangPackStringPluralized",
       "key": "Star.Auction.Option.Info.OutbidCountable",
-      "one_value": "ஒருவரிடம் ஏலம் விட்டீர்",
-      "other_value": "%d பேரிடம் ஏலம் விட்டீர்"
+      "one_value": "%d ஏலத்தில் உங்களை மிஞ்சினர்",
+      "other_value": "%d ஏலங்களில் உங்களை மிஞ்சினர்"
     },
     {
       "_": "types.LangPackString",
       "key": "Star.Auction.Option.Info.OutbidCountable_countable",
-      "value": "%d-பேரிடம் ஏலம் விட்டுள்ளீர்"
+      "value": "%d ஏலங்களில் உங்களை மிஞ்சினர்"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -49908,7 +49908,7 @@
     {
       "_": "types.LangPackString",
       "key": "Star.Auction.Option.Info.YouHaveBeenOutbidInAll",
-      "value": "அனைவரிடமும் ஏலம் விட்டீர்."
+      "value": "எல்லா ஏலத்திலும் மிஞ்சினர்."
     },
     {
       "_": "types.LangPackString",
@@ -49979,13 +49979,13 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "Star.Auction.Preview.GiftsDroppedInfo",
-      "one_value": "ஏலத் தொகையின் அடிப்படையில் %1$d பரிசு முதல் %2$@ ஏலதாரருக்கு வெவ்வேறு இடைவெளியில் இறக்கப்பட்டது.",
-      "other_value": "ஏலத் தொகையின் அடிப்படையில் %1$d பரிசுகள் முதல் %2$@ ஏலதாரருக்கு வெவ்வேறு இடைவெளியில் இறக்கப்பட்டன."
+      "one_value": "ஏலத் தொகையின் அடிப்படையில் %1$d பரிசு முதல் %2$@ ஏலதாரருக்கு வெவ்வேறு இடைவெளியில் இறக்கப்படும்.",
+      "other_value": "ஏலத் தொகையின் அடிப்படையில் %1$d பரிசுகள் முதல் %2$@ ஏலதாரருக்கு வெவ்வேறு இடைவெளியில் இறக்கப்படும்."
     },
     {
       "_": "types.LangPackString",
       "key": "Star.Auction.Preview.GiftsDroppedInfo_countable",
-      "value": "ஏலத் தொகையின் அடிப்படையில் %1$d பரிசுகள் %2$@ ஏலதாரருக்கு வெவ்வேறு இடைவெளியில் இறக்கப்பட்டது."
+      "value": "ஏலத் தொகையின் அடிப்படையில் %1$d பரிசுகள் %2$@ ஏலதாரருக்கு வெவ்வேறு இடைவெளியில் இறக்கப்படும்."
     },
     {
       "_": "types.LangPackString",
@@ -50890,7 +50890,7 @@
     {
       "_": "types.LangPackString",
       "key": "Star.Transaction.MessageFee.Info",
-      "value": "ஒவ்வோர் உள்வரும் தவலுக்கும் நீங்கள் வசூலிக்கும் கட்டணத்தில் **%@** பெறுவீர். [கட்டணத்தை மாற்றுக >](changeFee)"
+      "value": "ஒவ்வோர் உள்வரும் தகவலுக்கும் வசூலிக்கும் கட்டணத்தில் **%@** பெறுவீர். [கட்டணத்தை மாற்றுக >](changeFee)"
     },
     {
       "_": "types.LangPackString",
@@ -50956,7 +50956,7 @@
     {
       "_": "types.LangPackString",
       "key": "Star.Transaction.StarGift.Anonymous",
-      "value": "அனுப்புநரின் பெயரை நீங்கள் மட்டுமே காணலாம்."
+      "value": "அனுப்புநர் பெயரும் தகவலும் உமக்கே தெரியும்."
     },
     {
       "_": "types.LangPackString",
@@ -51302,7 +51302,7 @@
     {
       "_": "types.LangPackString",
       "key": "StarGift.MarketplaceController.OnBlockchainOnly",
-      "value": "தரவுத்தொடரியில் மட்டும்"
+      "value": "தரவுத்தொடரில் மட்டும்"
     },
     {
       "_": "types.LangPackString",
@@ -51343,7 +51343,7 @@
     {
       "_": "types.LangPackString",
       "key": "StarGift.ModelBuilder.SelectedTraits",
-      "value": "குணம் தெரிவுசெய்"
+      "value": "தெரிவான குணம்"
     },
     {
       "_": "types.LangPackString",
@@ -51413,7 +51413,7 @@
     {
       "_": "types.LangPackString",
       "key": "StarGift.Nft.Controller.ListOnBlockchain",
-      "value": "தரவுத்தொடரின் பட்டியல்"
+      "value": "தரவுத்தொடரில் பட்டியலிடு"
     },
     {
       "_": "types.LangPackString",
@@ -51758,7 +51758,7 @@
     {
       "_": "types.LangPackString",
       "key": "StarList.TonInfo",
-      "value": "இச்செயலியின் பதிதடத்தில் பரிந்துரைகளைப் பதிவிடக் கிராம் வழங்குக."
+      "value": "பரிசு வாங்கவும் பதிதடப் பதிவைப் பரிந்துரைக்கவும் கிராம் வழங்குக."
     },
     {
       "_": "types.LangPackString",
@@ -51971,8 +51971,8 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "Stars.Purchase.Subscribe.Info",
-      "one_value": "மாதத்திற்கு **%d** உடு என **%@**-இல் சந்தா செலுத்தவா?",
-      "other_value": "மாதத்திற்கு **%d** உடுக்கள் என **%@**-இல் சந்தா செலுத்தவா?"
+      "one_value": "**%@**-இல் மாதம் **%d** உடு எனச் சந்தா செலுத்தவா?",
+      "other_value": "**%@**-இல் மாதம் **%d** உடுக்கள் எனச் சந்தா செலுத்தவா?"
     },
     {
       "_": "types.LangPackString",
@@ -52034,7 +52034,7 @@
     {
       "_": "types.LangPackString",
       "key": "Stars.ReactScreen.Title",
-      "value": "உடுக்களுடன் பதிலடித்தீர்"
+      "value": "உடுக்களால் பதிலடி"
     },
     {
       "_": "types.LangPackString",
@@ -52049,12 +52049,12 @@
     {
       "_": "types.LangPackString",
       "key": "Stars.StarGift.Text.Converted.Outgoing",
-      "value": "இப்பரிசை %2$@ உடுக்கள் என %1$@ மாற்றினார்."
+      "value": "இப்பரிசை %2$@ என %1$@ மாற்றினார்."
     },
     {
       "_": "types.LangPackString",
       "key": "Stars.StarGift.Text.Incoming",
-      "value": "உமது விவரத்தில் வைக்கலாம் அல்லது %1$@ உடுக்கள் என மாற்றலாம்."
+      "value": "உமது விவரத்தில் வைக்கலாம் அல்லது %1$@ என மாற்றலாம்."
     },
     {
       "_": "types.LangPackString",
@@ -52064,7 +52064,7 @@
     {
       "_": "types.LangPackString",
       "key": "Stars.StarGift.Text.KeepOrHide",
-      "value": "பரிசை உமது விவரத்தில் சேர்க்கலாம்."
+      "value": "பரிசைக் காட்டலாம்/மறைக்கலாம்."
     },
     {
       "_": "types.LangPackString",
@@ -52074,7 +52074,7 @@
     {
       "_": "types.LangPackString",
       "key": "Stars.StarGift.Text.KeptOnPage.Incoming.Gifts",
-      "value": "பதிதடப் பரிசில் இப்பரிசை வைத்திருக்கலாம்."
+      "value": "பதிதடப் பரிசுகளில் இதை வைத்தீர்."
     },
     {
       "_": "types.LangPackString",
@@ -52089,7 +52089,7 @@
     {
       "_": "types.LangPackString",
       "key": "Stars.StarGift.Text.Outgoing",
-      "value": "%1$@ விவரத்தில் சேர்க்கலாம் அல்லது %2$@ உடுக்கள் என மாற்றலாம்."
+      "value": "%1$@ விவரத்தில் சேர்க்கலாம் அல்லது %2$@ என மாற்றலாம்."
     },
     {
       "_": "types.LangPackString",
@@ -52808,7 +52808,7 @@
     {
       "_": "types.LangPackString",
       "key": "StickerPack.PreviewModalController.EditNameTitle",
-      "value": "திருத்து ஒட்டுபடத்தொகுப்பை"
+      "value": "ஒட்டுபடக்கூர்ப் பெயர் திருத்து"
     },
     {
       "_": "types.LangPackString",
@@ -53070,7 +53070,7 @@
     {
       "_": "types.LangPackString",
       "key": "Stickers.GroupStickers",
-      "value": "ஒட்டுபடத் தொகுப்பு"
+      "value": "குழு ஒட்டுபடங்கள்"
     },
     {
       "_": "types.LangPackString",
@@ -53956,7 +53956,7 @@
     {
       "_": "types.LangPackString",
       "key": "StoriesAndStickersActions.YouHaveNoActiveStoryReadStoriesWithChatMe",
-      "value": "உமக்குச் செயலிலுள்ள கதை %1$d இல்லை; \"என்னுடன்\" அரட்டையில் read_stories அவற்றைப் பட்டியலிடும்."
+      "value": "உமக்குச் செயலிலுள்ள கதை %1$d இல்லை; chat \"me\" உடன் read_stories அவற்றைப் பட்டியலிடும்."
     },
     {
       "_": "types.LangPackString",
@@ -54293,7 +54293,7 @@
     {
       "_": "types.LangPackString",
       "key": "Story.CreationView.DropMediaToImport",
-      "value": "ஒலியொளி உட்கொணராதே"
+      "value": "உட்கொணர இங்கே விடுக"
     },
     {
       "_": "types.LangPackString",
@@ -55448,7 +55448,7 @@
     {
       "_": "types.LangPackString",
       "key": "StoryList.Context.OpenChannel",
-      "value": "திறந்த பதிதடம்"
+      "value": "பதிதடம் திற"
     },
     {
       "_": "types.LangPackString",
@@ -55493,7 +55493,7 @@
     {
       "_": "types.LangPackString",
       "key": "StoryListView.AddToSavedMessages",
-      "value": "சேமித்தவையில் சேர்"
+      "value": "சேமித்தவற்றில் சேர்"
     },
     {
       "_": "types.LangPackString",
@@ -55874,7 +55874,7 @@
     {
       "_": "types.LangPackString",
       "key": "StoryPrivacy.SelectUsers",
-      "value": "தெரிவான பயனர்கள்"
+      "value": "பயனர் தெரிவுசெய்"
     },
     {
       "_": "types.LangPackString",
@@ -57309,12 +57309,12 @@
     {
       "_": "types.LangPackString",
       "key": "Tip.AutoDelete.TimerSetForDay",
-      "value": "தானாக அழிய 1 நாள் எனக் கெடு வை."
+      "value": "1 நாளில் தானாக அழியும்."
     },
     {
       "_": "types.LangPackString",
       "key": "Tip.AutoDelete.TimerSetForWeek",
-      "value": "தானாக அழிய 1 வாரம் எனக் கெடு வை."
+      "value": "1 வாரத்தில் தானாக அழியும்."
     },
     {
       "_": "types.LangPackString",
@@ -57419,7 +57419,7 @@
     {
       "_": "types.LangPackString",
       "key": "Translate.CopyToClipboard",
-      "value": "நினைவியில் நகலானது"
+      "value": "நினைவியில் நகலெடு"
     },
     {
       "_": "types.LangPackString",
@@ -57684,7 +57684,7 @@
     {
       "_": "types.LangPackString",
       "key": "Translate.Language.Kinyarwanda",
-      "value": "கிண்ணியா"
+      "value": "கின்யாருவாண்டா"
     },
     {
       "_": "types.LangPackString",
@@ -58314,7 +58314,7 @@
     {
       "_": "types.LangPackString",
       "key": "TwoStepAuth.Error.HaventEmailNew",
-      "value": "கடவுச்சொல்லை அமைகையில் நீங்கள் மீட்பு மின்னஞ்சலை வழங்காததால், உங்களுக்கான மீதமுள்ள வழி கடவுச்சொல்லை நினைவில் கொண்டு வர முயல்வது அல்லது கடவுச்சொல் மீட்டமைக்க 7 நாள்கள் வரை காத்திருப்பது ஆகும்."
+      "value": "கடவுச்சொல்லை அமைக்கையில் நீங்கள் மீட்பு மின்னஞ்சலை வழங்காததால், உமக்கான மீதமுள்ள வழி கடவுச்சொல்லை நினைவில் கொண்டு வர முயல்வது அல்லது கடவுச்சொல் மீட்டமைக்க 7 நாள்கள் வரை காத்திருப்பது ஆகும்."
     },
     {
       "_": "types.LangPackString",
@@ -58529,7 +58529,7 @@
     {
       "_": "types.LangPackString",
       "key": "UEZ-Bs-lqG.title",
-      "value": "பேரெழுத்தாக்கல் பொருந்தாது"
+      "value": "பேரெழுத்தாக்கு"
     },
     {
       "_": "types.LangPackString",
@@ -58699,7 +58699,7 @@
     {
       "_": "types.LangPackString",
       "key": "UserInfo.ResetPhoto.Confirm",
-      "value": "%@-ஐ முன்பு போல் அசலாய் மீட்டமைக்கவா?"
+      "value": "%@-இன் அசல் படத்திற்கு மீட்டமைக்கவா?"
     },
     {
       "_": "types.LangPackString",
@@ -59953,7 +59953,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.Toast.Stop",
-      "value": "பதிவான ஒளியரட்டை சேமிக்கப்பட்டவையில் சேர்ந்தது."
+      "value": "பதிவான ஒளியரட்டை சேமித்தவற்றில் சேர்ந்திற்று."
     },
     {
       "_": "types.LangPackString",
@@ -59993,7 +59993,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.Tooltip.PinWindow",
-      "value": "சாளரத்தைச் செருகு."
+      "value": "சாளரம் செருகிற்று."
     },
     {
       "_": "types.LangPackString",
@@ -60018,7 +60018,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.Tooltip.ShareVideo",
-      "value": "உமது திரைப் பகிர்வில் உள்ளது."
+      "value": "காணொளியைப் பகிர்கிறீர்."
     },
     {
       "_": "types.LangPackString",
@@ -60038,7 +60038,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceChat.Tooltip.UnpinWindow",
-      "value": "சாளரத்தை அகற்று."
+      "value": "சாளரம் அகற்றப்பட்டது."
     },
     {
       "_": "types.LangPackString",
@@ -60855,7 +60855,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceOver.ChatList.SavedMessagesOptions",
-      "value": "சேமித்தவையின் தெரிவுகள்"
+      "value": "சேமித்தவற்றின் தெரிவுகள்"
     },
     {
       "_": "types.LangPackString",
@@ -61210,7 +61210,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceOver.Common.Left",
-      "value": "விலகினார்"
+      "value": "இடது"
     },
     {
       "_": "types.LangPackString",
@@ -61755,7 +61755,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceOver.Common.UnreadReactions",
-      "value": "பதிலடியைக் காணமறு"
+      "value": "காணாத பதிலடிகள்"
     },
     {
       "_": "types.LangPackString",
@@ -62106,7 +62106,7 @@
     {
       "_": "types.LangPackString",
       "key": "VoiceOver.Navigation.Compose",
-      "value": "இசைத்தொகு"
+      "value": "இயற்று"
     },
     {
       "_": "types.LangPackString",
@@ -62962,7 +62962,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Controller.Deposit",
-      "value": "வைத்திருப்பது"
+      "value": "வைப்பீடு"
     },
     {
       "_": "types.LangPackString",
@@ -63042,12 +63042,12 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Controller.PasswordSet",
-      "value": "கடவுச்சொல் அமை"
+      "value": "கடவுச்சொல் இட்டீர்"
     },
     {
       "_": "types.LangPackString",
       "key": "Wallet.Controller.PermissionProof",
-      "value": "உமது உரிமையை, %1$@ மெய்ப்பிக்கக் கோருகிறது."
+      "value": "பணப்பை உமதென மெய்ப்பிக்க %1$@ கோருகிறது."
     },
     {
       "_": "types.LangPackString",
@@ -63117,7 +63117,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Controller.SignData",
-      "value": "ஒப்பம்-தரவு"
+      "value": "தரவில் ஒப்பமிடு"
     },
     {
       "_": "types.LangPackString",
@@ -64491,7 +64491,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.TransactionController.FeeFree",
-      "value": "கட்டணம் (இச்செயலி செலுத்திற்று)"
+      "value": "இலவசம் (இச்செயலி செலுத்திற்று)"
     },
     {
       "_": "types.LangPackString",
@@ -64677,7 +64677,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.TransactionKeyUpdateRowItem.Title",
-      "value": "முக்கிய மேம்பாடு"
+      "value": "திறவி மாற்றம்"
     },
     {
       "_": "types.LangPackString",
@@ -64707,7 +64707,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.TransactionRowItem.Deposit",
-      "value": "வைத்திருப்பது"
+      "value": "வைப்பீடு"
     },
     {
       "_": "types.LangPackString",
@@ -64732,7 +64732,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.TransactionRowItem.KeyUpdate",
-      "value": "முக்கிய மேம்பாடு"
+      "value": "திறவி மாற்றம்"
     },
     {
       "_": "types.LangPackString",
@@ -65624,7 +65624,7 @@
     {
       "_": "types.LangPackString",
       "key": "WebBot.Account.Desclaimer.Desc",
-      "value": "**%@** இணைப்பு & பக்கப் பட்டியலில் சுருக்குவழி சேர்க்கப்பட்டது."
+      "value": "இணைப்புப் பட்டியலிலும் அமைவிலும் **%@** சுருக்குவழி சேரும்."
     },
     {
       "_": "types.LangPackString",
@@ -66407,5 +66407,5 @@
       "value": "பதிலீடுகளைக் காட்டு"
     }
   ],
-  "version": 3045545
+  "version": 3047904
 }

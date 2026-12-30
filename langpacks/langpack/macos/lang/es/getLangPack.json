@@ -3132,6 +3132,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.CopySuffix",
+      "value": " copia"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.LibraryController.Delete",
       "value": "Eliminar"
     },
@@ -3187,9 +3192,75 @@
       "other_value": "Línea %1$d: %2$@"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIShortcut.MaximumSteps",
+      "one_value": "un atajo tiene como máximo %1$d paso",
+      "other_value": "un atajo tiene como máximo %1$d pasos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.MissingParameter",
+      "value": "%1$@ necesita %2$@; acepta %3$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.NoAI",
+      "value": "sin IA"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.NothingToWorkWith",
+      "value": "No hay nada con qué trabajar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.RunNeedsAction",
+      "value": "run necesita un nombre de acción, p. ej., `run: unread_count`"
+    },
+    {
       "_": "types.LangPackString",
       "key": "AIShortcut.Runner.AgentDidNotAnswer",
       "value": "El agente no respondió"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.InvalidParameters",
+      "value": "Los parámetros de %1$@ no son JSON válido."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.ModelDidNotAnswer",
+      "value": "El modelo no respondió."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.NoChat",
+      "value": "No hay ningún chat al que enviar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.NothingToSend",
+      "value": "No hay nada que enviar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Runner.RequiresChat",
+      "value": "Este atajo funciona en el asistente de un chat: ábrelo desde un chat o un perfil."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.SayNeedsText",
+      "value": "say necesita texto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.SendNeedsText",
+      "value": "send necesita texto"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.SetNeedsValue",
+      "value": "set necesita `name = value`"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -3199,8 +3270,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.Again",
+      "value": "De nuevo"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.Suggester.BriefReply",
       "value": "write: Responde a esta solicitud brevemente, como en una respuesta de chat, usando sólo los datos de Telegram de abajo: “%1$@”. Datos: %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.DraftReply",
+      "value": "Borrador de respuesta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.FactCheck",
+      "value": "Verificar datos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.LinksAndFiles",
+      "value": "Enlaces y archivos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.Summary",
+      "value": "Resumen"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.WhatDidIMiss",
+      "value": "Qué me he perdido"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.UndefinedVariable",
+      "value": "{{%1$@}} no está definido antes de esta línea"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.UnknownAction",
+      "value": "no hay ninguna acción de Telegram %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.UnknownParameter",
+      "value": "%1$@ no tiene el parámetro %2$@; acepta %3$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.UnknownStep",
+      "value": "paso desconocido `%1$@`; usa uno de %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.WriteNeedsPrompt",
+      "value": "write necesita un prompt con sus datos, p. ej., `write: Resume {{messages}}`"
     },
     {
       "_": "types.LangPackString",
@@ -3281,13 +3407,139 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ActionFailed",
+      "value": "“%1$@” no se ejecutó."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Collapsed",
+      "value": "contraído"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ControlDisabled",
+      "value": "%1$@ está desactivado ahora mismo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ControlNotPressable",
+      "value": "No se puede pulsar %1$@; usa set_value, scroll o una acción personalizada."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ControlNotScrollable",
+      "value": "%1$@ no es desplazable."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.DedicatedActionRequired",
+      "value": "usa una acción específica"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Disabled",
+      "value": "desactivado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ElementChanged",
+      "value": "%1$@ cambió desde la captura. Toma un nuevo ui_snapshot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ElementNoLongerVisible",
+      "value": "%1$@ ya no está en pantalla. Toma un nuevo ui_snapshot."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.EmptyList",
+      "value": "lista vacía"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Expanded",
+      "value": "expandido"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Focused",
+      "value": "enfocado"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AXAgent.Engine.InvalidElementId",
       "value": "“%1$@” no es un ID de elemento; usa un ID como s3e12 del último ui_snapshot."
     },
     {
       "_": "types.LangPackString",
+      "key": "AXAgent.Engine.InvalidScrollDirection",
+      "value": "direction admite up, down, top o bottom."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.InvalidSliderValue",
+      "value": "Un control deslizante acepta un número."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.InvalidSwitchValue",
+      "value": "Un interruptor acepta sí o no."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.NothingToScroll",
+      "value": "No hay nada que desplazar."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Off",
+      "value": "no"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.On",
+      "value": "sí"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AXAgent.Engine.OutdatedSnapshot",
       "value": "%1$@ es de un ui_snapshot anterior y la pantalla puede haber cambiado. Toma un nuevo ui_snapshot y usa sus ID."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.PasswordField",
+      "value": "campo de contraseña"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.Performed",
+      "value": "se ejecutó %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.PressFailed",
+      "value": "%1$@ no respondió a la pulsación."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ProtectedScreen",
+      "value": "pantalla protegida"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ProtectedScreenNotice",
+      "value": "Pantalla protegida: el agente no puede leerla ni usarla"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AXAgent.Engine.Rows",
+      "one_value": "lista con %1$d fila",
+      "other_value": "lista con %1$d filas"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.SwitchFailed",
+      "value": "El interruptor no respondió."
     },
     {
       "_": "types.LangPackString",
@@ -3298,6 +3550,37 @@
       "_": "types.LangPackString",
       "key": "AXAgent.Engine.TurnedOff",
       "value": "desactivado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.TurnedOn",
+      "value": "activado"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.UnknownAction",
+      "value": "%1$@ no tiene la acción “%2$@”. Sus acciones: %3$@."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.UnlabeledControl",
+      "value": "un control sin etiqueta"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ValueRequired",
+      "value": "set_value necesita un valor."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Engine.ValueUnsupported",
+      "value": "%1$@ no admite un valor."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AXAgent.Engine.VisibleRows",
+      "one_value": "lista con %1$d fila, visibles: %2$d, desplázate para ver más",
+      "other_value": "lista con %1$d filas, visibles: %2$d, desplázate para ver más"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -64883,5 +65166,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3048003
+  "version": 3048005
 }

@@ -3301,8 +3301,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AXAgent.Safety.AssistantProtected",
+      "value": "Forma parte del propio asistente de IA, que el agente no puede manejar."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AXAgent.Safety.ConfirmationProtected",
       "value": "Está dentro de un aviso de confirmación, que sólo responde el usuario."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.PasswordFieldProtected",
+      "value": "Es un campo de contraseña, que el agente nunca lee ni rellena."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.PrivacyChangeProtected",
+      "value": "Abrir un ajuste de privacidad a todos (“%1$@”) queda en manos del usuario; usa privacy_settings, que pregunta."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.ScreenProtected",
+      "value": "Está en una pantalla protegida (%1$@): los pagos, las estrellas, la billetera, el código de bloqueo, las contraseñas, el inicio de sesión, las sesiones y las exportaciones quedan en manos del usuario y sus acciones específicas."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.SensitiveAction",
+      "value": "La acción “%1$@” parece una acción de pago o de cuenta (“%2$@”); usa la acción específica, que pregunta al usuario."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AXAgent.Safety.SensitiveControl",
+      "value": "“%1$@” parece un control de pago o de cuenta (“%2$@”); usa la acción específica, que pregunta al usuario."
     },
     {
       "_": "types.LangPackString",
@@ -3466,8 +3496,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Account.Actions.BioRejected",
+      "value": "Telegram rechazó la biografía; puede ser demasiado larga"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Account.Actions.Birthday",
       "value": "Cumpleaños: %1$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.BirthdayRejected",
+      "value": "Telegram rechazó el cumpleaños"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Account.Actions.BirthdayRemovalRejected",
+      "value": "Telegram rechazó quitar el cumpleaños"
     },
     {
       "_": "types.LangPackString",
@@ -22289,7 +22334,7 @@
     {
       "_": "types.LangPackString",
       "key": "ContactsActions.AddRefused",
-      "value": "Telegram se negó a añadir el contacto"
+      "value": "Telegram rechazó añadir el contacto"
     },
     {
       "_": "types.LangPackString",
@@ -29773,7 +29818,7 @@
     {
       "_": "types.LangPackString",
       "key": "Groups.Actions.ChangeTopicStateFailed",
-      "value": "Telegram se negó a %1$@ el tema"
+      "value": "Telegram rechazó %1$@ el tema"
     },
     {
       "_": "types.LangPackString",
@@ -29858,7 +29903,7 @@
     {
       "_": "types.LangPackString",
       "key": "Groups.Actions.DeleteChatFailed",
-      "value": "Telegram se negó a eliminar “%1$@”"
+      "value": "Telegram rechazó eliminar “%1$@”"
     },
     {
       "_": "types.LangPackString",
@@ -29993,7 +30038,7 @@
     {
       "_": "types.LangPackString",
       "key": "Groups.Actions.RenameTopicFailed",
-      "value": "Telegram se negó a renombrar el tema"
+      "value": "Telegram rechazó renombrar el tema"
     },
     {
       "_": "types.LangPackString",
@@ -52385,7 +52430,7 @@
     {
       "_": "types.LangPackString",
       "key": "StoriesAndStickersActions.TelegramRefusedToDeleteThatStory",
-      "value": "Telegram se negó a eliminar esa historia"
+      "value": "Telegram rechazó eliminar esa historia"
     },
     {
       "_": "types.LangPackString",
@@ -64826,5 +64871,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3047995
+  "version": 3048002
 }

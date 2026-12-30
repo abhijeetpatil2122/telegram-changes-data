@@ -1521,6 +1521,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AreYouSureBlockContact2",
+      "value": "**%1$s**-ஐ நிச்சயமாகத் தடுக்க வேண்டுமா?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AreYouSureClearHistory",
       "value": "இந்த அரட்டையில் உள்ள எல்லாத் தகவல்களையும் அழிக்கவா?"
     },
@@ -1561,6 +1566,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AreYouSureDeleteFewMessages",
+      "value": "இந்தத் தகவல்களை நிச்சயமாக அழிக்க வேண்டுமா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AreYouSureDeleteFewMessagesBot",
+      "value": "இத்தகவல்களை அழிக்க வேண்டுமா?\nஇவை உங்களுக்கு மட்டுமே அவற்றை நீக்கும்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AreYouSureDeleteFewMessagesMega",
+      "value": "அனைவருக்கும் இந்தத் தகவல்களை நிச்சயமாக அழிக்க வேண்டுமா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AreYouSureDeleteFewMessagesMixed",
+      "value": "இத்தகவல்களை அழிக்கவா?\n\n\"என் தகவலை விடுவி\" என்ற கட்டளையால், **%s**-இன் அரட்டையில் இருந்து நீங்கள் அனுப்பிய தகவல்களை அழிக்கலாம்."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AreYouSureDeleteFewMessagesOnlyMe",
       "value": "இத்தகவல்களை அழிக்கவா?\n\nஉமக்கு மட்டும் இது தகவல்களை அழிக்கும்."
     },
@@ -1571,8 +1596,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AreYouSureDeleteSingleMessage",
+      "value": "இந்தத் தகவலை நிச்சயமாக அழிக்க விரும்புகிறீர்களா?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AreYouSureDeleteSingleMessageBot",
       "value": "இத்தகவலை அழிக்கவா?\nஉங்களுக்கு மட்டும் இது தகவலை அழிக்கும்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AreYouSureDeleteSingleMessageMega",
+      "value": "அனைவருக்கும் இந்தத் தகவலை நிச்சயமாக அழிக்க வேண்டுமா?"
     },
     {
       "_": "types.LangPackString",
@@ -1618,6 +1653,11 @@
       "_": "types.LangPackString",
       "key": "AreYouSureWebSessions",
       "value": "நீங்கள் இச்செயலி மூலம் புகுபதிந்த எல்லா வலைத்தள இணைப்பையும் துண்டிக்கவா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AskAQuestion",
+      "value": "கேள்வி கேட்கவும்"
     },
     {
       "_": "types.LangPackString",
@@ -2033,6 +2073,11 @@
       "value": "இத்தகவலை அழிப்பதால் பரிசு நிராகரிக்கப்படாது — வெற்றியாளர்கள் **%s** அன்று தேர்ந்தெடுக்கப் படுவார்கள்.\n\nஒருமுறை அழிக்கப்பட்டால், கொடுப்பளிப்பு அறிவிப்பை மீட்டெடுக்க முடியாது."
     },
     {
+      "_": "types.LangPackString",
+      "key": "BoostingGiveawayDeleteMsgTitle",
+      "value": "அறிவிப்பை அழி"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "BoostingGiveawayHowItWorksText",
       "one_value": "இக்கொடுப்பளிப்பை **%2$s**-இன் நிருவாகிகள் வழங்குகின்றனர்; அவர்கள் தம் பின்-தொடர்பவர்களுக்காக %4$s-க்கான **%3$s கிராமியம் மிகைப்புச்** சந்தாவைப் பெற்றுள்ளனர்.",
@@ -2151,8 +2196,19 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BoostingSelectCountry",
+      "value": "நாடுகள் தெரிவுசெய்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BoostingSelectPaidGiveaway",
       "value": "ஏற்கனவே பணம் செலுத்திய கொடுப்பளிப்பை அமைக்கத் தெரிவுசெய்க."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingSelectUpToWarningCountriesPlural",
+      "one_value": "%1$d நாடு வரை தெரிந்தெடுக்கலாம்.",
+      "other_value": "%1$d நாடுகள் வரை தெரிந்தெடுக்கலாம்."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -2771,7 +2827,7 @@
     {
       "_": "types.LangPackString",
       "key": "BusinessHoursDayInfo",
-      "value": "உமது பகல் வேலை நேரத்தைக் குறிப்பிடவும்."
+      "value": "அந்த நாளின் வேலை நேரத்தைக் குறிப்பிடுக."
     },
     {
       "_": "types.LangPackString",
@@ -7546,6 +7602,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "DeleteForAll",
+      "value": "எல்லா நபருக்கும் அழி"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "DeleteFromFavorites",
       "value": "பிடித்தவற்றிலிருந்து அழி"
     },
@@ -7571,6 +7632,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "DeleteMessagesOption",
+      "value": "என் தகவலை விடுவி"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "DeleteMessagesOptionAlso",
       "value": "%1$s-க்கும் அழிக்கவும்"
     },
@@ -7586,8 +7652,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "DeleteMessagesTitle",
+      "value": "%1$s-ஐ அழி"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "DeleteReaction",
       "value": "பதிலடியை அழி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DeleteReportSpam",
+      "value": "வீண் எனப் புகாரளி"
     },
     {
       "_": "types.LangPackString",
@@ -7608,6 +7684,11 @@
       "_": "types.LangPackString",
       "key": "DeleteSelectedTopics",
       "value": "இத்தலைப்புகளை நிச்சயமாக அழிக்க வேண்டுமா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DeleteSingleMessagesTitle",
+      "value": "தகவலை அழி"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -7632,13 +7713,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "DescriptionOptionalPlaceholder",
+      "value": "விளக்கம் (விரும்பினால்)"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Deselect",
       "value": "தெரிவை நீக்கு"
     },
     {
       "_": "types.LangPackString",
       "key": "DeselectAll",
-      "value": "எல்லாத் தெரிவை நீக்கு"
+      "value": "தெரிவு நீக்கு"
     },
     {
       "_": "types.LangPackString",
@@ -7832,6 +7918,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "DisableSharing.Row2.Subtitle",
+      "value": "உரையை நகலெடுப்பதையும், படமோ காணொளியோ சேமிப்பதையும் முடக்கு."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "DisableSharing.Row2.Title",
       "value": "சேமிக்கத் தடை"
     },
@@ -7994,6 +8085,11 @@
       "_": "types.LangPackString",
       "key": "EditCantEditPermissions",
       "value": "இவ்வனுமதியை உங்களால் மாற்ற முடியாது."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditChecklist",
+      "value": "சரிபட்டி திருத்து"
     },
     {
       "_": "types.LangPackString",
@@ -9994,6 +10090,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "JumpToDate",
+      "value": "தேதிக்குச் செல்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "JustArgument",
       "value": "%@"
     },
@@ -10229,8 +10330,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.af",
+      "value": "ஆப்ரிக்க மொழி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.am",
+      "value": "அம்ஹாரிக்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.ar",
       "value": "அரபு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.az",
+      "value": "அஜர்பைஜானி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.be",
+      "value": "பெலாரசியம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.bg",
+      "value": "பல்கேரியம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.bn",
+      "value": "வங்காளம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.bs",
+      "value": "போஸ்னியம்"
     },
     {
       "_": "types.LangPackString",
@@ -10239,8 +10375,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.ceb",
+      "value": "செபுவானோ"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.ckb",
       "value": "குர்திஷ் (சொரானி)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.co",
+      "value": "கோர்சிகம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.cs",
+      "value": "செக்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.cy",
+      "value": "வெல்ஷ்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.da",
+      "value": "டேனிஷ்"
     },
     {
       "_": "types.LangPackString",
@@ -10249,8 +10410,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.el",
+      "value": "கிரேக்கம்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.en",
       "value": "ஆங்கிலம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.eo",
+      "value": "எஸ்பெராண்டோ"
     },
     {
       "_": "types.LangPackString",
@@ -10264,8 +10435,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.eu",
+      "value": "பாஸ்க்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.fa",
       "value": "பாரசீகம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.fi",
+      "value": "ஃபின்னிஷ்"
     },
     {
       "_": "types.LangPackString",
@@ -10274,8 +10455,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.fy",
+      "value": "ஃப்ரிஷியம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.gd",
+      "value": "ஸ்காட்ஸ் கேலிக்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.gl",
+      "value": "காலிசியம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.gu",
+      "value": "குஜராத்தி"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.hr",
       "value": "குரோஷியன்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.hy",
+      "value": "ஆர்மேனியம்"
     },
     {
       "_": "types.LangPackString",
@@ -10309,6 +10515,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.nl",
+      "value": "டச்சு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.pa",
+      "value": "பஞ்சாபி"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.pl",
       "value": "போலந்து"
     },
@@ -10329,6 +10545,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.sd",
+      "value": "சிந்தி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.si",
+      "value": "சிங்களம்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.sk",
       "value": "ஸ்லோவாக்"
     },
@@ -10339,8 +10565,148 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Language.sm",
+      "value": "சமோவாம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.sn",
+      "value": "ஷோனா"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.so",
+      "value": "சோமாலி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.sq",
+      "value": "அல்பேனியம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.sr",
+      "value": "செர்பியம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.st",
+      "value": "செசோதோ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.su",
+      "value": "சுண்டனீஸ்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.sv",
+      "value": "ஸ்வீடிஷ்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.sw",
+      "value": "சுவாஹிலி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.ta",
+      "value": "தமிழ்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.te",
+      "value": "தெலுங்கு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.tg",
+      "value": "தாஜிக்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.th",
+      "value": "தாய்லாந்து"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.tk",
+      "value": "டர்க்மென்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.tl",
+      "value": "தகலாக்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.tr",
+      "value": "துருக்கி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.tt",
+      "value": "டாடர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.ug",
+      "value": "உய்குர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.uk",
+      "value": "உக்ரேனியன்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.ur",
+      "value": "உருது"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Language.uz",
       "value": "உஸ்பக்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.vi",
+      "value": "வியட்னாம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.xh",
+      "value": "ஷோசா"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.yi",
+      "value": "இத்திஷ்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.yo",
+      "value": "யோருப்பா"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.zh",
+      "value": "சீனம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.zh-CN",
+      "value": "சீனம் (எளிமை)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.zh-TW",
+      "value": "சீனம் (பாரம்பரியம்)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Language.zu",
+      "value": "ஸுலு"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -11585,6 +11951,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewPoll",
+      "value": "புதுத் தேர்ந்தளிப்பு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewPoll.AllowAddingOptions",
       "value": "தெரிவுகள் சேர்க்க அனுமதி"
     },
@@ -12797,8 +13168,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PinAlsoFor",
+      "value": "%1$s-க்கும் செருகுக"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PinFolderLimitReached",
       "value": "பொறுத்தருள்க, மேலே இதற்குமேல் அரட்டைகளைச் செருக முடியாது."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PinMessage",
+      "value": "செருகு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PinMessageAlert",
+      "value": "இக்குழுவில் இத்தகவலைச் செருக வேண்டுமா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PinMessageAlertChannel",
+      "value": "இப்பதிதடத்தில் இத்தகவலைச் செருக விரும்புகிறீர்களா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PinMessageAlertChat",
+      "value": "இத்தகவலை அரட்டைக்கு மேலே செருக வேண்டுமா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PinMessageAlertTitle",
+      "value": "தகவலைச் செருகு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PinNotify",
+      "value": "எல்லோருக்கும் அறிவிக்கவும்"
     },
     {
       "_": "types.LangPackString",
@@ -12870,6 +13276,11 @@
       "_": "types.LangPackString",
       "key": "PollAddedByAtTime",
       "value": "சேர்வித்தவர் **%1$s** %2$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PollOptions",
+      "value": "தேர்ந்தளிப்புத் தெரிவுகள்"
     },
     {
       "_": "types.LangPackString",
@@ -14044,6 +14455,16 @@
       "value": "%s மேற்கோளின் பதிலளிப்பு"
     },
     {
+      "_": "types.LangPackString",
+      "key": "Report2Comment",
+      "value": "கருத்தளிப்பைச் சேர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Report2CommentOptional",
+      "value": "கருத்தளிப்பைச் சேர் (விரும்பினால்)"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "Report2MessagesCount",
       "one_value": "%1$d தகவலைப் புகாரளி",
@@ -14053,6 +14474,11 @@
       "_": "types.LangPackString",
       "key": "Report2SelectMessages",
       "value": "புகாரளிக்கத் தகவல்களைத் தெரிவுசெய்க."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Report2Send",
+      "value": "புகார் அனுப்பு"
     },
     {
       "_": "types.LangPackString",
@@ -14091,6 +14517,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ReportChatOther",
+      "value": "மற்றவை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReportChatPornography",
+      "value": "ஆபாசம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReportChatSpam",
+      "value": "வீண்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReportChatViolence",
+      "value": "வன்முறை"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ReportGroupPhotoTitle",
       "value": "குழுப் படத்தைப் புகாரளி"
     },
@@ -14098,6 +14544,11 @@
       "_": "types.LangPackString",
       "key": "ReportHint",
       "value": "கூடுதல் விவரங்கள்..."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ReportInfo",
+      "value": "உங்கள் புகாருடன் தொடர்புடைய கூடுதல் விவரங்களை உள்ளிடவும்."
     },
     {
       "_": "types.LangPackString",
@@ -14610,6 +15061,16 @@
       "_": "types.LangPackString",
       "key": "Schedule.Repeated.Yearly",
       "value": "வருடந்தோறும்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Schedule.SendDate",
+      "value": "%@ அன்று %@ மணிக்கு அனுப்பு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Schedule.SendToday",
+      "value": "இன்று %@ மணிக்கு அனுப்பு"
     },
     {
       "_": "types.LangPackString",
@@ -17346,7 +17807,7 @@
     {
       "_": "types.LangPackString",
       "key": "SuggestedPosts.EnterPrice.MinOffer",
-      "value": "குறைந்தபட்சப் பேரம்: %d"
+      "value": "குறைந்தபட்சப் பேரம்: %d உடுக்கள்"
     },
     {
       "_": "types.LangPackString",
@@ -17370,8 +17831,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SuggestedPosts.MakeAnOffer",
+      "value": "பேரமிடு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SuggestedPosts.Price",
       "value": "விலை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.PublishingTime.Anytime",
+      "value": "எந்நேரத்திலும்"
     },
     {
       "_": "types.LangPackString",
@@ -17382,6 +17853,11 @@
       "_": "types.LangPackString",
       "key": "SuggestedPosts.PublishingTime.Label",
       "value": "வெளியீட்டு நேரம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.PublishingTime.MinSendTime",
+      "value": "குறைந்தபட்ச அனுப்பும் நேரம்: %s"
     },
     {
       "_": "types.LangPackString",
@@ -17573,6 +18049,11 @@
       "_": "types.LangPackString",
       "key": "Telegram.GeneralSettingsViewController",
       "value": "பொது அமைவுகள்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Telegram.LanguageViewController",
+      "value": "மொழி"
     },
     {
       "_": "types.LangPackString",
@@ -17879,6 +18360,11 @@
       "_": "types.LangPackString",
       "key": "TypeMessageIn",
       "value": "%1$s-இல் தகவல்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "URL",
+      "value": "இணைய முகவரி"
     },
     {
       "_": "types.LangPackString",
@@ -20902,5 +21388,5 @@
       "other_value": "%1$d தகவல்கள்"
     }
   ],
-  "version": 699168
+  "version": 699211
 }

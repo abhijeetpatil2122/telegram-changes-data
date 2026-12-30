@@ -3087,6 +3087,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.InputStepExample",
+      "value": "input: tema | ¿Sobre qué?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.NamePlaceholder",
       "value": "Nombre, por ejemplo: resumen"
     },
@@ -3097,13 +3102,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.RewriteSteps",
+      "value": "Reescribir pasos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.RunATelegramAction",
+      "value": "Ejecutar una acción de Telegram"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.Save",
       "value": "Guardar"
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ScriptPlaceholder",
+      "value": "ask: Resume {{chat}} en 5 viñetas"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.SendToTheChat",
       "value": "Enviar al chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.ShowANote",
+      "value": "Mostrar una nota"
     },
     {
       "_": "types.LangPackString",
@@ -3117,6 +3142,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.StepsHelp",
+      "value": "Los pasos se ejecutan de arriba abajo, uno por línea. Una línea que empieza por # es una nota.\n\n**Obtener datos** · al instante, sin IA\n**run:** acción {json} · una acción de Telegram, p. ej., run: unread_count\n**input:** nombre | pregunta · te pide un valor\n**set:** nombre = valor · guarda un valor\n\n**Usar IA**\n**write:** prompt con {{data}} · una llamada rápida a la IA con esos datos\n**ask:** prompt · el agente completo con todas las herramientas, el más lento\n\n**Comprobar**\n**confirm:** pregunta · se detiene salvo que aceptes\n**require:** mensaje · se detiene si el último resultado está vacío\n\n**Mostrar o enviar**\n**say:** texto · una nota en el chat del asistente\n**send:** texto · lo envía a este chat, preguntando antes\n\nAñade -> nombre después de run, write o ask para guardar el resultado como {{name}}.\nListos para usar: {{chat}}, {{chat_id}}, {{result}}, {{date}}, {{time}}."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.EditorController.WriteSteps",
+      "value": "Escribir pasos"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.WriteWithAI",
       "value": "Escribir con IA"
     },
@@ -3124,6 +3159,31 @@
       "_": "types.LangPackString",
       "key": "AIShortcut.EditorController.WritingSteps",
       "value": "Escribiendo pasos…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.ExpectedStep",
+      "value": "se esperaba `palabra clave: texto`, p. ej., `ask: Resume {{chat}}`"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Fast",
+      "value": "rápido"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.InThisChat",
+      "value": "en este chat"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.InputNeedsName",
+      "value": "input necesita un nombre, p. ej., `input: tema | ¿Sobre qué?`"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.InvalidParameters",
+      "value": "los parámetros de %1$@ deben ser un objeto JSON, p. ej., {\"limit\": 20}"
     },
     {
       "_": "types.LangPackString",
@@ -3179,6 +3239,16 @@
       "_": "types.LangPackString",
       "key": "AIShortcut.LibraryController.Shortcuts",
       "value": "Atajos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.ShortcutsHelp",
+      "value": "Los atajos añadidos aparecen sobre el campo de texto de cada chat con el asistente y funcionan en el chat al que pertenecen. Si le pides lo mismo dos veces al asistente, te sugerirá un atajo por sí solo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.LibraryController.Starters",
+      "value": "Iniciales"
     },
     {
       "_": "types.LangPackString",
@@ -3267,6 +3337,11 @@
       "key": "AIShortcut.Steps",
       "one_value": "%1$d paso",
       "other_value": "%1$d pasos"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIShortcut.Suggester.ActionItems",
+      "value": "Ítems de acción"
     },
     {
       "_": "types.LangPackString",
@@ -65166,5 +65241,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3048005
+  "version": 3048007
 }

@@ -4207,6 +4207,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_agent_effort_invalid",
+      "value": "Овај напор није доступан за тај модел."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_agent_effort_medium",
       "value": "Средњи"
     },
@@ -4242,6 +4247,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_agent_key_missing",
+      "value": "Прво повежите АПИ кључ за овог пружаоца услуге."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_agent_key_placeholder",
       "value": "Налепите АПИ кључ за {vendor}"
     },
@@ -4249,6 +4259,11 @@
       "_": "types.LangPackString",
       "key": "lng_agent_key_title",
       "value": "АПИ кључ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_agent_model_invalid",
+      "value": "Овај модел није доступан. Изаберите други."
     },
     {
       "_": "types.LangPackString",
@@ -4271,6 +4286,11 @@
       "_": "types.LangPackString",
       "key": "lng_agent_provider_about",
       "value": "Изаберите пружаоца услуге ВИ код ког имате налог."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_agent_provider_invalid",
+      "value": "Овај пружалац услуге ВИ није доступан."
     },
     {
       "_": "types.LangPackString",
@@ -46324,6 +46344,13 @@
       "other_value": "Уклоњено {count} пакета"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Слање {count} поруке за {amount}",
+      "key": "lng_undo_paid_messages",
+      "one_value": "Слање {count} поруке за {amount}",
+      "other_value": "Слање {count} порука за {amount}"
+    },
+    {
       "_": "types.LangPackString",
       "key": "lng_undo_photo_removed",
       "value": "Слика уклоњена"
@@ -46332,6 +46359,11 @@
       "_": "types.LangPackString",
       "key": "lng_undo_pinned_hidden",
       "value": "Закачене поруке су сакривене"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_undo_restrictions_changed",
+      "value": "Дозволе су промењене и нису могле да буду враћене."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -47416,6 +47448,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_collectible_bot_pending",
+      "value": "Чека се дозвола за коришћење {username} с ботовима. Проверите поново касније."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_collectible_bought_for",
       "value": "Плаћено"
     },
@@ -47426,8 +47463,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_collectible_link_bot_retry",
+      "value": "Наставите само ако ваш новчаник показује да плаћање за {username} није успело. У супротном бисте могли платити двапут."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_collectible_link_bot_text",
+      "value": "Платити {amount} једнократно за повезивање {username} са {name}? Накнада покрива све ваше ботове. Корисничко име остаје у вашем новчанику."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_collectible_link_button",
       "value": "Веза"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_collectible_link_pending",
+      "value": "Трансакција на чекању. Проверите поново касније."
     },
     {
       "_": "types.LangPackString",
@@ -47438,6 +47490,16 @@
       "_": "types.LangPackString",
       "key": "lng_wallet_collectible_link_username_to",
       "value": "Повежите корисничко име са"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_collectible_link_wallet_text",
+      "value": "Повезати {username} с вашим новчаником путем TON DNS-а? Послаћете {amount} на уговор корисничког имена. Задржавате корисничко име и сваку постојећу везу на Telegram-у."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_collectible_link_wallet_title",
+      "value": "Повезивање с новчаником"
     },
     {
       "_": "types.LangPackString",
@@ -47481,8 +47543,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "lng_wallet_collectible_relink_both",
+      "value": "Корисничко име {username} је повезано са {from} и вашим новчаником.\n\nПовезати га уместо тога са {name}? Ваш новчаник ће остати повезан."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_collectible_relink_none",
+      "value": "Корисничко име {username} још није повезано.\n\nПовезати га са {name}?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_collectible_relink_peer",
+      "value": "Корисничко име {username} је повезано са {from}.\n\nПовезати га уместо тога са {name}?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "lng_wallet_collectible_relink_title",
       "value": "Поново повежите корисничко име"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "lng_wallet_collectible_relink_wallet",
+      "value": "Корисничко име {username} је повезано с вашим новчаником.\n\nПовезати га и са {name}?"
     },
     {
       "_": "types.LangPackString",
@@ -49361,5 +49443,5 @@
       "other_value": "Платили сте {count} звездица."
     }
   ],
-  "version": 6699927
+  "version": 6706873
 }

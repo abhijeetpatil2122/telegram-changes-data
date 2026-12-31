@@ -136,7 +136,7 @@
     {
       "_": "types.LangPackString",
       "key": "ActionAddUser",
-      "value": "{from} 添加了“{users}”"
+      "value": "{from} 添加了 {user}"
     },
     {
       "_": "types.LangPackString",
@@ -1032,6 +1032,11 @@
       "_": "types.LangPackString",
       "key": "AspectRatioOriginal",
       "value": "原始比例"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AspectRatioSquare",
+      "value": "正方形"
     },
     {
       "_": "types.LangPackString",
@@ -10670,6 +10675,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutAlsoUsedBy",
+      "value": "也被以下项目使用：{action}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutBold",
       "value": "加粗"
     },
@@ -10677,6 +10687,11 @@
       "_": "types.LangPackString",
       "key": "ShortcutCloseOrGoBack",
       "value": "关闭或返回"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutComboCondition",
+      "value": "{keys} — {condition}"
     },
     {
       "_": "types.LangPackString",
@@ -10707,6 +10722,11 @@
       "_": "types.LangPackString",
       "key": "ShortcutGlobalSearch",
       "value": "搜索聊天与消息"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutHint",
+      "value": "{action} ({keys})"
     },
     {
       "_": "types.LangPackString",
@@ -10750,6 +10770,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutNotSet",
+      "value": "未设置"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutPauseRecording",
       "value": "暂停语音录制"
     },
@@ -10780,6 +10805,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutRecording",
+      "value": "按下按键……"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutRecordingHint",
+      "value": "ESC 键用于取消，退格键用于清除"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutReplaceTitle",
+      "value": "替换快捷键？"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutReplyToNext",
       "value": "回复下一条消息"
     },
@@ -10787,6 +10827,16 @@
       "_": "types.LangPackString",
       "key": "ShortcutReplyToPrevious",
       "value": "回复上一条消息"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutReserved",
+      "value": "{keys} 已被浏览器或系统预留"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutResetAll",
+      "value": "重置所有快捷键"
     },
     {
       "_": "types.LangPackString",
@@ -10817,6 +10867,16 @@
       "_": "types.LangPackString",
       "key": "ShortcutUnderline",
       "value": "下划线"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutUsedByFixed",
+      "value": "{keys} 正在被 {action} 使用"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutWhenNoSelection",
+      "value": "无选中文本时"
     },
     {
       "_": "types.LangPackString",
@@ -13475,6 +13535,11 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "WalletConnectRawUnits",
+      "other_value": "{amount} 基础单位"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "WalletConnectRecipients",
       "other_value": "{count} 个收款方"
     },
@@ -13482,6 +13547,11 @@
       "_": "types.LangPackString",
       "key": "WalletConnectSendToContract",
       "value": "发送至合约"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectUnknownCall",
+      "value": "此合约呼叫可能会移动钱包无法识别的资产。请仅在您理解调用内容的情况下才予以批准。"
     },
     {
       "_": "types.LangPackString",
@@ -13820,6 +13890,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStakingDepositsClosedNotice",
+      "value": "新存入已暂停。您仍可解除质押。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStakingDisabled",
       "value": "暂不支持质押。"
     },
@@ -13837,6 +13912,11 @@
       "_": "types.LangPackString",
       "key": "WalletStakingHalted",
       "value": "质押功能已暂停。请稍后再试。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletStakingHaltedNotice",
+      "value": "质押已暂停。恢复前，您的 Gram 将继续处于质押状态。"
     },
     {
       "_": "types.LangPackString",
@@ -14220,13 +14300,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeDelayedNoInstant",
+      "value": "Gram 将于本轮结束时到账。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakeDelayedSoonTitle",
       "value": "本轮结束时退还"
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletUnstakeDelayedTitle",
+      "value": "已于 {time} 返还"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeFailedTitle",
+      "value": "解除质押失败"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeInstantText",
+      "value": "Gram 将在请求后立即存入您的钱包。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletUnstakeInstantTitle",
       "value": "即时返还"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeMax",
+      "value": "您最多可解除质押 {amount}。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeNeedsFee",
+      "value": "解除质押需在钱包中预留约 {amount} 作为网络费用。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartLater",
+      "value": "{amount} 于 {time}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartNow",
+      "value": "现在为 {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakePartRoundEnd",
+      "value": "本轮结束时为 {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletUnstakeRestMinimum",
+      "value": "请至少保留 {amount} 继续质押，或解除所有质押。"
     },
     {
       "_": "types.LangPackString",
@@ -14439,5 +14569,5 @@
       "value": "您的姓名"
     }
   ],
-  "version": 477941
+  "version": 478042
 }

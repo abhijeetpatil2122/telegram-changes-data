@@ -427,6 +427,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionGiftPremiumTitle2",
+      "value": "%s மிகைப்பு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionGiftPremiumUnpack",
       "value": "அவிழ்"
     },
@@ -9762,7 +9767,7 @@
     {
       "_": "types.LangPackString",
       "key": "DeletedFromYourContacts",
-      "value": "%s உமது தொடர்புகளிலிருந்து அழிக்கப்பட்டார்"
+      "value": "%s உமது தொடர்புகளிலிருந்து நீக்கப்பட்டார்"
     },
     {
       "_": "types.LangPackString",
@@ -12770,7 +12775,7 @@
     {
       "_": "types.LangPackString",
       "key": "InviteLink.Observe.Fee",
-      "value": "கட்டணச் சந்தா"
+      "value": "சந்தாக் கட்டணம்"
     },
     {
       "_": "types.LangPackString",
@@ -16668,6 +16673,11 @@
       "_": "types.LangPackString",
       "key": "Pause",
       "value": "இடைநிறுத்து"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PayWithStars",
+      "value": "%s %s மூலம் செலுத்துக"
     },
     {
       "_": "types.LangPackString",
@@ -20721,6 +20731,12 @@
       "value": "%1$d/%2$d வழங்கல்"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarGiftAvailabilityValue2",
+      "one_value": "%2$d-இல் %1$d உள்ளது",
+      "other_value": "%2$d-இல் %1$d உள்ளது"
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarGiftAveragePriceTooltip",
       "value": "கடந்த மாதச் சராசரி விற்பனை விலை **%s** என்பது இச்செயலியிலும் துணுக்கிலும் பட்டியலிடப்பட்ட **%s** பரிசுகளின் விலை."
@@ -20729,6 +20745,26 @@
       "_": "types.LangPackString",
       "key": "StarGiftBackdrop",
       "value": "பின்னிறம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftCategoryAll",
+      "value": "பரிசுகளெல்லாம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftCategoryCollectibles",
+      "value": "சேகரிக்கக்கூடியவை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftChangePrice",
+      "value": "விலை மாற்று"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftChoose",
+      "value": "பரிசு தெரிவுசெய்"
     },
     {
       "_": "types.LangPackString",
@@ -20779,6 +20815,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftDate",
+      "value": "தேதி"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftDefaultMessage",
       "value": "இப்பரிசை உமது விவரத்தில் சேர்க்கலாம்."
     },
@@ -20811,6 +20852,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftFragmentTransferItem",
+      "value": "தரவுத்தொடரால் அனுப்பு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftFragmentTransferPassword",
+      "value": "துணுக்கிற்கு **%s**-ஐ அனுப்ப உமது கடவுச்சொல்லை உள்ளிடுக."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftFragmentTransferText",
       "value": "டான் தரவுத்தொடருக்கு **%s**-ஐ மாற்ற மூன்றாம் தரப்புப் பணியங்கமான துணுக்கைப் பயன்படுத்தலாம். பிறகு, எந்த டான் பணப்பைப் பயன்பாட்டிலும் நிகரற்றநாணயமாகக் கொள்ளலாம்.\n\nஅத்தகைய நிகரற்றநாணயங்களைத் துணுக்கு வழியாக உமது கிராமியக் கணக்கிற்கு நகர்த்தலாம்."
     },
@@ -20820,10 +20871,25 @@
       "value": "%s-இன் பரிசு"
     },
     {
+      "_": "types.LangPackString",
+      "key": "StarGiftFromShort",
+      "value": "விடுநர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftGiftUpgrade",
+      "value": "மேம்படுத்தலைப் பரிசளி"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "StarGiftGotStars",
       "one_value": "இப்பரிசுக்கு **%d உடு** பெற்றீர்.",
       "other_value": "இப்பரிசுக்கு **%d உடுக்கள்** பெற்றீர்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftHiddenHint",
+      "value": "இப்பரிசு மறைக்கப்பட்டுள்ளது. நீங்கள் மட்டுமே காணலாம்."
     },
     {
       "_": "types.LangPackString",
@@ -20837,8 +20903,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftHideMyName",
+      "value": "என் பெயரை மறை"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftHideMyNameHint",
       "value": "உமது பெயரையும் தகவலையும் %s-இன் விவரப் பார்வையாளர்களிடமிருந்து மறைக்கலாம். ஆனால் %s உமது பெயரையும் தகவலையும் காண்பார்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftInitialPrice",
+      "value": "முதல் விலை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftInitialPriceValue",
+      "value": "%s (~%s)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftInitialSale",
+      "value": "முதல் விற்பனை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftLastPrice",
+      "value": "இறுதி விலை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftLastSale",
+      "value": "இறுதி விற்பனை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftLimitedBadge",
+      "value": "வரம்பு"
     },
     {
       "_": "types.LangPackString",
@@ -20847,8 +20948,40 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftLimitedLeft",
+      "value": "%d உள்ளது"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarGiftLimitedSold2",
+      "one_value": "%d விற்றது",
+      "other_value": "%d விற்றது"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftLinkButton",
       "value": "தனித்துவமானதைக் காண்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftMakeUnique",
+      "value": "%s %s மூலம் தனித்துவமாக்கு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftMakeUniqueHint",
+      "value": "உமது பரிசை %s ஒரு சேகரிக்கக்கூடிய தனித்துவமாய் மாற்ற இதை இயக்கவும். %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftMakeUniqueLink",
+      "value": "மேலும் அறிக >"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarGiftMaxSellAmountStars",
+      "one_value": "அதிகபட்சம் %s உடு கோர வேண்டும்",
+      "other_value": "அதிகபட்சம் %s உடுக்கள் கோர வேண்டும்"
     },
     {
       "_": "types.LangPackString",
@@ -20857,8 +20990,24 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftMessagePlaceholder",
+      "value": "தகவல் உள்ளிடுக (விரும்பினால்)"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarGiftMinSellAmountStars",
+      "one_value": "குறைந்தபட்சம் %s உடு கோர வேண்டும்",
+      "other_value": "குறைந்தபட்சம் %s உடுக்கள் கோர வேண்டும்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftMinSellAmountTon",
-      "value": "குறைந்தபட்சம் %s கிராம் கோரலாம்"
+      "value": "குறைந்தபட்சம் %s கிராம் கோருக"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftMinimumPrice",
+      "value": "குறைந்தபட்ச விலை"
     },
     {
       "_": "types.LangPackString",
@@ -20872,6 +21021,18 @@
       "other_value": "%d பின்னிறங்கள்"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarGiftNModels",
+      "one_value": "%d மாதிரி",
+      "other_value": "%d மாதிரிகள்"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarGiftNPatterns",
+      "one_value": "%d குறியீடு",
+      "other_value": "%d குறியீடு"
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarGiftOffer.Accept",
       "value": "ஏற்கவும்"
@@ -20883,13 +21044,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftOffer.AcceptOfferText",
+      "value": "**%s**-ஐ **%s**-க்கு **%s** என விற்கவா?\n\nகட்டணம் போக **%s** பெறுவீர்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftOffer.CreateOffer",
+      "value": "பேரமிடு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftOffer.CreateOfferPlaceholderTON",
       "value": "பேரக் கிராம்"
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftOffer.CreateOfferPlacholderStars",
+      "value": "பேர உடுக்கள்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftOffer.CreateOfferStars",
       "value": "உடுப் பேரம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftOffer.CreateOfferSubmit",
+      "value": "%s பேரம்"
     },
     {
       "_": "types.LangPackString",
@@ -20933,13 +21114,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftOffer.OfferDuration",
+      "value": "பேர நேரம்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftOffer.OfferDurationDescriptionStars",
-      "value": "உமது பேரம் எவ்வளவு காலத்திற்குள் **%s** ஏற்கலாம் எனத் தெரிவுசெய்க. பேரம் காலாவதியாகும்போது, உமது உடுக்கள் திரும்பக் கிடைக்கும்"
+      "value": "உமது பேரத்தை எவ்வளவு காலத்திற்குள் **%s** ஏற்கலாம் எனத் தெரிவுசெய்க. பேரம் காலாவதியாகும்போது, உமது உடுக்கள் திரும்பக் கிடைக்கும்"
     },
     {
       "_": "types.LangPackString",
       "key": "StarGiftOffer.OfferDurationDescriptionTON",
-      "value": "உமது பேரம் எவ்வளவு காலத்திற்குள் **%s** ஏற்கலாம் எனத் தெரிவுசெய்க. பேரம் காலாவதியாகும்போது, உமது கிராம் திரும்பக் கிடைக்கும்"
+      "value": "உமது பேரத்தை எவ்வளவு காலத்திற்குள் **%s** ஏற்கலாம் எனத் தெரிவுசெய்க. பேரம் காலாவதியாகும்போது, உமது கிராம் திரும்பக் கிடைக்கும்"
     },
     {
       "_": "types.LangPackString",
@@ -20973,6 +21159,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftOriginalDetailsComment",
+      "value": "இக்கருத்தளிப்புடன் %s-க்கு %s-இல் பரிசானது: \"%s\"."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftOriginalDetailsSender",
+      "value": "%s-ஆல் %s-க்கு %s-இல் பரிசானது."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftOriginalDetailsSenderComment",
       "value": "இக்கருத்தளிப்புடன் %s-ஆல் %s-க்கு %s-இல் பரிசானது: \"%s\"."
     },
@@ -20985,6 +21181,21 @@
       "_": "types.LangPackString",
       "key": "StarGiftPattern",
       "value": "குறியீடு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftPin",
+      "value": "செருகு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftPriceDecrease",
+      "value": "%s-இல் விலைச் சரிவு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftPriceDecreaseLink",
+      "value": "இந்த விலை எவ்வாறு சரியும் என அறிக"
     },
     {
       "_": "types.LangPackString",
@@ -21003,6 +21214,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftReceivedTitle",
+      "value": "பெற்ற பரிசு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleBadgeProfile",
+      "value": "விற்பனையில்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleBuy",
+      "value": "%s என வாங்குக"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleBuyConfirm",
+      "value": "%s என வாங்குக"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleBuyText",
+      "value": "**%s**-ஐ **%s**-க்கு வாங்கவா?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftResaleBuyTextWithRecipient",
       "value": "**%s**-ஐ **%s** விலையில் **%s**-க்கு அளிக்க வாங்கவா?"
     },
@@ -21010,6 +21246,11 @@
       "_": "types.LangPackString",
       "key": "StarGiftResaleCooldown",
       "value": "இப்பரிசை நீங்கள் %s கழித்து மறுவிற்பனை செய்யலாம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleNothingFound",
+      "value": "பொருந்தும் சேகரிப்புகள் இல்லை"
     },
     {
       "_": "types.LangPackString",
@@ -21038,8 +21279,53 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftResaleSortDate",
+      "value": "தேதி வரிசை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleSortDateShort",
+      "value": "தேதி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleSortNum",
+      "value": "எண் வரிசை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleSortNumShort",
+      "value": "எண்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleSortPrice",
+      "value": "விலை வரிசை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleSortPriceShort",
+      "value": "விலை"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftResaleStarsAmount",
       "value": "%s-க்கு நிகர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleSubtitle",
+      "value": "%s மறுவிற்பனை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftSell",
+      "value": "விற்றிடு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftSellButton",
+      "value": "விற்க, பட்டியலிடு"
     },
     {
       "_": "types.LangPackString",
@@ -21048,8 +21334,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftSellTitlePopup",
+      "value": "பரிசு விற்பனை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftSellTitleStars",
+      "value": "உடுக்களில் விலை"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftSellTitleTon",
       "value": "கிராமில் விலை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftSend",
+      "value": "%s பரிசனுப்புக"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftSendGift",
+      "value": "பரிசனுப்புக"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftSendGiftSelf",
+      "value": "பரிசு வாங்குக"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftSendInline",
+      "value": "பரிசனுப்புக"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -21121,6 +21437,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftStatus",
+      "value": "நிலை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftStatusNonUnique",
+      "value": "தனித்துவமற்றது"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftStatusUpgrade",
+      "value": "மேம்படுத்து"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftTransfer",
       "value": "பரிமாற்று"
     },
@@ -21128,6 +21459,11 @@
       "_": "types.LangPackString",
       "key": "StarGiftTransferCooldown",
       "value": "இப்பரிசை நீங்கள் %s கழித்து மாற்றலாம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftTransferFull",
+      "value": "பரிமாற்று"
     },
     {
       "_": "types.LangPackString",
@@ -21141,8 +21477,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftTransferTo",
+      "value": "பரிமாற்ற"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftTransferToMyself",
       "value": "எனக்கே பரிமாற்று"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUnavailableFirstSale",
+      "value": "முதல் விற்பனை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUnavailableLastSale",
+      "value": "இறுதி விற்பனை"
     },
     {
       "_": "types.LangPackString",
@@ -21151,8 +21502,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftUnavailableTitle",
+      "value": "கிடைக்கவில்லை"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftUnlistButton",
       "value": "பட்டியலிடாதே"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUnlistConfirm",
+      "value": "பட்டியலிடாதே"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUnlistText",
+      "value": "உமது பரிசைப் பட்டியலிலிருந்து நீக்கவா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUnlistTitle",
+      "value": "%s-ஐப் பட்டியலிடாதே"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgrade",
+      "value": "%s மூலம் மேம்படுத்து"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradeFree",
+      "value": "விலையின்றி மேம்படுத்து"
     },
     {
       "_": "types.LangPackString",
@@ -21161,8 +21542,38 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftUpgradeKeepInfo",
+      "value": "விடுநர் பெயர் & கருத்தளிப்பு, சேர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradePrepaid",
+      "value": "மேம்படுத்த %s செலுத்துக"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradePriceAbout",
+      "value": "நிமிடந்தோறும் மேம்படுத்தல் விலை வீழ்ச்சியுறும்."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftUpgradePriceChangedText",
       "value": "இம்மேம்படுத்தலின் விலை மாற்றப்பட்டு இப்போது **%s**. இருப்பினும் கட்டணம் செலுத்தவா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradePriceSubtitle",
+      "value": "தங்கள் பரிசை முதலில் மேம்படுத்தும் பயனர்கள் குறைந்த எண் கொண்ட சேகரிப்புகளைப் பெறுகிறார்கள்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradePriceTitle",
+      "value": "மேம்படுத்தல் விலை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradePriceUnderstood",
+      "value": "புரிந்தது"
     },
     {
       "_": "types.LangPackString",
@@ -21171,8 +21582,48 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftUpgradeSubtitleFor",
+      "value": "இப்பரிசைச் சேகரிக்கக்கூடிய தனித்துவமாய் %s மாற்றட்டும்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradeTitle",
+      "value": "பரிசை மேம்படுத்து"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradeTitleFor",
+      "value": "தனித்துவமாக்கு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradeTradableText",
+      "value": "மூன்றாம் தரப்பு நிகரற்றநாணயச் சந்தைகளில் உமது பரிசை விற்கவோ ஏலம் விடவோ முடியும்."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftUpgradeTradableTextPrepaid",
-      "value": "%s-ஆல் மூன்றாம் தரப்பு நிகரற்றநாணய சந்தைகளில் பரிசை ஏலம் விட முடியும்."
+      "value": "%s-ஆல் மூன்றாம் தரப்பு நிகரற்றநாணயச் சந்தைகளில் பரிசை ஏலம் விட முடியும்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradeTradableTitle",
+      "value": "வணிகமானது"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradeTransferableText",
+      "value": "மேம்பட்ட பரிசை இச்செயலியில் உமது நண்பர்களுக்கு அனுப்புக."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradeTransferableTextPrepaid",
+      "value": "%s இப்பரிசை இச்செயலியில் யாருக்கு வேண்டுமானாலும் அனுப்பலாம்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradeTransferableTitle",
+      "value": "மாற்றக்கூடியது"
     },
     {
       "_": "types.LangPackString",
@@ -21183,6 +21634,11 @@
       "_": "types.LangPackString",
       "key": "StarGiftUpgradeUniqueTextPrepaid",
       "value": "%s-க்கு ஒரு தனித்துவ எண், மாதிரி, பின்னிறம், பரிசுக்கான குறியீடு கிடைக்கும்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradeUniqueTitle",
+      "value": "தனித்துவமானது"
     },
     {
       "_": "types.LangPackString",
@@ -21221,6 +21677,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftVisibleShowLink",
+      "value": "காட்டு >"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftWear",
       "value": "அணிந்திடு"
     },
@@ -21228,6 +21689,22 @@
       "_": "types.LangPackString",
       "key": "StarGiftWearStart",
       "value": "அணியத் துவங்கு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftWearStop",
+      "value": "அணியாதே"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftYouWillReceivePercent",
+      "value": "தெரிவான தொகையில் %d% உடு பெறுவீர்."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarGiftYouWillReceiveStars",
+      "one_value": "**%s** உடு பெறுவீர்.",
+      "other_value": "**%s** உடுக்கள் பெறுவீர்."
     },
     {
       "_": "types.LangPackString",
@@ -27169,5 +27646,5 @@
       "other_value": "%1$d தகவல்கள்"
     }
   ],
-  "version": 700133
+  "version": 700148
 }

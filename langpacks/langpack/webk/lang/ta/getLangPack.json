@@ -639,7 +639,7 @@
     {
       "_": "types.LangPackString",
       "key": "AddAnExplanationInfo",
-      "value": "வினாவிடைப் பங்கேற்பாளர்கள் தவறான விருப்பத்தைத் தேர்ந்தெடுத்த பிறகு இந்த உரையைக் காண்பார்கள், கல்வி நோக்கங்களுக்குப் பயனுள்ளது."
+      "value": "வினாவிடைப் பங்கேற்பாளர்கள் தவறான விடையைத் தேர்ந்தெடுத்த பிறகு இந்த உரையைக் காண்பார்கள், கல்வி நோக்கங்களுக்குப் பயனுள்ளது."
     },
     {
       "_": "types.LangPackString",
@@ -685,6 +685,11 @@
       "_": "types.LangPackString",
       "key": "AddMembersAlertNamesText",
       "value": "%1$s-ஐ **%2$s**-இல் சேர்க்கவா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AddToChannel",
+      "value": "பதிதடத்தில் சேர்"
     },
     {
       "_": "types.LangPackString",
@@ -823,8 +828,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.AdminToggled",
+      "value": "மாற்றிய நிருவாக உரிமை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ChangeAboutChannel",
+      "value": "மேம்பட்ட பதிதட விவரம்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AdminRecentActionMessage.ChangeEmojiStickerSet",
       "value": "மாற்றிய உருவடிக் கூர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ChangePhotoChannel",
+      "value": "பதிதடப் படம் மாறிற்று"
     },
     {
       "_": "types.LangPackString",
@@ -834,12 +854,52 @@
     {
       "_": "types.LangPackString",
       "key": "AdminRecentActionMessage.ChangeTitleChannel",
-      "value": "மாறிய பதிதடப் பதவி"
+      "value": "பதிதடப்பெயர் மாறிற்று"
     },
     {
       "_": "types.LangPackString",
       "key": "AdminRecentActionMessage.ChangeTitleGroup",
       "value": "மாறிய குழுப் பதவி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ChangeUsernameChannel",
+      "value": "பதிதட மாறிய பயனர்பெயர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.DeletedMessage",
+      "value": "அழித்த தகவல்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.DiscardGroupCall",
+      "value": "குழு விளிப்பை முடித்தார்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.EditedMessage",
+      "value": "திருத்திய தகவல்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ExportedInviteEdited",
+      "value": "திருத்திய அழைதொடுப்பு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ExportedInviteRevoked",
+      "value": "திரும்பப்பெற்ற அழைதொடுப்பு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ParticipantBanned",
+      "value": "பங்கேற்பாளர் தடைசெய்யப்பட்டார்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ParticipantInvited",
+      "value": "உறுப்பினரை அழைத்தார்"
     },
     {
       "_": "types.LangPackString",
@@ -853,13 +913,88 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ParticipantJoinedChannel",
+      "value": "பதிதடத்தில் உறுப்பினர் சேர்ந்தார்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ParticipantLeftChannel",
+      "value": "பதிதடத்தில் உறுப்பினர் விலகினார்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AdminRecentActionMessage.ParticipantMuted",
       "value": "பங்கேற்பாளர் பேசத் தடையிட்டார்"
     },
     {
       "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ParticipantPermissionsToggled",
+      "value": "பங்கேற்பாளர் அனுமதிகள் மாற்றப்பட்டன"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ParticipantUnmuted",
+      "value": "பங்கேற்பாளர் பேச அனுமதித்தார்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ParticipantVolumeChanged",
+      "value": "பங்கேற்பாளர் ஒலியளவு மாற்றப்பட்டது"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.StartGroupCall",
+      "value": "குழு விளிப்பைத் தொடங்கினார்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ToggleInvites",
+      "value": "நிலைமாறிய அழைதொடுப்பு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AdminRecentActionMessage.ToggleNoForwardsEnabled",
       "value": "உள்ளடக்கப் பாதுகாப்பு செயற்படுத்தப்பட்டது"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ToggleSignatures",
+      "value": "நிலைமாறிய தகவலின் ஒப்பம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.ToggleSlowMode",
+      "value": "தாமதநிலை மாற்றப்பட்டது"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActionMessage.UpdatePinnedMessage",
+      "value": "மேம்பட்ட செருகிய தகவல்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActions.ChangedPermissionsToUser",
+      "value": "பயனருக்கு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActions.ChangedTo",
+      "value": "மாறுவது"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActions.Disabled",
+      "value": "முடக்கம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActions.Enabled",
+      "value": "செயலிலுள்ளது"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActions.Participant",
+      "value": "பங்கேற்பாளர்"
     },
     {
       "_": "types.LangPackString",
@@ -873,8 +1008,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AdminRecentActions.ViewDeletedMessage",
+      "value": "அழிக்கப்பட்டது"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AdminRecentActions.ViewPreviousMessage",
       "value": "முந்தையது"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActions.ViewUnpinned",
+      "value": "அகற்றியது காண்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActions.ViewUpdatedMessage",
+      "value": "மேம்பட்டவை"
     },
     {
       "_": "types.LangPackString",
@@ -903,6 +1053,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AdminRights.DeleteStories",
+      "value": "பிறர் கதை அழிக்க"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRights.EditStories",
+      "value": "பிறர் கதை திருத்த"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AdminRights.GroupSendWelcomeMessages",
       "value": "வரவேற்புரை அனுப்புதல்"
     },
@@ -920,6 +1080,16 @@
       "_": "types.LangPackString",
       "key": "AdminRights.ManageWelcomeMessages",
       "value": "வரவேற்புரை மேலாண்மை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRights.Other",
+      "value": "பிற"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRights.PostStories",
+      "value": "கதைகள் பதிவிட"
     },
     {
       "_": "types.LangPackString",
@@ -1124,7 +1294,7 @@
     {
       "_": "types.LangPackString",
       "key": "AiEditor.ApplyOnSend.PremiumFlood",
-      "value": "இப்போது செநு திருத்தியின் வரம்பை எட்டிவிட்டீர், எனவே தகவல் அனுப்பப்படவில்லை. [எழுதியவாறே அனுப்பு]() அல்லது வரம்பை உயர்த்த [கிராமியம் மிகைப்பைப்]() பெறுக."
+      "value": "இப்போது செநு திருத்தியின் வரம்பை எட்டிவிட்டீர், எனவே தகவல் அனுப்பப்படவில்லை. [எழுதியவாறே அனுப்பு]() அல்லது வரம்பை உயர்த்தக் [கிராமியம் மிகைப்பைப்]() பெறுக."
     },
     {
       "_": "types.LangPackString",
@@ -1279,7 +1449,7 @@
     {
       "_": "types.LangPackString",
       "key": "AiEditor.PremiumFlood",
-      "value": "தற்போதைக்கு வரம்பை எட்டிவிட்டீர். வரம்பை 50 மடங்கு உயர்த்த [கிராமியம் மிகைப்புக்குச்]() சந்தா செலுத்துக, அல்லது பிறகு முயல்க."
+      "value": "தற்போதைக்கு வரம்பை எட்டிவிட்டீர். வரம்பை 50 மடங்கு உயர்த்தக் [கிராமியம் மிகைப்புக்குச்]() சந்தா செலுத்துக, அல்லது பிறகு முயல்க."
     },
     {
       "_": "types.LangPackString",
@@ -1662,7 +1832,7 @@
     {
       "_": "types.LangPackString",
       "key": "AreYouSureClearHistorySavedMessages",
-      "value": "**சேமித்தவை**-ஐ அழிக்கவா?"
+      "value": "**சேமித்தவற்றை** அழிக்கவா?"
     },
     {
       "_": "types.LangPackString",
@@ -2210,7 +2380,7 @@
     {
       "_": "types.LangPackString",
       "key": "BoostingGiveawayDeleteMsgText",
-      "value": "இத்தகவலை அழிப்பதால் பரிசு நிராகரிக்கப்படாது — வெற்றியாளர்கள் **%s** அன்று தேர்ந்தெடுக்கப் படுவார்கள்.\n\nஒருமுறை அழிக்கப்பட்டால், கொடுப்பளிப்பு அறிவிப்பை மீட்டெடுக்க முடியாது."
+      "value": "இத்தகவலை அழிப்பதால் கொடுப்பளிப்பு நிராகரிக்கப்படாது — வெற்றியாளர்கள் **%s** அன்று தேர்ந்தெடுக்கப் படுவார்கள்.\n\nஒருமுறை அழிக்கப்பட்டால், கொடுப்பளிப்பு அறிவிப்பை மீட்டெடுக்க முடியாது."
     },
     {
       "_": "types.LangPackString",
@@ -3341,6 +3511,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Call.Mute",
+      "value": "ஒலிமறு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Call.Open",
       "value": "விளிப்பு திற"
     },
@@ -3666,6 +3841,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Channel.EditAdmin.ManageCalls",
+      "value": "ஒளியரட்டை மேலாண்மை"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Channel.EditAdmin.ManageDirectMessages",
       "value": "நேரடித் தகவல் மேலாண்மை"
     },
@@ -3722,7 +3902,7 @@
     {
       "_": "types.LangPackString",
       "key": "Channel.UsernameAboutGroup",
-      "value": "மற்றவர்களால் இந்த முகவரியைப் பகிர்ந்து கொள்ளவும் உங்கள் குழுவை இச்செயலித் தேடலில் காணவும் முடியும்."
+      "value": "மற்றவர்களால் இத்தொடுப்பைப் பகிர்ந்து கொள்ளவும் உங்கள் குழுவை இச்செயலித் தேடலில் காணவும் முடியும்."
     },
     {
       "_": "types.LangPackString",
@@ -3904,12 +4084,12 @@
     {
       "_": "types.LangPackString",
       "key": "ChannelPrivateInfo",
-      "value": "தனிப்பட்ட பதிதடத்தில் அழைப்பு முகவரி மூலம் மட்டுமே இணைய முடியும்."
+      "value": "தனிப்பட்ட பதிதடத்தில் அழைதொடுப்பு மூலம் மட்டுமே இணைய முடியும்."
     },
     {
       "_": "types.LangPackString",
       "key": "ChannelPrivateLinkHelp",
-      "value": "எவராலும் இந்த அழைப்பு முகவரி மூலம் பதிதடத்தில் இணைய முடியும். எந்த நேரத்திலும் நீங்கள் இந்த முகவரியைத் திரும்பப்பெறலாம்."
+      "value": "எவராலும் இந்த அழைதொடுப்பு மூலம் பதிதடத்தில் இணைய முடியும். எந்த நேரத்திலும் நீங்கள் இத்தொடுப்பைத் திரும்பப்பெறலாம்."
     },
     {
       "_": "types.LangPackString",
@@ -8033,7 +8213,7 @@
     {
       "_": "types.LangPackString",
       "key": "Deactivated.Version.Subtitle",
-      "value": "மற்றொரு தாவல் கிராமியப் புதுப் பதிப்பில் இயக்குகிறது.\nஇத்தாவலை மீண்டும் ஏற்ற எங்கேனும் சொடுக்கவும்."
+      "value": "மற்றொரு தாவல் கிராமியப் புதுப் பதிப்பில் இயங்குகிறது.\nஇத்தாவலை மீண்டும் ஏற்ற எங்கேனும் சொடுக்கவும்."
     },
     {
       "_": "types.LangPackString",
@@ -8605,6 +8785,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Dismiss",
+      "value": "நிராகரி"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "DistanceUnitsKilometers",
       "value": "கிலோமீட்டர்கள்"
     },
@@ -8705,6 +8890,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EditAdminBanUsers",
+      "value": "நபர்களைத் தடைசெய்ய"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EditAdminCantEdit",
       "value": "இந்நிருவாகியின் உரிமையைத் திருத்த முடியாது."
     },
@@ -8715,8 +8905,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EditAdminDeleteMessages",
+      "value": "பிறரின் தகவல்களை அழிக்க"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditAdminEditMessages",
+      "value": "பிறரின் தகவலைத் திருத்த"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EditAdminManageRanks",
       "value": "உறுப்பினர் பட்டி திருத்து"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditAdminPinMessages",
+      "value": "தகவலைச் செருக"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditAdminPostMessages",
+      "value": "தகவல்களைப் பதிவிட"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditAdminSendAnonymously",
+      "value": "அநாமதேயமாக இருக்க"
     },
     {
       "_": "types.LangPackString",
@@ -8757,6 +8972,11 @@
       "_": "types.LangPackString",
       "key": "EditFolder.Toast.ChooseChat",
       "value": "இக்கோப்புறைக்குக் குறைந்தபட்சம் ஓர் அரட்டையையாவது தெரிவுசெய்க."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditInvitation.ExpiryDate",
+      "value": "காலாவதியாகும் தேதி"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -10684,6 +10904,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Info",
+      "value": "விவரம்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Input.Quote.Collapse",
       "value": "மேற்கோளை மடங்கி அனுப்பு"
     },
@@ -10724,6 +10949,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "InviteLink.Observe.Fee",
+      "value": "கட்டணச் சந்தா"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLink.Observe.Fee.Subtitle",
+      "value": "மாதந்தோறும் சுமார் %s பெறுவீர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLink.Observe.Fee.Title",
+      "value": "%s / மாதம் x %d"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "InviteLink.QRCode.InfoGroupCall",
       "value": "இச்செயலியிலுள்ள அனைவரும் இக்குறியீட்டை ஒளிவருடி உமது குழு விளிப்பில் சேரலாம்."
     },
@@ -10736,6 +10976,21 @@
       "_": "types.LangPackString",
       "key": "InviteLink.Subscription.Caption",
       "value": "இத்தொடுப்பு மூலம் உமது பதிதடத்தில் சேரும் நபர்களிடமிருந்து சந்தாக் கட்டணத்தை வசூலிக்கவும். [மேலும் அறிக>](https://telegram.org/tos/stars)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLink.Subscription.Edit",
+      "value": "சந்தாவை மாற்ற, வேறு கட்டணத்துடன் புதிய அழைதொடுப்பை உருவாக்குக."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLink.Subscription.Placeholder",
+      "value": "மாத உடுக்கள் தொகை"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLink.Subscription.Price",
+      "value": "~%s/மாதம்"
     },
     {
       "_": "types.LangPackString",
@@ -10764,6 +11019,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "InviteLinks.Edit",
+      "value": "தொடுப்பைத் திருத்து"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLinks.ExpiresCaption",
+      "value": "%s-இல் காலாவதியாகும்."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "InviteLinks.Reactivate",
       "value": "மீண்டும் செயற்படுத்து"
     },
@@ -10778,6 +11043,16 @@
       "value": "பொறுத்தருள்க, இந்த நபரின் தனிமறைவு அமைவுகளின் காரணமாக இவரைக் குழுவில் சேர்க்க முடியாது."
     },
     {
+      "_": "types.LangPackString",
+      "key": "InviteViaLink.Premium",
+      "value": "மிகைப்புக்கு மேம்படுக"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteViaLink.Premium.Subscribe",
+      "value": "கிராமியம் மிகைப்புச்சந்தா அளி"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "InviteViaLink.Premium.Subtitle",
       "one_value": "தொடர்புகளும் **மிகைப்புப்** பயனர்களும் அனுப்பும் குழுக்களுக்கான அழைப்புகளை மட்டுமே **%2$s** ஏற்பார்.",
@@ -10789,10 +11064,20 @@
       "value": "அதற்குப் பதிலாகத் தனிப்பட்ட தகவலில் குழுவின் அழைதொடுப்பை அனுப்பலாம்."
     },
     {
+      "_": "types.LangPackString",
+      "key": "InviteViaLink.Send",
+      "value": "அழைதொடுப்பு அனுப்பு"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "InviteViaLink.Subtitle",
       "one_value": "**%2$s** குழுவில் சேர மட்டுப்படுத்தப் படுகிறார்.\nஅதற்குப் பதிலாக அவருக்கு அழைதொடுப்பு அனுப்பலாம்.",
       "other_value": "**%d பயனர்கள்** குழுவில் சேர மட்டுப்படுத்தப் படுகிறார்கள்.\nஅதற்குப் பதிலாக அவர்களுக்கு அழைதொடுப்பு அனுப்பலாம்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteViaLink.Title",
+      "value": "தொடுப்பினால் அழை"
     },
     {
       "_": "types.LangPackString",
@@ -11730,6 +12015,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LimitNumberOfUses",
+      "value": "பயனர் எண்ணிக்கையால் வரம்பிடு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LimitPremium",
       "value": "மிகைப்பு"
     },
@@ -11825,8 +12115,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LinkCreatedeBy",
+      "value": "தொடுப்பைச் செய்தவர்:"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LinkNameHelp",
       "value": "நிருவாகிகள் மட்டுமே இப்பெயரைக் காண்பார்கள்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LinkNameHint",
+      "value": "தொடுப்பின் பெயர் (விரும்பினால்)"
     },
     {
       "_": "types.LangPackString",
@@ -11907,7 +12207,7 @@
     {
       "_": "types.LangPackString",
       "key": "LogOut.Description",
-      "value": "நிச்சயமாக விடுபதிய விரும்புகிறீர்களா?\n\nஉங்கள் எல்லாச் சாதனங்களிலும் ஒரே நேரத்தில் கிராமியத் தடையின்றிச் செயற்படும் என்பதை நினைவில் கொள்ளவும்."
+      "value": "நிச்சயமாக விடுபதிய விரும்புகிறீர்களா?\n\nஉங்கள் எல்லாச் சாதனங்களிலும் ஒரே நேரத்தில் கிராமியம் தடையின்றிச் செயற்படும் என்பதை நினைவில் கொள்ளவும்."
     },
     {
       "_": "types.LangPackString",
@@ -12117,7 +12417,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.ResetAccount.Text",
-      "value": "இச்செயலைத் திரும்பப்பெற முடியாது.\n\nஉமது கணக்கை மீட்டமைத்தால், உமது எல்லாத் தகவல்களும் அரட்டைகளும் அழிக்கப்படும்."
+      "value": "இச்செயலைத் திரும்பப்பெற முடியாது.\n\nஉமது கணக்கை அகரமாக்கினால், உமது எல்லாத் தகவல்களும் அரட்டைகளும் அழிக்கப்படும்."
     },
     {
       "_": "types.LangPackString",
@@ -12147,7 +12447,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.ResetEmail.NeedPremiumText",
-      "value": "உமது நாட்டில் குறுஞ்செய்திக் கட்டணம் அதிகமாக இருப்பதால், இந்த மின்னஞ்சலைக் குறுஞ்செய்திக் குறியீடு மூலம் மீட்டமைக்கக் **கிராமியம் மிகைப்புக்** கணக்கு உங்களிடம் இருக்க வேண்டும்.\n\nஉமது கணக்கிற்கான மிகைப்புச் சந்தாவைப் பரிசளிக்குமாறு நண்பரிடம் கேட்கலாம்"
+      "value": "உமது நாட்டில் குறுஞ்செய்திக் கட்டணம் அதிகமாக இருப்பதால், இந்த மின்னஞ்சலைக் குறுஞ்செய்திக் குறியீடு மூலம் அகரமாக்கக் **கிராமியம் மிகைப்புக்** கணக்கு உங்களிடம் இருக்க வேண்டும்.\n\nஉமது கணக்கிற்கான மிகைப்புச் சந்தாவைப் பரிசளிக்குமாறு நண்பரிடம் கேட்கலாம்"
     },
     {
       "_": "types.LangPackString",
@@ -12162,7 +12462,7 @@
     {
       "_": "types.LangPackString",
       "key": "Login.ResetEmail.Text",
-      "value": "நீங்கள் வேறொரு சாதனத்திலிருந்து இச்செயலியில் புகுபதிந்திருந்தால், உமது புகுபதிவு மின்னஞ்சலை மாற்றலாம்.\n\nமின்னஞ்சலுக்கான அணுகல் உங்களிடம் இல்லையெனில், **%s**-இன் **குறுஞ்செய்திக்** குறியீடு கொண்டு இந்த மின்னஞ்சலை மீட்டமைக்கலாம்."
+      "value": "நீங்கள் வேறொரு சாதனத்திலிருந்து இச்செயலியில் புகுபதிந்திருந்தால், உமது புகுபதிவு மின்னஞ்சலை மாற்றலாம்.\n\nமின்னஞ்சலுக்கான அணுகல் உங்களிடம் இல்லையெனில், **%s**-இன் **குறுஞ்செய்திக்** குறியீடு கொண்டு இந்த மின்னஞ்சலை அகரமாக்கலாம்."
     },
     {
       "_": "types.LangPackString",
@@ -12238,6 +12538,11 @@
       "_": "types.LangPackString",
       "key": "ManageLinks.Admin.Permanent.Desc",
       "value": "**%1$@** இத்தொடுப்பைக் காணலாம் & புதிய உறுப்பினர்களை **%2$@**-க்கு அழைக்கப் பயன்படுத்தலாம்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ManageTopicsPermission",
+      "value": "தலைப்பு, கையாள"
     },
     {
       "_": "types.LangPackString",
@@ -12508,12 +12813,12 @@
     {
       "_": "types.LangPackString",
       "key": "MegaPrivateInfo",
-      "value": "நீங்கள் அழைக்கப்பட்டிருந்தால் அல்லது அழைதொடுப்பைப் பெற்றிருந்தால் மட்டுமே தனியார் குழுவில் இணைய முடியும்."
+      "value": "நீங்கள் அழைக்கப்பட்டிருந்தால் அல்லது அழைதொடுப்பைப் பெற்றிருந்தால் மட்டுமே தனிப்பட்ட குழுவில் இணைய முடியும்."
     },
     {
       "_": "types.LangPackString",
       "key": "MegaPrivateLinkHelp",
-      "value": "இம்முகவரியால் மக்கள் உங்கள் குழுவில் சேரலாம். எந்நேரத்திலும் நீங்கள் இம்முகவரியைத் திரும்பப்பெறலாம்."
+      "value": "இத்தொடுப்பால் மக்கள் உங்கள் குழுவில் சேரலாம். எந்நேரத்திலும் நீங்கள் இத்தொடுப்பைத் திரும்பப்பெறலாம்."
     },
     {
       "_": "types.LangPackString",
@@ -14330,6 +14635,18 @@
       "value": "நேயர்கள்"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "PeopleJoined",
+      "one_value": "%1$d நபர் சேர்ந்தார்",
+      "other_value": "%1$d பேர் சேர்ந்தனர்"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PeopleJoinedRemaining",
+      "one_value": "%1$d மீதமுள்ளது",
+      "other_value": "%1$d மீதமுள்ளன"
+    },
+    {
       "_": "types.LangPackString",
       "key": "Permissions.NoExceptions",
       "value": "விதிவிலக்கு இல்லை"
@@ -14469,6 +14786,22 @@
       "_": "types.LangPackString",
       "key": "PollOptions",
       "value": "தேர்ந்தளிப்புத் தெரிவுகள்"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PollResults.LoadMore",
+      "one_value": "மேலும் (%d) காட்டு",
+      "other_value": "மேலும் (%d) காட்டு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PollResults.Title.Poll",
+      "value": "தேர்ந்தளிப்பு முடிவுகள்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PollResults.Title.Quiz",
+      "value": "வினாவிடை முடிவுகள்"
     },
     {
       "_": "types.LangPackString",
@@ -14781,6 +15114,11 @@
       "_": "types.LangPackString",
       "key": "PremiumLastSeenText1Locked",
       "value": "**%s** கடைசியாகப் பார்த்த நேரமறிய, நீங்கள் கடைசியாகப் பார்த்த நேரத்தைக் காட்டுக."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PremiumOr",
+      "value": "அல்லது"
     },
     {
       "_": "types.LangPackString",
@@ -15185,6 +15523,11 @@
       "_": "types.LangPackString",
       "key": "Profile.Info.Bot",
       "value": "கூளி விவரம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Profile.Info.Channel",
+      "value": "பதிதட விவரம்"
     },
     {
       "_": "types.LangPackString",
@@ -15899,7 +16242,7 @@
     {
       "_": "types.LangPackString",
       "key": "ResetPassword.Confirm",
-      "value": "உங்கள் இரு-படிச் சரிபார்ப்புக் கடவுச்சொல்லை மீட்டமைக்கவா?"
+      "value": "உங்கள் இரு-படிச் சரிபார்ப்புக் கடவுச்சொல்லை அகரமாக்கவா?"
     },
     {
       "_": "types.LangPackString",
@@ -15924,7 +16267,7 @@
     {
       "_": "types.LangPackString",
       "key": "ResetPassword.Wait",
-      "value": "கடவுச்சொல் மீட்டமைக்க அண்மையில் கோரியுள்ளீர்கள். புதுக் கோரிக்கையைச் செய்வதற்கு %s காத்திருக்கவும்."
+      "value": "கடவுச்சொல்லை அகரமாக்க அண்மையில் நீங்கள் கோரியது நிறுத்தப்பட்டது. புதுக் கோரிக்கையைச் செய்வதற்கு %s காத்திருக்கவும்."
     },
     {
       "_": "types.LangPackString",
@@ -15979,7 +16322,7 @@
     {
       "_": "types.LangPackString",
       "key": "RevokeAlert",
-      "value": "இந்த முகவரியை நிச்சயமாகத் திரும்பப்பெற வேண்டுமா? முகவரி திரும்பப்பெற்றவுடன், யாராலும் அதைப் பயன்படுத்திச் சேர முடியாது."
+      "value": "இத்தொடுப்பை நிச்சயமாகத் திரும்பப்பெற வேண்டுமா? தொடுப்பைத் திரும்பப்பெற்றவுடன், யாராலும் அதைப் பயன்படுத்திச் சேர முடியாது."
     },
     {
       "_": "types.LangPackString",
@@ -16054,7 +16397,7 @@
     {
       "_": "types.LangPackString",
       "key": "RichMessage.PremiumRequired.Text",
-      "value": "இத்தகவல் செம்மையான வகையாக்கம் கொண்டது; கிராமியம் மிகைப்பு இதற்குத் தேவை."
+      "value": "இத்தகவல் செழிவு வகையாக்கம் கொண்டது; கிராமியம் மிகைப்பு இதற்குத் தேவை."
     },
     {
       "_": "types.LangPackString",
@@ -16309,7 +16652,7 @@
     {
       "_": "types.LangPackString",
       "key": "Schedule.Repeat.PremiumRequired",
-      "value": "மீண்டும் வரும் தகவல்களைத் திட்டமிட **[கிராமியம் மிகைப்புக்குச்]()** சந்தா செலுத்துக."
+      "value": "மீண்டும் வரும் தகவல்களைத் திட்டமிடக் **[கிராமியம் மிகைப்புக்குச்]()** சந்தா செலுத்துக."
     },
     {
       "_": "types.LangPackString",
@@ -16744,6 +17087,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SetUrlPlaceholder",
+      "value": "முகவரி"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SetWallpapers",
       "value": "சுவர்படம் மாற்று"
     },
@@ -16850,7 +17198,7 @@
     {
       "_": "types.LangPackString",
       "key": "SharedFolder.Edit.Description",
-      "value": "இத்தொடுப்பைக் கொண்ட எவரும் **%s** கோப்புறையையும் கீழே தெரிவான **%s** அரட்டைகளையும் சேர்க்கலாம்"
+      "value": "இத்தொடுப்பைக் கொண்ட எவரும் **%s** கோப்புறையையும் கீழே தெரிவான **%s**-ஐயும் சேர்க்கலாம்"
     },
     {
       "_": "types.LangPackString",
@@ -16905,7 +17253,7 @@
     {
       "_": "types.LangPackString",
       "key": "SharedFolder.Link.DescriptionAdd",
-      "value": "**%s அரட்டைகளில்** சேர்ந்து அவற்றை **%s** அக்கோப்புறையில் சேர்க்க வேண்டுமா?"
+      "value": "**%s**-இல் சேர்ந்து அவற்றை **%s** கோப்புறையில் சேர்க்க வேண்டுமா?"
     },
     {
       "_": "types.LangPackString",
@@ -19137,7 +19485,7 @@
     {
       "_": "types.LangPackString",
       "key": "SuggestedPosts.GenericRefund",
-      "value": "தகவலை அழித்ததால் உடுக்கள் திருப்பி அனுப்பப்பட்டது"
+      "value": "தகவலை அழித்ததால் உடுக்கள் திருப்பி அனுப்பப்பட்டன"
     },
     {
       "_": "types.LangPackString",
@@ -19187,7 +19535,7 @@
     {
       "_": "types.LangPackString",
       "key": "SuggestedPosts.Refund",
-      "value": "தகவலை அழித்ததால் %s-க்கு உடுக்கள் திருப்பி அனுப்பப்பட்டது"
+      "value": "தகவலை அழித்ததால் %s-க்கு உடுக்கள் திருப்பி அனுப்பப்பட்டன"
     },
     {
       "_": "types.LangPackString",
@@ -19472,6 +19820,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Text.CopyLabel_About",
+      "value": "இதைப்பற்றியதை நகலெடு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Text.CopyLabel_Id",
       "value": "அடையாளம் நகலெடு"
     },
@@ -19479,6 +19832,11 @@
       "_": "types.LangPackString",
       "key": "Text.CopyLabel_Note",
       "value": "குறிப்புரை நகலெடு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Text.CopyLabel_ShareLink",
+      "value": "தொடுப்பை நகலெடு"
     },
     {
       "_": "types.LangPackString",
@@ -20178,6 +20536,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Verified.Channel",
+      "value": "இப்பதிதடம் இச்செயலியால் சரிபார்க்கப்பட்டது."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Verified.User",
       "value": "இப்பயனர் கிமியத்தால் சரிபார்க்கப்பட்டவர்."
     },
@@ -20382,6 +20745,11 @@
       "_": "types.LangPackString",
       "key": "VoiceChat.JoinConfirm.Channel",
       "value": "நேரலைப் பாய்வு **%@**-இல் சேரவா?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Leave",
+      "value": "விலகு"
     },
     {
       "_": "types.LangPackString",
@@ -22538,7 +22906,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletTonConnectRequestAppPending",
-      "value": "%s பரிமாற்றக் கோரினார். மதிப்பாய்விடத் தட்டுக."
+      "value": "%s பரிமாற்றக் கோரியது. மதிப்பாய்விடத் தட்டுக."
     },
     {
       "_": "types.LangPackString",
@@ -22824,6 +23192,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Yesterday",
+      "value": "நேற்று"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "YouBlockedUser",
       "value": "பொறுத்தருள்க, உங்களால் இந்நபரை அல்லது கூளியைக் குழுவில் சேர்க்க முடியாது, ஏனெனில் நீங்கள் அவரை ஏற்கனவே தடுத்துள்ளீர்கள். தொடர வேண்டுமெனில் அவரைத் தடுத்ததிலிருந்து விடுவிக்க வேண்டும்."
     },
@@ -22864,5 +23237,5 @@
       "other_value": "%1$d தகவல்கள்"
     }
   ],
-  "version": 699641
+  "version": 699856
 }

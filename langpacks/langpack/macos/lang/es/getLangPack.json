@@ -523,6 +523,16 @@
       "value": "el asistente está compactando…"
     },
     {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AttachmentClosed",
+      "value": "%1$@ está cerrado, así que ya no estoy vinculado a él."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AttachmentLimit",
+      "value": "Los adjuntos pueden ocupar como máximo 40 MB por mensaje."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "AIAssistant.ChatContents.AuthorsThinking",
       "one_value": "%1$@ está pensando",
@@ -565,6 +575,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CouldNotLoadAttachment",
+      "value": "No se pudo cargar %1$@, así que el asistente no lo recibió. Intenta adjuntarlo de nuevo."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.CouldNotPackFolder",
+      "value": "No se pudo empaquetar la carpeta %1$@."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.CouldNotReadFile",
       "value": "No se pudo leer %1$@, por lo que no fue enviado."
     },
@@ -582,6 +602,11 @@
       "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.CouldNotSendWithError",
       "value": "No se pudo enviar a %1$@: %2$@"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.DailyLimit",
+      "value": "Dictator ha agotado su límite diario de solicitudes de IA. Auméntalo en Dictator → Modelo, o espera a que se restablezca a medianoche."
     },
     {
       "_": "types.LangPackString",
@@ -733,6 +758,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RecoverRequestInfo",
+      "value": "Esta solicitud la guardó una versión anterior sin información de la cuenta. ¿Quieres recuperarla en la cuenta de Telegram “%1$@” para revisarla antes de enviarla?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.RecoverRequestTitle",
       "value": "Recuperar solicitud guardada"
     },
@@ -743,8 +773,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RemoveAgentInfo",
+      "value": "%1$@ dejará de vigilar %2$@ y no responderá aquí. Sus otros chats seguirán igual."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.RemoveAgentTitle",
       "value": "¿Quitar %1$@?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.RequestKept",
+      "value": "Guardé esta solicitud. Envía “retry” cuando el agente pueda responder de nuevo y la ejecutaré."
     },
     {
       "_": "types.LangPackString",
@@ -65684,5 +65724,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3060504
+  "version": 3060506
 }

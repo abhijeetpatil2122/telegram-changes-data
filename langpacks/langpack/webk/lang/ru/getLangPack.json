@@ -855,6 +855,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AddMembersError.MutualContactsOnly",
+      "value": "Сейчас в группы можно добавлять только взаимные контакты."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AddMembersForwardMessages",
       "value": "Показать новым участникам последние 100 сообщений"
     },
@@ -887,6 +892,16 @@
       "_": "types.LangPackString",
       "key": "AddToFolder",
       "value": "Добавить в папку"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AddToFolder.Added",
+      "value": "**%1$s** теперь в папке **%2$s**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AddToFolder.Removed",
+      "value": "**%1$s** больше не в папке **%2$s**"
     },
     {
       "_": "types.LangPackString",
@@ -1652,6 +1667,11 @@
       "_": "types.LangPackString",
       "key": "AdminRecentActions.Disabled",
       "value": "откл."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActions.EmptyText",
+      "value": "Пусто"
     },
     {
       "_": "types.LangPackString",
@@ -2959,6 +2979,11 @@
       "_": "types.LangPackString",
       "key": "AttachAudio",
       "value": "Голосовое сообщение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AttachAudioFile",
+      "value": "Аудиофайл"
     },
     {
       "_": "types.LangPackString",
@@ -4508,8 +4533,108 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotAuthAccount",
+      "value": "Аккаунт"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthAllowMessages",
+      "value": "Разрешить писать Вам"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthAllowMessagesInfo",
+      "value": "Вы можете разрешить %s отправлять Вам сообщения."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthAppSubtitle",
+      "value": "Приложение получит доступ к Вашему **имени**, **имени пользователя** и **фото профиля**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthIPAddress",
+      "value": "IP-адрес"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthInfo",
+      "value": "Вход запрошен с устройства, указанного выше."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthLoggedInFailNoDomain",
+      "value": "Срок действия ссылки истёк."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotAuthLoggedInSuccess",
       "value": "Вы авторизовались на %1$s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthLoggedInSuccessWithoutPhoneNumber",
+      "value": "Выполнен вход в %1$s, но Вы не предоставили доступ к своему номеру телефона."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthLogin",
+      "value": "Войти"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthLoginRequestFrom",
+      "value": "Запрос на авторизацию: %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthNotificationTitle",
+      "value": "Запрос на авторизацию"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthPhoneNumberDeny",
+      "value": "Запретить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthPhoneNumberText",
+      "value": "%1$s запрашивает доступ к Вашему номеру телефона **%2$s**.\n\nРазрешить доступ?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthSelectCode",
+      "value": "Нажмите на код, который видите на экране входа"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthSelectEmoji",
+      "value": "Нажмите на эмодзи, который видите на экране входа"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthSiteSubtitle",
+      "value": "Сайт получит доступ к Вашему **имени**, **имени пользователя** и **фото профиля**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthTitle",
+      "value": "Авторизация: %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthUnverifiedApp",
+      "value": "Неподтверждённое приложение"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotButtonPassword.Check",
+      "value": "Вы сможете завершить это действие, если:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotButtonPassword.Text",
+      "value": "Пожалуйста, введите облачный пароль, чтобы подтвердить это действие."
     },
     {
       "_": "types.LangPackString",
@@ -4623,6 +4748,11 @@
       "_": "types.LangPackString",
       "key": "BotMediaAccess.CameraRevoked",
       "value": "Доступ к камере отключён, приложение перезапущено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.LocationRevoked",
+      "value": "Доступ к геопозиции отключён, приложение перезапущено."
     },
     {
       "_": "types.LangPackString",
@@ -5247,6 +5377,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BusinessLinkDiscardChangesMessage",
+      "value": "В тексте сообщения есть несохранённые изменения. Сбросить их?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BusinessLinkDiscardChangesTitle",
+      "value": "Сбросить изменения"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BusinessLinkEditTitle",
       "value": "Изменение ссылки"
     },
@@ -5783,6 +5923,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CallSettings.EnableMessages",
+      "value": "Отправка сообщений"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CallSettings.EndCall",
       "value": "Завершить"
     },
@@ -5913,6 +6058,16 @@
       "_": "types.LangPackString",
       "key": "CancelPollConfirm.Title",
       "value": "Отмена отправки"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CancelTodoAlertText",
+      "value": "Вы точно хотите сбросить несохранённые изменения в списке задач?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CancelTodoAlertTitle",
+      "value": "Сбросить список задач?"
     },
     {
       "_": "types.LangPackString",
@@ -6292,6 +6447,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelNotifyMembersInfoOff",
+      "value": "Подписчики получат уведомление без звука."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelNotifyMembersInfoOn",
+      "value": "Подписчики получат уведомление о публикации."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelPermissions",
       "value": "Разрешения"
     },
@@ -6392,8 +6557,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelUserAddLimit",
+      "value": "В канал можно добавить только первых 200 подписчиков. А вот по ссылке на канал может подписаться неограниченное количество человек."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelUserCantBot",
       "value": "В канале максимальное число ботов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelUserLeftError",
+      "value": "Чтобы вернуть в канал бывшего подписчика, нужно быть у него в контактах Telegram.\n\nЕсли пользователя нет в чёрном списке канала, он по-прежнему может подписаться по пригласительной ссылке."
     },
     {
       "_": "types.LangPackString",
@@ -7536,6 +7711,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Poll.OptionClosed",
+      "value": "Опрос завершён."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Poll.OptionDeleted",
       "value": "%s удалил(а) из опроса **%s**"
     },
@@ -7543,6 +7723,11 @@
       "_": "types.LangPackString",
       "key": "Chat.Poll.OptionDeletedMe",
       "value": "Вы удалили из опроса **%s**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Poll.OptionDuplicate",
+      "value": "Такой вариант ответа уже есть."
     },
     {
       "_": "types.LangPackString",
@@ -8194,6 +8379,11 @@
       "_": "types.LangPackString",
       "key": "ChatApplyTheme",
       "value": "Применить тему"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatArchived",
+      "value": "Чат перенесён в архив."
     },
     {
       "_": "types.LangPackString",
@@ -9177,6 +9367,11 @@
       "many_value": "%1$d чатов",
       "one_value": "%1$d чат",
       "other_value": "%1$d чатов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatsArchived",
+      "value": "Чаты перенесены в архив."
     },
     {
       "_": "types.LangPackString",
@@ -10330,6 +10525,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ConferenceCall.End.Text",
+      "value": "Вы точно хотите выйти из этого группового звонка?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.End.Third",
+      "value": "Завершить групповой звонок"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.End.Title",
+      "value": "Выход из группового звонка"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ConferenceCall.Fingerprint.Pending",
       "value": "Проверка шифрования…"
     },
@@ -10337,6 +10547,21 @@
       "_": "types.LangPackString",
       "key": "ConferenceCall.Fingerprint.Verified",
       "value": "Эти эмодзи должны отображаться у всех участников"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Full",
+      "value": "В звонке участвует максимальное количество человек."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Inactive.Text",
+      "value": "Звонок завершён. Вы можете начать новый."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Inactive.Title",
+      "value": "Начать групповой звонок"
     },
     {
       "_": "types.LangPackString",
@@ -10547,6 +10772,26 @@
       "_": "types.LangPackString",
       "key": "ConfirmPayment",
       "value": "Подтверждение оплаты"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConfirmPhone.LinkInvalid",
+      "value": "Ссылка недействительна или устарела."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConfirmPhone.Success",
+      "value": "Удаление аккаунта **%s** отменено."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConfirmPhone.Text",
+      "value": "Кто-то, у кого есть доступ к Вашему номеру телефона **%s**, запросил удаление Вашего аккаунта Telegram и сброс облачного пароля.\n\nЕсли это были не Вы, пожалуйста, введите код из SMS, только что отправленного на Ваш номер. Чтобы отменить удаление, можно также сменить номер телефона на тот, к которому у Вас есть доступ."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConfirmPhone.Title",
+      "value": "Отмена сброса аккаунта"
     },
     {
       "_": "types.LangPackString",
@@ -11364,6 +11609,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Dice.Stake",
+      "value": "Ставка: %s ([изменить]()) [Отправить]()"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Dice.Tooltip",
       "value": "Отправьте эмодзи %s, чтобы испытать удачу. [Отправить]()"
     },
@@ -11566,6 +11816,16 @@
       "_": "types.LangPackString",
       "key": "Discard",
       "value": "Сбросить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DiscardVideoMessageDescription",
+      "value": "Вы точно хотите прекратить запись и сбросить видеосообщение?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DiscardVideoMessageTitle",
+      "value": "Отмена видеосообщения"
     },
     {
       "_": "types.LangPackString",
@@ -12017,6 +12277,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EditMedia.NotForAlbum",
+      "value": "Файл нельзя сохранить в составе альбома."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EditProfile.AddBirthdayRow",
       "value": "Добавить день рождения"
     },
@@ -12258,6 +12523,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EmojiStake.About",
+      "value": "Ограниченное тестирование будущей платформы мини-игр с эмодзи для небольшой группы пользователей."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.Beta",
+      "value": "Бета"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.Resets",
+      "value": "Серия обнуляется после 3 %s или изменения ставки."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.Results",
+      "value": "Результаты и выигрыши"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.SaveAndRoll",
+      "value": "Сохранить и бросить"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.Title",
+      "value": "Ставки на эмодзи"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.YourStake",
+      "value": "Ваша ставка"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EmptyPeer.Description",
       "value": "Выберите, кому хотели бы написать"
     },
@@ -12478,6 +12778,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EventLogInfoDetail",
+      "value": "Это список всех служебных действий, совершённых участниками и администраторами группы за последние 48 часов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EventLogInfoDetailChannel",
+      "value": "Это список всех служебных действий, совершённых администраторами канала за последние 48 часов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EventLogInfoTitle",
+      "value": "Что такое «Недавние действия»?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EventLogRankAdd",
       "value": "%1$s добавил(а) для %2$s тег «%3$s»"
     },
@@ -12533,8 +12848,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.A11y.SearchKeywords",
+      "value": "специальные возможности, доступность, экранный диктор, программа чтения с экрана, навигация с клавиатуры, клавиатура, фокус, accessibility, a11y, screen reader, nvda, jaws, voiceover, talkback"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.A11y.Subtitle",
       "value": "Навигация с клавиатуры, индикаторы фокуса и поддержка экранных дикторов"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.A11y.TurnOn",
+      "value": "Включить поддержку клавиатуры и экранных дикторов"
     },
     {
       "_": "types.LangPackString",
@@ -14440,8 +14765,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GroupUserAddLimit",
+      "value": "Увы, в группе максимальное число участников."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GroupUserCantBot",
       "value": "В группе максимальное число ботов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GroupUserLeftError",
+      "value": "Чтобы вернуть в группу бывшего участника, нужно быть у него в контактах Telegram.\n\nЕсли пользователя нет в чёрном списке группы, он по-прежнему может вступить по пригласительной ссылке."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -14758,6 +15093,16 @@
       "value": "Активность"
     },
     {
+      "_": "types.LangPackString",
+      "key": "InvalidFirstName",
+      "value": "Недопустимое имя"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InvalidLastName",
+      "value": "Некорректная фамилия"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "few_value": "%1$d приглашения",
       "key": "Invitations",
@@ -14779,6 +15124,16 @@
       "_": "types.LangPackString",
       "key": "InviteLink.AdminApproval.Disabled",
       "value": "Одобрение заявок администраторами недоступно для ссылок с включённой ежемесячной платой."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLink.AdminApproval.PublicChannel",
+      "value": "Опция недоступна, поскольку публичная ссылка позволяет любому пользователю подписаться на канал."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLink.AdminApproval.PublicGroup",
+      "value": "Опция недоступна, поскольку публичная ссылка позволяет любому пользователю вступить в группу и отправлять сообщения."
     },
     {
       "_": "types.LangPackString",
@@ -14918,6 +15273,27 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "few_value": "**%d пользователей** можно пригласить только по ссылке, однако у Вас недостаточно прав, чтобы отправлять ссылки на эту группу.",
+      "key": "InviteViaLink.CantShare",
+      "many_value": "**%d пользователей** можно пригласить только по ссылке, однако у Вас недостаточно прав, чтобы отправлять ссылки на эту группу.",
+      "one_value": "Можно пригласить только по ссылке: **%2$s**. Однако у Вас недостаточно прав, чтобы отправлять ссылки на эту группу.",
+      "other_value": "**%d пользователя** можно пригласить только по ссылке, однако у Вас недостаточно прав, чтобы отправлять ссылки на эту группу."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteViaLink.CantShare.Title",
+      "value": "Вы не можете создать ссылку"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "**%d пользователей** можно пригласить только по ссылке, однако администратор канала запретил Вам отправлять пригласительные ссылки.",
+      "key": "InviteViaLink.CantShareChannel",
+      "many_value": "**%d пользователей** можно пригласить только по ссылке, однако администратор канала запретил Вам отправлять пригласительные ссылки.",
+      "one_value": "Можно пригласить только по ссылке: **%2$s**. Однако администратор канала запретил Вам отправлять пригласительные ссылки.",
+      "other_value": "**%d пользователя** можно пригласить только по ссылке, однако администратор канала запретил Вам отправлять пригласительные ссылки."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "few_value": "Ссылка отправлена **%d пользователю**",
       "key": "InviteViaLink.LinkShared",
       "many_value": "Ссылка отправлена **%d пользователям**",
@@ -14994,6 +15370,48 @@
       "_": "types.LangPackString",
       "key": "JoinCall",
       "value": "ПОДКЛЮЧИТЬСЯ"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Хотите также отключить **заявки на вступление** для **%d действующих пригласительных ссылок** на этот канал?",
+      "key": "JoinRequest.ApplyToInvites.DisableChannel",
+      "many_value": "Хотите также отключить **заявки на вступление** для **%d действующих пригласительных ссылок** на этот канал?",
+      "one_value": "Хотите также отключить **заявки на вступление** для **%d действующей пригласительной ссылки** на этот канал?",
+      "other_value": "Хотите также отключить **заявки на вступление** для **%d действующих пригласительных ссылок** на этот канал?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Хотите также отключить **заявки на вступление** для **%d действующих пригласительных ссылок** на эту группу?",
+      "key": "JoinRequest.ApplyToInvites.DisableGroup",
+      "many_value": "Хотите также отключить **заявки на вступление** для **%d действующих пригласительных ссылок** на эту группу?",
+      "one_value": "Хотите также отключить **заявки на вступление** для **%d действующей пригласительной ссылки** на эту группу?",
+      "other_value": "Хотите также отключить **заявки на вступление** для **%d действующих пригласительных ссылок** на эту группу?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Хотите также включить **заявки на вступление** для **%d действующих пригласительных ссылок** на этот канал?",
+      "key": "JoinRequest.ApplyToInvites.EnableChannel",
+      "many_value": "Хотите также включить **заявки на вступление** для **%d действующих пригласительных ссылок** на этот канал?",
+      "one_value": "Хотите также включить **заявки на вступление** для **%d действующей пригласительной ссылки** на этот канал?",
+      "other_value": "Хотите также включить **заявки на вступление** для **%d действующих пригласительных ссылок** на этот канал?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Хотите также включить **заявки на вступление** для **%d действующих пригласительных ссылок** на эту группу?",
+      "key": "JoinRequest.ApplyToInvites.EnableGroup",
+      "many_value": "Хотите также включить **заявки на вступление** для **%d действующих пригласительных ссылок** на эту группу?",
+      "one_value": "Хотите также включить **заявки на вступление** для **%d действующей пригласительной ссылки** на эту группу?",
+      "other_value": "Хотите также включить **заявки на вступление** для **%d действующих пригласительных ссылок** на эту группу?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "JoinRequest.ApplyToInvites.Skip",
+      "value": "Не применять"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "JoinRequest.ApplyToInvites.Title",
+      "value": "Применить к действующим ссылкам"
     },
     {
       "_": "types.LangPackString",
@@ -15916,6 +16334,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LeaveAsOwner.Appoint",
+      "value": "Сменить владельца"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LeaveAsOwner.AppointAndLeaveChannel",
+      "value": "Назначить и покинуть канал"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LeaveAsOwner.AppointAndLeaveGroup",
+      "value": "Назначить и выйти из группы"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LeaveAsOwner.AppointTitle",
+      "value": "Выбор нового владельца"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LeaveAsOwner.Text",
+      "value": "Если Вы выйдете, **%1$s** станет новым владельцем **%2$s** через **1 неделю**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LeaveAsOwner.TextNow",
+      "value": "Если Вы выйдете, **%1$s** сразу станет новым владельцем **%2$s**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LeaveChannel",
       "value": "Покинуть канал"
     },
@@ -16024,6 +16472,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LimitReachedFileSize",
+      "value": "Невозможно отправить документ, так как его размер превышает **%1$s**. Лимит можно удвоить до **%2$s** на документ, оформив подписку **Telegram Premium**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedFileSizeLocked",
+      "value": "Невозможно отправить документ, так как размер файла превышает **%1$s**. Telegram работает над тем, чтобы в будущем лимит можно было увеличить."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedFileSizePremium",
+      "value": "Документ не может быть отправлен, так как его размер превышает **%1$s**."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LimitReachedFolders",
       "value": "У Вас уже есть **%1$d** папок, это максимальное количество. Его можно увеличить до **%2$d**, оформив подписку **Telegram Premium**."
     },
@@ -16059,6 +16522,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LimitReachedPublicLinks",
+      "value": "Вы используете слишком много публичных ссылок. Сбросьте ссылку на старую группу или канал либо оформите **Telegram Premium**, чтобы удвоить лимит публичных ссылок до **%2$d**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedPublicLinksLocked",
+      "value": "Вы используете слишком много публичных ссылок. Сбросьте ссылку на старую группу или канал. Telegram работает над тем, чтобы в будущем лимит можно было увеличить."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedPublicLinksPremium",
+      "value": "Вы используете слишком много публичных ссылок. Сперва сбросьте одну из уже занятых ссылок на свои группы или каналы."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LimitReachedSharedFolderInvites",
       "value": "Вы можете создать не более **%1$d** ссылок. Лимит можно увеличить до **%2$d**, оформив подписку **Telegram Premium**."
     },
@@ -16071,6 +16549,21 @@
       "_": "types.LangPackString",
       "key": "LimitReachedSharedFolderInvitesPremium",
       "value": "Вы можете создать не более **%1$d** ссылок."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedSharedFolders",
+      "value": "У Вас может быть не более %1$d общих папок.\nС подпиской **Telegram Premium** лимит увеличится до **%2$d**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedSharedFoldersLocked",
+      "value": "Максимальное количество общих папок — %1$d. Telegram работает над тем, чтобы в будущем лимит можно было увеличить."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedSharedFoldersPremium",
+      "value": "У Вас может быть не более %1$d общих папок. Попробуйте удалить одну из них."
     },
     {
       "_": "types.LangPackString",
@@ -16335,6 +16828,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Login.App.GooglePlay",
+      "value": "Google Play или [APK](https://telegram.org/android)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Login.App.Install",
+      "value": "Установить"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Login.Code.CallAvailableIn",
       "value": "Вы можете запросить звонок с кодом через %s"
     },
@@ -16497,6 +17000,16 @@
       "_": "types.LangPackString",
       "key": "Login.PhoneLabelInvalid",
       "value": "Некорректный номер телефона"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Login.PhoneNumberBanned",
+      "value": "Номер заблокирован в Telegram."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Login.PhoneNumberFlood",
+      "value": "За последнее время Вы слишком часто удаляли и создавали свой аккаунт заново. Пожалуйста, подождите несколько дней перед повторной регистрацией."
     },
     {
       "_": "types.LangPackString",
@@ -16885,6 +17398,11 @@
       "_": "types.LangPackString",
       "key": "MediaEditor.DiscardWarning",
       "value": "Вы точно хотите сбросить изменения?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MediaEditor.EditFailed",
+      "value": "Не удалось обработать видео. Изменения не применены."
     },
     {
       "_": "types.LangPackString",
@@ -17773,6 +18291,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewContact.InviteText",
+      "value": "Привет, я использую Telegram для переписки. Присоединяйся! Скачать его можно здесь: %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewContact.Phone.InContacts",
+      "value": "Номер уже есть у Вас в контактах. [Посмотреть >]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewContact.Phone.NotOnTelegram",
+      "value": "Номер не зарегистрирован в Telegram. [Пригласить >]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewContact.Phone.OnTelegram",
+      "value": "Номер зарегистрирован в Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewFollowersBySourceChartTitle",
       "value": "Источники новых подписчиков"
     },
@@ -17843,6 +18381,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewPoll.CorrectOptionNeeded",
+      "value": "Выберите правильный ответ."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewPoll.CouldNotCreate",
       "value": "Не удалось создать опрос"
     },
@@ -17906,6 +18449,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewPoll.MediaUploading",
+      "value": "Медиафайлы загружаются…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewPoll.MinEndTime",
       "value": "Можно завершить не ранее: %s"
     },
@@ -17926,6 +18474,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewPoll.OptionTextNeeded",
+      "value": "Пожалуйста, введите текст для каждого варианта ответа."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewPoll.OptionsAddOption",
       "value": "Добавить ответ"
     },
@@ -17939,8 +18492,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewPoll.OptionsNeeded",
+      "value": "Пожалуйста, укажите не менее двух вариантов ответа."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewPoll.PollDuration",
       "value": "Срок проведения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewPoll.QuestionNeeded",
+      "value": "Укажите вопрос."
     },
     {
       "_": "types.LangPackString",
@@ -18297,6 +18860,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NoCameraMicrophoneAccess",
+      "value": "Камера или микрофон недоступны. Убедитесь, что доступ к ним разрешён, и попробуйте снова."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NoClicks",
       "value": "0 нажатий"
     },
@@ -18513,6 +19081,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Notifications.Reminder",
+      "value": "Напоминание"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Notifications.Restricted",
       "value": "У Вас ограничены уведомления. Проверьте разрешения в браузере и повторите попытку."
     },
@@ -18623,6 +19196,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NotificationsOffUntil",
+      "value": "Откл. до %1$s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NotificationsOther",
       "value": "Другое"
     },
@@ -18680,6 +19258,11 @@
       "_": "types.LangPackString",
       "key": "NotificationsUnmuted",
       "value": "Уведомления"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NumberNotOnTelegram",
+      "value": "Номер не зарегистрирован в Telegram"
     },
     {
       "_": "types.LangPackString",
@@ -18826,6 +19409,106 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "OwnershipTransfer.ChangeOwner",
+      "value": "Сменить владельца"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Channel",
+      "value": "Передать права на канал"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Channel",
+      "value": "Вы сможете передать права на канал пользователю **%1$s**, если:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Group",
+      "value": "Вы сможете передать права на группу пользователю **%1$s**, если:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Later",
+      "value": "Попробуйте позже."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Password",
+      "value": "Более **7 дней** назад установили **облачный пароль**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Session",
+      "value": "Вошли в аккаунт на этом устройстве более **24 часов** назад."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Title",
+      "value": "Проверка безопасности"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.DoneChannel",
+      "value": "**%1$s** теперь владелец канала."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.DoneGroup",
+      "value": "**%1$s** теперь владелец группы."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.EnterPassword",
+      "value": "Введите пароль, чтобы подтвердить передачу прав."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.AdminsChannel",
+      "value": "В канале максимальное число администраторов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.AdminsGroup",
+      "value": "В группе слишком много администраторов."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.NotMember",
+      "value": "Пользователь больше не состоит в чате. Владельцем может стать только участник."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.NotOwner",
+      "value": "Вы больше не владелец, поэтому не можете передать права."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.UserChats",
+      "value": "У пользователя максимальное число групп и каналов. Пожалуйста, предложите ему сперва покинуть какую-нибудь группу или канал."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.UserLocatedChats",
+      "value": "У пользователя слишком много групп с геопозицией. Попросите его сначала удалить одну из них или передать её другому пользователю."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.UserPublicChats",
+      "value": "У пользователя слишком много публичных групп и каналов. Попросите его сначала сменить тип одной из групп или одного из каналов на частный."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Group",
+      "value": "Передать права на группу"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Text",
+      "value": "**Права владельца** на **%1$s** будут полностью переданы пользователю **%2$s**. Новый владелец сможет лишить Вас любых прав администратора или даже заблокировать."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PASSWORD_HASH_INVALID",
       "value": "Неверный пароль"
     },
@@ -18946,6 +19629,14 @@
       "_": "types.LangPackString",
       "key": "PaidMessages.ChargeForMessagesDescription",
       "value": "Вы сможете брать плату за входящие сообщения от пользователей, которых нет в Вашем списке контактов, и тех, кто пишет Вам первым"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Выбрано **%1$d чата**, в которые можно писать только за звёзды. Хотите заплатить **%2$s** и отправить **%3$s**?",
+      "key": "PaidMessages.ChatsChargeForMessagesWarning",
+      "many_value": "Выбрано **%1$d чатов**, в которые можно писать только за звёзды. Хотите заплатить **%2$s** и отправить **%3$s**?",
+      "one_value": "Выбран **%1$d чат**, в который можно писать только за звёзды. Хотите заплатить **%2$s** и отправить **%3$s**?",
+      "other_value": "Выбрано **%1$d чата**, в которые можно писать только за звёзды. Хотите заплатить **%2$s** и отправить **%3$s**?"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -19090,6 +19781,14 @@
       "_": "types.LangPackString",
       "key": "PaidMessages.UserPaysForMessagesNotice",
       "value": "Каждое сообщение Вам стоит для %s %d."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Выбрано **%1$d пользователя**, которым можно написать только за звёзды. Хотите заплатить **%2$s** и отправить **%3$s**?",
+      "key": "PaidMessages.UsersChargeForMessagesWarning",
+      "many_value": "Выбрано **%1$d пользователей**, которым можно написать только за звёзды. Хотите заплатить **%2$s** и отправить **%3$s**?",
+      "one_value": "Выбран **%1$d пользователь**, которому можно написать только за звёзды. Хотите заплатить **%2$s** и отправить **%3$s**?",
+      "other_value": "Выбрано **%1$d пользователя**, которым можно написать только за звёзды. Хотите заплатить **%2$s** и отправить **%3$s**?"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -19423,6 +20122,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PaymentAlreadyPaid",
+      "value": "Вы уже оплатили этот товар."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentAlreadySubscribed",
+      "value": "Подписка уже оформлена"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PaymentCancelled",
       "value": "Платёж отменён"
     },
@@ -19560,6 +20269,16 @@
       "_": "types.LangPackString",
       "key": "PaymentPrecheckoutFailed",
       "value": "К сожалению, бот отменил платёж."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentPrecheckoutTimeout",
+      "value": "Время ожидания ответа от бота истекло."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentPrecheckoutTimeoutCard",
+      "value": "Время ожидания ответа от бота истекло. С карты не были списаны деньги."
     },
     {
       "_": "types.LangPackString",
@@ -21816,6 +22535,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PublicPollCantForward",
+      "value": "Неанонимные опросы нельзя пересылать в каналы."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PublicShares",
       "value": "Поделились публично"
     },
@@ -22838,6 +23562,34 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RevokeLinkAlert",
+      "value": "Вы точно хотите сбросить ссылку **%1$s**?\n\nГруппа «**%2$s**» станет частной."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RevokeLinkAlertChannel",
+      "value": "Вы точно хотите сбросить ссылку **%1$s**?\n\nКанал «**%2$s**» станет частным."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Сбросить %d ссылки",
+      "key": "RevokeLinks",
+      "many_value": "Сбросить %d ссылок",
+      "one_value": "Сбросить %d ссылку",
+      "other_value": "Сбросить %d ссылки"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RevokeLinksAlert",
+      "value": "Вы точно хотите сбросить эти ссылки?\n\nВсе выбранные чаты станут частными."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RevokeLinksAlertChannel",
+      "value": "Вы точно хотите сбросить эти ссылки?\n\nКаналы станут частными."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RevokedLinks",
       "value": "Неактивные ссылки"
     },
@@ -22970,6 +23722,86 @@
       "_": "types.LangPackString",
       "key": "RichPaste.Premium",
       "value": "%s, чтобы сохранять форматирование при вставке."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.About",
+      "value": "Откройте меню любого короткого голосового сообщения или MP3-файла в чате и выберите «Сохранить звук». Он появится здесь."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Added",
+      "value": "Звук добавлен"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.AudioFile",
+      "value": "Аудиофайл"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Default",
+      "value": "По умолчанию"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Delete",
+      "value": "Удалить звук"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.DeleteText",
+      "value": "Удалить этот звук уведомлений?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.ErrorDuration",
+      "value": "Файл слишком длинный. Максимальная длительность звука уведомлений — %s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.ErrorFormat",
+      "value": "Файл не подходит для звука уведомлений. Пожалуйста, выберите файл MP3."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.ErrorSize",
+      "value": "Файл слишком большой. Максимальный размер звука уведомлений — %s."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.NoSound",
+      "value": "Без звука"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.SaveForNotifications",
+      "value": "Сохранить звук"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.SelectTone",
+      "value": "Выбрать звук"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Subtitle",
+      "value": "Выберите звук"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Tone",
+      "value": "Звук уведомлений"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Tone.SearchKeywords",
+      "value": "звук, рингтон, сигнал, мелодия, звук уведомлений, свой звук, sound, ringtone, tone"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Upload",
+      "value": "Загрузить звук"
     },
     {
       "_": "types.LangPackString",
@@ -23452,6 +24284,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ScheduledVideoProcessing",
+      "value": "Видео будет опубликовано после оптимизации для удобства просмотра."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Search",
       "value": "Поиск"
     },
@@ -23722,6 +24559,21 @@
       "_": "types.LangPackString",
       "key": "SendContactToGroupText",
       "value": "Хотите отправить этот контакт **%1$s**?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SendError.MutualContactsOnly",
+      "value": "Сейчас можно отправлять сообщения только взаимным контактам."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SendError.PublicGroups",
+      "value": "Вам временно запрещено отправлять сообщения в публичные группы."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SendError.ScheduledLimit",
+      "value": "Вы не можете добавить больше 100 отложенных сообщений."
     },
     {
       "_": "types.LangPackString",
@@ -24107,6 +24959,11 @@
       "_": "types.LangPackString",
       "key": "SharedFolder.Link.Join",
       "value": "ПРИСОЕДИНИТЬСЯ К ЧАТАМ"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SharedFolder.Link.OtherAdminLimit",
+      "value": "Одну из групп в этой папке нельзя добавить, так как у одного из администраторов слишком много групп и каналов."
     },
     {
       "_": "types.LangPackString",
@@ -26280,6 +27137,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Stars.Subscription.Terms",
+      "value": "Оформляя подписку, Вы принимаете [условия](https://telegram.org/tos/stars) Telegram."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Stars.Subscription.Title",
       "value": "Месячная подписка"
     },
@@ -26324,6 +27186,14 @@
       "value": "Покупка звёзд"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "few_value": "Ваш баланс пополнен на **%d звезды**.",
+      "key": "Stars.TopUp.Acquired",
+      "many_value": "Ваш баланс пополнен на **%d звёзд**.",
+      "one_value": "Ваш баланс пополнен на **%d звезду**.",
+      "other_value": "Ваш баланс пополнен на **%d звезды**."
+    },
+    {
       "_": "types.LangPackString",
       "key": "Stars.TopUp.Enough",
       "value": "Сейчас у Вас достаточно звёзд. [Всё равно купить]()"
@@ -26332,6 +27202,26 @@
       "_": "types.LangPackString",
       "key": "Stars.TopUp.Label_default",
       "value": "Звёзды Telegram нужны для оплаты \nконтента и услуг в мини-приложениях."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Stars.TopUp.Label_media",
+      "value": "Купите звёзды, чтобы раскрывать платные медиа и расплачиваться в мини-приложениях."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Stars.TopUp.Label_paid_message",
+      "value": "Купите **звёзды**, чтобы писать **%s**."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Stars.TopUp.Label_paid_messages",
+      "value": "Купите **звёзды**, чтобы отправлять сообщения."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Stars.TopUp.Label_search",
+      "value": "Купите **звёзды**, чтобы искать публичные посты."
     },
     {
       "_": "types.LangPackString",
@@ -26999,6 +27889,11 @@
       "_": "types.LangPackString",
       "key": "StatisticOverview",
       "value": "Общая"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StatisticSearchUserHistory",
+      "value": "Просмотреть сообщения"
     },
     {
       "_": "types.LangPackString",
@@ -28774,6 +29669,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "TodoCantForward",
+      "value": "Списки задач нельзя пересылать в каналы."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "TonGiftSubtitle",
       "value": "GRAM можно тратить на подарки и предложенные посты в каналах."
     },
@@ -28982,6 +29882,11 @@
       "_": "types.LangPackString",
       "key": "TwoStepAuth.ChangePassword",
       "value": "Изменить пароль"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TwoStepAuth.CodeResent",
+      "value": "Код отправлен повторно."
     },
     {
       "_": "types.LangPackString",
@@ -29487,8 +30392,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "UserRestricted",
+      "value": "Вам запрещено это действие."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "UserRestrictions",
       "value": "Разрешения"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UserRestrictions.RestrictAdminConfirm",
+      "value": "Пользователь — администратор. Вы точно хотите ограничить его права?"
     },
     {
       "_": "types.LangPackString",
@@ -29873,6 +30788,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Video.NetworkError",
+      "value": "Не удалось загрузить видео. Проверьте соединение с интернетом и попробуйте ещё раз."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Video.Subtitles",
       "value": "Автоматические субтитры"
     },
@@ -30178,6 +31098,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.Message.Error",
+      "value": "Не удалось отправить сообщение. Попробуйте ещё раз."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Message.NotSent",
+      "value": "Не отправлено"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Message.Placeholder",
+      "value": "Написать сообщение…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Messages",
+      "value": "Сообщения во время звонка"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.MuteForMe",
       "value": "Выключить звук для меня"
     },
@@ -30215,6 +31155,31 @@
       "_": "types.LangPackString",
       "key": "VoiceChat.RaiseHand",
       "value": "Поднять руку"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Recording.Active",
+      "value": "Звук записывается."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Recording.ActiveVideo",
+      "value": "Видеопоток записывается."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Recording.Started",
+      "value": "Включена запись звука."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Recording.StartedVideo",
+      "value": "Началась запись видео."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Recording.Stopped",
+      "value": "Запись остановлена."
     },
     {
       "_": "types.LangPackString",
@@ -32866,6 +33831,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "YourPublicCommunities",
+      "value": "Ваши публичные сообщества"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "YourStory",
       "value": "Ваша история"
     },
@@ -32888,5 +33858,5 @@
       "other_value": "%1$d сообщений"
     }
   ],
-  "version": 696043
+  "version": 702330
 }

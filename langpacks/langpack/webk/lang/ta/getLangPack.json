@@ -345,6 +345,12 @@
       "value": "ஒலிவாங்கி, படக்கருவி, ஒலிப்பெருக்கி, ஒலி, காணொளி, சாதனங்கள்"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "Action.StarGiveawayPrize",
+      "one_value": "**%s** ஏற்பாடு செய்த கொடுப்பளிப்பில் பரிசை வென்றுள்ளீர்.\n\nஉமது பரிசு **%1$d உடு**.",
+      "other_value": "**%s** ஏற்பாடு செய்த கொடுப்பளிப்பில் பரிசை வென்றுள்ளீர்.\n\nஉமது பரிசு **%1$d உடுக்கள்**."
+    },
+    {
       "_": "types.LangPackString",
       "key": "Action.SuggestedProfilePhoto",
       "value": "உமது கிராமியச் சுயவிவரத்திற்கு இப்படத்தை un1 பரிந்துரைக்கிறார்"
@@ -406,8 +412,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionGiftInbound",
+      "value": "un1 உமக்கு **un2** பரிசளித்தார்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGiftOutbound",
+      "value": "**un2**-க்கு ஒரு பரிசளித்தீர்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionGiftPremiumSubtitle2",
       "value": "இச்செயலியின் தனித்துவக் கூறுகளுக்கான சந்தா."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGiftPremiumUnpack",
+      "value": "அவிழ்"
     },
     {
       "_": "types.LangPackString",
@@ -438,6 +459,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionGiftSold",
+      "value": "%s-க்குப் பரிசை விற்றீர்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionGiftStarsSubtitle",
       "value": "உடுக்கள் மூலம், இச்செயலியின் உள்ளடக்கத்தையும் பணியங்களையும் **%s** ஆல் திறக்க முடியும்."
     },
@@ -447,14 +473,30 @@
       "value": "இச்செயலியின் உள்ளடக்கத்தையும் பணியங்களையும் திறக்க உடுக்களைப் பயன்படுத்துக."
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "ActionGiftStarsTitle",
+      "one_value": "%d உடு",
+      "other_value": "%d உடுக்கள்"
+    },
+    {
       "_": "types.LangPackString",
       "key": "ActionGiftTransferredChannel",
       "value": "பரிசை %2$s-க்கு %1$s பரிமாற்றினார்"
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionGiftTransferredInbound",
+      "value": "உமக்கு ஒரு பரிசை %s மாற்றினார்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionGiftTransferredOutbound",
       "value": "பரிசை %s-க்கு மாற்றினீர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGiftTransferredSelf",
+      "value": "சேகரிக்கக்கூடிய தனித்துவத்தைப் பரிமாற்றினீர்"
     },
     {
       "_": "types.LangPackString",
@@ -464,22 +506,37 @@
     {
       "_": "types.LangPackString",
       "key": "ActionGiftUpgradedChannel",
-      "value": "%2$s-இல் சேகரிக்கக்கூடிய தனித்துவமான இப்பரிசை %1$s மாற்றினார்"
+      "value": "%2$s-க்கான இப்பரிசைச் சேகரிக்கக்கூடிய தனித்துவமாய் %1$s மாற்றினார்"
     },
     {
       "_": "types.LangPackString",
       "key": "ActionGiftUpgradedHelped",
-      "value": "நீங்கள் மேம்படுத்த உதவியதால் %s பரிசை அவிழ்த்தார்."
+      "value": "நீங்கள் மேம்படுத்த உதவிய பரிசை %s அவிழ்த்தார்."
     },
     {
       "_": "types.LangPackString",
       "key": "ActionGiftUpgradedHelpedSelf",
-      "value": "நீங்கள் திறந்து வைத்தது %s பரிசை மேம்படுத்த உதவியது."
+      "value": "%s மேம்படுத்த உதவிய பரிசை அவிழ்த்தீர்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGiftUpgradedInbound",
+      "value": "சேகரிக்கக்கூடிய தனித்துவமாய் உமது பரிசை %s மாற்றினார்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGiftUpgradedOutbound",
+      "value": "%s-இன் பரிசைச் சேகரிக்கக்கூடிய தனித்துவமாய் மாற்றினீர்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionGiftUpgradedSelf",
+      "value": "சேகரிக்கக்கூடிய தனித்துவமாய் இப்பரிசை மாற்றினீர்"
     },
     {
       "_": "types.LangPackString",
       "key": "ActionGiftUpgradedSelfChannel",
-      "value": "%s-இன் இப்பரிசைச் சேகரிக்கக்கூடிய தனித்துவமாய் மாற்றினீர்"
+      "value": "%s-க்கான இப்பரிசைச் சேகரிக்கக்கூடிய தனித்துவமாய் மாற்றினீர்"
     },
     {
       "_": "types.LangPackString",
@@ -2847,6 +2904,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AuthorHidden",
+      "value": "எழுதியவர் மறைப்பு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AuthorHiddenShort",
       "value": "அநாமதேயம்"
     },
@@ -3234,6 +3296,12 @@
       "other_value": "**%1$d** மாதங்கள்"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoldYears",
+      "one_value": "**%1$d** வருடம்",
+      "other_value": "**%1$d** வருடங்கள்"
+    },
+    {
       "_": "types.LangPackString",
       "key": "Boost.DescriptionJustReachedLevel.Group",
       "value": "இக்குழு **%1$d ஆம் நிலையை** அடைந்தது, இப்போது ஒரு நாளைக்கு %2$s பதிவிடலாம்."
@@ -3279,6 +3347,11 @@
       "_": "types.LangPackString",
       "key": "BoostLinkButton",
       "value": "ஊட்டமளி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BoostingCongratulations",
+      "value": "வாழ்த்துகள்!"
     },
     {
       "_": "types.LangPackString",
@@ -3419,8 +3492,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BoostingReceivedGiftDuration",
+      "value": "உமது பரிசு %s\n**கிராமியம் மிகைப்புச்** சந்தா."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BoostingReceivedGiftFrom",
+      "value": "**%s** இடமிருந்து\nநீங்கள் பரிசு பெற்றுள்ளீர்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BoostingReceivedGiftNoName",
+      "value": "நீங்கள் பரிசு பெற்றீர்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BoostingReceivedGiftOpenBtn",
+      "value": "பரிசுத்தொடுப்பைத் திற"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BoostingReceivedPrizeDuration",
-      "value": "உமது பரிசு %s மாதக் **கிராமியம் மிகைப்புச்** சந்தா ஆகும்."
+      "value": "உமது பரிசு %s-க்கான **கிராமியம் மிகைப்புச்** சந்தா ஆகும்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BoostingReceivedPrizeFrom",
+      "value": "**%s** ஏற்பாட்டில் கொடுப்பளிப்புப் பரிசை வென்றீர்."
     },
     {
       "_": "types.LangPackString",
@@ -3484,6 +3582,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BoostingUnclaimedPrize",
+      "value": "கோரப்படாத பரிசு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BoostingUnclaimedPrizeDuration",
       "value": "இப்பரிசு %s மாதக் **கிராமியம் மிகைப்புச்** சந்தா ஆகும்."
     },
@@ -3491,6 +3594,11 @@
       "_": "types.LangPackString",
       "key": "BoostingWinnersDate",
       "value": "**வெற்றியாளர் தேர்வுத் தேதி**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BoostingYouHaveUnclaimedPrize",
+      "value": "**%s** ஏற்பாட்டின் கோரப்படாத கொடுப்பளிப்புப் பரிசைப் பெற்றுள்ளீர்."
     },
     {
       "_": "types.LangPackString",
@@ -7914,6 +8022,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Close",
+      "value": "மூடுக"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CloseFriendsTooltip",
       "value": "%s உங்களை அவர்களின் சுற்றத்தின் பட்டியலில் சேர்த்ததால் இக்கதையைக் காண்கிறீர்கள்."
     },
@@ -8963,6 +9076,11 @@
       "_": "types.LangPackString",
       "key": "Confirm",
       "value": "உறுதிப்படுத்து"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConfirmPayment",
+      "value": "செலுத்த உறுதிப்படுத்து"
     },
     {
       "_": "types.LangPackString",
@@ -11672,6 +11790,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ForwardedFromAuthor",
+      "value": "%s (%s)-இன் பரிந்தனுப்பப்பட்டது"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ForwardedStoryFrom1",
       "value": "%s-இன் கதை"
     },
@@ -11718,7 +11841,7 @@
     {
       "_": "types.LangPackString",
       "key": "FragmentPhoneTitle",
-      "value": "**%s** என்பது இவரது சேகரிக்கக்கூடிய தொலைப்பேசி எண்"
+      "value": "**%s** என்பது இவரது சேகரிக்கக்கூடிய கைப்பேசி எண்"
     },
     {
       "_": "types.LangPackString",
@@ -14436,7 +14559,7 @@
     {
       "_": "types.LangPackString",
       "key": "MaximumReactionsInfo",
-      "value": "ஏற்கனவே அனுப்பப்பட்டவை உட்பட ஒரு பதிவுக்கான பதிலடிகளின் எண்ணிக்கையை வரம்பிடவும்."
+      "value": "ஏற்கனவே வெளியிடப்பட்டவை உட்பட ஒரு பதிவுக்கான வெவ்வேறு பதிலடிகளின் எண்ணிக்கையை வரம்பிடவும்."
     },
     {
       "_": "types.LangPackString",
@@ -15023,7 +15146,7 @@
     {
       "_": "types.LangPackString",
       "key": "MobileHiddenExceptionInfo",
-      "value": "ஒரு தொடர்பாக உங்களை %1$s சேர்த்தவுடன் அவரின் தொலைப்பேசி எண் உங்களுக்குத் தெரியும்."
+      "value": "ஒரு தொடர்பாக உங்களை %1$s சேர்த்தவுடன் அவரின் கைப்பேசி எண் உங்களுக்குத் தெரியும்."
     },
     {
       "_": "types.LangPackString",
@@ -16179,9 +16302,20 @@
       "value": "%d-இல் தகவலிடு"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "PaidMessages.MessagesSent",
+      "one_value": "தகவல் அனுப்பப்பட்டது!",
+      "other_value": "%d தகவல் அனுப்பப்பட்டன!"
+    },
+    {
       "_": "types.LangPackString",
       "key": "PaidMessages.NewChatDescription",
       "value": "%s ஒவ்வொரு தகவலுக்கும் %d வசூலிக்கிறார்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaidMessages.PriceChanged",
+      "value": "%s என விலை மாற்றிற்று"
     },
     {
       "_": "types.LangPackString",
@@ -16192,6 +16326,11 @@
       "_": "types.LangPackString",
       "key": "PaidMessages.RemoveFeeDescription",
       "value": "உமக்குத் தகவல் அனுப்பக் கட்டணம் செலுத்த வேண்டாப் பயனர்கள் அல்லது முழுக் குழுக்களைச் சேர்க்கவும்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaidMessages.RemoveFeeRefund",
+      "value": "முன்பெற்ற %d உடுக்களைத் திருப்பியளி"
     },
     {
       "_": "types.LangPackString",
@@ -16248,8 +16387,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PaidMessages.UserPaysForMessagesNotice",
+      "value": "தகவல் ஒன்றுக்கு %s உமக்கு %d செலுத்த வேண்டும்."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PaidMessages.YouPaidForMessages",
+      "one_value": "%d உடு செலுத்தினீர்.",
+      "other_value": "%d உடுக்கள் செலுத்தினீர்."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PaidMessages.YouPaidToSendMessages",
+      "one_value": "தகவல் அனுப்ப **%2$s** செலுத்தினீர்",
+      "other_value": "%1$d தகவல்கள் அனுப்ப **%2$s** செலுத்தினீர்."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PaidMessages.YouReceiveWithCommissionNotice",
       "value": "ஒவ்வோர் உள்வரும் தவலுக்கும் நீங்கள் வசூலிக்கும் கட்டணத்தில் %d% பெறுவீர்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaidMessages.YouReceivedStarsFrom",
+      "value": "%1$s ஒரு தகவல் அனுப்ப %2$s செலுத்தினார்"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PaidReaction.Sent",
+      "one_value": "உடு அனுப்பப்பட்டது!",
+      "other_value": "உடுக்கள் அனுப்பப்பட்டன!"
     },
     {
       "_": "types.LangPackString",
@@ -18848,6 +19015,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Resend",
+      "value": "மீண்டுமனுப்பு"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ResendCode",
       "value": "குறியீட்டை மீண்டும் அனுப்பு"
     },
@@ -20606,6 +20778,11 @@
       "other_value": "இப்பரிசை **%d உடுக்களுக்கு** விற்கவா? இதைத் திரும்பப்பெற இயலாது."
     },
     {
+      "_": "types.LangPackString",
+      "key": "StarGiftDefaultMessage",
+      "value": "இப்பரிசை உமது விவரத்தில் சேர்க்கலாம்."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "StarGiftDefaultMessageConvertable",
       "one_value": "உமது விவரத்தில் சேர்க்கலாம் அல்லது %d உடு என மாற்றலாம்.",
@@ -20616,6 +20793,16 @@
       "key": "StarGiftDefaultMessageConvertableOut",
       "one_value": "இப்பரிசை %2$s அவரது விவரத்தில் சேர்க்கலாம் அல்லது %1$d உடு என மாற்றலாம்.",
       "other_value": "இப்பரிசை %2$s அவரது விவரத்தில் சேர்க்கலாம் அல்லது %1$d உடுக்கள் என மாற்றலாம்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftDefaultMessageOut",
+      "value": "இப்பரிசை %s தமது விவரத்தில் காட்டலாம்."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftDefaultMessageUpgrade",
+      "value": "இப்பரிசை ஒரு சேகரிக்கக்கூடிய தனித்துவமாய் மேம்படுத்து."
     },
     {
       "_": "types.LangPackString",
@@ -20655,6 +20842,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftLimitedBadgeNum",
+      "value": "%s-இல் 1"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftLinkButton",
       "value": "தனித்துவமானதைக் காண்"
     },
@@ -20678,6 +20870,11 @@
       "key": "StarGiftNBackdrops",
       "one_value": "%d பின்னிறம்",
       "other_value": "%d பின்னிறங்கள்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftOffer.Accept",
+      "value": "ஏற்கவும்"
     },
     {
       "_": "types.LangPackString",
@@ -20751,6 +20948,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarGiftOffer.Reject",
+      "value": "நிராகரி"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarGiftOffer.RejectedFullIncoming",
       "value": "**%3$s**-க்கான உமது **%2$s** பேரத்தை **%1$s** நிராகரித்தார்"
     },
@@ -20788,6 +20990,21 @@
       "_": "types.LangPackString",
       "key": "StarGiftRarityEpic",
       "value": "காவியம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftRarityLegendary",
+      "value": "புகழ்மிகு"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftRarityUncommon",
+      "value": "அசாதாரணம்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftResaleBuyTextWithRecipient",
+      "value": "**%s**-ஐ **%s** விலையில் **%s**-க்கு அளிக்க வாங்கவா?"
     },
     {
       "_": "types.LangPackString",
@@ -20846,6 +21063,12 @@
       "value": "**%2$s** உமக்கு **%1$s கிராம்** பரிசு அனுப்பினார்"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarGiftSentMessageOutgoing",
+      "one_value": "**%d உடு** பரிசனுப்பினீர்",
+      "other_value": "**%d உடுக்கள்** பரிசனுப்பினீர்"
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarGiftSentMessageOutgoingTon",
       "value": "**%s கிராம்** பரிசு **அனுப்பினீர்**"
@@ -20867,6 +21090,12 @@
       "key": "StarGiftSentMessagePrepaidIncomingOther",
       "one_value": "**%2$s** நீங்கள்**%3$s**-இடமிருந்து பெற்ற பரிசுக்கு **%1$d உடு** மதிப்புள்ள மேம்படுத்தலை அனுப்பினார்",
       "other_value": "**%2$s** நீங்கள்**%3$s**-இடமிருந்து பெற்ற பரிசுக்கு **%1$d உடுக்கள்** மதிப்புள்ள மேம்படுத்தலை அனுப்பினார்"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarGiftSentMessagePrepaidOutgoing",
+      "one_value": "**%d உடு** மதிப்புள்ள மேம்படுத்தலை அனுப்பினீர்",
+      "other_value": "**%d உடுக்கள்** மதிப்புள்ள மேம்படுத்தலை அனுப்பினீர்"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -20924,6 +21153,11 @@
       "_": "types.LangPackString",
       "key": "StarGiftUnlistButton",
       "value": "பட்டியலிடாதே"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarGiftUpgradeFrom",
+      "value": "மேம்படுத்தியவர் %s"
     },
     {
       "_": "types.LangPackString",
@@ -21422,6 +21656,11 @@
       "value": "இருப்பு"
     },
     {
+      "_": "types.LangPackString",
+      "key": "StarsBalanceLong",
+      "value": "உமது இருப்பு %s %s"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "StarsConfirmPurchaseText",
       "one_value": "**%1$d உடுக்கு** **%3$s**-இல் \"**%2$s**\"-ஐ வாங்கவா?",
@@ -21434,9 +21673,20 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "StarsCount",
+      "one_value": "%d உடு",
+      "other_value": "%d உடுக்கள்"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "StarsGiftSentPopupInfo",
       "one_value": "**%1$d உடுப்** பரிசு %2$s-க்கு அனுப்பப்பட்டது.",
       "other_value": "**%1$d உடுக்கள்** பரிசு %2$s-க்கு அனுப்பப்பட்டது."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsMediaPurchaseCompleted",
+      "value": "ஒலியொளி திறக்கப்பட்டது"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -21511,6 +21761,12 @@
       "_": "types.LangPackString",
       "key": "StarsRefunded",
       "value": "மீள்-பெறல்"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsSentText",
+      "one_value": "**%d** உடுவுடன் பதிலடித்தீர்.",
+      "other_value": "**%d** உடுக்களுடன் பதிலடித்தீர்."
     },
     {
       "_": "types.LangPackString",
@@ -22502,6 +22758,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SuggestedPosts.AcceptOffer",
+      "value": "பேரத்தை ஏற்கவும்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.AcceptOfferDescription.ForAdminPaid",
+      "value": "**%s**-இன் இப்பதிவை வெளியிடவா?\n**%s** (%d) பெறுவீர் **%d மணிநேரம்** அப்பதிவு காட்டப்பட்ட பின்."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SuggestedPosts.AcceptOfferDescription.ForSubscriberPaid",
       "value": "இப்பதிவை **%s**-இல் வெளியிட அனுமதிக்கவா?\nநீங்கள் **%s** செலுத்தி **%s** வெளியிடுவீர்."
     },
@@ -22512,23 +22778,43 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SuggestedPosts.AgreementReached",
+      "value": "%s ஒப்பந்தம் ஏற்பு!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.AgreementReached.HasBeenCharged",
+      "value": "%s %s இடம் **%s** வசூலிக்கப்பட்டது"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.AgreementReached.Published",
+      "value": "%s இப்பதிவு %s-இல் வெளியிடப்பட்டது"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SuggestedPosts.AgreementReached.ToBePublished",
       "value": "%s இப்பதிவு %s அன்று தானாக வெளியிடப்படும்"
     },
     {
       "_": "types.LangPackString",
       "key": "SuggestedPosts.AgreementReached.WillBeRefunded",
-      "value": "%s **%d** மணிநேர வாழ்வுக்குமுன் இப்பதிவை **%s** நீக்கினால், பணம் திரும்பப் பெறப்படும்"
+      "value": "%s %s இப்பதிவை **%d** மணிநேர வாழ்வுக்குமுன் நீக்கினால், பணம் திரும்பத் தரப்படும்"
     },
     {
       "_": "types.LangPackString",
       "key": "SuggestedPosts.AgreementReached.WillReceive",
-      "value": "%s பதிவின் **%d** மணிநேர வாழ்வுக்குப்பின் %s உமது **உடுக்களைப்** பெறுவார்"
+      "value": "%s %s பதிவின் **%d** மணிநேர வாழ்வுக்குப்பின் **உடுக்களைப்** பெறுவார்"
     },
     {
       "_": "types.LangPackString",
       "key": "SuggestedPosts.AgreementReached.WillReceiveTON",
       "value": "%s %s பதிதடம், பதிவு வெளியாகி **%d** மணிநேரம் நீடித்த பின் **கிராம்** பெறும்"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.AgreementReached.YouHaveBeenCharged",
+      "value": "%s உங்களிடம் **%s** வசூலிக்கப்பட்டது"
     },
     {
       "_": "types.LangPackString",
@@ -22602,6 +22888,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SuggestedPosts.PostSuccess",
+      "value": "%s பதிவு வெளியிட்டதால் பதிதடத்திற்கு **%d** வழங்கப்பட்டது"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SuggestedPosts.Price",
       "value": "விலை"
     },
@@ -22624,6 +22915,11 @@
       "_": "types.LangPackString",
       "key": "SuggestedPosts.PublishingTime.MinSendTime",
       "value": "குறைந்தபட்ச அனுப்பும் நேரம்: %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.PublishingTime.PublishNow",
+      "value": "இப்போதே வெளியிடு"
     },
     {
       "_": "types.LangPackString",
@@ -22652,6 +22948,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SuggestedPosts.RejectComment.Label",
+      "value": "கருத்தளிப்பு (விரும்பினால்) கூறி நிராகரி"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.RejectOffer",
+      "value": "பேரத்தை நிராகரி"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SuggestedPosts.RejectedAPost",
       "value": "%s %s பதிவை நிராகரித்தார்"
     },
@@ -22677,6 +22983,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SuggestedPosts.SuggestedAPost",
+      "value": "%s ஒரு பதிவு பரிந்துரைத்தார்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SuggestedPosts.SuggestedAPostTopInfoSubtitle.NoConditions",
       "value": "விலையின்றி வழங்கு"
     },
@@ -22692,6 +23003,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SuggestedPosts.Time",
+      "value": "நேரம்"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SuggestedPosts.YouRejectedAPost",
       "value": "%s பதிவை **நிராகரித்தீர்**"
     },
@@ -22699,6 +23015,11 @@
       "_": "types.LangPackString",
       "key": "SuggestedPosts.YouSuggestedAChange",
       "value": "புதிய மாற்றத்தை இப்பதிவுக்குப் **பரிந்துரைத்தீர்**"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SuggestedPosts.YouSuggestedAPost",
+      "value": "பதிவைப் **பரிந்துரைத்தீர்**"
     },
     {
       "_": "types.LangPackString",
@@ -23074,7 +23395,7 @@
     {
       "_": "types.LangPackString",
       "key": "TonGiftSubtitle",
-      "value": "இச்செயலியின் பதிதடப் பதிவில் பரிந்துரை செய்யக் கிராம் பயன்படுத்துக."
+      "value": "பரிசு வாங்கவும் பதிதடப் பதிவைப் பரிந்துரைக்கவும் கிராம் பயன்படுத்துக."
     },
     {
       "_": "types.LangPackString",
@@ -24001,7 +24322,7 @@
     {
       "_": "types.LangPackString",
       "key": "UsernameHelp",
-      "value": "இச்செயலியில் பயனர்பெயரைத் தெரிவுசெய்யலாம். அப்படிச் செய்வதால் மற்றவர்களால் இப்பயனர்பெயர் மூலம் உங்களைக் கண்டுபிடித்து, உங்கள் தொலைப்பேசி எண் இல்லாமல் உங்களுடன் தொடர்பு கொள்ள முடியும்.\n\n**a-z**, **0-9** மேலும் \"_\"ஐப் பயன்படுத்தலாம். குறைந்தபட்சம் **5** எழுத்துகள் தேவை."
+      "value": "இச்செயலியில் பயனர்பெயரைத் தெரிவுசெய்யலாம். அப்படிச் செய்வதால் மற்றவர்களால் இப்பயனர்பெயர் மூலம் உங்களைக் கண்டுபிடித்து, உங்கள் கைப்பேசி எண் இல்லாமல் உங்களுடன் தொடர்பு கொள்ள முடியும்.\n\n**a-z**, **0-9** மேலும் \"_\"ஐப் பயன்படுத்தலாம். குறைந்தபட்சம் **5** எழுத்துகள் தேவை."
     },
     {
       "_": "types.LangPackString",
@@ -24671,7 +24992,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Auth.TwoStepRequiredTitle",
-      "value": "இருபடிச் சரிபார்ப்பு தேவை"
+      "value": "இரு-படிச் சரிபார்ப்பு தேவை"
     },
     {
       "_": "types.LangPackString",
@@ -24927,7 +25248,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Collectible.Sent",
-      "value": "🎉 %1$s-ஐ %2$s-க்கு அனுப்பிற்று."
+      "value": "🎉 %1$s %2$s-க்கு அனுப்பிற்று."
     },
     {
       "_": "types.LangPackString",
@@ -24977,7 +25298,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Conflict.UpdatePendingText",
-      "value": "இப்பணப்பையின் கமுக்கச் சொற்றொடர் மாற்றப்பட்டுக் கொண்டிருந்தது, எச்சொற்றொடர் செல்லுபடியானது எனத் தரவுத்தொடரில் இன்னும் உறுதிசெய்யவில்லை. சற்றுக் காத்திருந்து மீண்டும் முயல்க."
+      "value": "இப்பணப்பையின் கமுக்கச் சொற்றொடர் மாற்றப்பட்டுக் கொண்டிருந்தது, எச்சொற்றொடர் செல்லுபடியானது எனத் தரவுத்தொடர் இன்னும் உறுதிசெய்யவில்லை. சற்றுக் காத்திருந்து மீண்டும் முயல்க."
     },
     {
       "_": "types.LangPackString",
@@ -25082,7 +25403,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Details.FeesText",
-      "value": "ஒவ்வொரு பரிமாற்றத்திற்கும் ஒரு சிறிய வலையமைவுக் கட்டணம் %1$s வசூலிக்கப்படுகிறது.\n\nஇச்செயலி ஒவ்வொரு நாளும் உமது முதல் %2$s பரிமாற்றங்களை ஈடுசெய்கிறது."
+      "value": "ஒவ்வொரு பரிமாற்றத்திற்கும் ஒரு சிறிய வலையமைவுக் கட்டணம் %1$s வசூலிக்கப்படுகிறது.\n\nஇச்செயலி ஒவ்வொரு நாளும் உமது முதல் %2$s-ஐ ஈடுசெய்கிறது."
     },
     {
       "_": "types.LangPackString",
@@ -25173,7 +25494,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Gram.FastText",
-      "value": "உலகின் எப்பகுதியிலும் பரிமாற்றம் சில நொடிகளில் உறுதிப்படுத்தப்படுகின்றன."
+      "value": "உலகின் எப்பகுதியிலும் பரிமாற்றங்கள் சில நொடிகளில் உறுதிப்படுத்தப்படுகின்றன."
     },
     {
       "_": "types.LangPackString",
@@ -25198,7 +25519,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Gram.UsefulText",
-      "value": "செயலிகளுக்கும் சேவைகளுக்கும் கட்டணங்களுக்குமான தொகையை டான் சூழலில் செலுத்துக."
+      "value": "செயலிகளுக்கும் பணியங்களுக்கும் கட்டணங்களுக்குமான தொகையை டான் சூழலில் செலுத்துக."
     },
     {
       "_": "types.LangPackString",
@@ -25223,7 +25544,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Import.ErrorText",
-      "value": "கமுக்கச் சொற்றொடரும் வலையமைவு இணைப்பும் சரிபார்த்துவிட்டு, மீண்டும் முயல்க."
+      "value": "கமுக்கச் சொற்றொடரையும் வலையமைவு இணைப்பையும் சரிபார்த்துவிட்டு, மீண்டும் முயல்க."
     },
     {
       "_": "types.LangPackString",
@@ -25293,7 +25614,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Keys.ForgetUpdatePendingText",
-      "value": "இப்பணப்பையின் கமுக்கச் சொற்றொடர் மேம்படுத்தப்படுகிறது. மேம்படுத்தல் முடிந்ததும் விசையை இச்சாதனத்திலிருந்து நீக்கலாம்."
+      "value": "இப்பணப்பையின் கமுக்கச் சொற்றொடர் மேம்படுத்தப்படுகிறது. மேம்படுத்தல் முடிந்ததும் திறவியை இச்சாதனத்திலிருந்து நீக்கலாம்."
     },
     {
       "_": "types.LangPackString",
@@ -25416,7 +25737,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Recipient.InvalidAddress",
-      "value": "ஒட்டிய உரை செல்லுபடியாகும் TON முகவரி இல்லை."
+      "value": "ஒட்டிய உரை செல்லுபடியாகும் டான் முகவரி இல்லை."
     },
     {
       "_": "types.LangPackString",
@@ -25451,7 +25772,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Request.DeployContract",
-      "value": "உடன்பாட்டை அமலாக்கு"
+      "value": "ஒப்பந்தத்தை அமலாக்கு"
     },
     {
       "_": "types.LangPackString",
@@ -25556,7 +25877,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Row.Deposit",
-      "value": "வைத்திருப்பது"
+      "value": "வைப்பீடு"
     },
     {
       "_": "types.LangPackString",
@@ -25601,7 +25922,7 @@
     {
       "_": "types.LangPackString",
       "key": "Wallet.Transfer.CommentEncryptionErrorText",
-      "value": "இப்பணப்பையின் கருத்தளிப்புக்கு மறைகுறியாக்க இயலவில்லை. வலையமைவு இணைப்பைச் சரிபார்த்து மீண்டும் முயல்க."
+      "value": "இப்பணப்பைக்கான கருத்தளிப்பை மறைகுறியாக்க இயலவில்லை. வலையமைவு இணைப்பைச் சரிபார்த்து மீண்டும் முயல்க."
     },
     {
       "_": "types.LangPackString",
@@ -25871,7 +26192,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletBlockchainVerifiedInfo",
-      "value": "எல்லாப் பரிவர்த்தனைகளும் பொதுப் பேரேட்டில் பதிவாகி சரிபார்க்கக்கூடியவை."
+      "value": "எல்லாப் பரிவர்த்தனைகளும் பொதுப் பேரேட்டில் பதிவாகிச் சரிபார்க்கக்கூடியவை."
     },
     {
       "_": "types.LangPackString",
@@ -25956,7 +26277,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletContractCall",
-      "value": "உடன்பாட்டை அழை"
+      "value": "ஒப்பந்தத்தை அழை"
     },
     {
       "_": "types.LangPackString",
@@ -25976,7 +26297,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletCreatedInfo",
-      "value": "பயன்படுத்த உமது பணப்பை தயார்."
+      "value": "உமது புதுப் பணப்பை தயார்."
     },
     {
       "_": "types.LangPackString",
@@ -26071,7 +26392,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletEnterSecretPhraseInfo",
-      "value": "உமது பணப்பையின் காப்புநகல்களை முடக்கியதால், ஒவ்வொரு புதிய இச்செயலி அமர்விலும் உமது கமுக்கச் சொற்றொடரை உள்ளிட வேண்டும்."
+      "value": "உமது பணப்பையின் காப்புநகல்களை முடக்கியதால், ஒவ்வொரு புதிய கிராமிய அமர்விலும் உமது கமுக்கச் சொற்றொடரை உள்ளிட வேண்டும்."
     },
     {
       "_": "types.LangPackString",
@@ -26096,7 +26417,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletFeePaidByTelegram",
-      "value": "கட்டணம் (இச்செயலி செலுத்திற்று)"
+      "value": "இலவசம் (இச்செயலி செலுத்திற்று)"
     },
     {
       "_": "types.LangPackString",
@@ -26181,7 +26502,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletIncomingTransfer",
-      "value": "உள்வரும் பரிமாற்றும்"
+      "value": "உள்வரும் பரிமாற்றம்"
     },
     {
       "_": "types.LangPackString",
@@ -26201,17 +26522,17 @@
     {
       "_": "types.LangPackString",
       "key": "WalletInvalidRecoveryPhraseInfo",
-      "value": "சொற்களின் வரிசை சரிபார்\n\nஇச்செயலியில் உருவான கமுக்கச் சொற்றொடரை மட்டுமே உட்கொணர முடியும்."
+      "value": "சொற்களின் வரிசையைச் சரிபார்\n\nஇச்செயலியில் உருவான கமுக்கச் சொற்றொடரை மட்டுமே உட்கொணர முடியும்."
     },
     {
       "_": "types.LangPackString",
       "key": "WalletKeyUpdate",
-      "value": "முக்கிய மேம்பாடு"
+      "value": "திறவி மாற்றம்"
     },
     {
       "_": "types.LangPackString",
       "key": "WalletKeysAndBackup",
-      "value": "திறவு & காப்புநகல்"
+      "value": "திறவி & காப்புநகல்"
     },
     {
       "_": "types.LangPackString",
@@ -26271,7 +26592,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletOutgoingTransfer",
-      "value": "வெளிச்செல் பரிமாற்றும்"
+      "value": "வெளிச்செல் பரிமாற்றம்"
     },
     {
       "_": "types.LangPackString",
@@ -26357,12 +26678,12 @@
     {
       "_": "types.LangPackString",
       "key": "WalletRecoveryPhraseLearnButton",
-      "value": "கடவுச் சொற்றொடர் காண்பி"
+      "value": "கமுக்கச் சொற்றொடர் காண்பி"
     },
     {
       "_": "types.LangPackString",
       "key": "WalletRecoveryPhraseLearnTitle",
-      "value": "கடவுச் சொற்றொடர்"
+      "value": "கமுக்கச் சொற்றொடர்"
     },
     {
       "_": "types.LangPackString",
@@ -26392,7 +26713,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletSecretPhrase",
-      "value": "கடவுச் சொற்றொடர்"
+      "value": "கமுக்கச் சொற்றொடர்"
     },
     {
       "_": "types.LangPackString",
@@ -26452,7 +26773,7 @@
     {
       "_": "types.LangPackString",
       "key": "WalletSignData",
-      "value": "ஒப்பம்-தரவு"
+      "value": "தரவில் ஒப்பமிடு"
     },
     {
       "_": "types.LangPackString",
@@ -26848,5 +27169,5 @@
       "other_value": "%1$d தகவல்கள்"
     }
   ],
-  "version": 700066
+  "version": 700133
 }

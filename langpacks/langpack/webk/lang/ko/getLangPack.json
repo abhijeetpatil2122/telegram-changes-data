@@ -840,6 +840,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AddMembersError.MutualContactsOnly",
+      "value": "죄송합니다. 지금은 서로 연락처에 저장된 상대만 그룹에 추가할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AddMembersForwardMessages",
       "value": "새로운 참가자에게 최근 메시지 100개를 보입니다"
     },
@@ -872,6 +877,16 @@
       "_": "types.LangPackString",
       "key": "AddToFolder",
       "value": "폴더에 추가"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AddToFolder.Added",
+      "value": "**%1$s**을(를) **%2$s** 폴더에 추가했습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AddToFolder.Removed",
+      "value": "**%1$s**을(를) **%2$s** 폴더에서 제거했습니다"
     },
     {
       "_": "types.LangPackString",
@@ -1637,6 +1652,11 @@
       "_": "types.LangPackString",
       "key": "AdminRecentActions.Disabled",
       "value": "사용 안 함"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AdminRecentActions.EmptyText",
+      "value": "없음"
     },
     {
       "_": "types.LangPackString",
@@ -2932,6 +2952,11 @@
       "_": "types.LangPackString",
       "key": "AttachAudio",
       "value": "음성 메시지"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AttachAudioFile",
+      "value": "오디오 파일"
     },
     {
       "_": "types.LangPackString",
@@ -4355,8 +4380,108 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BotAuthAccount",
+      "value": "계정"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthAllowMessages",
+      "value": "메시지 허용"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthAllowMessagesInfo",
+      "value": "허용하면 %s이(가) 회원님에게 메시지를 보낼 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthAppSubtitle",
+      "value": "이 앱은 회원님의 **이름**, **사용자명**, **프로필 사진**을 받게 됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthIPAddress",
+      "value": "IP 주소"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthInfo",
+      "value": "위 기기에서 로그인 시도가 있었습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthLoggedInFailNoDomain",
+      "value": "링크가 만료되었습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BotAuthLoggedInSuccess",
       "value": "%1$s에 로그인했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthLoggedInSuccessWithoutPhoneNumber",
+      "value": "%1$s에 로그인했지만 전화번호 접근 권한은 부여하지 않았습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthLogin",
+      "value": "로그인"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthLoginRequestFrom",
+      "value": "%s의 로그인 요청"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthNotificationTitle",
+      "value": "로그인 요청"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthPhoneNumberDeny",
+      "value": "거부"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthPhoneNumberText",
+      "value": "%1$s에서 회원님의 전화번호 **%2$s**에 접근하려고 합니다.\n\n접근을 허용하시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthSelectCode",
+      "value": "로그인 화면에 표시된 코드를 탭하세요"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthSelectEmoji",
+      "value": "로그인 화면에 표시된 이모지를 탭하세요"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthSiteSubtitle",
+      "value": "이 사이트는 회원님의 **이름**, **사용자명**, **프로필 사진**을 받게 됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthTitle",
+      "value": "%s에 로그인"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotAuthUnverifiedApp",
+      "value": "인증되지 않은 앱"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotButtonPassword.Check",
+      "value": "다음 조건을 모두 충족해야 이 작업을 완료할 수 있습니다:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotButtonPassword.Text",
+      "value": "이 작업을 확인하려면 비밀번호를 입력해 주세요."
     },
     {
       "_": "types.LangPackString",
@@ -4467,6 +4592,11 @@
       "_": "types.LangPackString",
       "key": "BotMediaAccess.CameraRevoked",
       "value": "카메라 접근 권한이 해제되어 앱이 다시 시작되었습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotMediaAccess.LocationRevoked",
+      "value": "위치 접근 권한이 해제되어 앱이 다시 시작되었습니다."
     },
     {
       "_": "types.LangPackString",
@@ -5070,6 +5200,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "BusinessLinkDiscardChangesMessage",
+      "value": "미리 설정된 메시지에 저장하지 않은 변경 사항이 있습니다. 변경 사항을 취소하시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BusinessLinkDiscardChangesTitle",
+      "value": "변경 사항 폐기"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "BusinessLinkEditTitle",
       "value": "링크 수정"
     },
@@ -5600,6 +5740,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CallSettings.EnableMessages",
+      "value": "메시지 허용"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CallSettings.EndCall",
       "value": "통화 종료"
     },
@@ -5727,6 +5872,16 @@
       "_": "types.LangPackString",
       "key": "CancelPollConfirm.Title",
       "value": "투표 전송 취소"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CancelTodoAlertText",
+      "value": "정말 이 체크리스트 작성을 취소하시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CancelTodoAlertTitle",
+      "value": "체크리스트 작성을 취소할까요?"
     },
     {
       "_": "types.LangPackString",
@@ -6100,6 +6255,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelNotifyMembersInfoOff",
+      "value": "구독자가 무음 알림을 받습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelNotifyMembersInfoOn",
+      "value": "게시물을 올리면 구독자가 알림을 받습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelPermissions",
       "value": "권한"
     },
@@ -6200,8 +6365,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChannelUserAddLimit",
+      "value": "죄송합니다. 채널에는 처음 200명까지만 직접 추가할 수 있습니다. 채널 링크를 통해서는 인원 제한 없이 들어올 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChannelUserCantBot",
       "value": "이 채널에는 봇이 너무 많습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChannelUserLeftError",
+      "value": "죄송합니다. 채널에서 나간 사용자를 다시 추가하려면 회원님이 그 사용자의 텔레그램 연락처에 저장되어 있어야 합니다.\n\n제거된 사용자 목록에 없다면 채널의 초대 링크를 통해 언제든 다시 들어올 수 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -7305,6 +7480,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Poll.OptionClosed",
+      "value": "이 투표는 종료되었습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Poll.OptionDeleted",
       "value": "%s님이 투표에서 **%s**을(를) 삭제했습니다"
     },
@@ -7312,6 +7492,11 @@
       "_": "types.LangPackString",
       "key": "Chat.Poll.OptionDeletedMe",
       "value": "투표에서 **%s**을(를) 삭제했습니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Poll.OptionDuplicate",
+      "value": "이 선택지는 이미 있습니다."
     },
     {
       "_": "types.LangPackString",
@@ -7942,6 +8127,11 @@
       "_": "types.LangPackString",
       "key": "ChatApplyTheme",
       "value": "테마 적용"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatArchived",
+      "value": "대화방을 보관했습니다."
     },
     {
       "_": "types.LangPackString",
@@ -8922,6 +9112,11 @@
       "_": "types.LangPackStringPluralized",
       "key": "Chats",
       "other_value": "대화방 %1$d개"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatsArchived",
+      "value": "대화방을 보관했습니다."
     },
     {
       "_": "types.LangPackString",
@@ -10030,6 +10225,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ConferenceCall.End.Text",
+      "value": "정말 이 그룹 통화에서 나가시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.End.Third",
+      "value": "그룹 통화 종료"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.End.Title",
+      "value": "그룹 통화 나가기"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ConferenceCall.Fingerprint.Pending",
       "value": "암호화 확인 중…"
     },
@@ -10037,6 +10247,21 @@
       "_": "types.LangPackString",
       "key": "ConferenceCall.Fingerprint.Verified",
       "value": "이 이모지를 다른 참가자의 이모지와 비교해 주세요"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Full",
+      "value": "이 통화는 참가자 한도에 도달했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Inactive.Text",
+      "value": "이 통화는 더 이상 활성 상태가 아닙니다. 새 통화를 시작할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConferenceCall.Inactive.Title",
+      "value": "그룹 통화 시작"
     },
     {
       "_": "types.LangPackString",
@@ -10232,6 +10457,26 @@
       "_": "types.LangPackString",
       "key": "ConfirmPayment",
       "value": "결제 확인"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConfirmPhone.LinkInvalid",
+      "value": "링크가 깨졌거나 만료되었습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConfirmPhone.Success",
+      "value": "회원님의 **%s** 계정 삭제 절차가 취소되었습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConfirmPhone.Text",
+      "value": "전화번호 **%s**에 접근할 수 있는 누군가가 회원님의 텔레그램 계정을 삭제하고 2단계 인증 비밀번호를 재설정하도록 요청했습니다.\n\n본인이 요청한 것이 아니라면 방금 회원님의 번호로 보낸 SMS 코드를 입력해 주세요. 회원님이 사용하는 다른 번호로 전화번호를 변경해도 요청을 취소할 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConfirmPhone.Title",
+      "value": "계정 초기화 취소"
     },
     {
       "_": "types.LangPackString",
@@ -11025,6 +11270,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Dice.Stake",
+      "value": "베팅: %s ([변경]()) [보내기]()"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Dice.Tooltip",
       "value": "행운을 시험해 보려면 %s 이모지를 보내세요. [보내기]()"
     },
@@ -11227,6 +11477,16 @@
       "_": "types.LangPackString",
       "key": "Discard",
       "value": "폐기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DiscardVideoMessageDescription",
+      "value": "정말 녹화를 멈추고 동영상 메시지를 삭제하시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DiscardVideoMessageTitle",
+      "value": "동영상 메시지 삭제"
     },
     {
       "_": "types.LangPackString",
@@ -11675,6 +11935,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EditMedia.NotForAlbum",
+      "value": "이 파일은 앨범의 일부로 저장할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EditProfile.AddBirthdayRow",
       "value": "생일 추가"
     },
@@ -11910,6 +12175,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EmojiStake.About",
+      "value": "곧 출시될 이모지 미니 게임 플랫폼을 소수의 사용자에게 제한적으로 공개하는 테스트입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.Beta",
+      "value": "베타"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.Resets",
+      "value": "%s 눈이 3번 연속 나오거나 베팅액을 변경하면 연속 기록이 초기화됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.Results",
+      "value": "결과 및 배당률"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.SaveAndRoll",
+      "value": "저장하고 굴리기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.Title",
+      "value": "이모지 베팅"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EmojiStake.YourStake",
+      "value": "내 베팅"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EmptyPeer.Description",
       "value": "메시지를 주고받을 대화를 선택하세요"
     },
@@ -12130,6 +12430,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EventLogInfoDetail",
+      "value": "지난 48시간 동안 그룹에 기록된 참가자와 관리자의 모든 활동 목록입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EventLogInfoDetailChannel",
+      "value": "지난 48시간 동안 채널에 기록된 관리자의 모든 활동 목록입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EventLogInfoTitle",
+      "value": "최근 활동이란?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EventLogRankAdd",
       "value": "%1$s가 %2$s의 태그를 «%3$s»로 설정했습니다."
     },
@@ -12185,8 +12500,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Experimental.A11y.SearchKeywords",
+      "value": "접근성, 손쉬운 사용, 스크린 리더, 화면 낭독기, 키보드 탐색, 포커스, 보이스오버, 톡백, accessibility, a11y, screen reader, nvda, jaws, voiceover, talkback"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Experimental.A11y.Subtitle",
       "value": "키보드 탐색, 포커스 테두리 및 스크린 리더 지원"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Experimental.A11y.TurnOn",
+      "value": "키보드 및 스크린 리더 지원 켜기"
     },
     {
       "_": "types.LangPackString",
@@ -13975,8 +14300,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GroupUserAddLimit",
+      "value": "죄송합니다. 이 그룹은 가득 찼습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GroupUserCantBot",
       "value": "이 그룹에는 봇이 너무 많습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GroupUserLeftError",
+      "value": "죄송합니다. 그룹에서 나간 사용자를 다시 추가하려면 회원님이 그 사용자의 텔레그램 연락처에 저장되어 있어야 합니다.\n\n제거된 사용자 목록에 없다면 그룹의 초대 링크를 통해 언제든 다시 들어올 수 있습니다."
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -14284,6 +14619,16 @@
       "value": "상호작용"
     },
     {
+      "_": "types.LangPackString",
+      "key": "InvalidFirstName",
+      "value": "잘못된 이름"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InvalidLastName",
+      "value": "죄송합니다. 이 성은 사용할 수 없습니다"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "Invitations",
       "other_value": "초대 %1$d건"
@@ -14302,6 +14647,16 @@
       "_": "types.LangPackString",
       "key": "InviteLink.AdminApproval.Disabled",
       "value": "월 요금이 필요한 링크에는 관리자 승인을 활성화할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLink.AdminApproval.PublicChannel",
+      "value": "공개 채널 링크를 통해 누구나 채널에 참여할 수 있으므로 이 옵션을 사용할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "InviteLink.AdminApproval.PublicGroup",
+      "value": "공개 그룹 링크를 통해 누구나 참여하고 메시지를 보낼 수 있으므로 이 옵션을 사용할 수 없습니다."
     },
     {
       "_": "types.LangPackString",
@@ -14434,6 +14789,11 @@
       "value": "죄송합니다. 사용자의 개인 정보 설정으로 인해 이 사용자를 그룹에 추가하실 수 없습니다."
     },
     {
+      "_": "types.LangPackString",
+      "key": "InviteViaLink.CantShare.Title",
+      "value": "링크를 생성할 수 없습니다."
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "InviteViaLink.LinkShared",
       "other_value": "링크가 **%d명의 %2$s**와 공유되었습니다."
@@ -14502,6 +14862,36 @@
       "_": "types.LangPackString",
       "key": "JoinCall",
       "value": "통화 참여"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "JoinRequest.ApplyToInvites.DisableChannel",
+      "other_value": "이 채널의 **기존 초대 링크 %d개**에서도 **새 구독자 승인**을 비활성화할까요?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "JoinRequest.ApplyToInvites.DisableGroup",
+      "other_value": "이 그룹의 **기존 초대 링크 %d개**에서도 **새 참가자 승인**을 비활성화할까요?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "JoinRequest.ApplyToInvites.EnableChannel",
+      "other_value": "이 채널의 **기존 초대 링크 %d개**에도 **새 구독자 승인**을 활성화할까요?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "JoinRequest.ApplyToInvites.EnableGroup",
+      "other_value": "이 그룹의 **기존 초대 링크 %d개**에도 **새 참가자 승인**을 활성화할까요?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "JoinRequest.ApplyToInvites.Skip",
+      "value": "적용 안 함"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "JoinRequest.ApplyToInvites.Title",
+      "value": "기존 초대 링크에 적용"
     },
     {
       "_": "types.LangPackString",
@@ -15415,6 +15805,36 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LeaveAsOwner.Appoint",
+      "value": "다른 소유자 지정"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LeaveAsOwner.AppointAndLeaveChannel",
+      "value": "지정하고 채널 나가기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LeaveAsOwner.AppointAndLeaveGroup",
+      "value": "지정하고 그룹 나가기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LeaveAsOwner.AppointTitle",
+      "value": "새 소유자 지정"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LeaveAsOwner.Text",
+      "value": "회원님이 나가면 **1주** 후 **%1$s**님이 **%2$s**의 새 소유자가 됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LeaveAsOwner.TextNow",
+      "value": "나가면 즉시 **%1$s**님이 **%2$s**의 새 소유자가 됩니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LeaveChannel",
       "value": "채널 나가기"
     },
@@ -15520,6 +15940,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LimitReachedFileSize",
+      "value": "문서가 **%1$s**보다 커서 보낼 수 없습니다. **텔레그램 프리미엄**을 구독하면 문서당 용량 한도를 두 배인 **%2$s**까지 늘릴 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedFileSizeLocked",
+      "value": "문서가 **%1$s**보다 용량이 크기 때문에, 전송할 수 없습니다. 향후 이 제한을 상향할 수 있도록 작업하고 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedFileSizePremium",
+      "value": "이 문서는 **%1$s**보다 용량이 크기 때문에, 전송할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LimitReachedFolders",
       "value": "폴더는 **%1$d**개 이상 사용할 수 없습니다. **텔레그램 프리미엄**으로 업그레이드하여 제한을 두 배로 올려 폴더를 **%2$d**개까지 사용할 수 있습니다."
     },
@@ -15555,6 +15990,21 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "LimitReachedPublicLinks",
+      "value": "공개 링크를 너무 많이 지정했습니다. 예전 그룹이나 채널의 링크를 폐기하거나, **텔레그램 프리미엄**으로 업그레이드하여 공개 링크 한도를 두 배인 **%2$d**개로 늘리세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedPublicLinksLocked",
+      "value": "너무 많은 공개 링크를 지정했습니다. 예전 그룹 혹은 채널의 링크를 폐기해 보세요. 향후 이 제한을 상향할 수 있도록 작업하고 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedPublicLinksPremium",
+      "value": "너무 많은 공개 링크를 지정했습니다. 예전 그룹 혹은 채널의 링크를 폐기해 보세요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "LimitReachedSharedFolderInvites",
       "value": "**%1$d** 링크 한도에 도달했습니다. **텔레그램 프리미엄**을 구독하면 **%2$d** 링크 제한을 두 배로 늘릴 수 있습니다."
     },
@@ -15567,6 +16017,21 @@
       "_": "types.LangPackString",
       "key": "LimitReachedSharedFolderInvitesPremium",
       "value": "**%1$d** 링크 한도에 도달했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedSharedFolders",
+      "value": "공유 폴더는 %1$d개까지만 추가할 수 있습니다.\n**텔레그램 프리미엄**으로 업그레이드하면 한도가 **%2$d**개로 늘어납니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedSharedFoldersLocked",
+      "value": "공유 폴더는 %1$d개까지만 가질 수 있습니다. 앞으로 이 한도를 늘릴 수 있도록 작업하고 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LimitReachedSharedFoldersPremium",
+      "value": "공유 폴더는 %1$d개까지만 가질 수 있습니다. 기존 공유 폴더 중 하나를 삭제해 보세요."
     },
     {
       "_": "types.LangPackString",
@@ -15825,6 +16290,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Login.App.GooglePlay",
+      "value": "Google Play 또는 [APK](https://telegram.org/android)"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Login.App.Install",
+      "value": "설치"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Login.Code.CallAvailableIn",
       "value": "%s 후에 전화를 요청할 수 있습니다"
     },
@@ -15987,6 +16462,16 @@
       "_": "types.LangPackString",
       "key": "Login.PhoneLabelInvalid",
       "value": "올바르지 않은 전화번호입니다"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Login.PhoneNumberBanned",
+      "value": "차단된 전화번호입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Login.PhoneNumberFlood",
+      "value": "죄송합니다. 최근에 계정 삭제와 재가입을 너무 많이 반복하셨습니다. 며칠 후에 다시 가입해 주세요."
     },
     {
       "_": "types.LangPackString",
@@ -16372,6 +16857,11 @@
       "_": "types.LangPackString",
       "key": "MediaEditor.DiscardWarning",
       "value": "변경 사항을 폐기하시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "MediaEditor.EditFailed",
+      "value": "동영상을 처리하지 못했습니다. 변경 사항이 적용되지 않았습니다."
     },
     {
       "_": "types.LangPackString",
@@ -17230,6 +17720,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewContact.InviteText",
+      "value": "안녕하세요, 전 텔레그램이라는 메신저를 사용하고 있어요. 함께 사용해요! 여기서 다운로드하실 수 있어요. %1$s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewContact.Phone.InContacts",
+      "value": "이 전화번호는 이미 연락처에 있습니다. [보기 >]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewContact.Phone.NotOnTelegram",
+      "value": "이 전화번호는 텔레그램에 없습니다. [초대 >]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewContact.Phone.OnTelegram",
+      "value": "텔레그램에 가입된 전화번호입니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewFollowersBySourceChartTitle",
       "value": "경로별 신규 구독자"
     },
@@ -17300,6 +17810,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewPoll.CorrectOptionNeeded",
+      "value": "정답을 선택해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewPoll.CouldNotCreate",
       "value": "투표를 만들 수 없습니다"
     },
@@ -17360,6 +17875,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewPoll.MediaUploading",
+      "value": "투표 미디어를 아직 업로드 중입니다…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewPoll.MinEndTime",
       "value": "최소 종료 시간: %s"
     },
@@ -17380,6 +17900,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewPoll.OptionTextNeeded",
+      "value": "모든 옵션에 텍스트를 입력해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewPoll.OptionsAddOption",
       "value": "선택지를 추가합니다"
     },
@@ -17390,8 +17915,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NewPoll.OptionsNeeded",
+      "value": "옵션을 두 개 이상 입력해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NewPoll.PollDuration",
       "value": "투표 기간"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NewPoll.QuestionNeeded",
+      "value": "질문을 입력해 주세요."
     },
     {
       "_": "types.LangPackString",
@@ -17745,6 +18280,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NoCameraMicrophoneAccess",
+      "value": "카메라 또는 마이크를 사용할 수 없습니다. 두 기기의 접근 권한을 확인하고 다시 시도해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NoClicks",
       "value": "클릭 없음"
     },
@@ -17955,6 +18495,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Notifications.Reminder",
+      "value": "리마인더"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Notifications.Restricted",
       "value": "제한된 알림이 있습니다. 브라우저에서 권한을 재설정하고 다시 시도해 보세요."
     },
@@ -18065,6 +18610,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "NotificationsOffUntil",
+      "value": "%1$s까지 꺼짐"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "NotificationsOther",
       "value": "기타"
     },
@@ -18122,6 +18672,11 @@
       "_": "types.LangPackString",
       "key": "NotificationsUnmuted",
       "value": "알림 켬"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NumberNotOnTelegram",
+      "value": "이 번호는 텔레그램에 없습니다"
     },
     {
       "_": "types.LangPackString",
@@ -18265,6 +18820,106 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "OwnershipTransfer.ChangeOwner",
+      "value": "소유자 변경"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Channel",
+      "value": "채널 소유권 넘기기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Channel",
+      "value": "다음 경우에만 이 채널을 **%1$s** 님에게 넘기실 수 있습니다:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Group",
+      "value": "다음 조건을 모두 충족해야 이 그룹을 **%1$s**님에게 이전할 수 있습니다:"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Later",
+      "value": "나중에 다시 시도하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Password",
+      "value": "**2단계 인증**을 켠 지 **7일**이 넘어야 합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Session",
+      "value": "이 기기에 로그인한 지 **24시간**이 넘어야 합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Check.Title",
+      "value": "보안 확인"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.DoneChannel",
+      "value": "**%1$s** 님이 이제 채널의 소유자입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.DoneGroup",
+      "value": "**%1$s** 님이 이제 그룹의 소유자입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.EnterPassword",
+      "value": "소유권 이전을 완료하려면 비밀번호를 입력해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.AdminsChannel",
+      "value": "죄송합니다. 이 채널에 관리자가 너무 많습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.AdminsGroup",
+      "value": "죄송합니다, 그룹에 관리자가 너무 많습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.NotMember",
+      "value": "이 사용자는 더 이상 참가자가 아닙니다. 참가자만 소유자가 될 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.NotOwner",
+      "value": "회원님은 더 이상 소유자가 아니므로 소유권을 이전할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.UserChats",
+      "value": "죄송합니다. 해당 사용자가 너무 많은 그룹과 채널에 참여 중입니다. 먼저 몇 곳에서 나가 달라고 요청해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.UserLocatedChats",
+      "value": "죄송합니다. 해당 사용자가 위치 기반 그룹을 너무 많이 소유하고 있습니다. 먼저 기존 그룹 하나를 삭제하거나 소유권을 넘기도록 요청해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Error.UserPublicChats",
+      "value": "죄송합니다. 해당 사용자가 이미 너무 많은 공개 그룹이나 채널을 소유하고 있습니다. 먼저 기존 그룹이나 채널 중 하나를 비공개로 전환해 달라고 요청해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Group",
+      "value": "그룹 소유권 넘기기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "OwnershipTransfer.Text",
+      "value": "**%1$s**의 전체 **소유자 권한**을 **%2$s**님에게 이전합니다. 새 소유자는 회원님의 관리자 권한을 제거하거나 회원님을 차단할 수도 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PASSWORD_HASH_INVALID",
       "value": "잘못된 비밀번호입니다."
     },
@@ -18385,6 +19040,11 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "PaidMessages.ChatsChargeForMessagesWarning",
+      "other_value": "메시지를 보낼 때 스타를 지불해야 하는 **대화방 %1$d개**를 선택했습니다. **%2$s**을(를) 지불하고 **%3$s**을(를) 보내시겠습니까?"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "PaidMessages.FailedToPayForMessage",
       "other_value": "메시지 %1$d개를 보내기 위한 **%2$s** 결제에 실패했습니다."
     },
@@ -18502,6 +19162,11 @@
       "_": "types.LangPackString",
       "key": "PaidMessages.UserPaysForMessagesNotice",
       "value": "%s에서 회원님에게 보내는 메시지마다 %d 결제가 필요합니다."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PaidMessages.UsersChargeForMessagesWarning",
+      "other_value": "메시지에 스타를 청구하는 **사용자 %1$d명**을 선택했습니다. **%2$s**을(를) 지불하고 **%3$s**을(를) 보내시겠습니까?"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -18820,6 +19485,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PaymentAlreadyPaid",
+      "value": "해당 항목은 이미 결제하셨습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentAlreadySubscribed",
+      "value": "이미 구독 중입니다!"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PaymentCancelled",
       "value": "결제가 취소되었습니다."
     },
@@ -18957,6 +19632,16 @@
       "_": "types.LangPackString",
       "key": "PaymentPrecheckoutFailed",
       "value": "죄송합니다. 봇이 결제를 취소했습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentPrecheckoutTimeout",
+      "value": "봇이 제시간에 응답하지 않았습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PaymentPrecheckoutTimeoutCard",
+      "value": "봇이 제시간에 응답하지 않았습니다. 카드에 청구되지 않았습니다."
     },
     {
       "_": "types.LangPackString",
@@ -21150,6 +21835,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PublicPollCantForward",
+      "value": "죄송합니다. 투표자가 공개되는 투표는 채널로 전달할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PublicShares",
       "value": "공개 공유"
     },
@@ -22145,6 +22835,31 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RevokeLinkAlert",
+      "value": "정말 **%1$s** 링크를 폐기하시겠습니까?\n\n\"**%2$s**\" 그룹은 비공개가 됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RevokeLinkAlertChannel",
+      "value": "정말 **%1$s** 링크를 폐기하시겠습니까?\n\n\"**%2$s**\" 채널은 비공개가 됩니다."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "RevokeLinks",
+      "other_value": "링크 %d개 폐기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RevokeLinksAlert",
+      "value": "정말 선택한 링크를 모두 폐기하시겠습니까?\n\n해당 대화방이 모두 비공개로 전환됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RevokeLinksAlertChannel",
+      "value": "정말 선택한 링크를 모두 폐기하시겠습니까?\n\n해당 채널이 모두 비공개로 전환됩니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RevokedLinks",
       "value": "폐기된 링크"
     },
@@ -22277,6 +22992,86 @@
       "_": "types.LangPackString",
       "key": "RichPaste.Premium",
       "value": "붙여넣을 때 서식을 유지하려면 %s이 필요합니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.About",
+      "value": "대화방에서 짧은 음성 메시지나 MP3 파일의 메뉴를 열고 \"알림용으로 저장\"을 선택하세요. 그러면 여기에 표시됩니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Added",
+      "value": "소리를 추가했습니다!"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.AudioFile",
+      "value": "오디오 파일"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Default",
+      "value": "기본"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Delete",
+      "value": "소리 삭제"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.DeleteText",
+      "value": "이 알림음을 삭제하시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.ErrorDuration",
+      "value": "죄송합니다. 파일이 너무 깁니다. 알림음의 최대 길이는 %s입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.ErrorFormat",
+      "value": "죄송합니다. 이 파일은 알림음으로 사용할 수 없습니다. MP3 파일을 선택해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.ErrorSize",
+      "value": "죄송합니다. 파일이 너무 큽니다. 알림음의 최대 크기는 %s입니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.NoSound",
+      "value": "무음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.SaveForNotifications",
+      "value": "알림용으로 저장"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.SelectTone",
+      "value": "알림음 선택"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Subtitle",
+      "value": "알림음을 선택하세요"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Tone",
+      "value": "알림음"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Tone.SearchKeywords",
+      "value": "소리, 알림음, 벨소리, 멜로디, 맞춤 소리, 사운드, sound, ringtone, tone"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Ringtones.Upload",
+      "value": "소리 업로드"
     },
     {
       "_": "types.LangPackString",
@@ -22750,6 +23545,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ScheduledVideoProcessing",
+      "value": "최상의 시청 경험을 위해 최적화된 후 동영상이 게시됩니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Search",
       "value": "검색"
     },
@@ -23017,6 +23817,21 @@
       "_": "types.LangPackString",
       "key": "SendContactToGroupText",
       "value": "**%1$s** 님에게 이 연락처를 보내시겠습니까?"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SendError.MutualContactsOnly",
+      "value": "죄송합니다. 지금은 서로 연락처에 저장된 상대에게만 메시지를 보낼 수 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SendError.PublicGroups",
+      "value": "죄송합니다. 현재 회원님은 공개 그룹에 메시지를 보낼 수 없도록 제한되어 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SendError.ScheduledLimit",
+      "value": "죄송합니다. 메시지는 100개를 초과해 예약할 수 없습니다."
     },
     {
       "_": "types.LangPackString",
@@ -23402,6 +24217,11 @@
       "_": "types.LangPackString",
       "key": "SharedFolder.Link.Join",
       "value": "대화에 참여하세요"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SharedFolder.Link.OtherAdminLimit",
+      "value": "관리자 중 한 명이 너무 많은 그룹과 채널을 가지고 있기 때문에 이 폴더의 그룹 중 하나를 추가할 수 없습니다."
     },
     {
       "_": "types.LangPackString",
@@ -25485,6 +26305,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Stars.Subscription.Terms",
+      "value": "구독하면 [서비스 약관](https://telegram.org/tos/stars)에 동의하게 됩니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Stars.Subscription.Title",
       "value": "월간 구독료"
     },
@@ -25529,6 +26354,11 @@
       "value": "스타 충전"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "Stars.TopUp.Acquired",
+      "other_value": "**스타 %d개**가 잔액에 추가되었습니다."
+    },
+    {
       "_": "types.LangPackString",
       "key": "Stars.TopUp.Enough",
       "value": "지금은 스타이 충분합니다. [무조건 구매]()"
@@ -25537,6 +26367,26 @@
       "_": "types.LangPackString",
       "key": "Stars.TopUp.Label_default",
       "value": "텔레그램 미니 앱에서 콘텐츠와 서비스를\n잠금 해제하려면 스타를 구매하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Stars.TopUp.Label_media",
+      "value": "스타를 구매해 미디어 잠금을 해제하고 미니 앱에서도 스타를 사용하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Stars.TopUp.Label_paid_message",
+      "value": "**%s** 대화방에 메시지를 보내려면 **스타**를 구매하세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Stars.TopUp.Label_paid_messages",
+      "value": "**스타**를 구매해 메시지를 보내세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Stars.TopUp.Label_search",
+      "value": "**스타**를 구매해 공개 게시물을 검색하세요."
     },
     {
       "_": "types.LangPackString",
@@ -26162,6 +27012,11 @@
       "_": "types.LangPackString",
       "key": "StatisticOverview",
       "value": "개요"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StatisticSearchUserHistory",
+      "value": "메시지 보기"
     },
     {
       "_": "types.LangPackString",
@@ -27880,6 +28735,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "TodoCantForward",
+      "value": "죄송합니다. 체크리스트는 채널로 전달할 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "TonGiftSubtitle",
       "value": "그램을 사용해 선물을 구매하고 채널에 게시물을 제안할 수 있습니다."
     },
@@ -28082,6 +28942,11 @@
       "_": "types.LangPackString",
       "key": "TwoStepAuth.ChangePassword",
       "value": "비밀번호 변경"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TwoStepAuth.CodeResent",
+      "value": "코드를 다시 보냈습니다."
     },
     {
       "_": "types.LangPackString",
@@ -28575,8 +29440,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "UserRestricted",
+      "value": "죄송합니다. 이 작업은 진행하실 수 없습니다."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "UserRestrictions",
       "value": "사용자 권한"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "UserRestrictions.RestrictAdminConfirm",
+      "value": "이 사용자는 관리자입니다. 정말 이대로 제한하시겠습니까?"
     },
     {
       "_": "types.LangPackString",
@@ -28955,6 +29830,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Video.NetworkError",
+      "value": "동영상을 불러오지 못했습니다. 연결을 확인하고 다시 시도해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Video.Subtitles",
       "value": "자동 자막"
     },
@@ -29245,6 +30125,26 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "VoiceChat.Message.Error",
+      "value": "메시지를 보내지 못했습니다. 다시 시도해 주세요."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Message.NotSent",
+      "value": "전송 안 됨"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Message.Placeholder",
+      "value": "메시지 입력…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Messages",
+      "value": "통화 메시지"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "VoiceChat.MuteForMe",
       "value": "나에게 음소거"
     },
@@ -29282,6 +30182,31 @@
       "_": "types.LangPackString",
       "key": "VoiceChat.RaiseHand",
       "value": "손들기"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Recording.Active",
+      "value": "음성이 녹음되고 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Recording.ActiveVideo",
+      "value": "영상이 녹화되고 있습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Recording.Started",
+      "value": "음성 녹음이 시작되었습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Recording.StartedVideo",
+      "value": "영상 녹화가 시작되었습니다."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "VoiceChat.Recording.Stopped",
+      "value": "녹화 또는 녹음이 중지되었습니다."
     },
     {
       "_": "types.LangPackString",
@@ -31900,6 +32825,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "YourPublicCommunities",
+      "value": "내 공개 커뮤니티"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "YourStory",
       "value": "내 스토리"
     },
@@ -31919,5 +32849,5 @@
       "other_value": "메시지 %1$d개"
     }
   ],
-  "version": 698900
+  "version": 714950
 }

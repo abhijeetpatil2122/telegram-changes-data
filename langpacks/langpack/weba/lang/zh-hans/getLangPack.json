@@ -965,6 +965,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ArchiveStory",
+      "value": "归档动态"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ArchivedChats",
       "value": "已归档对话"
     },
@@ -1107,6 +1112,11 @@
       "_": "types.LangPackString",
       "key": "AskAQuestion",
       "value": "向我们提问"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AspectRatioFree",
+      "value": "自由"
     },
     {
       "_": "types.LangPackString",
@@ -1714,6 +1724,11 @@
       "value": "通过赠品助推"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingChannelWillReceiveBoost",
+      "other_value": "此频道将获得 {count} 次助推"
+    },
+    {
       "_": "types.LangPackString",
       "key": "BoostingChannelsGroupsIncludedGiveaway",
       "value": "包含的群组和频道"
@@ -1799,6 +1814,16 @@
       "value": "抽奖活动"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayAdditionPrizeCountHint",
+      "other_value": "所有奖品：**{count}** 份为期 {duration} 的 Telegram 高级版订阅。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayAdditionPrizeCountNameHint",
+      "other_value": "所有奖品：**{count}** 份 {prize} 以及为期 {duration} 的 Telegram Premium 订阅。"
+    },
+    {
       "_": "types.LangPackString",
       "key": "BoostingGiveawayAdditionPrizeHint",
       "value": "如果您除了 Telegram 高级版订阅之外还想为获奖者提供您自己的奖品，请打开此选项。"
@@ -1825,13 +1850,43 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayHowItWorksIncludeText",
+      "other_value": "**{chat}** 还包括 **{quantity}** **{prize}** 等奖品。频道管理员负责发放这些奖品。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayHowItWorksSubText",
+      "other_value": "Telegram 将于 **{date}** 自动选择加入 **{chat}** 的 **{quantity}** 位随机用户。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayHowItWorksSubTextEnd",
+      "other_value": "Telegram 于 **{date}** 自动选择了已加入 **{chat}** 的 **{quantity}** 位随机用户。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "BoostingGiveawayHowItWorksSubTextSeveral1",
       "other_value": "Telegram 将于 **{date}** 自动挑选已加入 **{chat}** {otherChannels} 的 **{quantity}** 位随机用户。"
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayHowItWorksSubTextSeveral2",
+      "other_value": "和 **{count}** 个其他列出的频道"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayHowItWorksSubTextSeveralEnd1",
+      "other_value": "Telegram 于 **{date}** 自动挑选了已加入 **{chat}** {otherChannels} 的 **{quantity}** 位随机用户。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "BoostingGiveawayHowItWorksText",
       "other_value": "此赠品活动由 **{chat}** 的管理员赞助，他们为其订阅者买了 {duration} 的 **{quantity} 个 Telegram 高级版** 订阅。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "BoostingGiveawayHowItWorksTextEnd",
+      "other_value": "此抽奖活动由 **{chat}** 的管理员赞助，并为其订阅者购买了时长为 {duration} 的 **{quantity} 份 Telegram 高级版** 订阅。"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -2552,6 +2607,11 @@
       "_": "types.LangPackString",
       "key": "CallMessageWithDuration",
       "value": "{time}（{duration}）"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CallMicrophoneAccessNeeded",
+      "value": "Telegram 需要访问您的麦克风以进行通话"
     },
     {
       "_": "types.LangPackString",
@@ -3335,6 +3395,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatGiveawayMessageCountriesFrom",
+      "value": "来自 {countries}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatHistory",
       "value": "历史记录对新成员的可见性"
     },
@@ -3419,6 +3484,11 @@
       "value": "您不能分享包含特定聊天类别（比如“群组”、“联系人”等）的分组。"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "ChatListFilterLinkLabelChatCount",
+      "other_value": "包括 {count} 个聊天"
+    },
+    {
       "_": "types.LangPackString",
       "key": "ChatListMarkAllAsRead",
       "value": "全部标记为已读"
@@ -3442,6 +3512,11 @@
       "_": "types.LangPackString",
       "key": "ChatListPeerTypeGroup",
       "value": "群组"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatListPeerTypeNonContact",
+      "value": "非联系人"
     },
     {
       "_": "types.LangPackString",
@@ -3472,6 +3547,11 @@
       "_": "types.LangPackString",
       "key": "ChatMemberListNoAccess",
       "value": "您无权访问群组成员列表"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatMessagingRestrictedPlaceholder",
+      "value": "{user} 只允许高级版用户发送消息。"
     },
     {
       "_": "types.LangPackString",
@@ -3535,8 +3615,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ChatPrivateMessageEditTimestampDate",
+      "value": "已编辑于 {date}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ChatQuizTotalVotesEmpty",
       "value": "暂无回答"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSendAllowedContentText",
+      "value": "此群组的管理员仅允许发送 {types}。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ChatSendNotAllowedText",
+      "value": "本群组不允许发送消息。"
     },
     {
       "_": "types.LangPackString",
@@ -3600,6 +3695,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "CheckoutNewCardSaveInfoHelp",
+      "value": "您可以保存付款信息以便在未来使用。将会直接由支付服务提供商保存。Telegram 无法获取您的信用卡数据。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "CheckoutPasswordEntryTitle",
       "value": "支付确认"
     },
@@ -3627,6 +3727,11 @@
       "_": "types.LangPackString",
       "key": "Clear",
       "value": "清空"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ClearHistoryMessageSingle",
+      "value": "您确定要取消保存来自 {chat} 个聊天的消息吗？"
     },
     {
       "_": "types.LangPackString",
@@ -3697,6 +3802,11 @@
       "_": "types.LangPackString",
       "key": "Code",
       "value": "验证码"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "CodeLanguagePlainText",
+      "value": "纯文本"
     },
     {
       "_": "types.LangPackString",
@@ -3772,6 +3882,11 @@
       "_": "types.LangPackString",
       "key": "ConfirmRemoveMessageFee",
       "value": "确认"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConnectedAccountsLimitSubtitle",
+      "value": "使用不同的电话号码连接到 {count} 个账号"
     },
     {
       "_": "types.LangPackString",
@@ -3940,6 +4055,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ConversationContextMenuSendGiftTo",
+      "value": "给 {user} 送礼物"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "ConversationContextViewReplies",
+      "other_value": "查看 {count} 条回复"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ConversationDefaultRestrictedMedia",
       "value": "该群组不允许发送媒体文件。"
     },
@@ -3997,6 +4122,11 @@
       "_": "types.LangPackString",
       "key": "ConversationSearchPlaceholder",
       "value": "在此聊天中搜索"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ConversationShareLinkTooltipChatOne",
+      "value": "已与 **{user}** 分享链接"
     },
     {
       "_": "types.LangPackString",
@@ -4210,6 +4340,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "DeleteAllFrom",
+      "value": "删除 {user} 发送的所有消息"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "DeleteAllFromUsers",
       "value": "删除该用户发送的所有消息"
     },
@@ -4227,6 +4362,11 @@
       "_": "types.LangPackString",
       "key": "DeleteAndStop",
       "value": "删除并屏蔽"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DeleteBan",
+      "value": "封禁 {user}"
     },
     {
       "_": "types.LangPackString",
@@ -4277,6 +4417,11 @@
       "_": "types.LangPackString",
       "key": "DeleteMega",
       "value": "解散群组"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DeleteMessagesOptionAlso",
+      "value": "同时为 {user} 删除"
     },
     {
       "_": "types.LangPackString",
@@ -4470,6 +4615,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "DoNotTranslateLanguage",
+      "value": "不用翻译 {language}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Done",
       "value": "完成"
     },
@@ -4482,6 +4632,11 @@
       "_": "types.LangPackString",
       "key": "DownloadSpeedLimited",
       "value": "下载速度受限"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DownloadSpeedLimitedMessage",
+      "value": "订阅 **Telegram 高级版** 以将下载速度提高 {factor} 倍。"
     },
     {
       "_": "types.LangPackString",
@@ -4765,6 +4920,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EditorTextPlain",
+      "value": "纯文字"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "EditorTextSemi",
+      "value": "半结构化"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EditorTintNone",
       "value": "无色调"
     },
@@ -4837,6 +5002,11 @@
       "_": "types.LangPackString",
       "key": "EmojiBotInfo",
       "value": "欢迎各位画师使用 @stickers 机器人添加自己的表情包。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "EmojiCount",
+      "other_value": "{count} 个表情"
     },
     {
       "_": "types.LangPackString",
@@ -4915,6 +5085,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "EnableSomeReactionsInfo",
+      "value": "群组成员仅可使用已批准的表情回应消息。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "EnabledPasswordText",
       "value": "您已启用两步验证。\n您将需要此处设置的密码以登录到您的 Telegram 帐号。"
     },
@@ -4975,6 +5150,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorChatLinkExists",
+      "value": "此聊天是公开的，你无法向新用户隐藏历史记录。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorChatRestricted",
+      "value": "你无法在此聊天中发送消息，你已被限制。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorCodeInvalid",
       "value": "验证码无效，请重试"
     },
@@ -5002,6 +5187,11 @@
       "_": "types.LangPackString",
       "key": "ErrorSendRestrictedStickersAll",
       "value": "抱歉，该群组不允许发送贴纸。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorSlowmodeWaitX",
+      "value": "此聊天已启用慢速模式：发送下一条消息前，必须等待指定的秒数。"
     },
     {
       "_": "types.LangPackString",
@@ -5045,8 +5235,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ErrorUserBannedInChannel",
+      "value": "你已被禁止在超级群组/频道中发送消息"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorUserIsBlocked",
+      "value": "你已被该用户屏蔽"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ErrorWalletCreating",
       "value": "您的钱包仍在创建中。请稍后再试。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ErrorYouBlockedUser",
+      "value": "你屏蔽了该用户"
     },
     {
       "_": "types.LangPackString",
@@ -5070,6 +5275,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ExactTextCopied",
+      "value": "\"{text}\" 已复制到剪贴板"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ExpiredLink",
       "value": "失效的链接"
     },
@@ -5082,6 +5292,11 @@
       "_": "types.LangPackString",
       "key": "ExpiredStoryMention",
       "value": "提到您的动态已无法访问"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ExpiredStoryMentioned",
+      "value": "您提到 {user} 的动态已无法访问"
     },
     {
       "_": "types.LangPackString",
@@ -5154,6 +5369,11 @@
       "value": "{currentSize} / {totalSize}"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "Files",
+      "other_value": "{count} 个文件"
+    },
+    {
       "_": "types.LangPackString",
       "key": "FilterAddChats",
       "value": "添加对话"
@@ -5207,6 +5427,11 @@
       "_": "types.LangPackString",
       "key": "FilterDeleteAlert",
       "value": "您确认删除此文件夹吗？您的聊天记录将不会被删除。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterDeleteAlertLinks",
+      "value": "您确定要删除此文件夹吗？这将同时停用所有用来分享此文件夹的邀请链接。"
     },
     {
       "_": "types.LangPackString",
@@ -5342,6 +5567,11 @@
       "_": "types.LangPackString",
       "key": "FolderLinkHeaderAlready",
       "value": "您已加入的聊天"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "FolderLinkHeaderChatsJoin",
+      "other_value": "即将加入 {count} 个聊天"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -5585,6 +5815,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ForwardToAnotherChat",
+      "value": "转发至其他聊天"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ForwardedFrom",
       "value": "转发自"
     },
@@ -5595,8 +5830,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FragmentPhoneMessage",
+      "value": "该电话号码于 {date} 在 **Fragment** 上花费 **{amount}** {details} 获取"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentPhoneTitle",
+      "value": "**{phone}** 是一个可获取的电话号码，其属于"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameMessage",
+      "value": "该用户名于 {date} 在 **Fragment** 上花费 **{amount}** {details} 获取。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FragmentUsernameOpen",
       "value": "了解更多"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FragmentUsernameTitle",
+      "value": "**{username}** 是一个典藏用户名，属于"
     },
     {
       "_": "types.LangPackString",
@@ -6095,6 +6350,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainBuySent",
+      "value": "正在购买 {gift}……"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferAcceptPending",
       "value": "您已接受此报价。交易正在进行中。"
     },
@@ -6180,6 +6440,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeposit",
+      "value": "存入资金"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferDuration",
       "value": "出价有效期"
     },
@@ -6240,8 +6505,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncoming",
+      "value": "有人向您的 {gift} 报价 {amount}。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferIncomingFiat",
+      "value": "有人对您的 {gift} 报价 {amount}（{fiat}）。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferMenu",
       "value": "出价购买"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferNoFunds",
+      "value": "资金不足。"
     },
     {
       "_": "types.LangPackString",
@@ -6362,6 +6642,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdraw",
       "value": "提现"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFailed",
+      "value": "未能撤回对 {gift} 的报价：交易失败。"
     },
     {
       "_": "types.LangPackString",
@@ -6580,6 +6865,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletBuyHint",
+      "value": "您的钱包里至少要有 {amount} 才能购买此礼物。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletChangePriceText",
       "value": "要将 **{amount}** 的价格更改为 **{gift}** 吗？"
     },
@@ -6595,8 +6885,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletChangeTo",
+      "value": "更改为 {amount}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletContractFee",
       "value": "合约手续费"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsArrived",
+      "value": "来自「Gram 收益」的 Gram 已存入您的钱包。你现在可以购买礼物了。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsMoving",
+      "value": "正在将「Gram 收益」中的 Gram 转入你的钱包…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletEarningsPending",
+      "value": "来自「Gram 收益」的 Gram 正转入你的钱包中。待其到账后，即可购买礼物。"
     },
     {
       "_": "types.LangPackString",
@@ -6620,8 +6930,33 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletFixedHint",
+      "value": "买家要支付此价格外加 2% 的手续费，全额款项将直接进入你的钱包。销售合约收到礼物后，该礼物便会开始出售。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFixedPrice",
+      "value": "以固定价格出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragment",
+      "value": "在 Fragment 上出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletFragmentHint",
+      "value": "买家将在 Fragment 上按此价格支付，收益将直接进入您的钱包。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWalletListFixedText",
       "value": "要以固定价格 **{amount}** 上架 **{gift}** 吗？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFor",
+      "value": "以 {amount} 上架"
     },
     {
       "_": "types.LangPackString",
@@ -6705,6 +7040,11 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "GiveawayReceiverTypeCountries",
+      "other_value": "来自 {count} 个国家"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "GiveawayUserSelectionLimit",
       "other_value": "您最多可以选择 {count} 位用户。"
     },
@@ -6785,6 +7125,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GramWithdrawSentText",
+      "value": "在主菜单中查看「钱包」。。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GramWithdrawText",
       "value": "Gram 将转入您的自托管钱包 ({settings} → {money})。"
     },
@@ -6817,6 +7162,11 @@
       "_": "types.LangPackString",
       "key": "GroupBoostBoostGroup",
       "value": "助推群组"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GroupBoostBoostToUnrestrictTimes",
+      "other_value": "{count} 次"
     },
     {
       "_": "types.LangPackString",
@@ -6862,6 +7212,11 @@
       "_": "types.LangPackString",
       "key": "GroupEmoji",
       "value": "群组表情符号"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GroupErrorAccessDenied",
+      "value": "此为私密群组"
     },
     {
       "_": "types.LangPackString",
@@ -6997,6 +7352,11 @@
       "_": "types.LangPackString",
       "key": "GuardApproveNewPublicGroupMembersInfo",
       "value": "用户需经管理员批准才能在群组内发送消息。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "HashtagSearchPlaceholder",
+      "value": "输入标签，查找包含该标签的消息。"
     },
     {
       "_": "types.LangPackString",
@@ -7215,6 +7575,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "KeyboardKeySpace",
+      "value": "空格键"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "KeyboardKeyTab",
       "value": "Tab 键"
     },
@@ -7222,6 +7587,11 @@
       "_": "types.LangPackString",
       "key": "KeyboardShortcuts",
       "value": "快捷键"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "KeyboardShortcutsDesc",
+      "value": "快捷键、冲突及自定义按键"
     },
     {
       "_": "types.LangPackString",
@@ -9825,6 +10195,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PremiumPreviewReactions2Description",
+      "value": "用数千个表情作出回应——可使用多个表情回应单条消息。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PremiumPreviewReactionsDescription",
       "value": "使用更多动画表情回应消息，仅高级版订阅者可用。"
     },
@@ -9870,6 +10245,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PremiumPreviewTranslationsDescription",
+      "value": "将频道和聊天内容即时翻译成其他语言。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PremiumPreviewUploads",
       "value": "无限云端存储空间"
     },
@@ -9910,6 +10290,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PremiumReadText1",
+      "value": "若要查看 **{user}** 的已读时间，您需显示您自己的已读时间..."
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PremiumStickerTooltip",
       "value": "该贴纸包包含高级版贴纸，譬如该贴纸。"
     },
@@ -9922,6 +10307,11 @@
       "_": "types.LangPackString",
       "key": "PremiumStoriesCaptionDescription",
       "value": "为您的动态添加 10 倍长的说明文字——最多 2048 个字符。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PremiumStoriesExpirationDescription",
+      "value": "为您的动态设置自定义过期时间，比如 6 小时或 48 小时。"
     },
     {
       "_": "types.LangPackString",
@@ -9950,6 +10340,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PremiumStoriesStealthDescription",
+      "value": "隐藏您曾浏览其他用户动态的痕迹。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PremiumStoriesSubtitleCaption",
       "value": "更长的说明文字*"
     },
@@ -9965,8 +10360,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PremiumStoriesViews",
+      "value": "永久访客历史"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PremiumStoriesViewsDescription",
       "value": "查看谁打开过您的动态——即使在动态过期后仍能查看。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PrepaidGiveawayMonths",
+      "other_value": "{count} 个月"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -10020,6 +10425,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PricePerMonth",
+      "value": "{amount} / 月"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PrimaryLinkHelp",
       "value": "Telegram上的任何人可以通过此链接加入您的群组。"
     },
@@ -10037,6 +10447,11 @@
       "_": "types.LangPackString",
       "key": "PrivacyBioTitle",
       "value": "谁可以看到我的个人简介？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyBirthday",
+      "value": "出生日期"
     },
     {
       "_": "types.LangPackString",
@@ -10195,6 +10610,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PrivacyProfilePhotoPublicPhotoInfo",
+      "value": "您可以为被限制查看真实个人资料照片的用户上传公开照片。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyProfilePhotoPublicPhotoSuccess",
+      "value": "这张照片将显示给被限制查看您真实照片的用户。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PrivacyProfilePhotoRemovePublicPhoto",
       "value": "移除公共照片"
     },
@@ -10217,6 +10642,11 @@
       "_": "types.LangPackString",
       "key": "PrivacyProfilePhotoUpdatePublicPhoto",
       "value": "更新公共照片"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PrivacyResetPhotoConfirm",
+      "value": "你确定要删除公开照片吗？"
     },
     {
       "_": "types.LangPackString",
@@ -10430,6 +10860,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PushReactText",
+      "value": "对您的 “{summary}” {emoji}"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "QrCodeColors",
       "value": "颜色"
     },
@@ -10557,6 +10992,11 @@
       "_": "types.LangPackString",
       "key": "QuizPoll",
       "value": "问答"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "QuotePrivate",
+      "value": "该引文来自私聊"
     },
     {
       "_": "types.LangPackString",
@@ -10695,6 +11135,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ReplyToQuote",
+      "value": "回复来自 {senderTitle} 的引文"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Report2Comment",
       "value": "添加评论"
     },
@@ -10820,6 +11265,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RequestPeerChooseChannelTitle",
+      "value": "选择频道"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RequestPeerRequirements",
       "value": "要求"
     },
@@ -10865,6 +11315,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RevenueSharingAdsInfo1Subtitle",
+      "value": "Telegram 上的广告不会使用您的个人信息，而是根据您查看广告的频道进行投放。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RevenueSharingAdsInfo1Title",
       "value": "尊重您的隐私"
     },
@@ -10880,8 +11335,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RevenueSharingAdsInfo3Subtitle",
+      "value": "您可以通过订阅 **Telegram 高级版** 关闭广告，而等级为 {level} 的频道可以为其订阅者移除这些广告。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RevenueSharingAdsInfo3Title",
       "value": "可以移除"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "RevenueSharingAdsInfo4Subtitle2",
+      "value": "任何人都可以在 Telegram 上投放广告 — 预算门槛极低。详情请查看 **Telegram 广告平台**。{details}"
     },
     {
       "_": "types.LangPackString",
@@ -11095,6 +11560,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "SearchFilterByUser",
+      "value": "依据用户进行筛选"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SearchFriends",
       "value": "搜索联系人"
     },
@@ -11265,6 +11735,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ServerErrorViewers",
+      "value": "未记录观看者的信息。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ServiceNotifications",
       "value": "服务通知"
     },
@@ -11352,6 +11827,16 @@
       "_": "types.LangPackString",
       "key": "SetReminder",
       "value": "设置提醒"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "SetTimeoutForDays",
+      "other_value": "设置为 {count} 天"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "SetTimeoutForHours",
+      "other_value": "设置为 {count} 小时"
     },
     {
       "_": "types.LangPackString",
@@ -11660,6 +12145,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutChatByNumber",
+      "value": "以编号打开聊天"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutCloseOrGoBack",
       "value": "关闭或返回"
     },
@@ -11680,6 +12170,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutDeleteLayer",
+      "value": "删除图层"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutDeleteSelected",
       "value": "删除所选消息"
     },
@@ -11690,8 +12185,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutFocusMessageInput",
+      "value": "聚焦消息输入框"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutFolderByNumber",
       "value": "按编号打开文件夹"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutFrameStep",
+      "value": "上一帧或下一帧"
     },
     {
       "_": "types.LangPackString",
@@ -11700,8 +12205,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutHeadings",
+      "value": "标题 1–6"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutHint",
       "value": "{action} ({keys})"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutHoldInMessageMenu",
+      "value": "在消息菜单中长按"
     },
     {
       "_": "types.LangPackString",
@@ -11722,6 +12237,11 @@
       "_": "types.LangPackString",
       "key": "ShortcutMuteUnmute",
       "value": "静音 / 取消静音"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutNeedsModifier",
+      "value": "和 {modifiers} 一起使用"
     },
     {
       "_": "types.LangPackString",
@@ -11790,6 +12310,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutReplaceText",
+      "value": "{keys} 已被 {actions} 使用。它将从那里移除。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutReplaceTitle",
       "value": "替换快捷键？"
     },
@@ -11840,6 +12365,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutSubscript",
+      "value": "下标"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutSuperscript",
+      "value": "上标"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutUnderline",
       "value": "下划线"
     },
@@ -11850,13 +12385,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutWhenInputEmpty",
+      "value": "消息框内为空时"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutWhenNoSelection",
       "value": "无选中文本时"
     },
     {
       "_": "types.LangPackString",
+      "key": "ShortcutWhenSelection",
+      "value": "选中文本时"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ShortcutsControllerOthersLockByPasscode",
       "value": "以锁定码锁定"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ShortcutsFormattingInfo",
+      "value": "在消息框中选中文本以应用格式。"
     },
     {
       "_": "types.LangPackString",
@@ -11945,6 +12495,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ShowTranslateChatButton",
+      "value": "翻译全部聊天记录"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "ShowVotes",
+      "other_value": "查看更多 ({count})"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "SimBindSwitchAccount",
       "value": "切换账号"
     },
@@ -11957,6 +12517,11 @@
       "_": "types.LangPackString",
       "key": "SimBindTitle",
       "value": "验证你的 SIM 卡"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SimilarChannelsLimitSubtitle",
+      "value": "查看最多 {count} 个相似频道"
     },
     {
       "_": "types.LangPackString",
@@ -12370,6 +12935,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarTransactionCommission",
+      "value": "{percent} 佣金"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarTransactionFrom",
       "value": "来自"
     },
@@ -12377,6 +12947,11 @@
       "_": "types.LangPackString",
       "key": "StarsAcquired",
       "value": "已获得星星!"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsAcquiredInfo",
+      "other_value": "**{count} 颗星星** 已添加至您的余额。"
     },
     {
       "_": "types.LangPackString",
@@ -12490,8 +13065,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarsNeededText",
+      "value": "购买 **星星** 并在 **{user}** 和其他小程序中使用。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsNeededTextGift",
+      "value": "购买**星星**以将禮礼物送给 **{peer}** 和其他联系人。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarsNeededTextLink",
       "value": "购买**星星**以保持您的频道订阅。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsNeededTextReactions",
+      "value": "购买 **星星** 后可在 **{chat}** 和其他频道中发送付费回应。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsNeededTitle",
+      "other_value": "需要 {count} 颗星星"
     },
     {
       "_": "types.LangPackString",
@@ -12525,6 +13120,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarsReactionText",
+      "value": "选择您想要送出多少颗星星给 **{chat}** 以支持此贴文。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsReactionTitle",
+      "value": "星星回应"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarsReactionTopSenders",
       "value": "星星打赏榜"
     },
@@ -12532,6 +13137,11 @@
       "_": "types.LangPackString",
       "key": "StarsReactionsSent",
       "value": "星星回应"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsSentText",
+      "other_value": "您以 **{count}** 颗星星做出了回应。"
     },
     {
       "_": "types.LangPackString",
@@ -12585,6 +13195,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StarsSubscriptionCancelInfo",
+      "value": "如果您现在取消订阅，您仍然可以在 {date}前存取您的订阅内容。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StarsSubscriptionCancelledText",
       "value": "您已取消您的订阅。"
     },
@@ -12599,9 +13214,39 @@
       "value": "已成功订阅！"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsSubscriptionCompletedText",
+      "other_value": "{amount} 颗星星已转移到 **{channel}**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsSubscriptionExpired",
+      "value": "已到期于 {date}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsSubscriptionExpiredInfo",
+      "value": "您的订阅已过期于 {date}。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsSubscriptionExpires",
+      "value": "已取消 {date}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsSubscriptionRefulfillInfo",
+      "value": "您已离开频道，但您仍然可以在 {date} 之前返回。"
+    },
+    {
       "_": "types.LangPackString",
       "key": "StarsSubscriptionRenew",
       "value": "更新订阅"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsSubscriptionRenews",
+      "value": "已更新于 {date}"
     },
     {
       "_": "types.LangPackString",
@@ -12622,6 +13267,11 @@
       "_": "types.LangPackString",
       "key": "StarsSubscriptionUntilRenews",
       "value": "更新"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsTOSLink",
+      "value": "https://telegram.org/tos"
     },
     {
       "_": "types.LangPackString",
@@ -12657,6 +13307,11 @@
       "_": "types.LangPackString",
       "key": "StarsTransactionHidden",
       "value": "隐藏用户"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsTransactionIDCopied",
+      "value": "已将交易号复制到剪贴板"
     },
     {
       "_": "types.LangPackString",
@@ -12722,6 +13377,26 @@
       "_": "types.LangPackString",
       "key": "StarsTransactionsOutgoing",
       "value": "出账"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsTransferInfo",
+      "value": "您确定要使用 **{amount} 颗星星** 在 **{bot}** 购买 **{title}** 吗？"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsTransferPhotos",
+      "other_value": "{count} 张图片"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StarsTransferUnlockInfo",
+      "value": "您是否要花费 **{amount}** 解锁 **{chat}** 中的 {media}？"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "StarsTransferVideos",
+      "other_value": "{count} 段视频"
     },
     {
       "_": "types.LangPackString",
@@ -12855,6 +13530,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StatsStoryInteractionsTitle",
+      "value": "动态互动"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StatsStoryTitle",
       "value": "动态统计数据"
     },
@@ -12960,6 +13640,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryCloseFriendsHint",
+      "value": "您能看到这条动态是因为 **{user}** 将您添加到了密友列表中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryContactsHint",
+      "value": "只有 **{user}** 的联系人可以查看此动态。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryContextRemoveFromProfile",
       "value": "从个人资料页移除"
     },
@@ -13030,6 +13720,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryHideFrom",
+      "value": "对 {user} 隐藏我的动态"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryKeep",
       "value": "发布至我的个人资料页"
     },
@@ -13097,6 +13792,16 @@
       "_": "types.LangPackString",
       "key": "StoryMentionHiddenProceed",
       "value": "仍然继续"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionHiddenTitle",
+      "value": "隐私限制"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryMentionedTitle",
+      "value": "**{peer}** 在动态中提到了您。"
     },
     {
       "_": "types.LangPackString",
@@ -13224,6 +13929,11 @@
       "value": "所有人"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "StoryPrivacyOptionExcludePeople",
+      "other_value": "除了 {count} 位用户"
+    },
+    {
       "_": "types.LangPackString",
       "key": "StoryPrivacyOptionSelectedContacts",
       "value": "选定的用户"
@@ -13305,6 +14015,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "StoryToastSavedToProfileText",
+      "value": "在您手动移除前，其他人可以在您的个人资料页查看这些已发布的动态。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "StoryToastViewInChat",
       "value": "在聊天中查看"
     },
@@ -13347,6 +14062,11 @@
       "_": "types.LangPackString",
       "key": "StoryViewListEmptyTextSearch",
       "value": "未找到浏览记录"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "StoryViewListNotFullyRecorded",
+      "value": "未记录其他访客的信息。"
     },
     {
       "_": "types.LangPackString",
@@ -13517,6 +14237,11 @@
       "_": "types.LangPackString",
       "key": "TerminateOldSessionHeader",
       "value": "自动终止旧会话"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "TestServer",
+      "value": "测试服务器"
     },
     {
       "_": "types.LangPackString",
@@ -14295,6 +15020,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ViewButtonBotInvite",
+      "value": "邀请使用机器人"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ViewButtonGiftUnique",
       "value": "查看典藏品"
     },
@@ -14317,6 +15047,11 @@
       "_": "types.LangPackString",
       "key": "Vignette",
       "value": "晕影"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "Voice",
+      "other_value": "{count} 条语音消息"
     },
     {
       "_": "types.LangPackString",
@@ -14515,6 +15250,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletCollectibleOnCard",
+      "value": "卡片上"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletCollectibleShowInGifts",
       "value": "同时显示在我的礼物中"
     },
@@ -14542,6 +15282,11 @@
       "_": "types.LangPackString",
       "key": "WalletConnectActionCallContract",
       "value": "呼叫合同"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletConnectActionCollectible",
+      "value": "典藏品转移"
     },
     {
       "_": "types.LangPackString",
@@ -14780,8 +15525,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletGiftBoughtFor",
+      "value": "以 {amount} 购买"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletGiftOfferAccepted",
       "value": "报价已接受"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftOfferAcceptedFor",
+      "value": "以 {amount} 接受出价"
     },
     {
       "_": "types.LangPackString",
@@ -14820,6 +15575,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletGiftPutOnSaleFor",
+      "value": "以 {amount} 上架销售"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletGiftRemovedFromSale",
       "value": "已下架"
     },
@@ -14827,6 +15587,11 @@
       "_": "types.LangPackString",
       "key": "WalletGiftSold",
       "value": "已售出"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletGiftSoldFor",
+      "value": "以 {amount} 出售"
     },
     {
       "_": "types.LangPackString",
@@ -15330,6 +16095,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletStickerSaveError",
+      "value": "发生错误，请稍后重试。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletStickerSaveErrorTitle",
       "value": "无法保存卡片"
     },
@@ -15595,6 +16365,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WebAppAddToAttachmentAllowMessages",
+      "value": "允许 **{user}** 给我发送消息"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WebAppAddToAttachmentUnavailableError",
       "value": "无法将此机器人添加到附件菜单。"
     },
@@ -15637,6 +16412,11 @@
       "_": "types.LangPackString",
       "key": "WebAppShareMessageInfo",
       "value": "{user} 小程序建议您将此消息发送到您所选的聊天。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WebBotAccountDesclaimerDesc",
+      "value": "**{bot}** 快捷方式将会添加至附件菜单和设置中。"
     },
     {
       "_": "types.LangPackString",
@@ -15749,5 +16529,5 @@
       "value": "您的姓名"
     }
   ],
-  "version": 478545
+  "version": 478773
 }

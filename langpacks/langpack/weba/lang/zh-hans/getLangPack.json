@@ -856,7 +856,7 @@
     {
       "_": "types.LangPackString",
       "key": "ApproveNewMembersDescription",
-      "value": "打开该选后，新成员加入前需要获得管理员的批准。"
+      "value": "启用此选项后，新用户加入前需得到管理员的批准。"
     },
     {
       "_": "types.LangPackString",
@@ -2097,6 +2097,11 @@
       "_": "types.LangPackString",
       "key": "BotInvitePaneTextOwner",
       "value": "**{user}** 邀请您使用此机器人，其所有者为 **{owner}**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotInviteReportConfirm",
+      "value": "您确定要以垃圾信息为由举报邀请您使用此机器人的 **{user}** 吗？"
     },
     {
       "_": "types.LangPackString",
@@ -3986,7 +3991,7 @@
     {
       "_": "types.LangPackString",
       "key": "DeleteAllRevokedLinks",
-      "value": "删除所有已废除的链接"
+      "value": "删除所有已撤销的链接"
     },
     {
       "_": "types.LangPackString",
@@ -4960,6 +4965,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "FilterNoUnreadChatsText",
+      "value": "有新消息的聊天会显示在这里。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "FilterNonContacts",
       "value": "非联系人"
     },
@@ -4982,6 +4992,11 @@
       "_": "types.LangPackString",
       "key": "FilterShowUnread",
       "value": "显示未读"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "FilterUnreadChatsShown",
+      "value": "仅显示未读聊天"
     },
     {
       "_": "types.LangPackString",
@@ -5471,7 +5486,7 @@
     {
       "_": "types.LangPackString",
       "key": "GiftCraftWarning",
-      "value": "如果制作失败，这些礼物将会丟失。"
+      "value": "如果制作失败，这些礼物将会丢失。"
     },
     {
       "_": "types.LangPackString",
@@ -5517,6 +5532,16 @@
       "_": "types.LangPackString",
       "key": "GiftInfoDate",
       "value": "日期"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftInfoDelete",
+      "value": "删除礼物"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftInfoDeleteDescription",
+      "value": "您要删除这个礼物吗？"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -5760,6 +5785,46 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAcceptPending",
+      "value": "您已接受此报价。交易正在进行中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAccepting",
+      "value": "正在出售 {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountHint",
+      "value": "请输入您想购买 **{gift}** 的 Gram 数量。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferAmountLabel",
+      "value": "出价 TON 数量"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferBalance",
+      "value": "余额: {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButton",
+      "value": "报价 {amount}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferButtonEmpty",
+      "value": "报价"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferConfirmText",
+      "value": "您是否要提出 **{gift}** 的报价？"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferConfirmTitle",
       "value": "确认报价"
     },
@@ -5767,6 +5832,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferDecline",
       "value": "拒绝"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDeclineText",
+      "value": "是否要拒绝以 **{amount}** 购买 **{gift}** 的报价？Gram 将退还给买家。"
     },
     {
       "_": "types.LangPackString",
@@ -5780,6 +5850,41 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDuration",
+      "value": "出价有效期"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferDurationHint",
+      "value": "选择所有者接受您出价的有效期限。过期后，您的 Gram 将自动退还。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferFailed",
+      "value": "{gift} 的报价未送出：交易失败。"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "GiftOnchainOfferHours",
+      "other_value": "{count} 小时"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferMenu",
+      "value": "出价购买"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferOutgoing",
+      "value": "您为 **{gift}** 提出了 **{amount}** 的报价。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRefundHint",
+      "value": "如果卖家拒绝您的报价或报价到期，您的 Gram 将自动退还给您。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferReview",
       "value": "查看"
     },
@@ -5787,6 +5892,11 @@
       "_": "types.LangPackString",
       "key": "GiftOnchainOfferRowExpires",
       "value": "出价到期时间"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferRowFee",
+      "value": "平台费用"
     },
     {
       "_": "types.LangPackString",
@@ -5805,8 +5915,23 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellFailed",
+      "value": "{gift} 未售出：交易失败。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSellText",
+      "value": "以 **{gift}** 出售 **{amount}**?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferSellTitle",
       "value": "确认出售"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferSentText",
+      "value": "{amount} 已保留至 {date}。"
     },
     {
       "_": "types.LangPackString",
@@ -5840,8 +5965,28 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTitle",
+      "value": "出价购买"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooHigh",
+      "value": "报价过高。{gift} 的最高报价为 **{amount}**。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferTooLow",
+      "value": "此报价过太低。 **{gift}** 的最低报价是 **{amount}**。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdraw",
       "value": "提现"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawFine",
+      "value": "提前撤回将产生约 **{fine}** 的费用。\n\n约 **{amount}** 将退还给你。"
     },
     {
       "_": "types.LangPackString",
@@ -5850,8 +5995,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawRefund",
+      "value": "约 **{amount}** 将退还给你。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftOnchainOfferWithdrawTitle",
       "value": "撤回出价？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftOnchainOfferWithdrawing",
+      "value": "正在撤回你的报价…"
     },
     {
       "_": "types.LangPackString",
@@ -6015,6 +6170,86 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceText",
+      "value": "要将 **{amount}** 的价格更改为 **{gift}** 吗？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceTitle",
+      "value": "更改价格"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletChangePriceUnlist",
+      "value": "如要变更价格，请先下架礼物，再以新价格重新上架。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletContractFee",
+      "value": "合约手续费"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFixedText",
+      "value": "要以固定价格 **{amount}** 上架 **{gift}** 吗？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListFragmentText",
+      "value": "要在 Fragment 上以 **{amount}** 的价格出售 **{gift}** 吗？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListing",
+      "value": "正在上架 {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletListingFragment",
+      "value": "正在上架 {gift} 至 Fragment…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletRepricing",
+      "value": "正在更改 {gift} 的价格…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleDone",
+      "value": "{gift} 现正以 {amount} 的价格出售。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletSaleFailed",
+      "value": "交易 {gift} 失败。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletTransferToUser",
+      "value": "转移至用户"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistFragmentText",
+      "value": "该礼物将从 Fragment 下架，并保存于您的钱包中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistText",
+      "value": "该礼物将下架，并保存于您的钱包中。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlistTitle",
+      "value": "取消列出 {gift}"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "GiftWalletUnlisting",
+      "value": "正在下架 {gift}…"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "GiftWithdrawTitle",
       "value": "通过 Fragment 管理"
     },
@@ -6111,12 +6346,12 @@
     {
       "_": "types.LangPackString",
       "key": "GroupCallContextPinCamera",
-      "value": "顶置视频"
+      "value": "置顶视频"
     },
     {
       "_": "types.LangPackString",
       "key": "GroupCallContextUnpinCamera",
-      "value": "取消顶置视频"
+      "value": "取消置顶视频"
     },
     {
       "_": "types.LangPackString",
@@ -6512,6 +6747,11 @@
       "_": "types.LangPackString",
       "key": "LanguageTitle",
       "value": "是否更改语言？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "LanguageTranslateLink",
+      "value": "翻译平台"
     },
     {
       "_": "types.LangPackString",
@@ -7291,7 +7531,7 @@
     {
       "_": "types.LangPackString",
       "key": "MessageScheduledUntilOnline",
-      "value": "直到在线后定时任务"
+      "value": "在线后发送"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -8140,6 +8380,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PaidMessagePriceChanged",
+      "value": "消息费用已变更。请重试。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PaidMessageTransactionTotal",
       "value": "总计"
     },
@@ -8292,6 +8537,21 @@
       "_": "types.LangPackString",
       "key": "PasscodePasskeyUnsupported",
       "value": "您的设备或浏览器不支持通行密钥解锁。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthHigh",
+      "value": "强度：高"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthLow",
+      "value": "强度：低"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasscodeStrengthMedium",
+      "value": "强度：中等"
     },
     {
       "_": "types.LangPackString",
@@ -9044,6 +9304,26 @@
       "value": "查看谁打开过您的动态——即使在动态过期后仍能查看。"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumFiles",
+      "other_value": "{count} 个文件"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumMusic",
+      "other_value": "{count} 个音频文件"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumPhotos",
+      "other_value": "{count} 个图片"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "PreviewAlbumVideos",
+      "other_value": "{count} 个视频"
+    },
+    {
       "_": "types.LangPackString",
       "key": "PreviewDeletePhoto",
       "value": "删除图片"
@@ -9057,6 +9337,16 @@
       "_": "types.LangPackStringPluralized",
       "key": "PreviewForwardedMessage",
       "other_value": "{count} 条转发的消息"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructPhoto",
+      "value": "阅后即焚图片"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PreviewSelfDestructVideo",
+      "value": "阅后即焚视频"
     },
     {
       "_": "types.LangPackString",
@@ -9457,6 +9747,11 @@
       "_": "types.LangPackString",
       "key": "PublicPoll",
       "value": "投票"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PublicPostsLimitReached",
+      "value": "已达上限"
     },
     {
       "_": "types.LangPackString",
@@ -9931,12 +10226,12 @@
     {
       "_": "types.LangPackString",
       "key": "RevokeButton",
-      "value": "废除"
+      "value": "撤销"
     },
     {
       "_": "types.LangPackString",
       "key": "RevokeLink",
-      "value": "废除链接"
+      "value": "撤销链接"
     },
     {
       "_": "types.LangPackString",
@@ -9946,7 +10241,7 @@
     {
       "_": "types.LangPackString",
       "key": "RevokedLinks",
-      "value": "已废除的链接"
+      "value": "已撤销的链接"
     },
     {
       "_": "types.LangPackString",
@@ -10096,7 +10391,7 @@
     {
       "_": "types.LangPackString",
       "key": "ScheduledMessagesEmptyPlaceholder",
-      "value": "暂无定时消息。。。"
+      "value": "暂无定时消息……"
     },
     {
       "_": "types.LangPackString",
@@ -10547,6 +10842,11 @@
       "_": "types.LangPackString",
       "key": "SettingsPerformanceAutoplayGif",
       "value": "自动播放 GIF "
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "SettingsPerformanceGlassEffect",
+      "value": "玻璃效果"
     },
     {
       "_": "types.LangPackString",
@@ -12976,7 +13276,7 @@
     {
       "_": "types.LangPackString",
       "key": "UsernameCopied",
-      "value": "用户名已复制到粘贴板"
+      "value": "用户名已复制到剪贴板。"
     },
     {
       "_": "types.LangPackString",
@@ -13081,7 +13381,7 @@
     {
       "_": "types.LangPackString",
       "key": "VideoCall",
-      "value": "视频电话"
+      "value": "视频通话"
     },
     {
       "_": "types.LangPackString",
@@ -13445,6 +13745,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "WalletConnectActionToken",
+      "value": "转移代币"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "WalletConnectActionTransfer",
       "value": "转账"
     },
@@ -13747,6 +14052,11 @@
       "_": "types.LangPackString",
       "key": "WalletReceivePeerNote",
       "value": "向此地址发送 TON，或扫描此二维码。"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "WalletReceiveShowQr",
+      "value": "显示我的二维码"
     },
     {
       "_": "types.LangPackString",
@@ -14569,5 +14879,5 @@
       "value": "您的姓名"
     }
   ],
-  "version": 478042
+  "version": 478224
 }

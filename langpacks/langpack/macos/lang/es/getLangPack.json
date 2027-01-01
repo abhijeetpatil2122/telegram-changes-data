@@ -477,6 +477,33 @@
     },
     {
       "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.CallListener.EndedWithFailure",
+      "one_value": "📞 **%1$@** finalizada · %2$d min. No pude transcribirla: %3$@",
+      "other_value": "📞 **%1$@** finalizada · %2$d min. No pude transcribirla: %3$@"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "AIAssistant.CallListener.EndedWithoutSpeech",
+      "one_value": "📞 **%1$@** finalizada · %2$d min. No escuché ninguna conversación que resumir.",
+      "other_value": "📞 **%1$@** finalizada · %2$d min. No escuché ninguna conversación que resumir."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.InterruptedWithTranscript",
+      "value": "📞 **%1$@** se interrumpió: Telegram se cerró durante la llamada. Escribiendo notas con lo que escuché…"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.InterruptedWithoutTranscript",
+      "value": "📞 **%1$@** se interrumpió: Telegram se cerró durante la llamada antes de que se transcribiera nada."
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.CallListener.TakingNotes",
+      "value": "🎙 Tomando notas de **%1$@**. Desactívalo editando este agente."
+    },
+    {
+      "_": "types.LangPackStringPluralized",
       "key": "AIAssistant.CallListener.WritingNotes",
       "one_value": "📞 **%1$@** finalizada · %2$d min. Escribiendo las notas…",
       "other_value": "📞 **%1$@** finalizada · %2$d min. Escribiendo las notas…"
@@ -493,6 +520,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AgentOffline",
+      "value": "Agente sin conexión · esperando a que vuelva"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AIAssistant.ChatContents.AgentRemoved",
       "value": "%1$@ fue quitado de %2$@."
     },
@@ -501,6 +533,11 @@
       "key": "AIAssistant.ChatContents.Agents",
       "one_value": "%1$d agente",
       "other_value": "%1$d agentes"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AIAssistant.ChatContents.AnswerInterrupted",
+      "value": "La respuesta se interrumpió: la MV del agente se detuvo o se reinició mientras trabajaba. Envía la solicitud de nuevo."
     },
     {
       "_": "types.LangPackString",
@@ -65724,5 +65761,5 @@
       "value": "Mostrar sustituciones"
     }
   ],
-  "version": 3060513
+  "version": 3060666
 }

@@ -45,6 +45,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "AccDescr.CancelDocumentDownload",
+      "value": "取消下载 %s"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AccDescr.CancelDocumentUpload",
+      "value": "取消上传 %s"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "AccDescr.ChangeTopicColor",
       "value": "更改话题颜色"
     },
@@ -605,8 +615,63 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "ActionPinnedContact",
+      "value": "un1 已置顶[一个联系人]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionPinnedFile",
+      "value": "un1 已置顶[一个文件]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionPinnedGeo",
+      "value": "un1 已置顶[一张地图]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionPinnedGeoLive",
+      "value": "un1 已置顶[一个实时位置]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionPinnedGif",
+      "value": "un1 已置顶[一张 GIF]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionPinnedMusic",
+      "value": "un1 已置顶[一个音频文件]()"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "ActionPinnedNoText",
       "value": "un1 置顶了一条消息"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionPinnedPhoto",
+      "value": "un1 已置顶[一张图片]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionPinnedRound",
+      "value": "un1 已置顶[一条视频消息]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionPinnedSticker",
+      "value": "un1 已置顶[一张贴纸]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionPinnedVideo",
+      "value": "un1 已置顶[一段视频]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ActionPinnedVoice",
+      "value": "un1 已置顶[一条语音消息]()"
     },
     {
       "_": "types.LangPackString",
@@ -2604,6 +2669,11 @@
       "value": "全部标记为已读"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "Archive.NewStoriesCount",
+      "other_value": "%1$d 个账号有新动态"
+    },
+    {
       "_": "types.LangPackString",
       "key": "Archive.ShowInChatList",
       "value": "在列表中显示"
@@ -2667,6 +2737,11 @@
       "_": "types.LangPackString",
       "key": "ArchiveFeatureDetails.Subtitle",
       "value": "收到新消息时，已归档的聊天将继续保留在归档中。[点击更改]()"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "ArchiveFeatureDetails.SubtitleUnmutedMove",
+      "value": "收到新消息时，已静音的聊天将保留在归档中，未静音的聊天则会移至“聊天”列表。[点击更改]()"
     },
     {
       "_": "types.LangPackString",
@@ -3267,6 +3342,11 @@
       "_": "types.LangPackString",
       "key": "AutoNightSystemDefault",
       "value": "系统默认"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "AutoNightSystemModeOff",
+      "value": "已关闭跟随系统主题。[设置]()"
     },
     {
       "_": "types.LangPackString",
@@ -4732,6 +4812,16 @@
       "_": "types.LangPackString",
       "key": "BotStatus.Gay",
       "value": "非二元性别"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatusCantRead",
+      "value": "无权读取消息"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "BotStatusRead",
+      "value": "可读取消息"
     },
     {
       "_": "types.LangPackString",
@@ -7515,6 +7605,16 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "Chat.Poll.Stop.Confirm.Header",
+      "value": "停止投票？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Poll.Stop.Confirm.Text",
+      "value": "如果您现在停止本次投票，任何人都无法再投票。此操作无法撤销。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "Chat.Poll.SubmitVote",
       "value": "提交投票"
     },
@@ -7592,6 +7692,21 @@
       "_": "types.LangPackStringPluralized",
       "key": "Chat.Quiz.MembersAnswered",
       "other_value": "%d 位成员已回答"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Quiz.Stop",
+      "value": "结束问答"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Quiz.Stop.Confirm.Header",
+      "value": "停止问答？"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "Chat.Quiz.Stop.Confirm.Text",
+      "value": "如果您现在结束此问答，所有人都将无法再作答。此操作无法撤销。"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -7841,7 +7956,7 @@
     {
       "_": "types.LangPackString",
       "key": "Chat.Service.Group.TopicEdited.Paused",
-      "value": "%1$@ 已锁定话题"
+      "value": "%1$@ 已关闭话题"
     },
     {
       "_": "types.LangPackString",
@@ -9451,7 +9566,7 @@
     {
       "_": "types.LangPackString",
       "key": "ColorTheme.SearchKeywords",
-      "value": "主题, 颜色, 配色, 强调色, 深色模式, 夜间模式, 暗黑模式, 黑夜模式, theme, dark mode, night mode"
+      "value": "主题, 颜色, 配色, 强调色, 深色模式, 夜间模式"
     },
     {
       "_": "types.LangPackString",
@@ -11025,8 +11140,18 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "DeleteChat.AllSavedMessages",
+      "value": "您确定要删除“我的收藏”中的全部消息吗？\n\n此操作无法撤销。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "DeleteChat.DeleteGroupForAll",
       "value": "为所有成员删除"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "DeleteChat.HistoryWithUser",
+      "value": "您确定要删除与 %1$s 的全部聊天记录吗？\n\n此操作无法撤销。"
     },
     {
       "_": "types.LangPackString",
@@ -14664,6 +14789,11 @@
       "value": "获取二维码"
     },
     {
+      "_": "types.LangPackString",
+      "key": "InviteLink.CreatePrivateLinkHelp",
+      "value": "任何已安装 Telegram 的用户都将可以通过此链接加入您的群组。"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "InviteLink.JoinedNew",
       "other_value": "%d 已加入"
@@ -14789,9 +14919,19 @@
       "value": "抱歉，根据此用户的隐私设置，您无法将其添加到群组。"
     },
     {
+      "_": "types.LangPackStringPluralized",
+      "key": "InviteViaLink.CantShare",
+      "other_value": "**%d 位用户（%2$s）** 只能通过链接邀请，但您无权分享此群组的邀请链接。"
+    },
+    {
       "_": "types.LangPackString",
       "key": "InviteViaLink.CantShare.Title",
       "value": "您无法创建链接"
+    },
+    {
+      "_": "types.LangPackStringPluralized",
+      "key": "InviteViaLink.CantShareChannel",
+      "other_value": "**%d 位用户（%2$s）**只能通过链接邀请，但此频道的管理员限制您分享邀请链接。"
     },
     {
       "_": "types.LangPackStringPluralized",
@@ -17130,6 +17270,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "MegaLeaveAlertWithName",
+      "value": "您确定要退出 **%1$s** 吗？"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "MegaPrivate",
       "value": "私密群组"
     },
@@ -17391,7 +17536,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "MessageContainsEmojiPacks",
-      "other_value": "这条消息包含了来自 **%d 个表情包** 的表情。"
+      "other_value": "这条消息包含来自 **%d 个表情包** 的表情符号。"
     },
     {
       "_": "types.LangPackString",
@@ -18287,6 +18432,11 @@
       "_": "types.LangPackString",
       "key": "NoClicks",
       "value": "无点击"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "NoComments",
+      "value": "还没有任何评论…"
     },
     {
       "_": "types.LangPackString",
@@ -19472,6 +19622,16 @@
       "_": "types.LangPackString",
       "key": "PasswordDeactivated",
       "value": "密码已停用"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasswordRecovery.Change",
+      "value": "更改云端密码"
+    },
+    {
+      "_": "types.LangPackString",
+      "key": "PasswordRecovery.Mismatch",
+      "value": "前后两次输入的密码不一致"
     },
     {
       "_": "types.LangPackString",
@@ -21390,6 +21550,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "PrivacyGifts.SearchKeywords",
+      "value": "谁可以给我赠送礼物?"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "PrivacyLastSeen",
       "value": "最后上线时间"
     },
@@ -22870,6 +23035,11 @@
     },
     {
       "_": "types.LangPackString",
+      "key": "RichMessage.Error.MediaInvalidFile",
+      "value": "抱歉，此文件只能作为附件单独添加。"
+    },
+    {
+      "_": "types.LangPackString",
       "key": "RichMessage.Error.MediaUnsupported",
       "value": "富文本无法与附件中的媒体一起发送。请将其作为单独的消息发送。"
     },
@@ -23941,7 +24111,7 @@
     {
       "_": "types.LangPackString",
       "key": "SessionsInfo",
-      "value": "控制您在其它设备上的会话。"
+      "value": "管理您所有设备上的会话。"
     },
     {
       "_": "types.LangPackString",
@@ -25316,7 +25486,7 @@
     {
       "_": "types.LangPackString",
       "key": "StarGiftOffer.CreateOfferTON",
-      "value": "TON 报价"
+      "value": "Gram 报价"
     },
     {
       "_": "types.LangPackString",
@@ -26186,7 +26356,7 @@
     {
       "_": "types.LangPackString",
       "key": "Stars.Subscribe.Terms",
-      "value": "订阅即表示您同意 [服务条款](https://telegram.org)。"
+      "value": "订阅即表示您同意 [服务条款](https://telegram.org/tos/stars)。"
     },
     {
       "_": "types.LangPackString",
@@ -27776,7 +27946,7 @@
     {
       "_": "types.LangPackString",
       "key": "StoryPinnedToProfile",
-      "value": "动态已保存到您的个人资料页。"
+      "value": "动态已发布到您的个人资料页。"
     },
     {
       "_": "types.LangPackString",
@@ -27861,7 +28031,7 @@
     {
       "_": "types.LangPackStringPluralized",
       "key": "StorySavedTitle",
-      "other_value": "已将 %d 条动态保存至您的个人资料页。"
+      "other_value": "已将 %d 条动态发布至您的个人资料页。"
     },
     {
       "_": "types.LangPackString",
@@ -28586,7 +28756,7 @@
     {
       "_": "types.LangPackString",
       "key": "TerminateWebSessionInfo",
-      "value": "点击以取消授权。"
+      "value": "点击以断开与您 Telegram 账号的连接。"
     },
     {
       "_": "types.LangPackString",
@@ -28671,7 +28841,7 @@
     {
       "_": "types.LangPackString",
       "key": "ThemeDay",
-      "value": "日光白"
+      "value": "经典"
     },
     {
       "_": "types.LangPackString",
@@ -28751,7 +28921,7 @@
     {
       "_": "types.LangPackString",
       "key": "TonNeededTitle",
-      "value": "需要 %s TON "
+      "value": "需要 %s Gram"
     },
     {
       "_": "types.LangPackString",
@@ -32844,10 +33014,15 @@
       "value": "%1$s %2$s"
     },
     {
+      "_": "types.LangPackString",
+      "key": "lng_profile_block_bot",
+      "value": "停用并屏蔽机器人"
+    },
+    {
       "_": "types.LangPackStringPluralized",
       "key": "messages",
       "other_value": "%1$d 条消息"
     }
   ],
-  "version": 714946
+  "version": 718124
 }
